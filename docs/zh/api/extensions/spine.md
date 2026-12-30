@@ -7,7 +7,7 @@
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
 | [sp.Skeleton](#spskeleton) | `cc.Node` | — |
-| [sp.SkeletonAnimation](#spskeletonanimation) | `sp.Skeleton` | The skeleton animation of spine. It updates animation's state and skeleton's world transform. |
+| [sp.SkeletonAnimation](#spskeletonanimation) | `sp.Skeleton` | 脊柱的骨骼动画。它更新动画的状态和骨骼的世界变换。 |
 
 ## `sp.Skeleton`
 
@@ -19,40 +19,40 @@
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor(skeletonDataFile?: `any`, atlasFile?: `any`, scale?: `any`) → `any` | The constructor of sp.Skeleton. override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| findBone(boneName: `string`) → `sp.spine.Bone` | Finds a bone by name. This does a string comparison for every bone. |
-| findSlot(slotName: `string`) → `sp.spine.Slot` | Finds a slot by name. This does a string comparison for every slot. |
-| getAttachment(slotName: `string`, attachmentName: `string`) → `sp.spine.Attachment` | Returns the attachment for the slot and attachment name. The skeleton looks first in its skin, then in the skeleton data’s default skin. |
-| getBlendFunc() → `cc.BlendFunc` | Returns the blendFunc of sp.Skeleton. |
-| getBoundingBox() → `cc.Rect` | Returns the bounding box of sp.Skeleton. |
-| getDebugBonesEnabled() → `boolean` | Gets whether open debug bones. |
-| getDebugSlotsEnabled() → `boolean` | Gets whether open debug slots. |
-| getTextureAtlas(regionAttachment: `sp.spine.RegionAttachment \| sp.spine.BoundingBoxAttachment`) → `sp.spine.TextureAtlasRegion` | Return the renderer of attachment. |
+| ctor(skeletonDataFile?: `any`, atlasFile?: `any`, scale?: `any`) → `any` | sp.Skeleton 的构造函数。重写它以扩展构造行为，请记住在扩展的“ctor”函数中调用“this._super()”。 |
+| findBone(boneName: `string`) → `sp.spine.Bone` | 按名称找到骨头。这会对每个骨骼进行字符串比较。 |
+| findSlot(slotName: `string`) → `sp.spine.Slot` | 按名称查找插槽。这会对每个槽进行字符串比较。 |
+| getAttachment(slotName: `string`, attachmentName: `string`) → `sp.spine.Attachment` | 返回插槽的附件和附件名称。骨架首先查看其皮肤，然后查看骨架数据的默认皮肤。 |
+| getBlendFunc() → `cc.BlendFunc` | 返回 sp.Skeleton 的 BlendFunc。 |
+| getBoundingBox() → `cc.Rect` | 返回 sp.Skeleton 的边界框。 |
+| getDebugBonesEnabled() → `boolean` | 获取是否打开调试骨骼。 |
+| getDebugSlotsEnabled() → `boolean` | 获取是否打开调试槽。 |
+| getTextureAtlas(regionAttachment: `sp.spine.RegionAttachment \| sp.spine.BoundingBoxAttachment`) → `sp.spine.TextureAtlasRegion` | 返回附件的渲染器。 |
 | getTimeScale() → `any` | — |
-| init() → `any` | Initializes a sp.Skeleton. please do not call this function by yourself, you should pass the parameters to constructor to initialize it. |
-| initWithArgs(skeletonDataFile: `sp.spine.SkeletonData \| string`, atlasFile: `string \| spine.Atlas \| spine.SkeletonData`, scale?: `number`) → `any` | Initializes sp.Skeleton with Data. |
-| isPremultipliedAlpha() → `boolean` | Returns whether to enable premultiplied alpha. |
+| init() → `any` | 初始化 sp.Skeleton。请不要自己调用该函数，您应该将参数传递给构造函数来初始化它。 |
+| initWithArgs(skeletonDataFile: `sp.spine.SkeletonData \| string`, atlasFile: `string \| spine.Atlas \| spine.SkeletonData`, scale?: `number`) → `any` | 使用数据初始化 sp.Skeleton。 |
+| isPremultipliedAlpha() → `boolean` | 返回是否启用预乘 alpha。 |
 | onEnter() → `any` | — |
 | onExit() → `any` | — |
-| setAttachment(slotName: `string`, attachmentName: `string`) → `any` | Sets the attachment for the slot and attachment name. The skeleton looks first in its skin, then in the skeleton data’s default skin. |
-| setBlendFunc(src: `cc.BlendFunc \| number`, dst?: `number`) → `any` | Sets the blendFunc of sp.Skeleton, it won't have any effect for skeleton, skeleton is using slot's data to determine the blend function. |
-| setBonesToSetupPose() → `any` | Sets the bones to the setup pose, using the values from the `BoneData` list in the `SkeletonData`. |
-| setDebugBones(enable: `boolean`) → `any` | Sets whether open debug bones. |
-| setDebugBonesEnabled(enabled: `boolean`) → `any` | Sets whether open debug bones. |
-| setDebugSlotsEnabled(enabled: `boolean`) → `any` | Sets whether open debug slots. |
-| setDebugSolots(enable: `boolean`) → `any` | Sets whether open debug slots. |
-| setPremultipliedAlpha(premultiplied: `number`) → `any` | Sets the premultiplied alpha value to sp.Skeleton. |
-| setSkeletonData(skeletonData: `sp.spine.SkeletonData`, ownsSkeletonData: `sp.spine.SkeletonData`) → `any` | Sets skeleton data to sp.Skeleton. |
-| setSkin(skinName: `string`) → `sp.spine.Skin` | Finds a skin by name and makes it the active skin. This does a string comparison for every skin. Note that setting the skin does not change which attachments are visible. |
-| setSlotsToSetupPose() → `any` | Sets the slots to the setup pose, using the values from the `SlotData` list in the `SkeletonData`. |
-| setTimeScale(scale: `number`) → `any` | Sets the time scale of sp.Skeleton. |
-| setToSetupPose() → `any` | Sets the bones and slots to the setup pose. |
-| update(dt: `number`) → `any` | Update will be called automatically every frame if "scheduleUpdate" is called when the node is "live". |
-| updateWorldTransform() → `any` | Computes the world SRT from the local SRT for each bone. |
+| setAttachment(slotName: `string`, attachmentName: `string`) → `any` | 设置插槽的附件和附件名称。骨架首先查看其皮肤，然后查看骨架数据的默认皮肤。 |
+| setBlendFunc(src: `cc.BlendFunc \| number`, dst?: `number`) → `any` | 设置sp.Skeleton的blendFunc，它不会对骨骼产生任何影响，骨骼是使用slot的数据来确定混合函数。 |
+| setBonesToSetupPose() → `any` | 使用“SkeletonData”中“BoneData”列表中的值将骨骼设置为设置姿势。 |
+| setDebugBones(enable: `boolean`) → `any` | 设置是否打开调试骨骼。 |
+| setDebugBonesEnabled(enabled: `boolean`) → `any` | 设置是否打开调试骨骼。 |
+| setDebugSlotsEnabled(enabled: `boolean`) → `any` | 设置是否打开调试槽。 |
+| setDebugSolots(enable: `boolean`) → `any` | 设置是否打开调试槽。 |
+| setPremultipliedAlpha(premultiplied: `number`) → `any` | 将预乘 alpha 值设置为 sp.Skeleton。 |
+| setSkeletonData(skeletonData: `sp.spine.SkeletonData`, ownsSkeletonData: `sp.spine.SkeletonData`) → `any` | 将骨架数据设置为 sp.Skeleton。 |
+| setSkin(skinName: `string`) → `sp.spine.Skin` | 按名称查找皮肤并将其设为活动皮肤。这会对每个皮肤进行字符串比较。请注意，设置皮肤不会更改哪些附件可见。 |
+| setSlotsToSetupPose() → `any` | 使用“SkeletonData”中“SlotData”列表中的值将插槽设置为设置姿势。 |
+| setTimeScale(scale: `number`) → `any` | 设置 sp.Skeleton 的时间尺度。 |
+| setToSetupPose() → `any` | 将骨骼和插槽设置为设置姿势。 |
+| update(dt: `number`) → `any` | 如果在节点“活动”时调用“scheduleUpdate”，则更新将在每一帧自动调用。 |
+| updateWorldTransform() → `any` | 根据每个骨骼的本地 SRT 计算世界 SRT。 |
 
 ## `sp.SkeletonAnimation`
 
-The skeleton animation of spine. It updates animation's state and skeleton's world transform.
+脊柱的骨骼动画。它更新动画的状态和骨骼的世界变换。
 
 > 继承自 `sp.Skeleton` · 定义于 `src/extensions/spine/CCSkeletonAnimation.js`
 
@@ -62,37 +62,37 @@ The skeleton animation of spine. It updates animation's state and skeleton's wor
 
 | 签名 | 说明 |
 | --- | --- |
-| addAnimation(trackIndex: `number`, name: `string`, loop: `boolean`, delay?: `number`) → `sp.spine.TrackEntry \| null` | Adds an animation to be played delay seconds after the current or last queued animation. |
-| clearTrack(trackIndex: `number`) → `any` | Clears track of animation state by trackIndex. |
-| clearTracks() → `any` | Clears all tracks of animation state. |
-| findAnimation(name: `string`) → `sp.spine.Animation \| null` | Find animation with specified name |
-| getCurrent(trackIndex: `any`) → `sp.spine.TrackEntry \| null` | Returns track entry by trackIndex. |
+| addAnimation(trackIndex: `number`, name: `string`, loop: `boolean`, delay?: `number`) → `sp.spine.TrackEntry \| null` | 添加要在当前或最后一个排队动画之后延迟几秒播放的动画。 |
+| clearTrack(trackIndex: `number`) → `any` | 通过 trackIndex 清除动画状态的轨迹。 |
+| clearTracks() → `any` | 清除动画状态的所有轨迹。 |
+| findAnimation(name: `string`) → `sp.spine.Animation \| null` | 查找指定名称的动画 |
+| getCurrent(trackIndex: `any`) → `sp.spine.TrackEntry \| null` | 按 trackIndex 返回曲目条目。 |
 | getState() → `any` | — |
-| init() → `any` | Initializes a sp.SkeletonAnimation. please do not call this function by yourself, you should pass the parameters to constructor to initialize it. |
-| setAnimation(trackIndex: `number`, name: `string`, loop: `boolean`) → `sp.spine.TrackEntry \| null` | Set the current animation. Any queued animations are cleared. |
-| setAnimationListener(target: `any`, callback: `Function`) → `any` | Sets event listener of sp.SkeletonAnimation. |
-| setAnimationStateData(stateData: `sp.spine.AnimationStateData`) → `any` | Sets animation state data to sp.SkeletonAnimation. |
+| init() → `any` | 初始化 sp.SkeletonAnimation。请不要自己调用该函数，您应该将参数传递给构造函数来初始化它。 |
+| setAnimation(trackIndex: `number`, name: `string`, loop: `boolean`) → `sp.spine.TrackEntry \| null` | 设置当前动画。所有排队的动画都会被清除。 |
+| setAnimationListener(target: `any`, callback: `Function`) → `any` | 设置 sp.SkeletonAnimation 的事件监听器。 |
+| setAnimationStateData(stateData: `sp.spine.AnimationStateData`) → `any` | 将动画状态数据设置为 sp.SkeletonAnimation。 |
 | setCompleteListener(listener: `any`) → `any` | — |
-| setDisposeListener(listener: `function`) → `any` | Set the dispose listener |
-| setEndListener(listener: `function`) → `any` | Set the end event listener. |
+| setDisposeListener(listener: `function`) → `any` | 设置处置侦听器 |
+| setEndListener(listener: `function`) → `any` | 设置结束事件监听器。 |
 | setEventListener(listener: `any`) → `any` | — |
-| setInterruptListener(listener: `function`) → `any` | Set the interrupt listener |
-| setMix(fromAnimation: `string`, toAnimation: `string`, duration: `number`) → `any` | Mix applies all keyframe values, interpolated for the specified time and mixed with the current values. |
-| setStartListener(listener: `function`) → `any` | Set the start event listener. |
+| setInterruptListener(listener: `function`) → `any` | 设置中断监听器 |
+| setMix(fromAnimation: `string`, toAnimation: `string`, duration: `number`) → `any` | 混合应用所有关键帧值，在指定时间内插值并与当前值混合。 |
+| setStartListener(listener: `function`) → `any` | 设置启动事件监听器。 |
 | setTrackCompleteListener(entry: `any`, listener: `any`) → `any` | — |
 | setTrackDisposeListener(entry: `any`, listener: `any`) → `any` | — |
 | setTrackEndListener(entry: `any`, listener: `any`) → `any` | — |
 | setTrackEventListener(entry: `any`, listener: `any`) → `any` | — |
 | setTrackInterruptListener(entry: `any`, listener: `any`) → `any` | — |
 | setTrackStartListener(entry: `any`, listener: `any`) → `any` | — |
-| update(dt: `number`) → `any` | Update will be called automatically every frame if "scheduleUpdate" is called when the node is "live". |
+| update(dt: `number`) → `any` | 如果在节点“活动”时调用“scheduleUpdate”，则更新将在每一帧自动调用。 |
 
 ## 全局函数
 
 | 签名 | 说明 |
 | --- | --- |
 | sp.Skeleton.CanvasRenderCmd() → `any` | — |
-| sp.Skeleton.create(skeletonDataFile: `spine.SkeletonData \| string`, atlasFile: `string \| spine.Atlas \| spine.SkeletonData`, scale?: `number`) → `sp.Skeleton` | Creates a skeleton object. **已弃用**：since v3.0, please use new sp.Skeleton(skeletonDataFile, atlasFile, scale) instead. |
+| sp.Skeleton.create(skeletonDataFile: `spine.SkeletonData \| string`, atlasFile: `string \| spine.Atlas \| spine.SkeletonData`, scale?: `number`) → `sp.Skeleton` | 创建一个骨架对象。 **已弃用**：从 v3.0 开始，请使用 new sp.Skeleton(sculptureDataFile, atlasFile, scale) 代替。 |
 | sp.Skeleton.WebGLRenderCmd() → `any` | — |
 | sp.SkeletonTexture() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | sp.TrackEntryListeners() → `any` | — |
@@ -102,7 +102,7 @@ The skeleton animation of spine. It updates animation's state and skeleton's wor
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
-| `sp` | `any` | The main namespace of Spine, all classes, functions, properties and constants of Spine are defined in this namespace |
+| `sp` | `any` | Spine的主命名空间，Spine的所有类、函数、属性和常量都定义在这个命名空间中 |
 | `sp._atlasLoader` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `sp.ANIMATION_EVENT_TYPE` | `{START: number, END: number, COMPLETE: number, EVENT: number}` | The event type of spine skeleton animation. It contains event types: START(0), END(1), COMPLETE(2), EVENT(3). |
-| `sp.SkeletonAnimation.createWithJsonFile` | `any` | Creates a skeleton animation object. **已弃用**：since v3.0, please use new sp.SkeletonAnimation(skeletonDataFile, atlasFile, scale) instead. |
+| `sp.ANIMATION_EVENT_TYPE` | `{START: number, END: number, COMPLETE: number, EVENT: number}` | 脊柱骨骼动画的事件类型。它包含事件类型：START(0)、END(1)、COMPLETE(2)、EVENT(3)。 |
+| `sp.SkeletonAnimation.createWithJsonFile` | `any` | 创建骨骼动画对象。 **已弃用**：从 v3.0 开始，请使用 new sp.SkeletonAnimation(sculptureDataFile, atlasFile, scale) 代替。 |

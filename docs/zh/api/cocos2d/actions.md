@@ -6,94 +6,94 @@
 
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
-| [cc.Action](#ccaction) | `cc.Class` | Base class for cc.Action objects. |
-| [cc.ActionEase](#ccactionease) | `cc.ActionInterval` | Base class for Easing actions |
-| [cc.ActionInstant](#ccactioninstant) | `cc.FiniteTimeAction` | Instant actions are immediate actions. They don't have a duration like. |
-| [cc.ActionInterval](#ccactioninterval) | `cc.FiniteTimeAction` | An interval action is an action that takes place within a certain period of time. |
+| [cc.Action](#ccaction) | `cc.Class` | cc.Action 对象的基类。 |
+| [cc.ActionEase](#ccactionease) | `cc.ActionInterval` | 缓动动作的基类 |
+| [cc.ActionInstant](#ccactioninstant) | `cc.FiniteTimeAction` | 即时动作是立即动作。它们没有像这样的持续时间。 |
+| [cc.ActionInterval](#ccactioninterval) | `cc.FiniteTimeAction` | 间隔动作是指在一定时间内发生的动作。 |
 | [cc.ActionTween](#ccactiontween) | `cc.ActionInterval` | cc.ActionTween |
 | [cc.ActionTweenDelegate](#ccactiontweendelegate) | `cc.Class` | — |
-| [cc.Animate](#ccanimate) | `cc.ActionInterval` | Animates a sprite given the name of an Animation |
-| [cc.BezierBy](#ccbezierby) | `cc.ActionInterval` | An action that moves the target with a cubic Bezier curve by a certain distance. |
-| [cc.BezierTo](#ccbezierto) | `cc.BezierBy` | An action that moves the target with a cubic Bezier curve to a destination point. |
-| [cc.Blink](#ccblink) | `cc.ActionInterval` | Blinks a cc.Node object by modifying it's visible attribute |
-| [cc.CallFunc](#cccallfunc) | `cc.ActionInstant` | Calls a 'callback'. |
-| [cc.CardinalSplineBy](#cccardinalsplineby) | `cc.CardinalSplineTo` | Cardinal Spline path. http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal_spline |
-| [cc.CardinalSplineTo](#cccardinalsplineto) | `cc.ActionInterval` | Cardinal Spline path. http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal_spline |
-| [cc.CatmullRomBy](#cccatmullromby) | `cc.CardinalSplineBy` | An action that moves the target with a CatmullRom curve by a certain distance. |
-| [cc.CatmullRomTo](#cccatmullromto) | `cc.CardinalSplineTo` | An action that moves the target with a CatmullRom curve to a destination point. |
-| [cc.DelayTime](#ccdelaytime) | `cc.ActionInterval` | Delays the action a certain amount of seconds |
-| [cc.EaseBackIn](#cceasebackin) | `cc.ActionEase` | cc.EaseBackIn action. |
-| [cc.EaseBackInOut](#cceasebackinout) | `cc.ActionEase` | cc.EaseBackInOut action. |
-| [cc.EaseBackOut](#cceasebackout) | `cc.ActionEase` | cc.EaseBackOut action. |
-| [cc.EaseBezierAction](#cceasebezieraction) | `cc.ActionEase` | cc.EaseBezierAction action. |
-| [cc.EaseBounce](#cceasebounce) | `cc.ActionEase` | cc.EaseBounce abstract class. |
-| [cc.EaseBounceIn](#cceasebouncein) | `cc.EaseBounce` | cc.EaseBounceIn action. |
-| [cc.EaseBounceInOut](#cceasebounceinout) | `cc.EaseBounce` | cc.EaseBounceInOut action. |
-| [cc.EaseBounceOut](#cceasebounceout) | `cc.EaseBounce` | cc.EaseBounceOut action. |
-| [cc.EaseCircleActionIn](#cceasecircleactionin) | `cc.ActionEase` | cc.EaseCircleActionIn action. |
-| [cc.EaseCircleActionInOut](#cceasecircleactioninout) | `cc.ActionEase` | cc.EaseCircleActionInOut action. |
-| [cc.EaseCircleActionOut](#cceasecircleactionout) | `cc.ActionEase` | cc.EaseCircleActionOut action. |
-| [cc.EaseCubicActionIn](#cceasecubicactionin) | `cc.ActionEase` | cc.EaseCubicActionIn action. |
-| [cc.EaseCubicActionInOut](#cceasecubicactioninout) | `cc.ActionEase` | cc.EaseCubicActionInOut action. |
-| [cc.EaseCubicActionOut](#cceasecubicactionout) | `cc.ActionEase` | cc.EaseCubicActionOut action. |
-| [cc.EaseElastic](#cceaseelastic) | `cc.ActionEase` | Ease Elastic abstract class. |
-| [cc.EaseElasticIn](#cceaseelasticin) | `cc.EaseElastic` | Ease Elastic In action. |
-| [cc.EaseElasticInOut](#cceaseelasticinout) | `cc.EaseElastic` | Ease Elastic InOut action. |
-| [cc.EaseElasticOut](#cceaseelasticout) | `cc.EaseElastic` | Ease Elastic Out action. |
-| [cc.EaseExponentialIn](#cceaseexponentialin) | `cc.ActionEase` | cc.Ease Exponential In. Slow to Fast. |
-| [cc.EaseExponentialInOut](#cceaseexponentialinout) | `cc.ActionEase` | Ease Exponential InOut. |
-| [cc.EaseExponentialOut](#cceaseexponentialout) | `cc.ActionEase` | Ease Exponential Out. |
-| [cc.EaseIn](#cceasein) | `cc.EaseRateAction` | cc.EaseIn action with a rate. From slow to fast. |
-| [cc.EaseInOut](#cceaseinout) | `cc.EaseRateAction` | cc.EaseInOut action with a rate. |
-| [cc.EaseOut](#cceaseout) | `cc.EaseRateAction` | cc.EaseOut action with a rate. From fast to slow. |
-| [cc.EaseQuadraticActionIn](#cceasequadraticactionin) | `cc.ActionEase` | cc.EaseQuadraticActionIn action. |
-| [cc.EaseQuadraticActionInOut](#cceasequadraticactioninout) | `cc.ActionEase` | cc.EaseQuadraticActionInOut action. |
-| [cc.EaseQuadraticActionOut](#cceasequadraticactionout) | `cc.ActionEase` | cc.EaseQuadraticActionIn action. |
-| [cc.EaseQuarticActionIn](#cceasequarticactionin) | `cc.ActionEase` | cc.EaseQuarticActionIn action. |
-| [cc.EaseQuarticActionInOut](#cceasequarticactioninout) | `cc.ActionEase` | cc.EaseQuarticActionInOut action. |
-| [cc.EaseQuarticActionOut](#cceasequarticactionout) | `cc.ActionEase` | cc.EaseQuarticActionOut action. |
-| [cc.EaseQuinticActionIn](#cceasequinticactionin) | `cc.ActionEase` | cc.EaseQuinticActionIn action. |
-| [cc.EaseQuinticActionInOut](#cceasequinticactioninout) | `cc.ActionEase` | cc.EaseQuinticActionInOut action. |
-| [cc.EaseQuinticActionOut](#cceasequinticactionout) | `cc.ActionEase` | cc.EaseQuinticActionOut action. |
-| [cc.EaseRateAction](#cceaserateaction) | `cc.ActionEase` | Base class for Easing actions with rate parameters |
-| [cc.EaseSineIn](#cceasesinein) | `cc.ActionEase` | Ease Sine In. |
-| [cc.EaseSineInOut](#cceasesineinout) | `cc.ActionEase` | Ease Sine InOut. |
-| [cc.EaseSineOut](#cceasesineout) | `cc.ActionEase` | Ease Sine Out. |
-| [cc.FadeIn](#ccfadein) | `cc.FadeTo` | Fades In an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 0 to 255. |
-| [cc.FadeOut](#ccfadeout) | `cc.FadeTo` | Fades Out an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 255 to 0. |
-| [cc.FadeTo](#ccfadeto) | `cc.ActionInterval` | Fades an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from the current value to a custom one. |
-| [cc.FiniteTimeAction](#ccfinitetimeaction) | `cc.Action` | Base class actions that do have a finite time duration. |
-| [cc.FlipX](#ccflipx) | `cc.ActionInstant` | Flips the sprite horizontally. |
-| [cc.FlipY](#ccflipy) | `cc.ActionInstant` | Flips the sprite vertically |
-| [cc.Follow](#ccfollow) | `cc.Action` | cc.Follow is an action that "follows" a node. |
-| [cc.Hide](#cchide) | `cc.ActionInstant` | Hide the node. |
-| [cc.JumpBy](#ccjumpby) | `cc.ActionInterval` | Moves a cc.Node object simulating a parabolic jump movement by modifying it's position attribute. |
-| [cc.JumpTo](#ccjumpto) | `cc.JumpBy` | Moves a cc.Node object to a parabolic position simulating a jump movement by modifying it's position attribute. |
+| [cc.Animate](#ccanimate) | `cc.ActionInterval` | 给定动画名称的精灵动画 |
+| [cc.BezierBy](#ccbezierby) | `cc.ActionInterval` | 使用三次贝塞尔曲线将目标移动一定距离的动作。 |
+| [cc.BezierTo](#ccbezierto) | `cc.BezierBy` | 使用三次贝塞尔曲线将目标移动到目标点的动作。 |
+| [cc.Blink](#ccblink) | `cc.ActionInterval` | 通过修改 cc.Node 对象的可见属性来使其闪烁 |
+| [cc.CallFunc](#cccallfunc) | `cc.ActionInstant` | 调用“回调”。 |
+| [cc.CardinalSplineBy](#cccardinalsplineby) | `cc.CardinalSplineTo` | 基数样条路径。 http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal_spline |
+| [cc.CardinalSplineTo](#cccardinalsplineto) | `cc.ActionInterval` | 基数样条路径。 http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal_spline |
+| [cc.CatmullRomBy](#cccatmullromby) | `cc.CardinalSplineBy` | 使用 CatmullRom 曲线将目标移动一定距离的动作。 |
+| [cc.CatmullRomTo](#cccatmullromto) | `cc.CardinalSplineTo` | 使用 CatmullRom 曲线将目标移动到目标点的动作。 |
+| [cc.DelayTime](#ccdelaytime) | `cc.ActionInterval` | 将动作延迟一定的秒数 |
+| [cc.EaseBackIn](#cceasebackin) | `cc.ActionEase` | cc.EaseBackIn 动作。 |
+| [cc.EaseBackInOut](#cceasebackinout) | `cc.ActionEase` | cc.EaseBackInOut 动作。 |
+| [cc.EaseBackOut](#cceasebackout) | `cc.ActionEase` | cc.EaseBackOut 动作。 |
+| [cc.EaseBezierAction](#cceasebezieraction) | `cc.ActionEase` | cc.EaseBezierAction 动作。 |
+| [cc.EaseBounce](#cceasebounce) | `cc.ActionEase` | cc.EaseBounce 抽象类。 |
+| [cc.EaseBounceIn](#cceasebouncein) | `cc.EaseBounce` | cc.EaseBounceIn 动作。 |
+| [cc.EaseBounceInOut](#cceasebounceinout) | `cc.EaseBounce` | cc.EaseBounceInOut 动作。 |
+| [cc.EaseBounceOut](#cceasebounceout) | `cc.EaseBounce` | cc.EaseBounceOut 动作。 |
+| [cc.EaseCircleActionIn](#cceasecircleactionin) | `cc.ActionEase` | cc.EaseCircleActionIn 动作。 |
+| [cc.EaseCircleActionInOut](#cceasecircleactioninout) | `cc.ActionEase` | cc.EaseCircleActionInOut 动作。 |
+| [cc.EaseCircleActionOut](#cceasecircleactionout) | `cc.ActionEase` | cc.EaseCircleActionOut 动作。 |
+| [cc.EaseCubicActionIn](#cceasecubicactionin) | `cc.ActionEase` | cc.EaseCubicActionIn 动作。 |
+| [cc.EaseCubicActionInOut](#cceasecubicactioninout) | `cc.ActionEase` | cc.EaseCubicActionInOut 动作。 |
+| [cc.EaseCubicActionOut](#cceasecubicactionout) | `cc.ActionEase` | cc.EaseCubicActionOut 动作。 |
+| [cc.EaseElastic](#cceaseelastic) | `cc.ActionEase` | Ease Elastic 抽象类。 |
+| [cc.EaseElasticIn](#cceaseelasticin) | `cc.EaseElastic` | 弹性缓入动作。 |
+| [cc.EaseElasticInOut](#cceaseelasticinout) | `cc.EaseElastic` | 简化弹性 InOut 动作。 |
+| [cc.EaseElasticOut](#cceaseelasticout) | `cc.EaseElastic` | 缓和松紧带的动作。 |
+| [cc.EaseExponentialIn](#cceaseexponentialin) | `cc.ActionEase` | cc.缓和指数输入。慢到快。 |
+| [cc.EaseExponentialInOut](#cceaseexponentialinout) | `cc.ActionEase` | 缓和指数输入输出。 |
+| [cc.EaseExponentialOut](#cceaseexponentialout) | `cc.ActionEase` | 缓和指数输出。 |
+| [cc.EaseIn](#cceasein) | `cc.EaseRateAction` | cc.EaseIn 具有速率的动作。从慢到快。 |
+| [cc.EaseInOut](#cceaseinout) | `cc.EaseRateAction` | cc.EaseInOut 具有速率的动作。 |
+| [cc.EaseOut](#cceaseout) | `cc.EaseRateAction` | cc.EaseOut 具有速率的动作。从快到慢。 |
+| [cc.EaseQuadraticActionIn](#cceasequadraticactionin) | `cc.ActionEase` | cc.EaseQuadraticActionIn 动作。 |
+| [cc.EaseQuadraticActionInOut](#cceasequadraticactioninout) | `cc.ActionEase` | cc.EaseQuadraticActionInOut 动作。 |
+| [cc.EaseQuadraticActionOut](#cceasequadraticactionout) | `cc.ActionEase` | cc.EaseQuadraticActionIn 动作。 |
+| [cc.EaseQuarticActionIn](#cceasequarticactionin) | `cc.ActionEase` | cc.EaseQuarticActionIn 动作。 |
+| [cc.EaseQuarticActionInOut](#cceasequarticactioninout) | `cc.ActionEase` | cc.EaseQuarticActionInOut 动作。 |
+| [cc.EaseQuarticActionOut](#cceasequarticactionout) | `cc.ActionEase` | cc.EaseQuarticActionOut 动作。 |
+| [cc.EaseQuinticActionIn](#cceasequinticactionin) | `cc.ActionEase` | cc.EaseQuinticActionIn 动作。 |
+| [cc.EaseQuinticActionInOut](#cceasequinticactioninout) | `cc.ActionEase` | cc.EaseQuinticActionInOut 动作。 |
+| [cc.EaseQuinticActionOut](#cceasequinticactionout) | `cc.ActionEase` | cc.EaseQuinticActionOut 动作。 |
+| [cc.EaseRateAction](#cceaserateaction) | `cc.ActionEase` | 具有速率参数的缓动动作的基类 |
+| [cc.EaseSineIn](#cceasesinein) | `cc.ActionEase` | 缓和正弦输入。 |
+| [cc.EaseSineInOut](#cceasesineinout) | `cc.ActionEase` | 缓和正弦输入输出。 |
+| [cc.EaseSineOut](#cceasesineout) | `cc.ActionEase` | 缓和正弦输出。 |
+| [cc.FadeIn](#ccfadein) | `cc.FadeTo` | 淡入淡出 在实现 cc.RGBAProtocol 协议的对象中。它将不透明度从 0 修改为 255。 |
+| [cc.FadeOut](#ccfadeout) | `cc.FadeTo` | 淡出实现 cc.RGBAProtocol 协议的对象。它将不透明度从 255 修改为 0。 |
+| [cc.FadeTo](#ccfadeto) | `cc.ActionInterval` | 淡入淡出实现 cc.RGBAProtocol 协议的对象。它将不透明度从当前值修改为自定义值。 |
+| [cc.FiniteTimeAction](#ccfinitetimeaction) | `cc.Action` | 具有有限持续时间的基类动作。 |
+| [cc.FlipX](#ccflipx) | `cc.ActionInstant` | 水平翻转精灵。 |
+| [cc.FlipY](#ccflipy) | `cc.ActionInstant` | 垂直翻转精灵 |
+| [cc.Follow](#ccfollow) | `cc.Action` | cc.Follow 是“关注”节点的动作。 |
+| [cc.Hide](#cchide) | `cc.ActionInstant` | 隐藏节点。 |
+| [cc.JumpBy](#ccjumpby) | `cc.ActionInterval` | 通过修改 cc.Node 对象的位置属性来移动模拟抛物线跳跃运动的 cc.Node 对象。 |
+| [cc.JumpTo](#ccjumpto) | `cc.JumpBy` | 通过修改 cc.Node 对象的位置属性，将其移动到模拟跳跃运动的抛物线位置。 |
 | [cc.MoveBy](#ccmoveby) | `cc.ActionInterval` | — |
-| [cc.MoveTo](#ccmoveto) | `cc.MoveBy` | Moves a CCNode object to the position x,y. x and y are absolute coordinates by modifying it's position attribute. |
-| [cc.Place](#ccplace) | `cc.ActionInstant` | Places the node in a certain position |
-| [cc.RemoveSelf](#ccremoveself) | `cc.ActionInstant` | Delete self in the next frame. |
-| [cc.Repeat](#ccrepeat) | `cc.ActionInterval` | Repeats an action a number of times. |
-| [cc.RepeatForever](#ccrepeatforever) | `cc.ActionInterval` | Repeats an action for ever. |
+| [cc.MoveTo](#ccmoveto) | `cc.MoveBy` | 将 CCNode 对象移动到位置 x,y。 x和y是通过修改它的position属性得到的绝对坐标。 |
+| [cc.Place](#ccplace) | `cc.ActionInstant` | 将节点放置在特定位置 |
+| [cc.RemoveSelf](#ccremoveself) | `cc.ActionInstant` | 在下一帧中删除 self。 |
+| [cc.Repeat](#ccrepeat) | `cc.ActionInterval` | 多次重复某个动作。 |
+| [cc.RepeatForever](#ccrepeatforever) | `cc.ActionInterval` | 永远重复一个动作。 |
 | [cc.ReverseTime](#ccreversetime) | `cc.ActionInterval` | — |
-| [cc.RotateBy](#ccrotateby) | `cc.ActionInterval` | Rotates a cc.Node object clockwise a number of degrees by modifying it's rotation attribute. |
-| [cc.RotateTo](#ccrotateto) | `cc.ActionInterval` | Rotates a cc.Node object to a certain angle by modifying it's. |
-| [cc.ScaleBy](#ccscaleby) | `cc.ScaleTo` | Scales a cc.Node object a zoom factor by modifying it's scale attribute. |
-| [cc.ScaleTo](#ccscaleto) | `cc.ActionInterval` | Scales a cc.Node object to a zoom factor by modifying it's scale attribute. |
-| [cc.Sequence](#ccsequence) | `cc.ActionInterval` | Runs actions sequentially, one after another. |
-| [cc.Show](#ccshow) | `cc.ActionInstant` | Show the node. |
-| [cc.SkewBy](#ccskewby) | `cc.SkewTo` | Skews a cc.Node object by skewX and skewY degrees. |
-| [cc.SkewTo](#ccskewto) | `cc.ActionInterval` | Skews a cc.Node object to given angles by modifying it's skewX and skewY attributes |
-| [cc.Spawn](#ccspawn) | `cc.ActionInterval` | Spawn a new action immediately |
-| [cc.Speed](#ccspeed) | `cc.Action` | Changes the speed of an action, making it take longer (speed > 1) |
+| [cc.RotateBy](#ccrotateby) | `cc.ActionInterval` | 通过修改 cc.Node 对象的旋转属性，将其顺时针旋转一定角度。 |
+| [cc.RotateTo](#ccrotateto) | `cc.ActionInterval` | 通过修改 cc.Node 对象将其旋转到特定角度。 |
+| [cc.ScaleBy](#ccscaleby) | `cc.ScaleTo` | 通过修改 cc.Node 对象的缩放属性来缩放它的缩放系数。 |
+| [cc.ScaleTo](#ccscaleto) | `cc.ActionInterval` | 通过修改 cc.Node 对象的缩放属性，将其缩放至缩放系数。 |
+| [cc.Sequence](#ccsequence) | `cc.ActionInterval` | 按顺序、一个接一个地运动作作。 |
+| [cc.Show](#ccshow) | `cc.ActionInstant` | 显示节点。 |
+| [cc.SkewBy](#ccskewby) | `cc.SkewTo` | 将 cc.Node 对象倾斜 skewX 和 skewY 度。 |
+| [cc.SkewTo](#ccskewto) | `cc.ActionInterval` | 通过修改 cc.Node 对象的 skewX 和 skewY 属性将其倾斜到给定角度 |
+| [cc.Spawn](#ccspawn) | `cc.ActionInterval` | 立即产生新动作 |
+| [cc.Speed](#ccspeed) | `cc.Action` | 改变动作的速度，使其花费更长的时间（速度> 1） |
 | [cc.TargetedAction](#cctargetedaction) | `cc.ActionInterval` | — |
-| [cc.TintBy](#cctintby) | `cc.ActionInterval` | Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one. |
-| [cc.TintTo](#cctintto) | `cc.ActionInterval` | Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one. |
-| [cc.ToggleVisibility](#cctogglevisibility) | `cc.ActionInstant` | Toggles the visibility of a node. |
+| [cc.TintBy](#cctintby) | `cc.ActionInterval` | 将实现 cc.NodeRGB 协议的 cc.Node 从当前色调设置为自定义色调。 |
+| [cc.TintTo](#cctintto) | `cc.ActionInterval` | 将实现 cc.NodeRGB 协议的 cc.Node 从当前色调设置为自定义色调。 |
+| [cc.ToggleVisibility](#cctogglevisibility) | `cc.ActionInstant` | 切换节点的可见性。 |
 
 ## `cc.Action`
 
-Base class for cc.Action objects.
+cc.Action 对象的基类。
 
 > 继承自 `cc.Class` · 定义于 `src/cocos2d/actions/CCAction.js`
 
@@ -103,32 +103,32 @@ Base class for cc.Action objects.
 
 | 签名 | 说明 |
 | --- | --- |
-| originalTarget: `cc.Node` | The original target of the action. |
-| tag: `number` | The tag of the action, can be used to find the action. |
-| target: `cc.Node` | The target will be set with the 'startWithTarget' method. When the 'stop' method is called, target will be set to nil. |
+| originalTarget: `cc.Node` | 动作的原始目标。 |
+| tag: `number` | 动作的标签，可用于查找动作。 |
+| target: `cc.Node` | 将使用“startWithTarget”方法设置目标。当调用“stop”方法时，target 将被设置为 nil。 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `cc.Action` | to copy object with deep copy. |
-| copy() → `cc.Action` | to copy object with deep copy. **已弃用**：since v3.0 please use .clone |
-| ctor() → `any` | \*\*\*\*\*\*\*\*variables\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| getOriginalTarget() → `cc.Node` | get the original target. |
-| getTag() → `number` | get tag number. |
-| getTarget() → `cc.Node` | get the target. |
-| isDone() → `boolean` | return true if the action has finished. |
-| setOriginalTarget(originalTarget: `cc.Node`) → `any` | Set the original target, since target can be nil. |
-| setTag(tag: `number`) → `any` | set tag number. |
-| setTarget(target: `cc.Node`) → `any` | The action will modify the target properties. |
-| startWithTarget(target: `cc.Node`) → `any` | called before the action start. It will also set the target. |
-| step(dt: `number`) → `any` | called every frame with it's delta time. |
-| stop() → `any` | called after the action has finished. It will set the 'target' to nil. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `cc.Action` | 使用深复制来复制对象。 |
+| copy() → `cc.Action` | 使用深复制来复制对象。 **已弃用**：从 v3.0 开始请使用 .clone |
+| ctor() → `any` | \*\*\*\*\*\*\*\*变量\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| getOriginalTarget() → `cc.Node` | 得到原来的目标。 |
+| getTag() → `number` | 获取标签号。 |
+| getTarget() → `cc.Node` | 得到目标。 |
+| isDone() → `boolean` | 如果动作完成则返回 true。 |
+| setOriginalTarget(originalTarget: `cc.Node`) → `any` | 设置原始目标，因为目标可以为零。 |
+| setTag(tag: `number`) → `any` | 设置标签号。 |
+| setTarget(target: `cc.Node`) → `any` | 该动作将修改目标属性。 |
+| startWithTarget(target: `cc.Node`) → `any` | 在动作开始之前调用。它还将设定目标。 |
+| step(dt: `number`) → `any` | 用它的增量时间调用每一帧。 |
+| stop() → `any` | 动作完成后调用。它将把“目标”设置为零。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.ActionEase`
 
-Base class for Easing actions
+缓动动作的基类
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -138,18 +138,18 @@ Base class for Easing actions
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(action?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| getInnerAction() → `cc.ActionInterval` | Get inner Action. |
-| initWithAction(action: `cc.ActionInterval`) → `boolean` | initializes the action |
-| reverse() → `any` | Create new action to original operation effect opposite. |
-| startWithTarget(target: `cc.Node`) → `any` | called before the action start. It will also set the target. |
-| stop() → `any` | Stop the action. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(action?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| getInnerAction() → `cc.ActionInterval` | 获得内在的动作。 |
+| initWithAction(action: `cc.ActionInterval`) → `boolean` | 初始化动作 |
+| reverse() → `any` | 创建新的动作与原来的动作效果相反。 |
+| startWithTarget(target: `cc.Node`) → `any` | 在动作开始之前调用。它还将设定目标。 |
+| stop() → `any` | 停止动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.ActionInstant`
 
-Instant actions are immediate actions. They don't have a duration like.
+即时动作是立即动作。它们没有像这样的持续时间。
 
 > 继承自 `cc.FiniteTimeAction` · 定义于 `src/cocos2d/actions/CCActionInstant.js`
 
@@ -159,15 +159,15 @@ Instant actions are immediate actions. They don't have a duration like.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| isDone() → `boolean` | return true if the action has finished. |
-| reverse() → `cc.Action` | returns a reversed action. |
-| step(dt: `number`) → `any` | called every frame with it's delta time. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| isDone() → `boolean` | 如果动作完成则返回 true。 |
+| reverse() → `cc.Action` | 返回相反的动作。 |
+| step(dt: `number`) → `any` | 用它的增量时间调用每一帧。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.ActionInterval`
 
-An interval action is an action that takes place within a certain period of time.
+间隔动作是指在一定时间内发生的动作。
 
 > 继承自 `cc.FiniteTimeAction` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -177,22 +177,22 @@ An interval action is an action that takes place within a certain period of time
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | Returns a new clone of the action. |
-| ctor(d?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| easing(easeObj: `any`) → `cc.ActionInterval` | Implementation of ease motion. |
-| getAmplitudeRate() → `number` | Get amplitude rate. |
-| getElapsed() → `number` | How many seconds had elapsed since the actions started to run. |
-| getSpeed() → `number` | Get this action speed. |
-| initWithDuration(d: `number`) → `boolean` | Initializes the action. |
-| isDone() → `boolean` | Returns true if the action has finished. |
-| repeat(times: `any`) → `cc.ActionInterval` | Repeats an action a number of times. |
-| repeatForever() → `cc.ActionInterval` | Repeats an action for ever. |
-| reverse() → `?cc.Action` | returns a reversed action. |
-| setAmplitudeRate(amp: `number`) → `any` | Set amplitude rate. |
-| setSpeed(speed: `number`) → `cc.ActionInterval` | Set this action speed. |
-| speed(speed: `any`) → `cc.Action` | Changes the speed of an action, making it take longer (speed>1) |
-| startWithTarget(target: `cc.Node`) → `any` | Start this action with target. |
-| step(dt: `number`) → `any` | called every frame with it's delta time. |
+| clone() → `any` | 返回动作的新克隆。 |
+| ctor(d?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| easing(easeObj: `any`) → `cc.ActionInterval` | 实施缓动运动。 |
+| getAmplitudeRate() → `number` | 获取振幅率。 |
+| getElapsed() → `number` | 自动作开始运行以来已经过去了多少秒。 |
+| getSpeed() → `number` | 得到这个动作速度。 |
+| initWithDuration(d: `number`) → `boolean` | 初始化动作。 |
+| isDone() → `boolean` | 如果动作已完成，则返回 true。 |
+| repeat(times: `any`) → `cc.ActionInterval` | 多次重复某个动作。 |
+| repeatForever() → `cc.ActionInterval` | 永远重复一个动作。 |
+| reverse() → `?cc.Action` | 返回相反的动作。 |
+| setAmplitudeRate(amp: `number`) → `any` | 设置振幅率。 |
+| setSpeed(speed: `number`) → `cc.ActionInterval` | 设置该动作速度。 |
+| speed(speed: `any`) → `cc.Action` | 改变动作的速度，使其花费更长的时间（速度>1） |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始这个动作。 |
+| step(dt: `number`) → `any` | 用它的增量时间调用每一帧。 |
 
 ## `cc.ActionTween`
 
@@ -206,12 +206,12 @@ cc.ActionTween
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(duration?: `any`, key?: `any`, from?: `any`, to?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, key?: `any`, from?: `any`, to?: `any`) → `any` | initializes the action with the property name (key), and the from and to parameters. |
-| reverse() → `any` | returns a reversed action. |
-| startWithTarget(target?: `any`) → `any` | Start this tween with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(duration?: `any`, key?: `any`, from?: `any`, to?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, key?: `any`, from?: `any`, to?: `any`) → `any` | 使用属性名称（键）以及 from 和 to 参数初始化动作。 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target?: `any`) → `any` | 以目标开始此补间。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.ActionTweenDelegate`
 
@@ -223,11 +223,11 @@ cc.ActionTween
 
 | 签名 | 说明 |
 | --- | --- |
-| updateTweenAction(value: `any`, key: `any`) → `any` | Update Tween Action. |
+| updateTweenAction(value: `any`, key: `any`) → `any` | 更新补间动作。 |
 
 ## `cc.Animate`
 
-Animates a sprite given the name of an Animation
+给定动画名称的精灵动画
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -237,20 +237,20 @@ Animates a sprite given the name of an Animation
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(animation?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(animation?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
 | getAnimation() → `cc.Animation` | — |
-| getCurrentFrameIndex() → `number` | Gets the index of sprite frame currently displayed. |
+| getCurrentFrameIndex() → `number` | 获取当前显示的精灵帧的索引。 |
 | initWithAnimation(animation: `cc.Animation`) → `boolean` | — |
-| reverse() → `any` | Returns a reversed action. |
+| reverse() → `any` | 返回相反的动作。 |
 | setAnimation(animation: `cc.Animation`) → `any` | — |
-| startWithTarget(target?: `any`) → `any` | Start the action with target. |
-| stop() → `any` | stop the action |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| startWithTarget(target?: `any`) → `any` | 带着目标开始动作。 |
+| stop() → `any` | 停止动作 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.BezierBy`
 
-An action that moves the target with a cubic Bezier curve by a certain distance.
+使用三次贝塞尔曲线将目标移动一定距离的动作。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -260,16 +260,16 @@ An action that moves the target with a cubic Bezier curve by a certain distance.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(t?: `any`, c?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(t?: `any`, c?: `any`) → `any` | Initializes the action. |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(t?: `any`, c?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(t?: `any`, c?: `any`) → `any` | 初始化动作。 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.BezierTo`
 
-An action that moves the target with a cubic Bezier curve to a destination point.
+使用三次贝塞尔曲线将目标移动到目标点的动作。
 
 > 继承自 `cc.BezierBy` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -279,14 +279,14 @@ An action that moves the target with a cubic Bezier curve to a destination point
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(t?: `any`, c?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(t?: `any`, c?: `any`) → `any` | Initializes the action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(t?: `any`, c?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(t?: `any`, c?: `any`) → `any` | 初始化动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
 
 ## `cc.Blink`
 
-Blinks a cc.Node object by modifying it's visible attribute
+通过修改 cc.Node 对象的可见属性来使其闪烁
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -296,17 +296,17 @@ Blinks a cc.Node object by modifying it's visible attribute
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, blinks?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, blinks?: `any`) → `any` | Initializes the action. |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| stop() → `any` | stop the action |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, blinks?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, blinks?: `any`) → `any` | 初始化动作。 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| stop() → `any` | 停止动作 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.CallFunc`
 
-Calls a 'callback'.
+调用“回调”。
 
 > 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions/CCActionInstant.js`
 
@@ -316,17 +316,17 @@ Calls a 'callback'.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(selector?: `any`, selectorTarget?: `any`, data?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| execute() → `any` | execute the function. |
-| getTargetCallback() → `object` | Get selectorTarget. |
-| initWithFunction(selector: `function`, selectorTarget: `object \| Null`, data?: `* \| Null`) → `boolean` | Initializes the action with a function or function and its target |
-| setTargetCallback(sel: `object`) → `any` | Set selectorTarget. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(selector?: `any`, selectorTarget?: `any`, data?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| execute() → `any` | 执行该函数。 |
+| getTargetCallback() → `object` | 获取选择器目标。 |
+| initWithFunction(selector: `function`, selectorTarget: `object \| Null`, data?: `* \| Null`) → `boolean` | 使用函数或函数及其目标初始化动作 |
+| setTargetCallback(sel: `object`) → `any` | 设置选择器目标。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.CardinalSplineBy`
 
-Cardinal Spline path. http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal_spline
+基数样条路径。 http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal_spline
 
 > 继承自 `cc.CardinalSplineTo` · 定义于 `src/cocos2d/actions/CCActionCatmullRom.js`
 
@@ -336,15 +336,15 @@ Cardinal Spline path. http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, points?: `any`, tension?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| reverse() → `any` | reverse a new cc.CardinalSplineBy |
-| startWithTarget(target: `cc.Node`) → `any` | called before the action start. It will also set the target. |
-| updatePosition(newPos: `cc.Point`) → `any` | update position of target |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, points?: `any`, tension?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| reverse() → `any` | 反转一个新的 cc.CardinalSplineBy |
+| startWithTarget(target: `cc.Node`) → `any` | 在动作开始之前调用。它还将设定目标。 |
+| updatePosition(newPos: `cc.Point`) → `any` | 更新目标位置 |
 
 ## `cc.CardinalSplineTo`
 
-Cardinal Spline path. http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal_spline
+基数样条路径。 http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal_spline
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionCatmullRom.js`
 
@@ -354,19 +354,19 @@ Cardinal Spline path. http://en.wikipedia.org/wiki/Cubic_Hermite_spline#Cardinal
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, points?: `any`, tension?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| getPoints() → `any[]` | Points getter |
-| initWithDuration(duration?: `any`, points?: `any`, tension?: `any`) → `any` | initializes the action with a duration and an array of points |
-| reverse() → `any` | reverse a new cc.CardinalSplineTo. |
-| setPoints(points: `any[]`) → `any` | Points setter |
-| startWithTarget(target: `cc.Node`) → `any` | called before the action start. It will also set the target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
-| updatePosition(newPos: `cc.Point`) → `any` | update position of target |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, points?: `any`, tension?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| getPoints() → `any[]` | 积分获取者 |
+| initWithDuration(duration?: `any`, points?: `any`, tension?: `any`) → `any` | 使用持续时间和点数组初始化动作 |
+| reverse() → `any` | 反转一个新的 cc.CardinalSplineTo。 |
+| setPoints(points: `any[]`) → `any` | 积分设定者 |
+| startWithTarget(target: `cc.Node`) → `any` | 在动作开始之前调用。它还将设定目标。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
+| updatePosition(newPos: `cc.Point`) → `any` | 更新目标位置 |
 
 ## `cc.CatmullRomBy`
 
-An action that moves the target with a CatmullRom curve by a certain distance.
+使用 CatmullRom 曲线将目标移动一定距离的动作。
 
 > 继承自 `cc.CardinalSplineBy` · 定义于 `src/cocos2d/actions/CCActionCatmullRom.js`
 
@@ -376,13 +376,13 @@ An action that moves the target with a CatmullRom curve by a certain distance.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(dt?: `any`, points?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(dt?: `any`, points?: `any`) → `any` | initializes the action with a duration and an array of points |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(dt?: `any`, points?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(dt?: `any`, points?: `any`) → `any` | 使用持续时间和点数组初始化动作 |
 
 ## `cc.CatmullRomTo`
 
-An action that moves the target with a CatmullRom curve to a destination point.
+使用 CatmullRom 曲线将目标移动到目标点的动作。
 
 > 继承自 `cc.CardinalSplineTo` · 定义于 `src/cocos2d/actions/CCActionCatmullRom.js`
 
@@ -392,13 +392,13 @@ An action that moves the target with a CatmullRom curve to a destination point.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(dt?: `any`, points?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(dt?: `any`, points?: `any`) → `any` | Initializes the action with a duration and an array of points |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(dt?: `any`, points?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(dt?: `any`, points?: `any`) → `any` | 使用持续时间和点数组初始化动作 |
 
 ## `cc.DelayTime`
 
-Delays the action a certain amount of seconds
+将动作延迟一定的秒数
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -408,13 +408,13 @@ Delays the action a certain amount of seconds
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| reverse() → `any` | Returns a reversed action. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| reverse() → `any` | 返回相反的动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseBackIn`
 
-cc.EaseBackIn action.
+cc.EaseBackIn 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -424,13 +424,13 @@ cc.EaseBackIn action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseBackInOut`
 
-cc.EaseBackInOut action.
+cc.EaseBackInOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -440,13 +440,13 @@ cc.EaseBackInOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseBackOut`
 
-cc.EaseBackOut action.
+cc.EaseBackOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -456,13 +456,13 @@ cc.EaseBackOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseBezierAction`
 
-cc.EaseBezierAction action.
+cc.EaseBezierAction 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -472,15 +472,15 @@ cc.EaseBezierAction action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(action?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| setBezierParamer(p0: `any`, p1: `any`, p2: `any`, p3: `any`) → `any` | Set of 4 reference point |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(action?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| setBezierParamer(p0: `any`, p1: `any`, p2: `any`, p3: `any`) → `any` | 一组 4 个参考点 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseBounce`
 
-cc.EaseBounce abstract class.
+cc.EaseBounce 抽象类。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -491,12 +491,12 @@ cc.EaseBounce abstract class.
 | 签名 | 说明 |
 | --- | --- |
 | bounceTime(time1: `number`) → `number` | — |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
 
 ## `cc.EaseBounceIn`
 
-cc.EaseBounceIn action.
+cc.EaseBounceIn 动作。
 
 > 继承自 `cc.EaseBounce` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -506,13 +506,13 @@ cc.EaseBounceIn action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseBounceInOut`
 
-cc.EaseBounceInOut action.
+cc.EaseBounceInOut 动作。
 
 > 继承自 `cc.EaseBounce` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -522,13 +522,13 @@ cc.EaseBounceInOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseBounceOut`
 
-cc.EaseBounceOut action.
+cc.EaseBounceOut 动作。
 
 > 继承自 `cc.EaseBounce` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -538,13 +538,13 @@ cc.EaseBounceOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseCircleActionIn`
 
-cc.EaseCircleActionIn action.
+cc.EaseCircleActionIn 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -554,13 +554,13 @@ cc.EaseCircleActionIn action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseCircleActionInOut`
 
-cc.EaseCircleActionInOut action.
+cc.EaseCircleActionInOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -570,13 +570,13 @@ cc.EaseCircleActionInOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseCircleActionOut`
 
-cc.EaseCircleActionOut action.
+cc.EaseCircleActionOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -586,13 +586,13 @@ cc.EaseCircleActionOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseCubicActionIn`
 
-cc.EaseCubicActionIn action.
+cc.EaseCubicActionIn 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -602,13 +602,13 @@ cc.EaseCubicActionIn action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseCubicActionInOut`
 
-cc.EaseCubicActionInOut action.
+cc.EaseCubicActionInOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -618,13 +618,13 @@ cc.EaseCubicActionInOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseCubicActionOut`
 
-cc.EaseCubicActionOut action.
+cc.EaseCubicActionOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -634,13 +634,13 @@ cc.EaseCubicActionOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseElastic`
 
-Ease Elastic abstract class.
+Ease Elastic 抽象类。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -650,16 +650,16 @@ Ease Elastic abstract class.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(action?: `any`, period?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| getPeriod() → `number` | get period of the wave in radians. default is 0.3 |
-| initWithAction(action?: `any`, period?: `any`) → `any` | Initializes the action with the inner action and the period in radians (default is 0.3) |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| setPeriod(period: `number`) → `any` | set period of the wave in radians. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(action?: `any`, period?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| getPeriod() → `number` | 获取以弧度为单位的波周期。默认值为 0.3 |
+| initWithAction(action?: `any`, period?: `any`) → `any` | 使用内部动作和弧度周期初始化动作（默认为 0.3） |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| setPeriod(period: `number`) → `any` | 以弧度为单位设置波的周期。 |
 
 ## `cc.EaseElasticIn`
 
-Ease Elastic In action.
+弹性缓入动作。
 
 > 继承自 `cc.EaseElastic` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -669,13 +669,13 @@ Ease Elastic In action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseElasticInOut`
 
-Ease Elastic InOut action.
+简化弹性 InOut 动作。
 
 > 继承自 `cc.EaseElastic` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -685,13 +685,13 @@ Ease Elastic InOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseElasticOut`
 
-Ease Elastic Out action.
+缓和松紧带的动作。
 
 > 继承自 `cc.EaseElastic` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -701,13 +701,13 @@ Ease Elastic Out action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseExponentialIn`
 
-cc.Ease Exponential In. Slow to Fast.
+cc.缓和指数输入。慢到快。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -717,13 +717,13 @@ cc.Ease Exponential In. Slow to Fast.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a cc.EaseExponentialOut action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建 cc.EaseExponentialOut 动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseExponentialInOut`
 
-Ease Exponential InOut.
+缓和指数输入输出。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -733,13 +733,13 @@ Ease Exponential InOut.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a cc.EaseExponentialInOut action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建 cc.EaseExponentialInOut 动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseExponentialOut`
 
-Ease Exponential Out.
+缓和指数输出。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -749,13 +749,13 @@ Ease Exponential Out.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a cc.EaseExponentialIn action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建 cc.EaseExponentialIn 动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseIn`
 
-cc.EaseIn action with a rate. From slow to fast.
+cc.EaseIn 具有速率的动作。从慢到快。
 
 > 继承自 `cc.EaseRateAction` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -765,13 +765,13 @@ cc.EaseIn action with a rate. From slow to fast.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a cc.easeIn action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建 cc.easeIn 动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseInOut`
 
-cc.EaseInOut action with a rate.
+cc.EaseInOut 具有速率的动作。
 
 > 继承自 `cc.EaseRateAction` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -781,13 +781,13 @@ cc.EaseInOut action with a rate.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a cc.EaseInOut action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建 cc.EaseInOut 动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseOut`
 
-cc.EaseOut action with a rate. From fast to slow.
+cc.EaseOut 具有速率的动作。从快到慢。
 
 > 继承自 `cc.EaseRateAction` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -797,13 +797,13 @@ cc.EaseOut action with a rate. From fast to slow.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a cc.easeIn action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建 cc.easeIn 动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseQuadraticActionIn`
 
-cc.EaseQuadraticActionIn action.
+cc.EaseQuadraticActionIn 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -813,13 +813,13 @@ cc.EaseQuadraticActionIn action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseQuadraticActionInOut`
 
-cc.EaseQuadraticActionInOut action.
+cc.EaseQuadraticActionInOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -829,13 +829,13 @@ cc.EaseQuadraticActionInOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseQuadraticActionOut`
 
-cc.EaseQuadraticActionIn action.
+cc.EaseQuadraticActionIn 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -845,13 +845,13 @@ cc.EaseQuadraticActionIn action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseQuarticActionIn`
 
-cc.EaseQuarticActionIn action.
+cc.EaseQuarticActionIn 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -861,13 +861,13 @@ cc.EaseQuarticActionIn action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseQuarticActionInOut`
 
-cc.EaseQuarticActionInOut action.
+cc.EaseQuarticActionInOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -877,13 +877,13 @@ cc.EaseQuarticActionInOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseQuarticActionOut`
 
-cc.EaseQuarticActionOut action.
+cc.EaseQuarticActionOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -893,13 +893,13 @@ cc.EaseQuarticActionOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseQuinticActionIn`
 
-cc.EaseQuinticActionIn action.
+cc.EaseQuinticActionIn 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -909,13 +909,13 @@ cc.EaseQuinticActionIn action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseQuinticActionInOut`
 
-cc.EaseQuinticActionInOut action.
+cc.EaseQuinticActionInOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -925,13 +925,13 @@ cc.EaseQuinticActionInOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseQuinticActionOut`
 
-cc.EaseQuinticActionOut action.
+cc.EaseQuinticActionOut 动作。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -941,13 +941,13 @@ cc.EaseQuinticActionOut action.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建一个动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseRateAction`
 
-Base class for Easing actions with rate parameters
+具有速率参数的缓动动作的基类
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -957,16 +957,16 @@ Base class for Easing actions with rate parameters
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(action?: `any`, rate?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| getRate() → `number` | get rate value for the actions |
-| initWithAction(action?: `any`, rate?: `any`) → `any` | Initializes the action with the inner action and the rate parameter |
-| reverse() → `any` | Create new action to original operation effect opposite. |
-| setRate(rate: `number`) → `any` | set rate value for the actions |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(action?: `any`, rate?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| getRate() → `number` | 获取动作的速率值 |
+| initWithAction(action?: `any`, rate?: `any`) → `any` | 使用内部动作和速率参数初始化动作 |
+| reverse() → `any` | 创建新的动作与原来的动作效果相反。 |
+| setRate(rate: `number`) → `any` | 设置动作的速率值 |
 
 ## `cc.EaseSineIn`
 
-Ease Sine In.
+缓和正弦输入。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -976,13 +976,13 @@ Ease Sine In.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a cc.EaseSineOut action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建 cc.EaseSineOut 动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseSineInOut`
 
-Ease Sine InOut.
+缓和正弦输入输出。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -992,13 +992,13 @@ Ease Sine InOut.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a cc.EaseSineInOut action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建 cc.EaseSineInOut 动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.EaseSineOut`
 
-Ease Sine Out.
+缓和正弦输出。
 
 > 继承自 `cc.ActionEase` · 定义于 `src/cocos2d/actions/CCActionEase.js`
 
@@ -1008,13 +1008,13 @@ Ease Sine Out.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | Create a cc.EaseSineIn action. Opposite with the original motion trajectory. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 创建 cc.EaseSineIn 动作。与原来的运动轨迹相反。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.FadeIn`
 
-Fades In an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 0 to 255.
+淡入淡出 在实现 cc.RGBAProtocol 协议的对象中。它将不透明度从 0 修改为 255。
 
 > 继承自 `cc.FadeTo` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1024,14 +1024,14 @@ Fades In an object that implements the cc.RGBAProtocol protocol. It modifies the
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
 
 ## `cc.FadeOut`
 
-Fades Out an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 255 to 0.
+淡出实现 cc.RGBAProtocol 协议的对象。它将不透明度从 255 修改为 0。
 
 > 继承自 `cc.FadeTo` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1041,13 +1041,13 @@ Fades Out an object that implements the cc.RGBAProtocol protocol. It modifies th
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| reverse() → `any` | Returns a reversed action. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| reverse() → `any` | 返回相反的动作。 |
 
 ## `cc.FadeTo`
 
-Fades an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from the current value to a custom one.
+淡入淡出实现 cc.RGBAProtocol 协议的对象。它将不透明度从当前值修改为自定义值。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1057,15 +1057,15 @@ Fades an object that implements the cc.RGBAProtocol protocol. It modifies the op
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, opacity?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, opacity?: `any`) → `any` | Initializes the action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start this action with target. |
-| update(time: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, opacity?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, opacity?: `any`) → `any` | 初始化动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始这个动作。 |
+| update(time: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.FiniteTimeAction`
 
-Base class actions that do have a finite time duration.
+具有有限持续时间的基类动作。
 
 > 继承自 `cc.Action` · 定义于 `src/cocos2d/actions/CCAction.js`
 
@@ -1075,15 +1075,15 @@ Base class actions that do have a finite time duration.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor() → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| getDuration() → `number` | get duration of the action. (seconds) |
-| reverse() → `?cc.Action` | Returns a reversed action. |
-| setDuration(duration: `number`) → `any` | set duration of the action. (seconds) |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor() → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| getDuration() → `number` | 获取动作的持续时间。 （秒） |
+| reverse() → `?cc.Action` | 返回相反的动作。 |
+| setDuration(duration: `number`) → `any` | 设置动作的持续时间。 （秒） |
 
 ## `cc.FlipX`
 
-Flips the sprite horizontally.
+水平翻转精灵。
 
 > 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions/CCActionInstant.js`
 
@@ -1093,15 +1093,15 @@ Flips the sprite horizontally.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(flip?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithFlipX(flip: `boolean`) → `boolean` | initializes the action with a set flipX. |
-| reverse() → `any` | returns a reversed action. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(flip?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithFlipX(flip: `boolean`) → `boolean` | 使用设置的 FlipX 初始化动作。 |
+| reverse() → `any` | 返回相反的动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.FlipY`
 
-Flips the sprite vertically
+垂直翻转精灵
 
 > 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions/CCActionInstant.js`
 
@@ -1111,15 +1111,15 @@ Flips the sprite vertically
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(flip?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithFlipY(flip: `boolean`) → `boolean` | initializes the action with a set flipY. |
-| reverse() → `any` | returns a reversed action. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(flip?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithFlipY(flip: `boolean`) → `boolean` | 使用设置的 FlipY 初始化动作。 |
+| reverse() → `any` | 返回相反的动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.Follow`
 
-cc.Follow is an action that "follows" a node.
+cc.Follow 是“关注”节点的动作。
 
 > 继承自 `cc.Action` · 定义于 `src/cocos2d/actions/CCAction.js`
 
@@ -1129,27 +1129,27 @@ cc.Follow is an action that "follows" a node.
 
 | 签名 | 说明 |
 | --- | --- |
-| bottomBoundary: `number` | world bottomBoundary. |
-| leftBoundary: `number` | world leftBoundary. |
-| rightBoundary: `number` | world rightBoundary. |
-| topBoundary: `number` | world topBoundary. |
+| bottomBoundary: `number` | 世界底部边界。 |
+| leftBoundary: `number` | 世界左边界。 |
+| rightBoundary: `number` | 世界右边界。 |
+| topBoundary: `number` | 世界顶级边界。 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(followedNode?: `any`, rect?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithTarget(followedNode: `cc.Node`, rect?: `cc.Rect`) → `boolean` | initializes the action with a set boundary. |
-| isBoundarySet() → `boolean` | Get whether camera should be limited to certain area. |
-| isDone() → `boolean` | Return true if the action has finished. |
-| setBoudarySet(value: `boolean`) → `any` | alter behavior - turn on/off boundary. |
-| step(dt: `number`) → `any` | called every frame with it's delta time. |
-| stop() → `any` | Stop the action. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(followedNode?: `any`, rect?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithTarget(followedNode: `cc.Node`, rect?: `cc.Rect`) → `boolean` | 使用设定的边界初始化动作。 |
+| isBoundarySet() → `boolean` | 获取相机是否应限制在特定区域。 |
+| isDone() → `boolean` | 如果动作已完成，则返回 true。 |
+| setBoudarySet(value: `boolean`) → `any` | 改变行为 - 打开/关闭边界。 |
+| step(dt: `number`) → `any` | 用它的增量时间调用每一帧。 |
+| stop() → `any` | 停止动作。 |
 
 ## `cc.Hide`
 
-Hide the node.
+隐藏节点。
 
 > 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions/CCActionInstant.js`
 
@@ -1159,13 +1159,13 @@ Hide the node.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | returns a reversed action. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 返回相反的动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.JumpBy`
 
-Moves a cc.Node object simulating a parabolic jump movement by modifying it's position attribute.
+通过修改 cc.Node 对象的位置属性来移动模拟抛物线跳跃运动的 cc.Node 对象。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1175,16 +1175,16 @@ Moves a cc.Node object simulating a parabolic jump movement by modifying it's po
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, position?: `any`, y?: `any`, height?: `any`, jumps?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, position?: `any`, y?: `any`, height?: `any`, jumps?: `any`) → `any` | Initializes the action. |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, position?: `any`, y?: `any`, height?: `any`, jumps?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, position?: `any`, y?: `any`, height?: `any`, jumps?: `any`) → `any` | 初始化动作。 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.JumpTo`
 
-Moves a cc.Node object to a parabolic position simulating a jump movement by modifying it's position attribute.
+通过修改 cc.Node 对象的位置属性，将其移动到模拟跳跃运动的抛物线位置。
 
 > 继承自 `cc.JumpBy` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1194,10 +1194,10 @@ Moves a cc.Node object to a parabolic position simulating a jump movement by mod
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, position?: `any`, y?: `any`, height?: `any`, jumps?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, position?: `any`, y?: `any`, height?: `any`, jumps?: `any`) → `any` | Initializes the action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, position?: `any`, y?: `any`, height?: `any`, jumps?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, position?: `any`, y?: `any`, height?: `any`, jumps?: `any`) → `any` | 初始化动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
 
 ## `cc.MoveBy`
 
@@ -1209,16 +1209,16 @@ Moves a cc.Node object to a parabolic position simulating a jump movement by mod
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, deltaPos?: `any`, deltaY?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, position?: `any`, y?: `any`) → `any` | Initializes the action. |
-| reverse() → `any` | MoveTo reverse is not implemented |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, deltaPos?: `any`, deltaY?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, position?: `any`, y?: `any`) → `any` | 初始化动作。 |
+| reverse() → `any` | MoveTo 反向未实现 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.MoveTo`
 
-Moves a CCNode object to the position x,y. x and y are absolute coordinates by modifying it's position attribute.
+将 CCNode 对象移动到位置 x,y。 x和y是通过修改它的position属性得到的绝对坐标。
 
 > 继承自 `cc.MoveBy` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1228,14 +1228,14 @@ Moves a CCNode object to the position x,y. x and y are absolute coordinates by m
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, position?: `any`, y?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, position?: `any`, y?: `any`) → `any` | Initializes the action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, position?: `any`, y?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, position?: `any`, y?: `any`) → `any` | 初始化动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
 
 ## `cc.Place`
 
-Places the node in a certain position
+将节点放置在特定位置
 
 > 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions/CCActionInstant.js`
 
@@ -1245,14 +1245,14 @@ Places the node in a certain position
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(pos?: `any`, y?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithPosition(x: `number`, y: `number`) → `boolean` | Initializes a Place action with a position |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(pos?: `any`, y?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithPosition(x: `number`, y: `number`) → `boolean` | 使用位置初始化 Place 动作 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.RemoveSelf`
 
-Delete self in the next frame.
+在下一帧中删除 self。
 
 > 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions/CCActionInstant.js`
 
@@ -1262,15 +1262,15 @@ Delete self in the next frame.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(isNeedCleanUp?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| init(isNeedCleanUp: `any`) → `boolean` | Initialization of the node, please do not call this function by yourself, you should pass the parameters to constructor to initialize it . |
-| reverse() → `any` | returns a reversed action. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(isNeedCleanUp?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| init(isNeedCleanUp: `any`) → `boolean` | 节点的初始化，请勿自行调用该函数，应将参数传递给构造函数进行初始化。 |
+| reverse() → `any` | 返回相反的动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.Repeat`
 
-Repeats an action a number of times.
+多次重复某个动作。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1280,20 +1280,20 @@ Repeats an action a number of times.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(action?: `any`, times?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| getInnerAction() → `cc.FiniteTimeAction` | Get inner Action. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(action?: `any`, times?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| getInnerAction() → `cc.FiniteTimeAction` | 获得内在的动作。 |
 | initWithAction(action: `cc.FiniteTimeAction`, times: `number`) → `boolean` | — |
-| isDone() → `boolean` | Return true if the action has finished. |
-| reverse() → `any` | returns a reversed action. |
-| setInnerAction(action: `cc.FiniteTimeAction`) → `any` | Set inner Action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| stop() → `any` | stop the action |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| isDone() → `boolean` | 如果动作已完成，则返回 true。 |
+| reverse() → `any` | 返回相反的动作。 |
+| setInnerAction(action: `cc.FiniteTimeAction`) → `any` | 设置内部动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| stop() → `any` | 停止动作 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.RepeatForever`
 
-Repeats an action for ever.
+永远重复一个动作。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1303,15 +1303,15 @@ Repeats an action for ever.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(action?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| getInnerAction() → `cc.ActionInterval` | Get inner action. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(action?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| getInnerAction() → `cc.ActionInterval` | 获得内在的动作。 |
 | initWithAction(action: `cc.ActionInterval`) → `boolean` | — |
-| isDone() → `boolean` | Return true if the action has finished. |
-| reverse() → `any` | Returns a reversed action. |
-| setInnerAction(action: `cc.ActionInterval`) → `any` | Set inner action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| step(dt?: `any`) → `any` | called every frame with it's delta time. |
+| isDone() → `boolean` | 如果动作已完成，则返回 true。 |
+| reverse() → `any` | 返回相反的动作。 |
+| setInnerAction(action: `cc.ActionInterval`) → `any` | 设定内在的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| step(dt?: `any`) → `any` | 用它的增量时间调用每一帧。 |
 
 ## `cc.ReverseTime`
 
@@ -1323,17 +1323,17 @@ Repeats an action for ever.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(action?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(action?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
 | initWithAction(action: `cc.FiniteTimeAction`) → `boolean` | — |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| stop() → `any` | Stop the action |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| stop() → `any` | 停止动作 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.RotateBy`
 
-Rotates a cc.Node object clockwise a number of degrees by modifying it's rotation attribute.
+通过修改 cc.Node 对象的旋转属性，将其顺时针旋转一定角度。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1343,16 +1343,16 @@ Rotates a cc.Node object clockwise a number of degrees by modifying it's rotatio
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, deltaAngleX?: `any`, deltaAngleY?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, deltaAngleX?: `any`, deltaAngleY?: `any`) → `any` | Initializes the action. |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, deltaAngleX?: `any`, deltaAngleY?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, deltaAngleX?: `any`, deltaAngleY?: `any`) → `any` | 初始化动作。 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.RotateTo`
 
-Rotates a cc.Node object to a certain angle by modifying it's.
+通过修改 cc.Node 对象将其旋转到特定角度。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1362,16 +1362,16 @@ Rotates a cc.Node object to a certain angle by modifying it's.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, deltaAngleX?: `any`, deltaAngleY?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, deltaAngleX?: `any`, deltaAngleY?: `any`) → `any` | Initializes the action. |
-| reverse() → `cc.Action` | RotateTo reverse not implemented. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, deltaAngleX?: `any`, deltaAngleY?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, deltaAngleX?: `any`, deltaAngleY?: `any`) → `any` | 初始化动作。 |
+| reverse() → `cc.Action` | RotateTo 反转未实现。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.ScaleBy`
 
-Scales a cc.Node object a zoom factor by modifying it's scale attribute.
+通过修改 cc.Node 对象的缩放属性来缩放它的缩放系数。
 
 > 继承自 `cc.ScaleTo` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1381,13 +1381,13 @@ Scales a cc.Node object a zoom factor by modifying it's scale attribute.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
+| clone() → `any` | 返回动作的新克隆 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
 
 ## `cc.ScaleTo`
 
-Scales a cc.Node object to a zoom factor by modifying it's scale attribute.
+通过修改 cc.Node 对象的缩放属性，将其缩放至缩放系数。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1397,15 +1397,15 @@ Scales a cc.Node object to a zoom factor by modifying it's scale attribute.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, sx?: `any`, sy?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, sx?: `any`, sy?: `any`) → `any` | Initializes the action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, sx?: `any`, sy?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, sx?: `any`, sy?: `any`) → `any` | 初始化动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.Sequence`
 
-Runs actions sequentially, one after another.
+按顺序、一个接一个地运动作作。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1415,17 +1415,17 @@ Runs actions sequentially, one after another.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(tempArray?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithTwoActions(actionOne: `cc.FiniteTimeAction`, actionTwo: `cc.FiniteTimeAction`) → `boolean` | Initializes the action |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| stop() → `any` | stop the action. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(tempArray?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithTwoActions(actionOne: `cc.FiniteTimeAction`, actionTwo: `cc.FiniteTimeAction`) → `boolean` | 初始化动作 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| stop() → `any` | 停止动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.Show`
 
-Show the node.
+显示节点。
 
 > 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions/CCActionInstant.js`
 
@@ -1435,13 +1435,13 @@ Show the node.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | returns a reversed action. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 返回相反的动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.SkewBy`
 
-Skews a cc.Node object by skewX and skewY degrees.
+将 cc.Node 对象倾斜 skewX 和 skewY 度。
 
 > 继承自 `cc.SkewTo` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1451,15 +1451,15 @@ Skews a cc.Node object by skewX and skewY degrees.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(t?: `any`, sx?: `any`, sy?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(t?: `any`, deltaSkewX?: `any`, deltaSkewY?: `any`) → `any` | Initializes the action. |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action width target. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(t?: `any`, sx?: `any`, sy?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(t?: `any`, deltaSkewX?: `any`, deltaSkewY?: `any`) → `any` | 初始化动作。 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 启动动作宽度目标。 |
 
 ## `cc.SkewTo`
 
-Skews a cc.Node object to given angles by modifying it's skewX and skewY attributes
+通过修改 cc.Node 对象的 skewX 和 skewY 属性将其倾斜到给定角度
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1469,15 +1469,15 @@ Skews a cc.Node object to given angles by modifying it's skewX and skewY attribu
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(t?: `any`, sx?: `any`, sy?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(t?: `any`, sx?: `any`, sy?: `any`) → `any` | Initializes the action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(t?: `any`, sx?: `any`, sy?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(t?: `any`, sx?: `any`, sy?: `any`) → `any` | 初始化动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.Spawn`
 
-Spawn a new action immediately
+立即产生新动作
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1487,17 +1487,17 @@ Spawn a new action immediately
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(tempArray?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithTwoActions(action1: `cc.FiniteTimeAction`, action2: `cc.FiniteTimeAction`) → `boolean` | initializes the Spawn action with the 2 actions to spawn |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| stop() → `any` | Stop the action |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(tempArray?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithTwoActions(action1: `cc.FiniteTimeAction`, action2: `cc.FiniteTimeAction`) → `boolean` | 使用 2 个要生成的动作来初始化 Spawn 动作 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| stop() → `any` | 停止动作 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.Speed`
 
-Changes the speed of an action, making it take longer (speed > 1)
+改变动作的速度，使其花费更长的时间（速度> 1）
 
 > 继承自 `cc.Action` · 定义于 `src/cocos2d/actions/CCAction.js`
 
@@ -1507,18 +1507,18 @@ Changes the speed of an action, making it take longer (speed > 1)
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| ctor(action?: `any`, speed?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| getInnerAction() → `cc.ActionInterval` | Get inner Action. |
-| getSpeed() → `number` | Gets the current running speed. |
-| initWithAction(action: `cc.ActionInterval`, speed: `number`) → `boolean` | initializes the action. |
-| isDone() → `boolean` | return true if the action has finished. |
-| reverse() → `cc.Speed` | returns a reversed action. |
-| setInnerAction(action: `cc.ActionInterval`) → `any` | Set inner Action. |
-| setSpeed(speed: `number`) → `any` | alter the speed of the inner function in runtime. |
-| startWithTarget(target: `cc.Node`) → `any` | called before the action start. It will also set the target. |
-| step(dt: `number`) → `any` | called every frame with it's delta time. |
-| stop() → `any` | Stop the action. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| ctor(action?: `any`, speed?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| getInnerAction() → `cc.ActionInterval` | 获得内在的动作。 |
+| getSpeed() → `number` | 获取当前运行速度。 |
+| initWithAction(action: `cc.ActionInterval`, speed: `number`) → `boolean` | 初始化动作。 |
+| isDone() → `boolean` | 如果动作完成则返回 true。 |
+| reverse() → `cc.Speed` | 返回相反的动作。 |
+| setInnerAction(action: `cc.ActionInterval`) → `any` | 设置内部动作。 |
+| setSpeed(speed: `number`) → `any` | 在运行时改变内部函数的速度。 |
+| startWithTarget(target: `cc.Node`) → `any` | 在动作开始之前调用。它还将设定目标。 |
+| step(dt: `number`) → `any` | 用它的增量时间调用每一帧。 |
+| stop() → `any` | 停止动作。 |
 
 ## `cc.TargetedAction`
 
@@ -1530,18 +1530,18 @@ Changes the speed of an action, making it take longer (speed > 1)
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(target?: `any`, action?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| getForcedTarget() → `cc.Node` | return the target that the action will be forced to run with |
-| initWithTarget(target: `cc.Node`, action: `cc.FiniteTimeAction`) → `boolean` | Init an action with the specified action and forced target |
-| setForcedTarget(forcedTarget: `cc.Node`) → `any` | set the target that the action will be forced to run with |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| stop() → `any` | stop the action |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(target?: `any`, action?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| getForcedTarget() → `cc.Node` | 返回动作将被强制运行的目标 |
+| initWithTarget(target: `cc.Node`, action: `cc.FiniteTimeAction`) → `boolean` | 使用指定的动作和强制目标启动一个动作 |
+| setForcedTarget(forcedTarget: `cc.Node`) → `any` | 设置强制运动作作的目标 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| stop() → `any` | 停止动作 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.TintBy`
 
-Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one.
+将实现 cc.NodeRGB 协议的 cc.Node 从当前色调设置为自定义色调。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1551,16 +1551,16 @@ Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a c
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, deltaRed?: `any`, deltaGreen?: `any`, deltaBlue?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, deltaRed?: `any`, deltaGreen?: `any`, deltaBlue?: `any`) → `any` | Initializes the action. |
-| reverse() → `any` | Returns a reversed action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, deltaRed?: `any`, deltaGreen?: `any`, deltaBlue?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, deltaRed?: `any`, deltaGreen?: `any`, deltaBlue?: `any`) → `any` | 初始化动作。 |
+| reverse() → `any` | 返回相反的动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.TintTo`
 
-Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one.
+将实现 cc.NodeRGB 协议的 cc.Node 从当前色调设置为自定义色调。
 
 > 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions/CCActionInterval.js`
 
@@ -1570,15 +1570,15 @@ Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a c
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | returns a new clone of the action |
-| ctor(duration?: `any`, red?: `any`, green?: `any`, blue?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| initWithDuration(duration?: `any`, red?: `any`, green?: `any`, blue?: `any`) → `any` | Initializes the action. |
-| startWithTarget(target: `cc.Node`) → `any` | Start the action with target. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 返回动作的新克隆 |
+| ctor(duration?: `any`, red?: `any`, green?: `any`, blue?: `any`) → `any` | 构造函数，重写它来扩展构造行为，记得在扩展的“ctor”函数中调用“this._super()”。 |
+| initWithDuration(duration?: `any`, red?: `any`, green?: `any`, blue?: `any`) → `any` | 初始化动作。 |
+| startWithTarget(target: `cc.Node`) → `any` | 带着目标开始动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## `cc.ToggleVisibility`
 
-Toggles the visibility of a node.
+切换节点的可见性。
 
 > 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions/CCActionInstant.js`
 
@@ -1588,140 +1588,140 @@ Toggles the visibility of a node.
 
 | 签名 | 说明 |
 | --- | --- |
-| clone() → `any` | to copy object with deep copy. |
-| reverse() → `any` | returns a reversed action. |
-| update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
+| clone() → `any` | 使用深复制来复制对象。 |
+| reverse() → `any` | 返回相反的动作。 |
+| update(dt: `number`) → `any` | 每帧调用一次。时间是帧间隔的秒数。 |
 
 ## 全局函数
 
 | 签名 | 说明 |
 | --- | --- |
 | cc._bounceTime() → `any` | — |
-| cc.action() → `cc.Action` | Allocates and initializes the action. |
-| cc.actionEase(action: `cc.ActionInterval`) → `cc.ActionEase` | creates the action of ActionEase |
-| cc.actionInterval(d: `number`) → `cc.ActionInterval` | An interval action is an action that takes place within a certain period of time. |
-| cc.actionTween(duration: `number`, key: `string`, from: `number`, to: `number`) → `cc.ActionTween` | Creates an initializes the action with the property name (key), and the from and to parameters. |
-| cc.animate(animation: `cc.Animation`) → `cc.Animate` | create the animate with animation |
+| cc.action() → `cc.Action` | 分配并初始化动作。 |
+| cc.actionEase(action: `cc.ActionInterval`) → `cc.ActionEase` | 创建 ActionEase 的动作 |
+| cc.actionInterval(d: `number`) → `cc.ActionInterval` | 间隔动作是指在一定时间内发生的动作。 |
+| cc.actionTween(duration: `number`, key: `string`, from: `number`, to: `number`) → `cc.ActionTween` | 使用属性名称（键）以及 from 和 to 参数创建初始化动作。 |
+| cc.animate(animation: `cc.Animation`) → `cc.Animate` | 用动画创建动画 |
 | cc.bezierAt(a: `number`, b: `number`, c: `number`, d: `number`, t: `number`) → `number` | — |
-| cc.bezierBy(t: `number`, c: `any[]`) → `cc.BezierBy` | An action that moves the target with a cubic Bezier curve by a certain distance. |
-| cc.bezierTo(t: `number`, c: `any[]`) → `cc.BezierTo` | An action that moves the target with a cubic Bezier curve to a destination point. |
-| cc.blink(duration: `number`, blinks: `blinks`) → `cc.Blink` | Blinks a cc.Node object by modifying it's visible attribute. |
-| cc.callFunc(selector: `function`, selectorTarget?: `object \| null`, data?: `* \| null`) → `cc.CallFunc` | Creates the action with the callback |
-| cc.cardinalSplineAt(p0: `cc.Point`, p1: `cc.Point`, p2: `cc.Point`, p3: `cc.Point`, tension: `number`, t: `number`, out?: `cc.Point`) → `cc.Point` | Returns the Cardinal Spline position for a given set of control points, tension and time. |
-| cc.cardinalSplineBy(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineBy` | creates an action with a Cardinal Spline array of points and tension. |
-| cc.CardinalSplineBy.create(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineBy` | Please use cc.cardinalSplineBy instead. **已弃用**：since v3.0 please use cc.cardinalSplineBy(duration, points, tension); |
-| cc.cardinalSplineTo(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineTo` | creates an action with a Cardinal Spline array of points and tension. |
-| cc.CardinalSplineTo.create(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineTo` | Please use cc.cardinalSplineTo instead. **已弃用**：since v3.0 please use cc.cardinalSplineTo(duration, points, tension) instead. |
-| cc.catmullRomBy(dt: `number`, points: `any[]`) → `cc.CatmullRomBy` | Creates an action with a Cardinal Spline array of points and tension |
-| cc.catmullRomTo(dt: `number`, points: `any[]`) → `cc.CatmullRomTo` | creates an action with a Cardinal Spline array of points and tension. |
-| cc.cloneControlPoints() → `any[]` | returns a new clone of the controlPoints |
-| cc.delayTime(d: `number`) → `cc.DelayTime` | Delays the action a certain amount of seconds |
-| cc.easeBackIn() → `any` | Creates the action easing object. |
-| cc.EaseBackIn.create(action: `cc.ActionInterval`) → `cc.EaseBackIn` | Creates the cc.EaseBackIn. **已弃用**：since v3.0 Please use action.easing(cc.easeBackIn()) |
-| cc.easeBackInOut() → `any` | Creates the action easing object. |
-| cc.EaseBackInOut.create(action: `cc.ActionInterval`) → `cc.EaseBackInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBackInOut()) |
-| cc.easeBackOut() → `any` | Creates the action easing object. |
-| cc.EaseBackOut.create(action: `cc.ActionInterval`) → `cc.EaseBackOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBackOut()); |
-| cc.easeBezierAction(p0: `number`, p1: `number`, p2: `number`, p3: `number`) → `any` | Creates the action easing object. |
-| cc.EaseBezierAction.create() → `cc.EaseBezierAction` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBezierAction()) |
-| cc.EaseBounce.create(action: `cc.ActionInterval`) → `cc.EaseBounce` | Creates an ease bounce action. **已弃用**：since v3.0 Does not recommend the use of the base object. |
-| cc.easeBounceIn() → `any` | Creates the action easing object. |
-| cc.EaseBounceIn.create(action: `cc.ActionInterval`) → `cc.EaseBounceIn` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBounceIn()) |
-| cc.easeBounceInOut() → `any` | Creates the action easing object. |
-| cc.EaseBounceInOut.create(action: `cc.ActionInterval`) → `cc.EaseBounceInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBounceInOut()) |
-| cc.easeBounceOut() → `any` | Creates the action easing object. |
-| cc.EaseBounceOut.create(action: `cc.ActionInterval`) → `cc.EaseBounceOut` | Creates the action. **已弃用**：since v3.0 please use action.easing(cc.easeBounceOut()) |
-| cc.easeCircleActionIn() → `any` | Creates the action easing object. |
-| cc.EaseCircleActionIn.create() → `cc.EaseCircleActionIn` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCircleActionIn()); |
-| cc.easeCircleActionInOut() → `any` | Creates the action easing object. |
-| cc.EaseCircleActionInOut.create() → `cc.EaseCircleActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCircleActionInOut()); |
-| cc.easeCircleActionOut() → `any` | Creates the action easing object. |
-| cc.EaseCircleActionOut.create() → `cc.EaseCircleActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCircleActionOut()); |
-| cc.easeCubicActionIn() → `any` | Creates the action easing object. |
-| cc.EaseCubicActionIn.create() → `cc.EaseCubicActionIn` | Creates the action. **已弃用**：since v3.0 action.easing(cc.easeCubicActionIn()); |
-| cc.easeCubicActionInOut() → `any` | Creates the action easing object. |
-| cc.EaseCubicActionInOut.create() → `cc.EaseCubicActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCubicActionInOut()); |
-| cc.easeCubicActionOut() → `any` | Creates the action easing object. |
-| cc.EaseCubicActionOut.create() → `cc.EaseCubicActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCubicActionOut()); |
-| cc.EaseElastic.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElastic` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Does not recommend the use of the base object. |
-| cc.easeElasticIn(period?: `number`) → `any` | Creates the action easing obejct with the period in radians (default is 0.3). |
-| cc.EaseElasticIn.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticIn` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Please use action.easing(cc.easeElasticIn(period)) |
-| cc.easeElasticInOut(period?: `number`) → `any` | Creates the action easing object with the period in radians (default is 0.3). |
-| cc.EaseElasticInOut.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticInOut` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Please use action.easing(cc.easeElasticInOut(period)) |
-| cc.easeElasticOut(period?: `number`) → `any` | Creates the action easing object with the period in radians (default is 0.3). |
-| cc.EaseElasticOut.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticOut` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Please use action.easing(cc.easeElasticOut(period)) |
-| cc.easeExponentialIn() → `any` | Creates the action easing object with the rate parameter. |
-| cc.EaseExponentialIn.create(action: `cc.ActionInterval`) → `cc.EaseExponentialIn` | Creates the action easing object with the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeExponentialIn()) |
-| cc.easeExponentialInOut() → `any` | creates an EaseExponentialInOut action easing object. |
-| cc.EaseExponentialInOut.create(action: `cc.ActionInterval`) → `cc.EaseExponentialInOut` | creates an EaseExponentialInOut action. **已弃用**：since v3.0 Please use action.easing(cc.easeExponentialInOut) |
-| cc.easeExponentialOut() → `any` | creates the action easing object. |
-| cc.EaseExponentialOut.create(action: `cc.ActionInterval`) → `any` | Creates the action easing object with the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeExponentialOut()) |
-| cc.easeIn(rate: `number`) → `any` | Creates the action easing object with the rate parameter. |
-| cc.EaseIn.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseIn` | Creates the action with the inner action and the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeIn(3)) |
-| cc.easeInOut(rate: `number`) → `any` | Creates the action easing object with the rate parameter. |
-| cc.EaseInOut.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseInOut` | Creates the action with the inner action and the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeInOut(3.0)) |
-| cc.easeOut(rate: `number`) → `any` | Creates the action easing object with the rate parameter. |
-| cc.EaseOut.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseOut` | Creates the action with the inner action and the rate parameter. **已弃用**：since v3.0 Please use cc.easeOut instead. |
-| cc.easeQuadraticActionIn() → `any` | Creates the action easing object. |
-| cc.EaseQuadraticActionIn.create() → `cc.EaseQuadraticActionIn` | Creates the cc.EaseQuadRaticActionIn. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticAction()) |
-| cc.easeQuadraticActionInOut() → `any` | Creates the action easing object. |
-| cc.EaseQuadraticActionInOut.create() → `cc.EaseQuadraticActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticActionInOut()) |
-| cc.easeQuadraticActionOut() → `any` | Creates the action easing object. |
-| cc.EaseQuadraticActionOut.create() → `cc.EaseQuadraticActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticActionOut()) |
-| cc.easeQuarticActionIn() → `any` | Creates the action easing object. |
-| cc.EaseQuarticActionIn.create() → `cc.EaseQuarticActionIn` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuarticActionIn()); |
-| cc.easeQuarticActionInOut() → `any` | Creates the action easing object. |
-| cc.EaseQuarticActionInOut.create() → `cc.EaseQuarticActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuarticActionInOut()); |
-| cc.easeQuarticActionOut() → `any` | Creates the action easing object. |
-| cc.EaseQuarticActionOut.create() → `cc.EaseQuarticActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.QuarticActionOut()); |
-| cc.easeQuinticActionIn() → `any` | Creates the action easing object. |
-| cc.EaseQuinticActionIn.create() → `cc.EaseQuinticActionIn` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuinticActionIn()); |
-| cc.easeQuinticActionInOut() → `any` | Creates the action easing object. |
-| cc.EaseQuinticActionInOut.create() → `cc.EaseQuinticActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuinticActionInOut()); |
-| cc.easeQuinticActionOut() → `any` | Creates the action easing object. |
-| cc.EaseQuinticActionOut.create() → `cc.EaseQuinticActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticActionOut()); |
-| cc.easeRateAction(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseRateAction` | Creates the action with the inner action and the rate parameter. |
-| cc.easeSineIn() → `any` | creates an EaseSineIn action. |
-| cc.EaseSineIn.create(action: `cc.ActionInterval`) → `cc.EaseSineIn` | creates an EaseSineIn action. **已弃用**：since v3.0 Please use action.easing(cc.easeSineIn()) |
-| cc.easeSineInOut() → `any` | creates the action easing object. |
-| cc.EaseSineInOut.create(action: `cc.ActionInterval`) → `cc.EaseSineInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeSineInOut()) |
-| cc.easeSineOut() → `any` | Creates an EaseSineOut action easing object. |
-| cc.EaseSineOut.create(action: `cc.ActionInterval`) → `cc.EaseSineOut` | Creates an EaseSineOut action. **已弃用**：since v3.0 Please use action.easing(cc.easeSineOut()) |
-| cc.fadeIn(duration: `number`) → `cc.FadeIn` | Fades In an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 0 to 255. |
-| cc.fadeOut(d: `number`) → `cc.FadeOut` | Fades Out an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 255 to 0. |
-| cc.fadeTo(duration: `number`, opacity: `number`) → `cc.FadeTo` | Fades an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from the current value to a custom one. |
-| cc.flipX(flip: `boolean`) → `cc.FlipX` | Create a FlipX action to flip or unflip the target. |
-| cc.flipY(flip: `boolean`) → `cc.FlipY` | Create a FlipY action to flip or unflip the target. |
-| cc.follow(followedNode: `cc.Node`, rect: `cc.Rect`) → `cc.Follow \| Null` | creates the action with a set boundary. |
-| cc.getControlPointAt(controlPoints: `any[]`, pos: `number`) → `any[]` | returns a point from the array |
-| cc.hide() → `cc.Hide` | Hide the node. |
-| cc.jumpBy(duration: `number`, position: `cc.Point \| number`, y?: `number`, height: `number`, jumps: `number`) → `cc.JumpBy` | Moves a cc.Node object simulating a parabolic jump movement by modifying it's position attribute. |
-| cc.jumpTo(duration: `number`, position: `cc.Point \| number`, y?: `number`, height: `number`, jumps: `number`) → `cc.JumpTo` | Moves a cc.Node object to a parabolic position simulating a jump movement by modifying it's position attribute. |
-| cc.moveBy(duration: `number`, deltaPos: `cc.Point \| number`, deltaY: `number`) → `cc.MoveBy` | Create the action. |
-| cc.moveTo(duration: `number`, position: `cc.Point \| number`, y: `number`) → `cc.MoveTo` | Create new action. |
-| cc.place(pos: `cc.Point \| number`, y?: `number`) → `cc.Place` | Creates a Place action with a position. |
-| cc.removeSelf(isNeedCleanUp?: `boolean`) → `cc.RemoveSelf` | Create a RemoveSelf object with a flag indicate whether the target should be cleaned up while removing. |
-| cc.repeat(action: `cc.FiniteTimeAction`, times: `number`) → `cc.Repeat` | Creates a Repeat action. Times is an unsigned integer between 1 and pow(2,30) |
-| cc.repeatForever(action: `cc.FiniteTimeAction`) → `cc.RepeatForever` | Create a acton which repeat forever |
-| cc.reverseControlPoints() → `any[]` | returns a new copy of the array reversed. |
-| cc.reverseControlPointsInline() → `any` | reverse the current control point array inline, without generating a new one |
-| cc.reverseTime(action: `cc.FiniteTimeAction`) → `cc.ReverseTime` | Executes an action in reverse order, from time=duration to time=0. |
-| cc.rotateBy(duration: `number`, deltaAngleX: `number`, deltaAngleY?: `number`) → `cc.RotateBy` | Rotates a cc.Node object clockwise a number of degrees by modifying it's rotation attribute. |
-| cc.rotateTo(duration: `number`, deltaAngleX: `number`, deltaAngleY?: `number`) → `cc.RotateTo` | Creates a RotateTo action with separate rotation angles. |
-| cc.scaleBy(duration: `number`, sx: `number`, sy?: `number \| Null`) → `cc.ScaleBy` | Scales a cc.Node object a zoom factor by modifying it's scale attribute. |
-| cc.scaleTo(duration: `number`, sx: `number`, sy?: `number`) → `cc.ScaleTo` | Scales a cc.Node object to a zoom factor by modifying it's scale attribute. |
-| cc.sequence(tempArray: `any[] \| cc.FiniteTimeAction`) → `cc.Sequence` | helper constructor to create an array of sequenceable actions |
+| cc.bezierBy(t: `number`, c: `any[]`) → `cc.BezierBy` | 使用三次贝塞尔曲线将目标移动一定距离的动作。 |
+| cc.bezierTo(t: `number`, c: `any[]`) → `cc.BezierTo` | 使用三次贝塞尔曲线将目标移动到目标点的动作。 |
+| cc.blink(duration: `number`, blinks: `blinks`) → `cc.Blink` | 通过修改 cc.Node 对象的可见属性来使其闪烁。 |
+| cc.callFunc(selector: `function`, selectorTarget?: `object \| null`, data?: `* \| null`) → `cc.CallFunc` | 使用回调创建动作 |
+| cc.cardinalSplineAt(p0: `cc.Point`, p1: `cc.Point`, p2: `cc.Point`, p3: `cc.Point`, tension: `number`, t: `number`, out?: `cc.Point`) → `cc.Point` | 返回给定控制点集、张力和时间的基数样条线位置。 |
+| cc.cardinalSplineBy(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineBy` | 使用点和张力的基数样条数组创建一个动作。 |
+| cc.CardinalSplineBy.create(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineBy` | 请改用 cc.cardinalSplineBy。 **已弃用**：从 v3.0 开始，请使用 cc.cardinalSplineBy(duration,points,tension); |
+| cc.cardinalSplineTo(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineTo` | 使用点和张力的基数样条数组创建一个动作。 |
+| cc.CardinalSplineTo.create(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineTo` | 请改用 cc.cardinalSplineTo。 **已弃用**：从 v3.0 开始，请使用 cc.cardinalSplineTo(duration,points,tension) 代替。 |
+| cc.catmullRomBy(dt: `number`, points: `any[]`) → `cc.CatmullRomBy` | 使用点和张力的基数样条数组创建一个动作 |
+| cc.catmullRomTo(dt: `number`, points: `any[]`) → `cc.CatmullRomTo` | 使用点和张力的基数样条数组创建一个动作。 |
+| cc.cloneControlPoints() → `any[]` | 返回控制点的新克隆 |
+| cc.delayTime(d: `number`) → `cc.DelayTime` | 将动作延迟一定的秒数 |
+| cc.easeBackIn() → `any` | 创建动作缓动对象。 |
+| cc.EaseBackIn.create(action: `cc.ActionInterval`) → `cc.EaseBackIn` | 创建 cc.EaseBackIn。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeBackIn()) |
+| cc.easeBackInOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseBackInOut.create(action: `cc.ActionInterval`) → `cc.EaseBackInOut` | 创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeBackInOut()) |
+| cc.easeBackOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseBackOut.create(action: `cc.ActionInterval`) → `cc.EaseBackOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeBackOut()); |
+| cc.easeBezierAction(p0: `number`, p1: `number`, p2: `number`, p3: `number`) → `any` | 创建动作缓动对象。 |
+| cc.EaseBezierAction.create() → `cc.EaseBezierAction` | 创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeBezierAction()) |
+| cc.EaseBounce.create(action: `cc.ActionInterval`) → `cc.EaseBounce` | 创建一个缓动弹跳动作。 **已弃用**：自 v3.0 起 不建议使用基础对象。 |
+| cc.easeBounceIn() → `any` | 创建动作缓动对象。 |
+| cc.EaseBounceIn.create(action: `cc.ActionInterval`) → `cc.EaseBounceIn` | 创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeBounceIn()) |
+| cc.easeBounceInOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseBounceInOut.create(action: `cc.ActionInterval`) → `cc.EaseBounceInOut` | 创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeBounceInOut()) |
+| cc.easeBounceOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseBounceOut.create(action: `cc.ActionInterval`) → `cc.EaseBounceOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeBounceOut()) |
+| cc.easeCircleActionIn() → `any` | 创建动作缓动对象。 |
+| cc.EaseCircleActionIn.create() → `cc.EaseCircleActionIn` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeCircleActionIn()); |
+| cc.easeCircleActionInOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseCircleActionInOut.create() → `cc.EaseCircleActionInOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeCircleActionInOut()); |
+| cc.easeCircleActionOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseCircleActionOut.create() → `cc.EaseCircleActionOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeCircleActionOut()); |
+| cc.easeCubicActionIn() → `any` | 创建动作缓动对象。 |
+| cc.EaseCubicActionIn.create() → `cc.EaseCubicActionIn` | 创建动作。 **已弃用**：自 v3.0 起 action.easing(cc.easeCubicActionIn()); |
+| cc.easeCubicActionInOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseCubicActionInOut.create() → `cc.EaseCubicActionInOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeCubicActionInOut()); |
+| cc.easeCubicActionOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseCubicActionOut.create() → `cc.EaseCubicActionOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeCubicActionOut()); |
+| cc.EaseElastic.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElastic` | 使用内部动作和弧度周期创建动作（默认值为 0.3）。 **已弃用**：自 v3.0 起 不建议使用基础对象。 |
+| cc.easeElasticIn(period?: `number`) → `any` | 创建周期为弧度的动作缓动对象（默认值为 0.3）。 |
+| cc.EaseElasticIn.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticIn` | 使用内部动作和弧度周期创建动作（默认值为 0.3）。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeElasticIn(period)) |
+| cc.easeElasticInOut(period?: `number`) → `any` | 创建周期为弧度的动作缓动对象（默认值为 0.3）。 |
+| cc.EaseElasticInOut.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticInOut` | 使用内部动作和弧度周期创建动作（默认值为 0.3）。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeElasticInOut(period)) |
+| cc.easeElasticOut(period?: `number`) → `any` | 创建周期为弧度的动作缓动对象（默认值为 0.3）。 |
+| cc.EaseElasticOut.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticOut` | 使用内部动作和弧度周期创建动作（默认值为 0.3）。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeElasticOut(period)) |
+| cc.easeExponentialIn() → `any` | 使用速率参数创建动作缓动对象。 |
+| cc.EaseExponentialIn.create(action: `cc.ActionInterval`) → `cc.EaseExponentialIn` | 使用速率参数创建动作缓动对象。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeExponentialIn()) |
+| cc.easeExponentialInOut() → `any` | 创建一个 EaseExponentialInOut 动作缓动对象。 |
+| cc.EaseExponentialInOut.create(action: `cc.ActionInterval`) → `cc.EaseExponentialInOut` | 创建 EaseExponentialInOut 动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeExponentialInOut) |
+| cc.easeExponentialOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseExponentialOut.create(action: `cc.ActionInterval`) → `any` | 使用速率参数创建动作缓动对象。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeExponentialOut()) |
+| cc.easeIn(rate: `number`) → `any` | 使用速率参数创建动作缓动对象。 |
+| cc.EaseIn.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseIn` | 使用内部动作和速率参数创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeIn(3)) |
+| cc.easeInOut(rate: `number`) → `any` | 使用速率参数创建动作缓动对象。 |
+| cc.EaseInOut.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseInOut` | 使用内部动作和速率参数创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeInOut(3.0)) |
+| cc.easeOut(rate: `number`) → `any` | 使用速率参数创建动作缓动对象。 |
+| cc.EaseOut.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseOut` | 使用内部动作和速率参数创建动作。 **已弃用**：从 v3.0 开始请使用 cc.easeOut 代替。 |
+| cc.easeQuadraticActionIn() → `any` | 创建动作缓动对象。 |
+| cc.EaseQuadraticActionIn.create() → `cc.EaseQuadraticActionIn` | 创建 cc.EaseQuadRaticActionIn。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeQuadraticAction()) |
+| cc.easeQuadraticActionInOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseQuadraticActionInOut.create() → `cc.EaseQuadraticActionInOut` | 创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeQuadraticActionInOut()) |
+| cc.easeQuadraticActionOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseQuadraticActionOut.create() → `cc.EaseQuadraticActionOut` | 创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeQuadraticActionOut()) |
+| cc.easeQuarticActionIn() → `any` | 创建动作缓动对象。 |
+| cc.EaseQuarticActionIn.create() → `cc.EaseQuarticActionIn` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeQuarticActionIn()); |
+| cc.easeQuarticActionInOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseQuarticActionInOut.create() → `cc.EaseQuarticActionInOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeQuarticActionInOut()); |
+| cc.easeQuarticActionOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseQuarticActionOut.create() → `cc.EaseQuarticActionOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.QuarticActionOut()); |
+| cc.easeQuinticActionIn() → `any` | 创建动作缓动对象。 |
+| cc.EaseQuinticActionIn.create() → `cc.EaseQuinticActionIn` | 创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeQuinticActionIn()); |
+| cc.easeQuinticActionInOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseQuinticActionInOut.create() → `cc.EaseQuinticActionInOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeQuinticActionInOut()); |
+| cc.easeQuinticActionOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseQuinticActionOut.create() → `cc.EaseQuinticActionOut` | 创建动作。 **已弃用**：从 v3.0 开始请使用 action.easing(cc.easeQuadraticActionOut()); |
+| cc.easeRateAction(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseRateAction` | 使用内部动作和速率参数创建动作。 |
+| cc.easeSineIn() → `any` | 创建一个 EaseSineIn 动作。 |
+| cc.EaseSineIn.create(action: `cc.ActionInterval`) → `cc.EaseSineIn` | 创建一个 EaseSineIn 动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeSineIn()) |
+| cc.easeSineInOut() → `any` | 创建动作缓动对象。 |
+| cc.EaseSineInOut.create(action: `cc.ActionInterval`) → `cc.EaseSineInOut` | 创建动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeSineInOut()) |
+| cc.easeSineOut() → `any` | 创建 EaseSineOut 动作缓动对象。 |
+| cc.EaseSineOut.create(action: `cc.ActionInterval`) → `cc.EaseSineOut` | 创建 EaseSineOut 动作。 **已弃用**：自 v3.0 请使用 action.easing(cc.easeSineOut()) |
+| cc.fadeIn(duration: `number`) → `cc.FadeIn` | 淡入淡出 在实现 cc.RGBAProtocol 协议的对象中。它将不透明度从 0 修改为 255。 |
+| cc.fadeOut(d: `number`) → `cc.FadeOut` | 淡出实现 cc.RGBAProtocol 协议的对象。它将不透明度从 255 修改为 0。 |
+| cc.fadeTo(duration: `number`, opacity: `number`) → `cc.FadeTo` | 淡入淡出实现 cc.RGBAProtocol 协议的对象。它将不透明度从当前值修改为自定义值。 |
+| cc.flipX(flip: `boolean`) → `cc.FlipX` | 创建 FlipX 动作来翻转或取消翻转目标。 |
+| cc.flipY(flip: `boolean`) → `cc.FlipY` | 创建 FlipY 动作来翻转或展开目标。 |
+| cc.follow(followedNode: `cc.Node`, rect: `cc.Rect`) → `cc.Follow \| Null` | 创建具有设定边界的动作。 |
+| cc.getControlPointAt(controlPoints: `any[]`, pos: `number`) → `any[]` | 返回数组中的一个点 |
+| cc.hide() → `cc.Hide` | 隐藏节点。 |
+| cc.jumpBy(duration: `number`, position: `cc.Point \| number`, y?: `number`, height: `number`, jumps: `number`) → `cc.JumpBy` | 通过修改 cc.Node 对象的位置属性来移动模拟抛物线跳跃运动的 cc.Node 对象。 |
+| cc.jumpTo(duration: `number`, position: `cc.Point \| number`, y?: `number`, height: `number`, jumps: `number`) → `cc.JumpTo` | 通过修改 cc.Node 对象的位置属性，将其移动到模拟跳跃运动的抛物线位置。 |
+| cc.moveBy(duration: `number`, deltaPos: `cc.Point \| number`, deltaY: `number`) → `cc.MoveBy` | 创建动作。 |
+| cc.moveTo(duration: `number`, position: `cc.Point \| number`, y: `number`) → `cc.MoveTo` | 创建新动作。 |
+| cc.place(pos: `cc.Point \| number`, y?: `number`) → `cc.Place` | 创建具有位置的放置动作。 |
+| cc.removeSelf(isNeedCleanUp?: `boolean`) → `cc.RemoveSelf` | 创建一个带有标志的RemoveSelf对象，该标志指示在删除时是否应清理目标。 |
+| cc.repeat(action: `cc.FiniteTimeAction`, times: `number`) → `cc.Repeat` | 创建重复动作。 Times 是 1 到 pow(2,30) 之间的无符号整数 |
+| cc.repeatForever(action: `cc.FiniteTimeAction`) → `cc.RepeatForever` | 创建一个永远重复的动作 |
+| cc.reverseControlPoints() → `any[]` | 返回反转数组的新副本。 |
+| cc.reverseControlPointsInline() → `any` | 内联反转当前控制点数组，而不生成新的控制点数组 |
+| cc.reverseTime(action: `cc.FiniteTimeAction`) → `cc.ReverseTime` | 以相反的顺序执动作作，从 time=duration 到 time=0。 |
+| cc.rotateBy(duration: `number`, deltaAngleX: `number`, deltaAngleY?: `number`) → `cc.RotateBy` | 通过修改 cc.Node 对象的旋转属性，将其顺时针旋转一定角度。 |
+| cc.rotateTo(duration: `number`, deltaAngleX: `number`, deltaAngleY?: `number`) → `cc.RotateTo` | 创建具有单独旋转角度的 RotateTo 动作。 |
+| cc.scaleBy(duration: `number`, sx: `number`, sy?: `number \| Null`) → `cc.ScaleBy` | 通过修改 cc.Node 对象的缩放属性来缩放它的缩放系数。 |
+| cc.scaleTo(duration: `number`, sx: `number`, sy?: `number`) → `cc.ScaleTo` | 通过修改 cc.Node 对象的缩放属性，将其缩放至缩放系数。 |
+| cc.sequence(tempArray: `any[] \| cc.FiniteTimeAction`) → `cc.Sequence` | 用于创建可排序动作数组的辅助构造函数 |
 | cc.Sequence._actionOneTwo() → `any` | — |
-| cc.show() → `cc.Show` | Show the Node. |
-| cc.skewBy(t: `number`, sx: `number`, sy: `number`) → `cc.SkewBy` | Skews a cc.Node object by skewX and skewY degrees. |
-| cc.skewTo(t: `number`, sx: `number`, sy: `number`) → `cc.SkewTo` | Create new action. |
-| cc.spawn(tempArray: `any[] \| cc.FiniteTimeAction`) → `cc.Spawn` | Create a spawn action which runs several actions in parallel. |
+| cc.show() → `cc.Show` | 显示节点。 |
+| cc.skewBy(t: `number`, sx: `number`, sy: `number`) → `cc.SkewBy` | 将 cc.Node 对象倾斜 skewX 和 skewY 度。 |
+| cc.skewTo(t: `number`, sx: `number`, sy: `number`) → `cc.SkewTo` | 创建新动作。 |
+| cc.spawn(tempArray: `any[] \| cc.FiniteTimeAction`) → `cc.Spawn` | 创建一个并行运行多个动作的生成动作。 |
 | cc.Spawn._actionOneTwo() → `any` | — |
-| cc.speed(action: `cc.ActionInterval`, speed: `number`) → `cc.Speed` | creates the speed action. |
-| cc.targetedAction(target: `cc.Node`, action: `cc.FiniteTimeAction`) → `cc.TargetedAction` | Create an action with the specified action and forced target |
-| cc.tintBy(duration: `number`, deltaRed: `number`, deltaGreen: `number`, deltaBlue: `number`) → `cc.TintBy` | Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one. |
-| cc.tintTo(duration: `number`, red: `number`, green: `number`, blue: `number`) → `cc.TintTo` | Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one. |
-| cc.toggleVisibility() → `cc.ToggleVisibility` | Toggles the visibility of a node. |
+| cc.speed(action: `cc.ActionInterval`, speed: `number`) → `cc.Speed` | 创建速度动作。 |
+| cc.targetedAction(target: `cc.Node`, action: `cc.FiniteTimeAction`) → `cc.TargetedAction` | 创建具有指定动作和强制目标的动作 |
+| cc.tintBy(duration: `number`, deltaRed: `number`, deltaGreen: `number`, deltaBlue: `number`) → `cc.TintBy` | 将实现 cc.NodeRGB 协议的 cc.Node 从当前色调设置为自定义色调。 |
+| cc.tintTo(duration: `number`, red: `number`, green: `number`, blue: `number`) → `cc.TintTo` | 将实现 cc.NodeRGB 协议的 cc.Node 从当前色调设置为自定义色调。 |
+| cc.toggleVisibility() → `cc.ToggleVisibility` | 切换节点的可见性。 |
 
 ## 常量与变量
 
@@ -1756,48 +1756,48 @@ Toggles the visibility of a node.
 | `cc._easeSineInObj` | `any` | — |
 | `cc._easeSineInOutObj` | `any` | — |
 | `cc._easeSineOutObj` | `any` | — |
-| `cc.ACTION_TAG_INVALID` | `number` | Default Action tag |
-| `cc.Action.create` | `any` | Please use cc.action instead. **已弃用**：since v3.0 please use cc.action() instead. |
-| `cc.ActionEase.create` | `any` | Please use cc.actionEase instead **已弃用**：since v3.0 please use cc.actionEase(action) instead. |
-| `cc.ActionInterval.create` | `any` | Please use cc.actionInterval instead. **已弃用**：since v3.0 Please use cc.actionInterval instead. |
-| `cc.ActionTween.create` | `any` | Please use cc.actionTween instead. **已弃用**：since v3.0 Please use cc.actionTween instead. |
-| `cc.Animate.create` | `any` | Please use cc.animate instead **已弃用**：since v3.0 please use cc.animate instead. |
-| `cc.BezierBy.create` | `any` | Please use cc.bezierBy instead. **已弃用**：since v3.0 please use cc.bezierBy instead. |
-| `cc.BezierTo.create` | `any` | Please use cc.bezierTo instead **已弃用**：since v3.0 please use cc.bezierTo instead. |
-| `cc.Blink.create` | `any` | Please use cc.blink instead. **已弃用**：since v3.0 please use cc.blink instead. |
-| `cc.CallFunc.create` | `any` | Please use cc.callFunc instead. **已弃用**：since v3.0 Please use cc.callFunc instead. |
-| `cc.CatmullRomBy.create` | `any` | Please use cc.catmullRomBy instead **已弃用**：since v3.0 please cc.catmullRomBy(dt, points) instead. |
-| `cc.CatmullRomTo.create` | `any` | Please use cc.catmullRomTo instead. **已弃用**：since v3.0 please use cc.catmullRomTo(dt, points) instead. |
-| `cc.copyControlPoints` | `any` | returns a new clone of the controlPoints **已弃用**：since v3.0 please use cc.cloneControlPoints() instead. |
-| `cc.DelayTime.create` | `any` | Please use cc.delayTime instead. **已弃用**：since v3.0 please use cc.delaTime instead. |
-| `cc.EaseRateAction.create` | `any` | Please use cc.easeRateAction instead. **已弃用**：since v3.0 please use cc.easeRateAction(action, rate) |
-| `cc.FadeIn.create` | `any` | Please use cc.fadeIn instead. **已弃用**：since v3.0 please use cc.fadeIn() instead. |
-| `cc.FadeOut.create` | `any` | Please use cc.fadeOut instead. **已弃用**：since v3.0 please use cc.fadeOut instead. |
-| `cc.FadeTo.create` | `any` | Please use cc.fadeTo instead. **已弃用**：since v3.0 please use cc.fadeTo instead. |
-| `cc.FlipX.create` | `any` | Plese use cc.flipX instead. **已弃用**：since v3.0 Plese use cc.flipX instead. |
-| `cc.FlipY.create` | `any` | Please use cc.flipY instead **已弃用**：since v3.0 Please use cc.flipY instead. |
-| `cc.Follow.create` | `any` | Please use cc.follow instead. **已弃用**：since v3.0 please cc.follow() instead. |
-| `cc.Hide.create` | `any` | Hide the node. Please use cc.hide instead. **已弃用**：since v3.0 Please use cc.hide instead. |
-| `cc.JumpBy.create` | `any` | Please use cc.jumpBy instead. **已弃用**：since v3.0 please use cc.jumpBy instead. |
-| `cc.JumpTo.create` | `any` | Please use cc.jumpTo instead. **已弃用**：since v3.0 please use cc.jumpTo instead. |
-| `cc.MoveBy.create` | `any` | Please use cc.moveBy instead. **已弃用**：since v3.0 please use cc.moveBy instead. |
-| `cc.MoveTo.create` | `any` | Please use cc.moveTo instead. **已弃用**：since v3.0 Please use cc.moveTo instead. |
-| `cc.Place.create` | `any` | Please use cc.place instead. **已弃用**：since v3.0 Please use cc.place instead. |
-| `cc.RemoveSelf.create` | `any` | Please use cc.removeSelf instead. **已弃用**：since v3.0 Please use cc.removeSelf instead. |
-| `cc.Repeat.create` | `any` | Please use cc.repeat instead **已弃用**：since v3.0 Please use cc.repeat instead. |
-| `cc.RepeatForever.create` | `any` | Please use cc.repeatForever instead **已弃用**：since v3.0 Please use cc.repeatForever instead. |
-| `cc.ReverseTime.create` | `any` | Please use cc.reverseTime instead. **已弃用**：since v3.0 please use cc.reverseTime instead. |
-| `cc.RotateBy.create` | `any` | Please use cc.rotateBy instead. **已弃用**：since v3.0 Please use cc.rotateBy instead. |
-| `cc.RotateTo.create` | `any` | Please use cc.rotateTo instead **已弃用**：since v3.0 Please use cc.rotateTo instead. |
-| `cc.ScaleBy.create` | `any` | Please use cc.scaleBy instead. **已弃用**：since v3.0 please use cc.scaleBy() instead. |
-| `cc.ScaleTo.create` | `any` | Please use cc.scaleTo instead. **已弃用**：since v3.0 please use cc.scaleTo instead. |
-| `cc.Sequence.create` | `any` | Please use cc.sequence instead. **已弃用**：since v3.0 Please use cc.sequence instead. |
-| `cc.Show.create` | `any` | Show the Node. Please use cc.show instead. **已弃用**：since v3.0 Please use cc.show instead. |
-| `cc.SkewBy.create` | `any` | Please use cc.skewBy instead. **已弃用**：since v3.0 please use cc.skewBy instead. |
-| `cc.SkewTo.create` | `any` | Please use cc.skewTo instead. **已弃用**：since v3.0 Please use cc.skewTo instead. |
-| `cc.Spawn.create` | `any` | Please use cc.spawn instead. **已弃用**：since v3.0 Please use cc.spawn instead. |
-| `cc.Speed.create` | `any` | Please use cc.speed instead. **已弃用**：since v3.0 please use cc.speed() instead. |
-| `cc.TargetedAction.create` | `any` | Please use cc.targetedAction instead **已弃用**：since v3.0 please use cc.targetedAction instead. |
-| `cc.TintBy.create` | `any` | Please use cc.tintBy instead. **已弃用**：since v3.0 please use cc.tintBy instead. |
-| `cc.TintTo.create` | `any` | Please use cc.tintTo instead. **已弃用**：since v3.0 please use cc.tintTo instead. |
-| `cc.ToggleVisibility.create` | `any` | Toggles the visibility of a node. Please use cc.toggleVisibility instead. **已弃用**：since v3.0 Please use cc.toggleVisibility instead. |
+| `cc.ACTION_TAG_INVALID` | `number` | 默认动作标签 |
+| `cc.Action.create` | `any` | 请改用 cc.action。 **已弃用**：从 v3.0 开始，请使用 cc.action() 代替。 |
+| `cc.ActionEase.create` | `any` | 请使用 cc.actionEase 代替 **已弃用**：从 v3.0 开始，请使用 cc.actionEase(action) 代替。 |
+| `cc.ActionInterval.create` | `any` | 请改用 cc.actionInterval。 **已弃用**：从 v3.0 开始请使用 cc.actionInterval 代替。 |
+| `cc.ActionTween.create` | `any` | 请改用 cc.actionTween。 **已弃用**：从 v3.0 开始请使用 cc.actionTween 代替。 |
+| `cc.Animate.create` | `any` | 请使用 cc.animate 代替 **已弃用**：从 v3.0 开始，请改用 cc.animate。 |
+| `cc.BezierBy.create` | `any` | 请改用 cc.bezierBy。 **已弃用**：从 v3.0 开始，请使用 cc.bezierBy 代替。 |
+| `cc.BezierTo.create` | `any` | 请使用 cc.bezierTo 代替 **已弃用**：从 v3.0 开始，请使用 cc.bezierTo 代替。 |
+| `cc.Blink.create` | `any` | 请改用 cc.blink。 **已弃用**：从 v3.0 开始，请改用 cc.blink。 |
+| `cc.CallFunc.create` | `any` | 请改用 cc.callFunc。 **已弃用**：从 v3.0 开始请使用 cc.callFunc 代替。 |
+| `cc.CatmullRomBy.create` | `any` | 请改用 cc.catmullRomBy **已弃用**：从 v3.0 开始，请改为 cc.catmullRomBy(dt, point)。 |
+| `cc.CatmullRomTo.create` | `any` | 请改用 cc.catmullRomTo。 **已弃用**：从 v3.0 开始，请使用 cc.catmullRomTo(dt, point) 代替。 |
+| `cc.copyControlPoints` | `any` | 返回控制点的新克隆 **已弃用**：从 v3.0 开始，请使用 cc.cloneControlPoints() 代替。 |
+| `cc.DelayTime.create` | `any` | 请改用 cc.delayTime。 **已弃用**：从 v3.0 开始，请使用 cc.delaTime 代替。 |
+| `cc.EaseRateAction.create` | `any` | 请改用 cc.easeRateAction。 **已弃用**：从 v3.0 开始请使用 cc.easeRateAction(action, rates) |
+| `cc.FadeIn.create` | `any` | 请使用 cc.fadeIn 代替。 **已弃用**：从 v3.0 开始，请使用 cc.fadeIn() 代替。 |
+| `cc.FadeOut.create` | `any` | 请改用 cc.fadeOut。 **已弃用**：从 v3.0 开始，请使用 cc.fadeOut 代替。 |
+| `cc.FadeTo.create` | `any` | 请使用 cc.fadeTo 代替。 **已弃用**：从 v3.0 开始，请使用 cc.fadeTo 代替。 |
+| `cc.FlipX.create` | `any` | 请使用 cc.flipX 代替。 **已弃用**：从 v3.0 开始，请使用 cc.flipX 代替。 |
+| `cc.FlipY.create` | `any` | 请使用 cc.flipY 代替 **已弃用**：自 v3.0 请使用 cc.flipY 代替。 |
+| `cc.Follow.create` | `any` | 请改用 cc.follow。 **已弃用**：从 v3.0 开始，请改用 cc.follow() 。 |
+| `cc.Hide.create` | `any` | 隐藏节点。请改用 cc.hide。 **已弃用**：从 v3.0 开始请使用 cc.hide 代替。 |
+| `cc.JumpBy.create` | `any` | 请改用 cc.jumpBy。 **已弃用**：从 v3.0 开始，请使用 cc.jumpBy 代替。 |
+| `cc.JumpTo.create` | `any` | 请改用 cc.jumpTo。 **已弃用**：从 v3.0 开始请使用 cc.jumpTo 代替。 |
+| `cc.MoveBy.create` | `any` | 请改用 cc.moveBy。 **已弃用**：从 v3.0 开始请使用 cc.moveBy 代替。 |
+| `cc.MoveTo.create` | `any` | 请改用 cc.moveTo。 **已弃用**：从 v3.0 开始请使用 cc.moveTo 代替。 |
+| `cc.Place.create` | `any` | 请改用 cc.place。 **已弃用**：自 v3.0 起请使用 cc.place 代替。 |
+| `cc.RemoveSelf.create` | `any` | 请改用 cc.removeSelf。 **已弃用**：自 v3.0 起请使用 cc.removeSelf 代替。 |
+| `cc.Repeat.create` | `any` | 请使用 cc.repeat 代替 **已弃用**：自 v3.0 起请使用 cc.repeat 代替。 |
+| `cc.RepeatForever.create` | `any` | 请使用 cc.repeatForever 代替 **已弃用**：自 v3.0 起请使用 cc.repeatForever 代替。 |
+| `cc.ReverseTime.create` | `any` | 请改用 cc.reverseTime。 **已弃用**：从 v3.0 开始，请使用 cc.reverseTime 代替。 |
+| `cc.RotateBy.create` | `any` | 请改用 cc.rotateBy。 **已弃用**：自 v3.0 起请使用 cc.rotateBy 代替。 |
+| `cc.RotateTo.create` | `any` | 请使用 cc.rotateTo 代替 **已弃用**：从 v3.0 开始请使用 cc.rotateTo 代替。 |
+| `cc.ScaleBy.create` | `any` | 请改用 cc.scaleBy。 **已弃用**：从 v3.0 开始，请使用 cc.scaleBy() 代替。 |
+| `cc.ScaleTo.create` | `any` | 请改用 cc.scaleTo。 **已弃用**：从 v3.0 开始，请使用 cc.scaleTo 代替。 |
+| `cc.Sequence.create` | `any` | 请改用 cc.sequence。 **已弃用**：从 v3.0 开始请使用 cc.sequence 代替。 |
+| `cc.Show.create` | `any` | 显示节点。请改用 cc.show。 **已弃用**：从 v3.0 开始请使用 cc.show 代替。 |
+| `cc.SkewBy.create` | `any` | 请改用 cc.skewBy。 **已弃用**：从 v3.0 开始请使用 cc.skewBy 代替。 |
+| `cc.SkewTo.create` | `any` | 请使用 cc.skewTo 代替。 **已弃用**：从 v3.0 开始请使用 cc.skewTo 代替。 |
+| `cc.Spawn.create` | `any` | 请使用 cc.spawn 代替。 **已弃用**：自 v3.0 起请使用 cc.spawn 代替。 |
+| `cc.Speed.create` | `any` | 请改用 cc.speed。 **已弃用**：从 v3.0 开始，请使用 cc.speed() 代替。 |
+| `cc.TargetedAction.create` | `any` | 请改用 cc.targetedAction **已弃用**：从 v3.0 开始，请使用 cc.targetedAction 代替。 |
+| `cc.TintBy.create` | `any` | 请改用 cc.tintBy。 **已弃用**：从 v3.0 开始，请使用 cc.tintBy 代替。 |
+| `cc.TintTo.create` | `any` | 请改用 cc.tintTo。 **已弃用**：从 v3.0 开始，请使用 cc.tintTo 代替。 |
+| `cc.ToggleVisibility.create` | `any` | 切换节点的可见性。请改用 cc.toggleVisibility。 **已弃用**：自 v3.0 起请使用 cc.toggleVisibility 代替。 |

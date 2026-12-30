@@ -3,8 +3,8 @@
 // Generate English (docs/api/) and Chinese (docs/zh/api/) Markdown API references
 // from the source JSDoc model cache produced by scripts/generate-types.mjs.
 // The English edition is the baseline; the Chinese edition mirrors its structure
-// and translates template labels, while member descriptions stay as the original
-// English JSDoc from the engine source.
+// and translates template labels and member descriptions using the checked-in
+// English-to-Chinese description glossary (scripts/zh-descriptions.json).
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,7 +18,19 @@ if (!fs.existsSync(MODEL_CACHE)) {
     process.exit(1);
 }
 const MODEL = JSON.parse(fs.readFileSync(MODEL_CACHE, 'utf8'));
+const ZH_GLOSSARY = path.join(ROOT, 'scripts', 'zh-descriptions.json');
+const ZH_DESC = fs.existsSync(ZH_GLOSSARY)
+    ? JSON.parse(fs.readFileSync(ZH_GLOSSARY, 'utf8'))
+    : {};
 const V313_COUNT = 407;
+let zhDescMisses = 0;
+
+function localizeDesc(text, loc) {
+    if (loc !== 'zh' || !text) return text;
+    if (Object.prototype.hasOwnProperty.call(ZH_DESC, text)) return ZH_DESC[text];
+    zhDescMisses++;
+    return text;
+}
 
 const LABELS = {
     en: {
@@ -89,7 +101,7 @@ const TEXT = {
         statPages: 'Module API pages (plus this overview)', statClasses: 'Classes & interfaces',
         statFuncs: 'Global functions', statVars: 'Constants & variables',
         statDts: 'TypeScript declarations (1:1 with `src/`)', statV313: 'V3.13 aligned symbols',
-        note: 'Member descriptions are quoted from the English JSDoc in the engine source. The [Chinese edition](/zh/api/) mirrors this structure.',
+        note: 'Member descriptions are quoted from the English JSDoc in the engine source. The [Chinese edition](/zh/api/) mirrors this structure with translated descriptions.',
         sourceDir: 'Source', classes: 'classes', functions: 'functions', constants: 'constants / vars',
         classIndex: 'Class Index', classTable: ['Class', 'Extends', 'Description'],
         constructor: 'Constructor', properties: 'Properties', methods: 'Methods',
@@ -118,7 +130,7 @@ const TEXT = {
         statPages: '模块 API 页面（另含本总览页）', statClasses: '类与接口',
         statFuncs: '全局函数', statVars: '常量与变量',
         statDts: 'TypeScript 声明（与 `src/` 1:1 对应）', statV313: 'V3.13 对齐符号',
-        note: '成员说明摘自源码中的英文 JSDoc；本中文版结构以 [English](/api/) 英文文档为基准翻译。',
+        note: '中文版结构和成员说明均以 [English](/api/) 英文文档为基准翻译；源码 API 签名保持一致。',
         sourceDir: '源码目录', classes: '类', functions: '函数', constants: '常量/变量',
         classIndex: '类索引', classTable: ['类', '继承自', '说明'],
         constructor: '构造函数', properties: '属性', methods: '方法',
@@ -168,23 +180,23 @@ function fmtSig(name, decl, isMethod = true) {
         ? `${name}(${fmtParams(decl.params)}) → ${code(decl.ret)}`
         : `${name}: ${code(decl.type)}`;
 }
-function descCell(decl, T) {
-    let d = clean(decl.desc);
+function descCell(decl, T, loc) {
+    let d = localizeDesc(clean(decl.desc), loc);
     if (decl.deprecated) {
-        const dep = clean(decl.deprecated, 120);
+        const dep = localizeDesc(clean(decl.deprecated, 120), loc);
         d = (d ? d + ' ' : '') + `${T.deprecatedNote}${T.colon}${dep || T.dash}`;
     }
     return d || T.dash;
 }
-function entryList(items, isMethod, T) {
+function entryList(items, isMethod, T, loc) {
     return items
         .filter(([name]) => !String(name).startsWith('_'))
         .sort((a, b) => String(a[0]).localeCompare(String(b[0])))
-        .map(([name, decl]) => `| ${fmtSig(name, decl, isMethod)} | ${descCell(decl, T)} |`);
+        .map(([name, decl]) => `| ${fmtSig(name, decl, isMethod)} | ${descCell(decl, T, loc)} |`);
 }
 
 const DTS_CACHE = new Map();
-function dtsClassDesc(relFile, clsName) {
+function dtsClassDesc(relFile, clsName, loc) {
     const dts = path.join(ROOT, '@types', relFile.replace(/\.js$/, '.d.ts'));
     if (!fs.existsSync(dts)) return '';
     if (!DTS_CACHE.has(dts)) DTS_CACHE.set(dts, fs.readFileSync(dts, 'utf8'));
@@ -192,13 +204,13 @@ function dtsClassDesc(relFile, clsName) {
     const short = clsName.split('.').pop();
     const m = new RegExp('/\\*\\*((?:(?!\\*/)[\\s\\S])*?)\\*/\\s*class ' + short.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\b').exec(src);
     if (!m) return '';
-    return clean(m[1].trim().split('\n')[0].replace(/^\*\s*/, ''), 400);
+    return localizeDesc(clean(m[1].trim().split('\n')[0].replace(/^\*\s*/, ''), 400), loc);
 }
 
-function renderClass(clsName, c, T) {
+function renderClass(clsName, c, T, loc) {
     const lines = [`## \`${clsName}\``];
     const meta = [];
-    const desc = dtsClassDesc(c.file, clsName) || clean(c.desc, 400);
+    const desc = dtsClassDesc(c.file, clsName, loc) || localizeDesc(clean(c.desc, 400), loc);
     if (desc) lines.push('', desc);
     if (c.ext) meta.push(`${T.inherits} \`${c.ext}\``);
     meta.push(`${T.definedIn} \`src/${c.file}\``);
@@ -214,7 +226,7 @@ function renderClass(clsName, c, T) {
         [T.properties, 'props', false], [T.methods, 'methods', true],
         [T.staticProperties, 'staticsProps', false], [T.staticMethods, 'statics', true]
     ]) {
-        const rows = entryList(c[key] || [], isMethod, T);
+        const rows = entryList(c[key] || [], isMethod, T, loc);
         if (rows.length) lines.push('', `**${title}**`, '', `| ${T.signature} | ${T.description} |`, '| --- | --- |', ...rows);
     }
     lines.push('');
@@ -274,20 +286,20 @@ for (const loc of ['en', 'zh']) {
         if (classes.length) {
             lines.push(`## ${T.classIndex}`, '', `| ${T.classTable[0]} | ${T.classTable[1]} | ${T.classTable[2]} |`, '| --- | --- | --- |');
             for (const [name, c] of classes) {
-                const d = dtsClassDesc(c.file, name) || clean(c.desc, 140) || T.dash;
+                const d = dtsClassDesc(c.file, name, loc) || localizeDesc(clean(c.desc, 140), loc) || T.dash;
                 lines.push(`| [${name}](#${name.toLowerCase().replace(/\./g, '')}) | ${code(c.ext || T.dash)} | ${d} |`);
             }
             lines.push('');
         }
-        for (const [name, c] of classes) lines.push(...renderClass(name, c, T));
+        for (const [name, c] of classes) lines.push(...renderClass(name, c, T, loc));
         if (funcs.length) {
             lines.push(`## ${T.globalFunctions}`, '', `| ${T.signature} | ${T.description} |`, '| --- | --- |');
-            for (const [name, fn] of funcs) lines.push(`| ${fmtSig(name, fn, true)} | ${descCell(fn, T)} |`);
+            for (const [name, fn] of funcs) lines.push(`| ${fmtSig(name, fn, true)} | ${descCell(fn, T, loc)} |`);
             lines.push('');
         }
         if (vars_.length) {
             lines.push(`## ${T.constantsVars}`, '', `| ${T.name} | ${T.type} | ${T.description} |`, '| --- | --- | --- |');
-            for (const [name, v] of vars_) lines.push(`| \`${name}\` | ${code(v.type)} | ${descCell(v, T)} |`);
+            for (const [name, v] of vars_) lines.push(`| \`${name}\` | ${code(v.type)} | ${descCell(v, T, loc)} |`);
             lines.push('');
         }
         fs.writeFileSync(path.join(apiRoot, relDoc), lines.join('\n'));
@@ -318,3 +330,4 @@ for (const loc of ['en', 'zh']) {
     totalPages += pageInfo.length + 1;
 }
 console.log(`Generated ${totalPages} API documentation pages (English + Chinese) in docs/api/ and docs/zh/api/`);
+console.log(`Chinese descriptions translated: ${Object.keys(ZH_DESC).length}, untranslated lookups: ${zhDescMisses}`);

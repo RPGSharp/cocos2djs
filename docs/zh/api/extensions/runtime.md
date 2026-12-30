@@ -76,6 +76,6 @@
 | `cc.LoaderLayer._isDefaultProgress` | `boolean` | — |
 | `cc.LoaderLayer._useDefaultSource` | `boolean` | — |
 | `cc.LoaderLayer.groups` | `any` | — |
-| `cc.network` | `{} \| * \| cc.network` | network status constants used by the loader layer |
+| `cc.network` | `{} \| * \| cc.network` | 加载层使用的网络状态常量 |
 | `cc.network.preloadstatus` | `any` | — |
 | `cc.network.type` | `any` | — |

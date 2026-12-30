@@ -6,33 +6,33 @@
 
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
-| [cc.ArrayForObjectSorting](#ccarrayforobjectsorting) | `cc.Class` | Array for object sorting utils |
-| [cc.Control](#cccontrol) | `cc.Layer` | CCControl is inspired by the UIControl API class from the UIKit library of |
-| [cc.ControlButton](#cccontrolbutton) | `cc.Control` | CCControlButton: Button control for Cocos2D. |
-| [cc.ControlColourPicker](#cccontrolcolourpicker) | `cc.Control` | ControlColourPicker: color picker ui component. |
-| [cc.ControlHuePicker](#cccontrolhuepicker) | `cc.Control` | ControlHuePicker: HUE picker ui component. |
-| [cc.ControlPotentiometer](#cccontrolpotentiometer) | `cc.Control` | CCControlPotentiometer: Potentiometer control for Cocos2D. |
-| [cc.ControlSaturationBrightnessPicker](#cccontrolsaturationbrightnesspicker) | `cc.Control` | ControlSaturationBrightnessPicker: Saturation brightness picker ui component. |
-| [cc.ControlSlider](#cccontrolslider) | `cc.Control` | ControlSlider: Slider ui component. |
-| [cc.ControlStepper](#cccontrolstepper) | `cc.Control` | ControlStepper: Stepper ui component. |
-| [cc.ControlSwitch](#cccontrolswitch) | `cc.Control` | CCControlSwitch: Switch control ui component |
-| [cc.ControlSwitchSprite](#cccontrolswitchsprite) | `cc.Sprite` | ControlSwitchSprite: Sprite switch control ui component |
-| [cc.Invocation](#ccinvocation) | `cc.Class` | An Invocation class |
-| [cc.MenuPassive](#ccmenupassive) | `cc.Layer` | MenuPassive: The menu passive ui component |
-| [cc.RGBA](#ccrgba) | `—` | An RGBA color class, its value present as percent |
-| [cc.ScrollView](#ccscrollview) | `cc.Layer` | ScrollView support for cocos2d -x. |
+| [cc.ArrayForObjectSorting](#ccarrayforobjectsorting) | `cc.Class` | 用于对象排序的数组 utils |
+| [cc.Control](#cccontrol) | `cc.Layer` | CCControl 的灵感来自 UIKit 库中的 UIControl API 类 |
+| [cc.ControlButton](#cccontrolbutton) | `cc.Control` | CCControlButton：Cocos2D 的按钮控件。 |
+| [cc.ControlColourPicker](#cccontrolcolourpicker) | `cc.Control` | ControlColourPicker：颜色选择器 ui 组件。 |
+| [cc.ControlHuePicker](#cccontrolhuepicker) | `cc.Control` | ControlHuePicker：色调选择器 ui 组件。 |
+| [cc.ControlPotentiometer](#cccontrolpotentiometer) | `cc.Control` | CCControlPotentiometer：Cocos2D 的电位器控制。 |
+| [cc.ControlSaturationBrightnessPicker](#cccontrolsaturationbrightnesspicker) | `cc.Control` | ControlSaturationBrightnessPicker：饱和度亮度选择器 ui 组件。 |
+| [cc.ControlSlider](#cccontrolslider) | `cc.Control` | ControlSlider：滑块 ui 组件。 |
+| [cc.ControlStepper](#cccontrolstepper) | `cc.Control` | ControlStepper：Stepper ui 组件。 |
+| [cc.ControlSwitch](#cccontrolswitch) | `cc.Control` | CCControlSwitch：开关控制ui组件 |
+| [cc.ControlSwitchSprite](#cccontrolswitchsprite) | `cc.Sprite` | ControlSwitchSprite：精灵开关控制ui组件 |
+| [cc.Invocation](#ccinvocation) | `cc.Class` | 调用类 |
+| [cc.MenuPassive](#ccmenupassive) | `cc.Layer` | MenuPassive：菜单被动 ui 组件 |
+| [cc.RGBA](#ccrgba) | `—` | RGBA 颜色类别，其值以百分比形式表示 |
+| [cc.ScrollView](#ccscrollview) | `cc.Layer` | ScrollView 支持 cocos2d -x。 |
 | [cc.ScrollViewDelegate](#ccscrollviewdelegate) | `cc.Class` | — |
-| [cc.SortableObject](#ccsortableobject) | `cc.Class` | The sortable object interface |
-| [cc.SortedObject](#ccsortedobject) | `cc.SortableObject` | The SortedObject class |
-| [cc.Spacer](#ccspacer) | `cc.Layer` | The Spacer class |
-| [cc.TableView](#cctableview) | `cc.ScrollView` | UITableView counterpart for cocos2d for iphone. |
-| [cc.TableViewCell](#cctableviewcell) | `cc.Node` | Abstract class for SWTableView cell node |
-| [cc.TableViewDataSource](#cctableviewdatasource) | `—` | Data source that governs table backend data. |
-| [cc.TableViewDelegate](#cctableviewdelegate) | `—` | Sole purpose of this delegate is to single touch event in this version. |
+| [cc.SortableObject](#ccsortableobject) | `cc.Class` | 可排序对象接口 |
+| [cc.SortedObject](#ccsortedobject) | `cc.SortableObject` | SortedObject 类 |
+| [cc.Spacer](#ccspacer) | `cc.Layer` | 间隔类 |
+| [cc.TableView](#cctableview) | `cc.ScrollView` | iPhone 版 cocos2d 的 UITableView 对应项。 |
+| [cc.TableViewCell](#cctableviewcell) | `cc.Node` | SWTableView 单元格节点的抽象类 |
+| [cc.TableViewDataSource](#cctableviewdatasource) | `—` | 管理表后端数据的数据源。 |
+| [cc.TableViewDelegate](#cctableviewdelegate) | `—` | 该委托的唯一目的是在此版本中执行单点触摸事件。 |
 
 ## `cc.ArrayForObjectSorting`
 
-Array for object sorting utils
+用于对象排序的数组 utils
 
 > 继承自 `cc.Class` · 定义于 `src/extensions/gui/scrollview/CCSorting.js`
 
@@ -48,7 +48,7 @@ Array for object sorting utils
 | getObjectWithObjectID(tag: `any`) → `any` | — |
 | indexOfSortedObject(idxObj: `any`) → `any` | — |
 | insertObject(addObj: `any`, idx: `any`) → `any` | — |
-| insertSortedObject(addObject: `any`) → `any` | Inserts a given object into array. |
+| insertSortedObject(addObject: `any`) → `any` | 将给定对象插入到数组中。 |
 | lastObject() → `any` | — |
 | objectAtIndex(idx: `any`) → `any` | — |
 | objectWithObjectID(tag: `any`) → `any` | — |
@@ -58,7 +58,7 @@ Array for object sorting utils
 
 ## `cc.Control`
 
-CCControl is inspired by the UIControl API class from the UIKit library of
+CCControl 的灵感来自 UIKit 库中的 UIControl API 类
 
 > 继承自 `cc.Layer` · 定义于 `src/extensions/gui/control-extension/CCControl.js`
 
@@ -68,10 +68,10 @@ CCControl is inspired by the UIControl API class from the UIKit library of
 
 | 签名 | 说明 |
 | --- | --- |
-| enabled: `boolean` | Indicate whether the control node is enbaled |
-| highlighted: `boolean` | Indicate whether the control node is highlighted |
-| selected: `boolean` | Indicate whether the control node is selected |
-| state: `number` | The current control state: cc.CONTROL_STATE_NORMAL \| cc.CONTROL_STATE_HIGHLIGHTED \| cc.CONTROL_STATE_DISABLED \| cc.CONTROL_STATE_SELECTED \| cc.CONTROL_STATE_INITIAL |
+| enabled: `boolean` | 指示控制节点是否启用 |
+| highlighted: `boolean` | 指示控制节点是否高亮 |
+| selected: `boolean` | 指示是否选择控制节点 |
+| state: `number` | 当前控制状态：cc.CONTROL_STATE_NORMAL \| cc.CONTROL_STATE_HIGHLIGHTED \| cc.CONTROL_STATE_DISABLED \| cc.CONTROL_STATE_SELECTED \| cc.CONTROL_STATE_INITIAL |
 
 **方法**
 
@@ -80,26 +80,26 @@ CCControl is inspired by the UIControl API class from the UIKit library of
 | addTargetWithActionForControlEvents(target: `any`, action: `function`, controlEvents: `number`) → `any` | — |
 | ctor() → `any` | — |
 | getState() → `any` | — |
-| getTouchLocation(touch: `cc.Touch`) → `any` | Returns a point corresponding to the touh location converted into the |
+| getTouchLocation(touch: `cc.Touch`) → `any` | 返回与转换为的 touh 位置相对应的点 |
 | hasVisibleParents() → `any` | — |
 | init() → `any` | — |
 | isEnabled() → `any` | — |
 | isHighlighted() → `any` | — |
 | isOpacityModifyRGB() → `any` | — |
 | isSelected() → `any` | — |
-| isTouchInside(touch: `cc.Touch`) → `boolean` | Returns a boolean value that indicates whether a touch is inside the bounds of the receiver. The given touch must be relative to the world. |
-| needsLayout() → `any` | Updates the control layout using its current internal state. |
+| isTouchInside(touch: `cc.Touch`) → `boolean` | 返回一个布尔值，指示触摸是否在接收器的边界内。给定的触摸必须是相对于世界的。 |
+| needsLayout() → `any` | 使用其当前的内部状态更新控件布局。 |
 | onEnter() → `any` | — |
-| removeTargetWithActionForControlEvents(target: `any`, action: `function`, controlEvents: `number`) → `any` | Removes a target and action for a particular event (or events) from an internal dispatch table. |
-| sendActionsForControlEvents(controlEvents: `number`) → `any` | Sends action messages for the given control events. |
-| setEnabled(enabled: `boolean`) → `any` | Tells whether the control is enabled |
-| setHighlighted(highlighted: `boolean`) → `any` | A Boolean value that determines whether the control is highlighted. |
+| removeTargetWithActionForControlEvents(target: `any`, action: `function`, controlEvents: `number`) → `any` | 从内部调度表中删除特定事件（或多个事件）的目标和动作。 |
+| sendActionsForControlEvents(controlEvents: `number`) → `any` | 发送给定控制事件的动作消息。 |
+| setEnabled(enabled: `boolean`) → `any` | 告知控件是否启用 |
+| setHighlighted(highlighted: `boolean`) → `any` | 确定控件是否突出显示的布尔值。 |
 | setOpacityModifyRGB(opacityModifyRGB?: `any`) → `any` | — |
-| setSelected(selected: `boolean`) → `any` | A Boolean value that determines the control selected state. |
+| setSelected(selected: `boolean`) → `any` | 确定控件选定状态的布尔值。 |
 
 ## `cc.ControlButton`
 
-CCControlButton: Button control for Cocos2D.
+CCControlButton：Cocos2D 的按钮控件。
 
 > 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlButton.js`
 
@@ -110,61 +110,61 @@ CCControlButton: Button control for Cocos2D.
 | 签名 | 说明 |
 | --- | --- |
 | adjustBackground: `any` | — |
-| adjustBackgroundImage: `boolean` | Indicate whether the background image will be adjusted |
-| labelAnchor: `boolean` | The anchor point for the label of the control button |
-| preferredSize: `cc.Size` | The preferred size of the control button |
-| zoomOnTouchDown: `boolean` | Indicate whether the button will be zoomed while touch down |
+| adjustBackgroundImage: `boolean` | 指示是否调整背景图片 |
+| labelAnchor: `boolean` | 控制按钮标签的锚点 |
+| preferredSize: `cc.Size` | 控制按钮的首选尺寸 |
+| zoomOnTouchDown: `boolean` | 指示按钮按下时是否会缩放 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
 | ctor(label?: `any`, backgroundSprite?: `any`, fontSize?: `any`) → `any` | — |
-| doesAdjustBackgroundImage() → `boolean` | Adjust the background image. YES by default. If the property is set to NO, the background will use the preferred size of the background image. |
-| getBackgroundSpriteForState(state: `number`) → `any` | Returns the background sprite used for a state. |
+| doesAdjustBackgroundImage() → `boolean` | 调整背景图像。默认为是。如果该属性设置为“否”，背景将使用背景图像的首选尺寸。 |
+| getBackgroundSpriteForState(state: `number`) → `any` | 返回用于状态的背景精灵。 |
 | getColor() → `any` | — |
 | getLabelAnchorPoint() → `any` | — |
 | getOpacity() → `any` | — |
-| getPreferredSize() → `any` | The preferred size of the button, if label is larger it will be expanded. |
+| getPreferredSize() → `any` | 按钮的首选大小，如果标签较大，则会扩展。 |
 | getTitleBMFontForState(state: `any`) → `any` | — |
-| getTitleColorForState(state: `number`) → `cc.Color` | Returns the title color used for a state. |
-| getTitleForState(state: `number`) → `string` | Returns the title used for a state. |
-| getTitleLabelForState(state: `state`) → `cc.Node` | Returns the title label used for a state. |
-| getTitleTTFForState(state: `number`) → `string` | return the title TTF filename to use for the specified state. |
-| getTitleTTFSizeForState(state: `number`) → `number` | return the font size of LabelTTF to use for the specified state |
-| getZoomOnTouchDown() → `any` | Adjust the button zooming on touchdown. Default value is YES. |
+| getTitleColorForState(state: `number`) → `cc.Color` | 返回用于状态的标题颜色。 |
+| getTitleForState(state: `number`) → `string` | 返回用于状态的标题。 |
+| getTitleLabelForState(state: `state`) → `cc.Node` | 返回用于状态的标题标签。 |
+| getTitleTTFForState(state: `number`) → `string` | 返回用于指定状态的标题 TTF 文件名。 |
+| getTitleTTFSizeForState(state: `number`) → `number` | 返回用于指定状态的 LabelTTF 字体大小 |
+| getZoomOnTouchDown() → `any` | 调整触地时按钮的缩放比例。默认值为“是”。 |
 | init() → `any` | — |
 | initWithBackgroundSprite(sprite: `any`) → `any` | — |
 | initWithLabelAndBackgroundSprite(label: `any`, backgroundSprite: `any`) → `any` | — |
 | initWithTitleAndFontNameAndFontSize(title: `any`, fontName: `any`, fontSize: `any`) → `any` | — |
-| isPushed() → `any` | Flag to know if the button is currently pushed. |
+| isPushed() → `any` | 标记以了解当前是否按下按钮。 |
 | needsLayout() → `any` | — |
 | onTouchBegan(touch: `any`, event: `any`) → `any` | — |
 | onTouchCancelled(touch: `any`, event: `any`) → `any` | — |
 | onTouchEnded(touch: `any`, event: `any`) → `any` | — |
 | onTouchMoved(touch: `any`, event: `any`) → `any` | — |
 | setAdjustBackgroundImage(adjustBackgroundImage: `any`) → `any` | — |
-| setBackgroundSpriteForState(sprite: `Scale9Sprite`, state: `number`) → `any` | Sets the background sprite to use for the specified button state. |
-| setBackgroundSpriteFrameForState(spriteFrame: `SpriteFrame`, state: `number`) → `any` | Sets the background spriteFrame to use for the specified button state. |
+| setBackgroundSpriteForState(sprite: `Scale9Sprite`, state: `number`) → `any` | 设置用于指定按钮状态的背景精灵。 |
+| setBackgroundSpriteFrameForState(spriteFrame: `SpriteFrame`, state: `number`) → `any` | 设置用于指定按钮状态的背景 spriteFrame。 |
 | setColor(color?: `any`) → `any` | — |
 | setEnabled(enabled?: `any`) → `any` | — |
 | setHighlighted(enabled?: `any`) → `any` | — |
 | setLabelAnchorPoint(labelAnchorPoint: `any`) → `any` | — |
-| setMargins(marginH: `number`, marginV: `number`) → `any` | set the margins at once (so we only have to do one call of needsLayout) |
+| setMargins(marginH: `number`, marginV: `number`) → `any` | 一次设置边距（因此我们只需调用一次needsLayout） |
 | setOpacity(opacity?: `any`) → `any` | — |
 | setPreferredSize(size: `any`) → `any` | — |
 | setSelected(enabled?: `any`) → `any` | — |
-| setTitleBMFontForState(fntFile: `string`, state: `number`) → `any` | Sets the font of the label, changes the label to a CCLabelBMFont if necessary. |
-| setTitleColorForState(color: `cc.Color`, state: `number`) → `any` | Sets the color of the title to use for the specified state. |
+| setTitleBMFontForState(fntFile: `string`, state: `number`) → `any` | 设置标签的字体，如有必要，将标签更改为 CCLabelBMFont。 |
+| setTitleColorForState(color: `cc.Color`, state: `number`) → `any` | 设置用于指定状态的标题颜色。 |
 | setTitleForState(title: `string`, state: `number`) → `any` | — |
-| setTitleLabelForState(titleLabel: `cc.Node`, state: `number`) → `any` | Sets the title label to use for the specified state. |
-| setTitleTTFForState(fntFile: `string`, state: `number`) → `any` | Sets the title TTF filename to use for the specified state. |
+| setTitleLabelForState(titleLabel: `cc.Node`, state: `number`) → `any` | 设置用于指定状态的标题标签。 |
+| setTitleTTFForState(fntFile: `string`, state: `number`) → `any` | 设置用于指定状态的标题 TTF 文件名。 |
 | setTitleTTFSizeForState(size: `number`, state: `number`) → `any` | — |
 | setZoomOnTouchDown(zoomOnTouchDown: `any`) → `any` | — |
 
 ## `cc.ControlColourPicker`
 
-ControlColourPicker: color picker ui component.
+ControlColourPicker：颜色选择器 ui 组件。
 
 > 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlColourPicker.js`
 
@@ -174,7 +174,7 @@ ControlColourPicker: color picker ui component.
 
 | 签名 | 说明 |
 | --- | --- |
-| background: `cc.Sprite` | The background sprite |
+| background: `cc.Sprite` | 背景精灵 |
 
 **方法**
 
@@ -191,7 +191,7 @@ ControlColourPicker: color picker ui component.
 
 ## `cc.ControlHuePicker`
 
-ControlHuePicker: HUE picker ui component.
+ControlHuePicker：色调选择器 ui 组件。
 
 > 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlHuePicker.js`
 
@@ -201,17 +201,17 @@ ControlHuePicker: HUE picker ui component.
 
 | 签名 | 说明 |
 | --- | --- |
-| background: `cc.Sprite` | The background sprite |
-| hue: `number` | The hue value |
-| huePercent: `number` | The hue value in percentage |
-| slider: `cc.Sprite` | The slider sprite |
-| startPos: `cc.Point` | The start position of the picker |
+| background: `cc.Sprite` | 背景精灵 |
+| hue: `number` | 色相值 |
+| huePercent: `number` | 以百分比表示的色相值 |
+| slider: `cc.Sprite` | 滑块精灵 |
+| startPos: `cc.Point` | 选择器的起始位置 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor(target?: `any`, pos?: `any`) → `any` | The constructor of cc.ControlHuePicker |
+| ctor(target?: `any`, pos?: `any`) → `any` | cc.ControlHuePicker 的构造函数 |
 | getBackground() → `any` | — |
 | getHue() → `any` | — |
 | getHuePercentage() → `any` | — |
@@ -226,7 +226,7 @@ ControlHuePicker: HUE picker ui component.
 
 ## `cc.ControlPotentiometer`
 
-CCControlPotentiometer: Potentiometer control for Cocos2D.
+CCControlPotentiometer：Cocos2D 的电位器控制。
 
 > 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlPotentiometer.js`
 
@@ -236,20 +236,20 @@ CCControlPotentiometer: Potentiometer control for Cocos2D.
 
 | 签名 | 说明 |
 | --- | --- |
-| maxValue: `number` | The maximum value of the potentionmeter |
-| minValue: `number` | The minimum value of the potentionmeter |
-| prevLocation: `cc.Point` | The previous location of the potentionmeter |
-| progressTimer: `cc.ProgressTimer` | The progress timer of the potentionmeter |
-| thumbSprite: `cc.Sprite` | The thumb sprite of the potentionmeter |
-| value: `number` | The current value of the potentionmeter |
+| maxValue: `number` | 电位器最大值 |
+| minValue: `number` | 电位器最小值 |
+| prevLocation: `cc.Point` | 电位计之前的位置 |
+| progressTimer: `cc.ProgressTimer` | 电位计进度计时器 |
+| thumbSprite: `cc.Sprite` | 电位计的拇指精灵 |
+| value: `number` | 电位器当前值 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| angleInDegreesBetweenLineFromPoint_toPoint_toLineFromPoint_toPoint(beginLineA: `cc.Point`, endLineA: `cc.Point`, beginLineB: `cc.Point`, endLineB: `cc.Point`) → `number` | the angle in degree between line1 and line2. |
+| angleInDegreesBetweenLineFromPoint_toPoint_toLineFromPoint_toPoint(beginLineA: `cc.Point`, endLineA: `cc.Point`, beginLineB: `cc.Point`, endLineB: `cc.Point`) → `number` | line1 和 line2 之间的角度（以度为单位）。 |
 | ctor(backgroundFile?: `any`, progressFile?: `any`, thumbFile?: `any`) → `any` | — |
-| distanceBetweenPointAndPoint(point1: `cc.Point`, point2: `cc.Point`) → `number` | the distance between the point1 and point2 |
+| distanceBetweenPointAndPoint(point1: `cc.Point`, point2: `cc.Point`) → `number` | 点 1 和点 2 之间的距离 |
 | getMaximumValue() → `any` | — |
 | getMinimumValue() → `any` | — |
 | getPreviousLocation() → `any` | — |
@@ -274,7 +274,7 @@ CCControlPotentiometer: Potentiometer control for Cocos2D.
 
 ## `cc.ControlSaturationBrightnessPicker`
 
-ControlSaturationBrightnessPicker: Saturation brightness picker ui component.
+ControlSaturationBrightnessPicker：饱和度亮度选择器 ui 组件。
 
 > 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlSaturationBrightnessPicker.js`
 
@@ -284,19 +284,19 @@ ControlSaturationBrightnessPicker: Saturation brightness picker ui component.
 
 | 签名 | 说明 |
 | --- | --- |
-| background: `cc.Sprite` | The background sprite |
-| brightness: `number` | Brightness value of the picker |
-| overlay: `cc.Sprite` | The overlay sprite |
-| saturation: `number` | Saturation value of the picker |
-| shadow: `cc.Sprite` | The shadow sprite |
-| slider: `cc.Sprite` | The slider sprite |
-| startPos: `cc.Point` | The start position of the picker |
+| background: `cc.Sprite` | 背景精灵 |
+| brightness: `number` | 拾取器的亮度值 |
+| overlay: `cc.Sprite` | 叠加精灵 |
+| saturation: `number` | 选择器的饱和值 |
+| shadow: `cc.Sprite` | 影子精灵 |
+| slider: `cc.Sprite` | 滑块精灵 |
+| startPos: `cc.Point` | 选择器的起始位置 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor(target?: `any`, pos?: `any`) → `any` | The constructor of cc.ControlSaturationBrightnessPicker |
+| ctor(target?: `any`, pos?: `any`) → `any` | cc.ControlSaturationBrightnessPicker 的构造函数 |
 | getBackground() → `any` | — |
 | getBrightness() → `any` | — |
 | getOverlay() → `any` | — |
@@ -313,7 +313,7 @@ ControlSaturationBrightnessPicker: Saturation brightness picker ui component.
 
 ## `cc.ControlSlider`
 
-ControlSlider: Slider ui component.
+ControlSlider：滑块 ui 组件。
 
 > 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlSlider.js`
 
@@ -323,14 +323,14 @@ ControlSlider: Slider ui component.
 
 | 签名 | 说明 |
 | --- | --- |
-| backgroundSprite: `cc.Sprite` | The overlay sprite |
-| maxAllowedValue: `number` | The maximum allowed value of the slider |
-| maxValue: `number` | The maximum value of the slider |
-| minAllowedValue: `number` | The minimum allowed value of the slider |
-| minValue: `number` | The minimum value of the slider |
-| progressSprite: `cc.Sprite` | The background sprite |
-| thumbSprite: `number` | Brightness value of the picker |
-| value: `number` | The value of the slider |
+| backgroundSprite: `cc.Sprite` | 叠加精灵 |
+| maxAllowedValue: `number` | 滑块允许的最大值 |
+| maxValue: `number` | 滑块的最大值 |
+| minAllowedValue: `number` | 滑块允许的最小值 |
+| minValue: `number` | 滑块的最小值 |
+| progressSprite: `cc.Sprite` | 背景精灵 |
+| thumbSprite: `number` | 拾取器的亮度值 |
+| value: `number` | 滑块的值 |
 
 **方法**
 
@@ -346,7 +346,7 @@ ControlSlider: Slider ui component.
 | getThumbSprite() → `any` | — |
 | getTouchLocationInControl(touch: `any`) → `any` | — |
 | getValue() → `any` | — |
-| initWithSprites(backgroundSprite: `cc.Sprite`, progressSprite: `cc.Sprite`, thumbSprite: `cc.Sprite`) → `any` | Initializes a slider with a background sprite, a progress bar and a thumb |
+| initWithSprites(backgroundSprite: `cc.Sprite`, progressSprite: `cc.Sprite`, thumbSprite: `cc.Sprite`) → `any` | 使用背景精灵、进度条和拇指初始化滑块 |
 | isTouchInside(touch?: `any`) → `any` | — |
 | locationFromTouch(touch: `any`) → `any` | — |
 | needsLayout() → `any` | — |
@@ -362,11 +362,11 @@ ControlSlider: Slider ui component.
 | sliderBegan(location: `any`) → `any` | — |
 | sliderEnded(location: `any`) → `any` | — |
 | sliderMoved(location: `any`) → `any` | — |
-| valueForLocation(location: `any`) → `any` | Returns the value for the given location. |
+| valueForLocation(location: `any`) → `any` | 返回给定位置的值。 |
 
 ## `cc.ControlStepper`
 
-ControlStepper: Stepper ui component.
+ControlStepper：Stepper ui 组件。
 
 > 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlStepper.js`
 
@@ -376,17 +376,17 @@ ControlStepper: Stepper ui component.
 
 | 签名 | 说明 |
 | --- | --- |
-| continuous: `boolean` | Indicate whether the stepper value is continuous |
-| maxValue: `number` | The maximum value of the stepper control |
-| minusLabel: `cc.LabelTTF` | The label for minus button of the stepper control |
-| minusSprite: `cc.Sprite` | The sprite for minus button of the stepper control |
-| minValue: `number` | The minimum value of the stepper control |
+| continuous: `boolean` | 指示步进值是否连续 |
+| maxValue: `number` | 步进控制最大值 |
+| minusLabel: `cc.LabelTTF` | 步进控件减号按钮的标签 |
+| minusSprite: `cc.Sprite` | 步进器控件的减号按钮的精灵 |
+| minValue: `number` | 步进控制最小值 |
 | plusLabel: `any` | — |
-| plusSLabel: `cc.LabelTTF` | The label for plus button of the stepper control |
-| plusSprite: `cc.Sprite` | The sprite for plus button of the stepper control |
-| stepValue: `number` | The interval value for each step of the stepper control |
-| value: `number` | The value of the stepper control |
-| wraps: `boolean` | Indicate whether the stepper wraps |
+| plusSLabel: `cc.LabelTTF` | 步进控制器加号按钮的标签 |
+| plusSprite: `cc.Sprite` | 步进器控件的加号按钮的精灵 |
+| stepValue: `number` | 步进器控制每一步的间隔值 |
+| value: `number` | 步进控制的值 |
+| wraps: `boolean` | 指示步进器是否换行 |
 
 **方法**
 
@@ -418,13 +418,13 @@ ControlStepper: Stepper ui component.
 | setValueWithSendingEvent(value: `any`, send: `any`) → `any` | — |
 | setWraps(wraps: `any`) → `any` | — |
 | startAutorepeat() → `any` | — |
-| stopAutorepeat() → `any` | Stop the autorepeat. |
+| stopAutorepeat() → `any` | 停止自动重复。 |
 | update(dt?: `any`) → `any` | — |
 | updateLayoutUsingTouchLocation(location: `any`) → `any` | — |
 
 ## `cc.ControlSwitch`
 
-CCControlSwitch: Switch control ui component
+CCControlSwitch：开关控制ui组件
 
 > 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlSwitch.js`
 
@@ -436,7 +436,7 @@ CCControlSwitch: Switch control ui component
 | --- | --- |
 | ctor(maskSprite?: `any`, onSprite?: `any`, offSprite?: `any`, thumbSprite?: `any`, onLabel?: `any`, offLabel?: `any`) → `any` | — |
 | hasMoved() → `any` | — |
-| initWithMaskSprite(maskSprite: `any`, onSprite: `any`, offSprite: `any`, thumbSprite: `any`, onLabel: `any`, offLabel: `any`) → `any` | Creates a switch with a mask sprite, on/off sprites for on/off states, a thumb sprite and an on/off labels. |
+| initWithMaskSprite(maskSprite: `any`, onSprite: `any`, offSprite: `any`, thumbSprite: `any`, onLabel: `any`, offLabel: `any`) → `any` | 创建一个带有遮罩精灵、用于开/关状态的开/关精灵、拇指精灵和开/关标签的开关。 |
 | isOn() → `any` | — |
 | locationFromTouch(touch: `any`) → `any` | — |
 | onTouchBegan(touch: `any`, event: `any`) → `any` | — |
@@ -448,7 +448,7 @@ CCControlSwitch: Switch control ui component
 
 ## `cc.ControlSwitchSprite`
 
-ControlSwitchSprite: Sprite switch control ui component
+ControlSwitchSprite：精灵开关控制ui组件
 
 > 继承自 `cc.Sprite` · 定义于 `src/extensions/gui/control-extension/CCControlSwitch.js`
 
@@ -458,19 +458,19 @@ ControlSwitchSprite: Sprite switch control ui component
 
 | 签名 | 说明 |
 | --- | --- |
-| maskPos: `cc.Point` | The position of the mask |
-| maskTexture: `cc.Texture2D` | The texture of the mask |
-| offLabel: `cc.LabelTTF` | The sprite of switch off |
-| offPos: `cc.Point` | The position of slider when switch is off |
-| offSideWidth: `number` | The width of the off side of the switch control |
-| offSprite: `cc.Sprite` | The sprite of switch off |
-| onLabel: `cc.LabelTTF` | The sprite of switch on |
-| onPos: `cc.Point` | The position of slider when switch is on |
-| onSideWidth: `number` | The width of the on side of the switch control |
-| onSprite: `cc.Sprite` | The sprite of switch on |
-| sliderX: `number` | Slider's x position |
-| texturePos: `cc.Point` | The position of the texture |
-| thumbSprite: `cc.Sprite` | The thumb sprite of the switch control |
+| maskPos: `cc.Point` | 面罩的位置 |
+| maskTexture: `cc.Texture2D` | 面膜的质感 |
+| offLabel: `cc.LabelTTF` | 关机精灵 |
+| offPos: `cc.Point` | 开关关闭时滑块的位置 |
+| offSideWidth: `number` | 开关控制关闭侧宽度 |
+| offSprite: `cc.Sprite` | 关机精灵 |
+| onLabel: `cc.LabelTTF` | 开机精灵 |
+| onPos: `cc.Point` | 开关打开时滑块的位置 |
+| onSideWidth: `number` | 开关控制一侧的宽度 |
+| onSprite: `cc.Sprite` | 开机精灵 |
+| sliderX: `number` | 滑块的 x 位置 |
+| texturePos: `cc.Point` | 纹理的位置 |
+| thumbSprite: `cc.Sprite` | 开关控制的拇指精灵 |
 
 **方法**
 
@@ -505,7 +505,7 @@ ControlSwitchSprite: Sprite switch control ui component
 
 ## `cc.Invocation`
 
-An Invocation class
+调用类
 
 > 继承自 `cc.Class` · 定义于 `src/extensions/gui/control-extension/CCInvocation.js`
 
@@ -523,7 +523,7 @@ An Invocation class
 
 ## `cc.MenuPassive`
 
-MenuPassive: The menu passive ui component
+MenuPassive：菜单被动 ui 组件
 
 > 继承自 `cc.Layer` · 定义于 `src/extensions/gui/control-extension/CCMenuPassive.js`
 
@@ -533,16 +533,16 @@ MenuPassive: The menu passive ui component
 
 | 签名 | 说明 |
 | --- | --- |
-| alignItemsHorizontally() → `any` | align items horizontally |
-| alignItemsHorizontallyWithPadding(padding: `any`) → `any` | align items horizontally with padding |
-| alignItemsInColumns(columns: `any`) → `any` | align items in rows of columns |
-| alignItemsInRows(rows: `any`) → `any` | align items in columns of rows |
-| alignItemsVertically() → `any` | align items vertically |
-| alignItemsVerticallyWithPadding(padding: `any`) → `any` | align items vertically with padding |
+| alignItemsHorizontally() → `any` | 水平对齐项目 |
+| alignItemsHorizontallyWithPadding(padding: `any`) → `any` | 使用内边距水平对齐项目 |
+| alignItemsInColumns(columns: `any`) → `any` | 对齐行列中的项目 |
+| alignItemsInRows(rows: `any`) → `any` | 对齐行列中的项目 |
+| alignItemsVertically() → `any` | 垂直对齐项目 |
+| alignItemsVerticallyWithPadding(padding: `any`) → `any` | 使用内边距垂直对齐项目 |
 | ctor() → `any` | — |
-| getColor() → `any` | Color: conforms with CCRGBAProtocol protocol |
-| getOpacity() → `any` | Opacity: conforms with CCRGBAProtocol protocol |
-| initWithItems(item: `any`, args: `any`) → `any` | initializes a CCMenu with it's items |
+| getColor() → `any` | 颜色：符合CCRGBAProtocol协议 |
+| getOpacity() → `any` | 不透明度：符合CCRGBAProtocol协议 |
+| initWithItems(item: `any`, args: `any`) → `any` | 用它的项目初始化 CCMenu |
 | isOpacityModifyRGB() → `any` | — |
 | setColor(color?: `any`) → `any` | — |
 | setOpacity(opacity?: `any`) → `any` | — |
@@ -550,7 +550,7 @@ MenuPassive: The menu passive ui component
 
 ## `cc.RGBA`
 
-An RGBA color class, its value present as percent
+RGBA 颜色类别，其值以百分比形式表示
 
 > 定义于 `src/extensions/gui/control-extension/CCControlUtils.js`
 
@@ -567,7 +567,7 @@ An RGBA color class, its value present as percent
 
 ## `cc.ScrollView`
 
-ScrollView support for cocos2d -x.
+ScrollView 支持 cocos2d -x。
 
 > 继承自 `cc.Layer` · 定义于 `src/extensions/gui/scrollview/CCScrollView.js`
 
@@ -577,14 +577,14 @@ ScrollView support for cocos2d -x.
 
 | 签名 | 说明 |
 | --- | --- |
-| bounceable: `boolean` | Indicate whether the scroll view is bounceable |
-| clippingToBounds: `boolean` | Indicate whether the scroll view clips its children |
-| container: `cc.Layer` | The inside container of the scroll view |
-| delegate: `cc.ScrollViewDelegate` | The inside container of the scroll view |
-| direction: `number` | The direction allowed to scroll: cc.SCROLLVIEW_DIRECTION_BOTH by default, or cc.SCROLLVIEW_DIRECTION_NONE \| cc.SCROLLVIEW_DIRECTION_HORIZONTAL \| cc.SCROLLVIEW_DIRECTION_VERTICAL |
-| maxOffset: `cc.Point` | The current container's maximum offset |
-| minOffset: `cc.Point` | The current container's minimum offset |
-| viewSize: `cc.Size` | The size of the scroll view |
+| bounceable: `boolean` | 指示滚动视图是否可反弹 |
+| clippingToBounds: `boolean` | 指示滚动视图是否裁剪其子视图 |
+| container: `cc.Layer` | 滚动视图的内部容器 |
+| delegate: `cc.ScrollViewDelegate` | 滚动视图的内部容器 |
+| direction: `number` | 允许滚动的方向：默认为 cc.SCROLLVIEW_DIRECTION_BOTH，或 cc.SCROLLVIEW_DIRECTION_NONE \| cc.SCROLLVIEW_DIRECTION_HORIZONTAL \| cc.SCROLLVIEW_DIRECTION_VERTICAL |
+| maxOffset: `cc.Point` | 当前容器的最大偏移量 |
+| minOffset: `cc.Point` | 当前容器的最小偏移量 |
+| viewSize: `cc.Size` | 滚动视图的大小 |
 
 **方法**
 
@@ -596,37 +596,37 @@ ScrollView support for cocos2d -x.
 | getContentOffset() → `any` | — |
 | getContentSize() → `any` | — |
 | getDelegate() → `any` | — |
-| getDirection() → `any` | direction allowed to scroll. CCScrollViewDirectionBoth by default. |
+| getDirection() → `any` | 允许滚动的方向。 CCScrollViewDirection默认为两者。 |
 | getViewSize() → `any` | — |
 | getZoomScale() → `any` | — |
 | init() → `any` | — |
-| initWithViewSize(size: `cc.Size`, container: `cc.Node`) → `boolean` | initialized whether success or fail |
+| initWithViewSize(size: `cc.Size`, container: `cc.Node`) → `boolean` | 初始化无论成功还是失败 |
 | isBounceable() → `any` | — |
-| isClippingToBounds() → `any` | Determines whether it clips its children or not. |
+| isClippingToBounds() → `any` | 确定是否剪辑其子项。 |
 | isDragging() → `any` | — |
-| isNodeVisible(node: `cc.Node`) → `boolean` | Determines if a given node's bounding box is in visible bounds |
+| isNodeVisible(node: `cc.Node`) → `boolean` | 确定给定节点的边界框是否在可见边界内 |
 | isTouchEnabled() → `any` | — |
 | isTouchMoved() → `any` | — |
-| maxContainerOffset() → `cc.Point` | Returns the current container's maximum offset. You may want this while you animate scrolling by yourself |
-| minContainerOffset() → `cc.Point` | Returns the current container's minimum offset. You may want this while you animate scrolling by yourself |
+| maxContainerOffset() → `cc.Point` | 返回当前容器的最大偏移量。当您自己设置滚动动画时，您可能需要这个 |
+| minContainerOffset() → `cc.Point` | 返回当前容器的最小偏移量。当您自己设置滚动动画时，您可能需要这个 |
 | onTouchBegan(touch: `any`, event: `any`) → `any` | — |
 | onTouchCancelled(touch: `any`, event: `any`) → `any` | — |
 | onTouchEnded(touch: `any`, event: `any`) → `any` | — |
 | onTouchMoved(touch: `any`, event: `any`) → `any` | — |
-| pause(sender?: `any`) → `any` | Provided to make scroll view compatible with SWLayer's pause method |
-| resume(sender?: `any`) → `any` | Provided to make scroll view compatible with SWLayer's resume method |
+| pause(sender?: `any`) → `any` | 提供使滚动视图兼容SWLayer的暂停方法 |
+| resume(sender?: `any`) → `any` | 提供使滚动视图与SWLayer的resume方法兼容 |
 | setBounceable(bounceable: `any`) → `any` | — |
 | setClippingToBounds(clippingToBounds: `any`) → `any` | — |
 | setContainer(container: `any`) → `any` | — |
-| setContentOffset(offset: `cc.Point`, animated?: `number`) → `any` | Sets a new content offset. It ignores max/min offset. It just sets what's given. (just like UIKit's UIScrollView) |
-| setContentOffsetInDuration(offset: `cc.Point`, dt: `number`) → `any` | Sets a new content offset. It ignores max/min offset. It just sets what's given. (just like UIKit's UIScrollView) |
+| setContentOffset(offset: `cc.Point`, animated?: `number`) → `any` | 设置新的内容偏移量。它忽略最大/最小偏移。它只是设置给出的内容。 （就像UIKit的UIScrollView一样） |
+| setContentOffsetInDuration(offset: `cc.Point`, dt: `number`) → `any` | 设置新的内容偏移量。它忽略最大/最小偏移。它只是设置给出的内容。 （就像UIKit的UIScrollView一样） |
 | setContentSize(size?: `any`, height?: `any`) → `any` | — |
 | setDelegate(delegate: `any`) → `any` | — |
 | setDirection(direction: `any`) → `any` | — |
 | setTouchEnabled(e: `any`) → `any` | — |
 | setViewSize(size: `any`) → `any` | — |
-| setZoomScale(scale: `number`, animated?: `boolean`) → `any` | Sets a new scale and does that for a predefined duration. |
-| setZoomScaleInDuration(s: `number`, dt: `number`) → `any` | Sets a new scale for container in a given duration. |
+| setZoomScale(scale: `number`, animated?: `boolean`) → `any` | 设置新的比例并在预定义的持续时间内执行此操作。 |
+| setZoomScaleInDuration(s: `number`, dt: `number`) → `any` | 设置给定持续时间内容器的新比例。 |
 | updateInset() → `any` | — |
 | visit(parent: `any`) → `any` | — |
 
@@ -645,7 +645,7 @@ ScrollView support for cocos2d -x.
 
 ## `cc.SortableObject`
 
-The sortable object interface
+可排序对象接口
 
 > 继承自 `cc.Class` · 定义于 `src/extensions/gui/scrollview/CCSorting.js`
 
@@ -660,7 +660,7 @@ The sortable object interface
 
 ## `cc.SortedObject`
 
-The SortedObject class
+SortedObject 类
 
 > 继承自 `cc.SortableObject` · 定义于 `src/extensions/gui/scrollview/CCSorting.js`
 
@@ -676,7 +676,7 @@ The SortedObject class
 
 ## `cc.Spacer`
 
-The Spacer class
+间隔类
 
 > 继承自 `cc.Layer` · 定义于 `src/extensions/gui/control-extension/CCMenuPassive.js`
 
@@ -684,7 +684,7 @@ The Spacer class
 
 ## `cc.TableView`
 
-UITableView counterpart for cocos2d for iphone.
+iPhone 版 cocos2d 的 UITableView 对应项。
 
 > 继承自 `cc.ScrollView` · 定义于 `src/extensions/gui/scrollview/CCTableView.js`
 
@@ -694,39 +694,39 @@ UITableView counterpart for cocos2d for iphone.
 
 | 签名 | 说明 |
 | --- | --- |
-| dataSource: `cc.TableViewDataSource` | The data source of the table view |
-| delegate: `any` | The event delegate of the table view |
+| dataSource: `cc.TableViewDataSource` | 表视图的数据源 |
+| delegate: `any` | 表视图的事件委托 |
 | objectId: `any` | — |
-| verticalFillOrder: `number` | The index to determine how cell is ordered and filled in the view |
+| verticalFillOrder: `number` | 用于确定单元格在视图中如何排序和填充的索引 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| cellAtIndex(idx: `idx`) → `cc.TableViewCell` | Returns an existing cell at a given index. Returns nil if a cell is nonexistent at the moment of query. |
-| ctor(dataSource?: `any`, size?: `any`, container?: `any`) → `any` | The |
-| dequeueCell() → `TableViewCell` | Dequeues a free cell if available. nil if not. |
-| getDataSource() → `any` | data source |
-| getDelegate() → `any` | delegate |
+| cellAtIndex(idx: `idx`) → `cc.TableViewCell` | 返回给定索引处的现有单元格。如果查询时单元格不存在，则返回 nil。 |
+| ctor(dataSource?: `any`, size?: `any`, container?: `any`) → `any` | 的 |
+| dequeueCell() → `TableViewCell` | 如果可用，则将空闲单元出队。如果没有则为零。 |
+| getDataSource() → `any` | 数据来源 |
+| getDelegate() → `any` | 代表 |
 | getVerticalFillOrder() → `any` | — |
 | initWithViewSize(size?: `any`, container?: `any`) → `any` | — |
-| insertCellAtIndex(idx: `idx`) → `any` | Inserts a new cell at a given index |
+| insertCellAtIndex(idx: `idx`) → `any` | 在给定索引处插入新单元格 |
 | onTouchBegan(touch: `any`, event: `any`) → `any` | — |
 | onTouchCancelled(touch: `any`, event: `any`) → `any` | — |
 | onTouchEnded(touch: `any`, event: `any`) → `any` | — |
 | onTouchMoved(touch: `any`, event: `any`) → `any` | — |
-| reloadData() → `any` | reloads data from data source. the view will be refreshed. |
-| removeCellAtIndex(idx: `idx`) → `any` | Removes a cell at a given index |
+| reloadData() → `any` | 从数据源重新加载数据。视图将被刷新。 |
+| removeCellAtIndex(idx: `idx`) → `any` | 删除给定索引处的单元格 |
 | scrollViewDidScroll(view: `any`) → `any` | — |
 | scrollViewDidZoom(view: `any`) → `any` | — |
 | setDataSource(source: `any`) → `any` | — |
 | setDelegate(delegate: `any`) → `any` | — |
-| setVerticalFillOrder(fillOrder: `any`) → `any` | determines how cell is ordered and filled in the view. |
-| updateCellAtIndex(idx: `idx`) → `any` | Updates the content of the cell at a given index. |
+| setVerticalFillOrder(fillOrder: `any`) → `any` | 确定单元格在视图中的排序和填充方式。 |
+| updateCellAtIndex(idx: `idx`) → `any` | 更新给定索引处的单元格内容。 |
 
 ## `cc.TableViewCell`
 
-Abstract class for SWTableView cell node
+SWTableView 单元格节点的抽象类
 
 > 继承自 `cc.Node` · 定义于 `src/extensions/gui/scrollview/CCTableView.js`
 
@@ -736,21 +736,21 @@ Abstract class for SWTableView cell node
 
 | 签名 | 说明 |
 | --- | --- |
-| objectId: `number` | The index used internally by SWTableView and its subclasses |
+| objectId: `number` | SWTableView及其子类内部使用的索引 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| getIdx() → `any` | The index used internally by SWTableView and its subclasses |
+| getIdx() → `any` | SWTableView及其子类内部使用的索引 |
 | getObjectID() → `any` | — |
-| reset() → `any` | Cleans up any resources linked to this cell and resets idx property. |
+| reset() → `any` | 清除链接到此单元的所有资源并重置 idx 属性。 |
 | setIdx(idx: `any`) → `any` | — |
 | setObjectID(idx: `any`) → `any` | — |
 
 ## `cc.TableViewDataSource`
 
-Data source that governs table backend data.
+管理表后端数据的数据源。
 
 > 定义于 `src/extensions/gui/scrollview/CCTableView.js`
 
@@ -760,14 +760,14 @@ Data source that governs table backend data.
 
 | 签名 | 说明 |
 | --- | --- |
-| cellSizeForTable(table: `cc.TableView`) → `cc.Size` | cell height for a given table. |
-| numberOfCellsInTableView(table: `cc.TableView`) → `number` | Returns number of cells in a given table view. |
-| tableCellAtIndex(table: `cc.TableView`, idx: `idx`) → `cc.TableView` | a cell instance at a given index |
-| tableCellSizeForIndex(table: `cc.TableView`, idx: `number`) → `cc.Size` | cell size for a given index |
+| cellSizeForTable(table: `cc.TableView`) → `cc.Size` | 给定表格的单元格高度。 |
+| numberOfCellsInTableView(table: `cc.TableView`) → `number` | 返回给定表视图中的单元格数量。 |
+| tableCellAtIndex(table: `cc.TableView`, idx: `idx`) → `cc.TableView` | 给定索引处的单元格实例 |
+| tableCellSizeForIndex(table: `cc.TableView`, idx: `number`) → `cc.Size` | 给定索引的像元大小 |
 
 ## `cc.TableViewDelegate`
 
-Sole purpose of this delegate is to single touch event in this version.
+该委托的唯一目的是在此版本中执行单点触摸事件。
 
 > 定义于 `src/extensions/gui/scrollview/CCTableView.js`
 
@@ -777,9 +777,9 @@ Sole purpose of this delegate is to single touch event in this version.
 
 | 签名 | 说明 |
 | --- | --- |
-| tableCellHighlight(table: `cc.TableView`, cell: `cc.TableViewCell`) → `any` | Delegate to respond a table cell press event. |
-| tableCellTouched(table: `cc.TableView`, cell: `cc.TableViewCell`) → `any` | Delegate to respond touch event |
-| tableCellUnhighlight(table: `cc.TableView`, cell: `cc.TableViewCell`) → `any` | Delegate to respond a table cell release event |
+| tableCellHighlight(table: `cc.TableView`, cell: `cc.TableViewCell`) → `any` | 委托响应表格单元格按下事件。 |
+| tableCellTouched(table: `cc.TableView`, cell: `cc.TableViewCell`) → `any` | 委托响应触摸事件 |
+| tableCellUnhighlight(table: `cc.TableView`, cell: `cc.TableViewCell`) → `any` | 委托响应表格单元格释放事件 |
 | tableCellWillRecycle(table: `table`, cell: `cell`) → `any` | — |
 
 ## 全局函数
@@ -791,24 +791,24 @@ Sole purpose of this delegate is to single touch event in this version.
 | cc.ControlColourPicker.create() → `ControlColourPicker` | — |
 | cc.ControlHuePicker.create() → `ControlHuePicker` | — |
 | cc.ControlPotentiometer.create() → `ControlPotentiometer` | — |
-| cc.ControlSaturationBrightnessPicker.create(target: `cc.Node`, pos: `cc.Point`) → `ControlSaturationBrightnessPicker` | Creates a cc.ControlSaturationBrightnessPicker |
-| cc.ControlSlider.create() → `any` | Creates a slider with a given background sprite and a progress bar and a |
-| cc.ControlStepper.create(minusSprite: `cc.Sprite`, plusSprite: `cc.Sprite`) → `ControlStepper` | Creates a cc.ControlStepper |
-| cc.ControlSwitch.create() → `any` | Creates a switch with a mask sprite, on/off sprites for on/off states and a thumb sprite. |
+| cc.ControlSaturationBrightnessPicker.create(target: `cc.Node`, pos: `cc.Point`) → `ControlSaturationBrightnessPicker` | 创建一个 cc.ControlSaturationBrightnessPicker |
+| cc.ControlSlider.create() → `any` | 创建一个带有给定背景精灵和进度条的滑块 |
+| cc.ControlStepper.create(minusSprite: `cc.Sprite`, plusSprite: `cc.Sprite`) → `ControlStepper` | 创建一个 cc.ControlStepper |
+| cc.ControlSwitch.create() → `any` | 创建一个带有遮罩精灵、用于开/关状态的开/关精灵和拇指精灵的开关。 |
 | cc.ControlUtils.addSpriteToTargetWithPosAndAnchor() → `any` | — |
 | cc.ControlUtils.CCRectUnion() → `any` | — |
 | cc.ControlUtils.HSVfromRGB() → `any` | — |
 | cc.ControlUtils.RGBfromHSV() → `any` | — |
 | cc.convertDistanceFromPointToInch() → `any` | — |
 | cc.HSV() → `any` | — |
-| cc.MenuPassive.create() → `any` | creates an empty CCMenu |
-| cc.MenuPassive.createWithItem() → `any` | creates a CCMenu with it's item, then use addChild() to add |
+| cc.MenuPassive.create() → `any` | 创建一个空的 CCMenu |
+| cc.MenuPassive.createWithItem() → `any` | 创建一个 CCMenu 及其项目，然后使用 addChild() 添加 |
 | cc.ScrollView.CanvasRenderCmd() → `any` | — |
-| cc.ScrollView.create(size: `cc.Size`, container: `cc.Node`) → `cc.ScrollView` | Returns an autoreleased scroll view object. |
+| cc.ScrollView.create(size: `cc.Size`, container: `cc.Node`) → `cc.ScrollView` | 返回一个自动释放的滚动视图对象。 |
 | cc.ScrollView.WebGLRenderCmd() → `any` | — |
 | cc.Spacer.horizontalSpacer() → `any` | — |
 | cc.Spacer.verticalSpacer() → `any` | — |
-| cc.TableView.create(dataSource: `cc.TableViewDataSource`, size: `cc.Size`, container?: `cc.Node`) → `cc.TableView` | An initialized table view object |
+| cc.TableView.create(dataSource: `cc.TableViewDataSource`, size: `cc.Size`, container?: `cc.Node`) → `cc.TableView` | 已初始化的表视图对象 |
 
 ## 常量与变量
 
@@ -816,9 +816,9 @@ Sole purpose of this delegate is to single touch event in this version.
 | --- | --- | --- |
 | `cc.AUTOREPEAT_DELTATIME` | `number` | — |
 | `cc.AUTOREPEAT_INCREASETIME_INCREMENT` | `number` | — |
-| `cc.CONTROL_EVENT_TOTAL_NUMBER` | `number` | Number of kinds of control event. |
-| `cc.CONTROL_EVENT_TOUCH_DOWN` | `any` | Kinds of possible events for the control objects. |
-| `cc.CONTROL_STATE_NORMAL` | `any` | The possible state for a control. |
+| `cc.CONTROL_EVENT_TOTAL_NUMBER` | `number` | 控制事件的种类数。 |
+| `cc.CONTROL_EVENT_TOUCH_DOWN` | `any` | 控制对象可能发生的事件类型。 |
+| `cc.CONTROL_STATE_NORMAL` | `any` | 控件的可能状态。 |
 | `cc.CONTROL_STEPPER_LABELFONT` | `string` | — |
 | `cc.CONTROL_STEPPER_PARTMINUS` | `number` | — |
 | `cc.CONTROL_STEPPER_PARTNONE` | `number` | — |
@@ -830,5 +830,5 @@ Sole purpose of this delegate is to single touch event in this version.
 | `cc.SCROLLVIEW_DIRECTION_VERTICAL` | `number` | — |
 | `cc.SLIDER_MARGIN_H` | `number` | — |
 | `cc.SLIDER_MARGIN_V` | `number` | — |
-| `cc.TABLEVIEW_FILL_BOTTOMUP` | `number` | The constant value of the fill style from bottom to top for cc.TableView |
-| `cc.TABLEVIEW_FILL_TOPDOWN` | `number` | The constant value of the fill style from top to bottom for cc.TableView |
+| `cc.TABLEVIEW_FILL_BOTTOMUP` | `number` | cc.TableView从下到上填充样式的常量值 |
+| `cc.TABLEVIEW_FILL_TOPDOWN` | `number` | cc.TableView从上到下填充样式的常量值 |

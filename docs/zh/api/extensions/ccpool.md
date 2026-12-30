@@ -16,8 +16,8 @@
 
 | 签名 | 说明 |
 | --- | --- |
-| drainAllPools() → `any` | remove all objs in pool and reset the pool |
-| getFromPool(objClass/*: `any`, args*/: `any`) → `*` | Get the obj from pool |
-| hasObject(objClass: `any`) → `boolean` | Check if this kind of obj has already in pool |
-| putInPool(obj: `any`) → `any` | Put the obj in pool |
-| removeObject(obj: `any`) → `any` | Remove the obj if you want to delete it; |
+| drainAllPools() → `any` | 删除池中的所有对象并重置池 |
+| getFromPool(objClass/*: `any`, args*/: `any`) → `*` | 从池中获取 obj |
+| hasObject(objClass: `any`) → `boolean` | 检查该类型的obj是否已在池中 |
+| putInPool(obj: `any`) → `any` | 将 obj 放入池中 |
+| removeObject(obj: `any`) → `any` | 如果要删除obj，则将其删除； |

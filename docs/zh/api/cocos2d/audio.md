@@ -6,11 +6,11 @@
 
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
-| [cc.Audio](#ccaudio) | `—` | Encapsulate DOM and webAudio |
+| [cc.Audio](#ccaudio) | `—` | 封装DOM和webAudio |
 
 ## `cc.Audio`
 
-Encapsulate DOM and webAudio
+封装DOM和webAudio
 
 > 定义于 `src/cocos2d/audio/CCAudio.js`
 

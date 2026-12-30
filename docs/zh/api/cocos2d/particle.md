@@ -6,30 +6,30 @@
 
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
-| [cc.Particle](#ccparticle) | `—` | Structure that contains the values of each particle |
-| [cc.Particle.ModeA](#ccparticlemodea) | `—` | Mode A: gravity, direction, radial accel, tangential accel |
-| [cc.Particle.ModeB](#ccparticlemodeb) | `—` | Mode B: radius mode |
+| [cc.Particle](#ccparticle) | `—` | 包含每个粒子值的结构 |
+| [cc.Particle.ModeA](#ccparticlemodea) | `—` | 模式A：重力、方向、径向加速度、切向加速度 |
+| [cc.Particle.ModeB](#ccparticlemodeb) | `—` | 模式B：半径模式 |
 | [cc.ParticleBatchNode](#ccparticlebatchnode) | `cc.ParticleSystem` | — |
-| [cc.ParticleExplosion](#ccparticleexplosion) | `cc.ParticleSystem` | An explosion particle system |
-| [cc.ParticleFire](#ccparticlefire) | `cc.ParticleSystem` | A fire particle system |
-| [cc.ParticleFireworks](#ccparticlefireworks) | `cc.ParticleSystem` | A fireworks particle system |
-| [cc.ParticleFlower](#ccparticleflower) | `cc.ParticleSystem` | A flower particle system |
-| [cc.ParticleGalaxy](#ccparticlegalaxy) | `cc.ParticleSystem` | A galaxy particle system |
-| [cc.ParticleMeteor](#ccparticlemeteor) | `cc.ParticleSystem` | A meteor particle system |
-| [cc.ParticleRain](#ccparticlerain) | `cc.ParticleSystem` | A rain particle system |
-| [cc.ParticleSmoke](#ccparticlesmoke) | `cc.ParticleSystem` | A smoke particle system |
-| [cc.ParticleSnow](#ccparticlesnow) | `cc.ParticleSystem` | A snow particle system |
-| [cc.ParticleSpiral](#ccparticlespiral) | `cc.ParticleSystem` | A spiral particle system |
-| [cc.ParticleSun](#ccparticlesun) | `cc.ParticleSystem` | A sun particle system |
+| [cc.ParticleExplosion](#ccparticleexplosion) | `cc.ParticleSystem` | 爆炸粒子系统 |
+| [cc.ParticleFire](#ccparticlefire) | `cc.ParticleSystem` | 火粒子系统 |
+| [cc.ParticleFireworks](#ccparticlefireworks) | `cc.ParticleSystem` | 烟花粒子系统 |
+| [cc.ParticleFlower](#ccparticleflower) | `cc.ParticleSystem` | 花粒子系统 |
+| [cc.ParticleGalaxy](#ccparticlegalaxy) | `cc.ParticleSystem` | 星系粒子系统 |
+| [cc.ParticleMeteor](#ccparticlemeteor) | `cc.ParticleSystem` | 流星粒子系统 |
+| [cc.ParticleRain](#ccparticlerain) | `cc.ParticleSystem` | 雨粒子系统 |
+| [cc.ParticleSmoke](#ccparticlesmoke) | `cc.ParticleSystem` | 烟雾粒子系统 |
+| [cc.ParticleSnow](#ccparticlesnow) | `cc.ParticleSystem` | 雪粒子系统 |
+| [cc.ParticleSpiral](#ccparticlespiral) | `cc.ParticleSystem` | 螺旋粒子系统 |
+| [cc.ParticleSun](#ccparticlesun) | `cc.ParticleSystem` | 太阳粒子系统 |
 | [cc.ParticleSystem](#ccparticlesystem) | `cc.Node` | — |
-| [cc.ParticleSystem.ModeA](#ccparticlesystemmodea) | `—` | Mode A: gravity, direction, radial accel, tangential accel |
-| [cc.ParticleSystem.ModeB](#ccparticlesystemmodeb) | `—` | Mode B: radius mode |
-| [cc.PNGReader](#ccpngreader) | `—` | A png file reader |
-| [cc.tiffReader](#cctiffreader) | `—` | cc.tiffReader is a singleton object, it's a tiff file reader, it can parse byte array to draw into a canvas |
+| [cc.ParticleSystem.ModeA](#ccparticlesystemmodea) | `—` | 模式A：重力、方向、径向加速度、切向加速度 |
+| [cc.ParticleSystem.ModeB](#ccparticlesystemmodeb) | `—` | 模式B：半径模式 |
+| [cc.PNGReader](#ccpngreader) | `—` | png 文件阅读器 |
+| [cc.tiffReader](#cctiffreader) | `—` | cc.tiffReader 是一个单例对象，它是一个 tiff 文件阅读器，它可以解析字节数组以绘制到画布中 |
 
 ## `cc.Particle`
 
-Structure that contains the values of each particle
+包含每个粒子值的结构
 
 > 定义于 `src/cocos2d/particle/CCParticleSystem.js`
 
@@ -56,7 +56,7 @@ Structure that contains the values of each particle
 
 ## `cc.Particle.ModeA`
 
-Mode A: gravity, direction, radial accel, tangential accel
+模式A：重力、方向、径向加速度、切向加速度
 
 > 定义于 `src/cocos2d/particle/CCParticleSystem.js`
 
@@ -72,7 +72,7 @@ Mode A: gravity, direction, radial accel, tangential accel
 
 ## `cc.Particle.ModeB`
 
-Mode B: radius mode
+模式B：半径模式
 
 > 定义于 `src/cocos2d/particle/CCParticleSystem.js`
 
@@ -97,35 +97,35 @@ Mode B: radius mode
 
 | 签名 | 说明 |
 | --- | --- |
-| texture: `cc.Texture2D \| HTMLImageElement \| HTMLCanvasElement` | The used texture |
-| textureAtlas: `cc.TextureAtlas` | The texture atlas used for drawing the quads |
+| texture: `cc.Texture2D \| HTMLImageElement \| HTMLCanvasElement` | 使用的纹理 |
+| textureAtlas: `cc.TextureAtlas` | 用于绘制四边形的纹理图集 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| addChild(child?: `any`, zOrder?: `any`, tag?: `any`) → `any` | Add a child into the cc.ParticleBatchNode |
-| ctor(fileImage?: `any`, capacity?: `any`) → `any` | initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles |
-| disableParticle(particleIndex: `number`) → `any` | disables a particle by inserting a 0'd quad into the texture atlas |
-| getBlendFunc() → `cc.BlendFunc` | returns the blending function used for the texture |
-| getTexture() → `cc.Texture2D` | returns the used texture |
-| getTextureAtlas() → `cc.TextureAtlas` | return the texture atlas used for drawing the quads |
-| init(fileImage?: `any`, capacity?: `any`) → `any` | initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles |
-| initWithFile(fileImage?: `any`, capacity?: `any`) → `any` | initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles |
-| initWithTexture(texture: `cc.Texture2D \| HTMLImageElement \| HTMLCanvasElement`, capacity: `number`) → `boolean` | initializes the particle system with cc.Texture2D, a capacity of particles |
-| insertChild(pSystem: `cc.ParticleSystem`, index: `number`) → `any` | Inserts a child into the cc.ParticleBatchNode |
+| addChild(child?: `any`, zOrder?: `any`, tag?: `any`) → `any` | 将子级添加到 cc.ParticleBatchNode |
+| ctor(fileImage?: `any`, capacity?: `any`) → `any` | 使用磁盘上的文件名（有关支持的格式列表，请参阅 cc.Texture2D 类）、粒子容量来初始化粒子系统 |
+| disableParticle(particleIndex: `number`) → `any` | 通过将 0'd 四边形插入纹理图集中来禁用粒子 |
+| getBlendFunc() → `cc.BlendFunc` | 返回用于纹理的混合函数 |
+| getTexture() → `cc.Texture2D` | 返回使用的纹理 |
+| getTextureAtlas() → `cc.TextureAtlas` | 返回用于绘制四边形的纹理图集 |
+| init(fileImage?: `any`, capacity?: `any`) → `any` | 使用磁盘上的文件名（有关支持的格式列表，请参阅 cc.Texture2D 类）、粒子容量来初始化粒子系统 |
+| initWithFile(fileImage?: `any`, capacity?: `any`) → `any` | 使用磁盘上的文件名（有关支持的格式列表，请参阅 cc.Texture2D 类）、粒子容量来初始化粒子系统 |
+| initWithTexture(texture: `cc.Texture2D \| HTMLImageElement \| HTMLCanvasElement`, capacity: `number`) → `boolean` | 使用 cc.Texture2D 初始化粒子系统，粒子容量 |
+| insertChild(pSystem: `cc.ParticleSystem`, index: `number`) → `any` | 将子项插入 cc.ParticleBatchNode |
 | removeAllChildren(doCleanup?: `boolean`) → `any` | — |
 | removeChild(child?: `any`, cleanup?: `any`) → `any` | — |
 | removeChildAtIndex(index: `number`, doCleanup: `boolean`) → `any` | — |
-| reorderChild(child?: `any`, zOrder?: `any`) → `any` | Reorder will be done in this function, no "lazy" reorder to particles |
-| setBlendFunc(src?: `any`, dst?: `any`) → `any` | set the blending function used for the texture |
-| setTexture(texture: `cc.Texture2D`) → `any` | sets a new texture. it will be retained |
-| setTextureAtlas(textureAtlas: `cc.TextureAtlas`) → `any` | set the texture atlas used for drawing the quads |
+| reorderChild(child?: `any`, zOrder?: `any`) → `any` | 重新排序将在此函数中完成，不会对粒子进行“惰性”重新排序 |
+| setBlendFunc(src?: `any`, dst?: `any`) → `any` | 设置用于纹理的混合函数 |
+| setTexture(texture: `cc.Texture2D`) → `any` | 设置新的纹理。它将被保留 |
+| setTextureAtlas(textureAtlas: `cc.TextureAtlas`) → `any` | 设置用于绘制四边形的纹理图集 |
 | visit(parent?: `any`) → `any` | — |
 
 ## `cc.ParticleExplosion`
 
-An explosion particle system
+爆炸粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -135,12 +135,12 @@ An explosion particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleExplosion's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize an explosion particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleExplosion 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 使用粒子数初始化爆炸粒子系统 |
 
 ## `cc.ParticleFire`
 
-A fire particle system
+火粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -150,12 +150,12 @@ A fire particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleFire's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a fire particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleFire 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 使用粒子数初始化火粒子系统 |
 
 ## `cc.ParticleFireworks`
 
-A fireworks particle system
+烟花粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -165,12 +165,12 @@ A fireworks particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleFireworks's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a fireworks particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleFireworks 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 使用粒子数初始化烟花粒子系统 |
 
 ## `cc.ParticleFlower`
 
-A flower particle system
+花粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -180,12 +180,12 @@ A flower particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleFlower's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a flower particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleFlower 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 使用粒子数初始化花粒子系统 |
 
 ## `cc.ParticleGalaxy`
 
-A galaxy particle system
+星系粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -195,12 +195,12 @@ A galaxy particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleGalaxy's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a galaxy particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleGalaxy 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 使用粒子数初始化星系粒子系统 |
 
 ## `cc.ParticleMeteor`
 
-A meteor particle system
+流星粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -210,12 +210,12 @@ A meteor particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleMeteor's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a meteor particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleMeteor 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 用粒子数初始化流星粒子系统 |
 
 ## `cc.ParticleRain`
 
-A rain particle system
+雨粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -225,12 +225,12 @@ A rain particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleRain's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a rain particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleRain 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 使用粒子数初始化雨粒子系统 |
 
 ## `cc.ParticleSmoke`
 
-A smoke particle system
+烟雾粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -240,12 +240,12 @@ A smoke particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleSmoke's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a smoke particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleSmoke 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 使用粒子数初始化烟雾粒子系统 |
 
 ## `cc.ParticleSnow`
 
-A snow particle system
+雪粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -255,12 +255,12 @@ A snow particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleSnow's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a snow particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleSnow 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 使用粒子数初始化雪粒子系统 |
 
 ## `cc.ParticleSpiral`
 
-A spiral particle system
+螺旋粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -270,12 +270,12 @@ A spiral particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleSpiral's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a spiral particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleSpiral 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 用粒子数初始化螺旋粒子系统 |
 
 ## `cc.ParticleSun`
 
-A sun particle system
+太阳粒子系统
 
 > 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
 
@@ -285,8 +285,8 @@ A sun particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor() → `any` | The cc.ParticleSun's constructor. |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a sun particle system with number Of Particles |
+| ctor() → `any` | cc.ParticleSun 的构造函数。 |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 使用粒子数初始化太阳粒子系统 |
 
 ## `cc.ParticleSystem`
 
@@ -298,182 +298,182 @@ A sun particle system
 
 | 签名 | 说明 |
 | --- | --- |
-| active: `boolean` | Indicate whether the particle system is activated. |
-| angle: `number` | Angle of each particle setter. |
-| angleVar: `number` | Variation of angle of each particle setter. |
-| atlasIndex: `number` | Index of system in batch node array. |
-| autoRemoveOnFinish: `boolean` | Indicate whether the node will be auto-removed when it has no particles left. |
-| batchNode: `cc.SpriteBatchNode` | Weak reference to the sprite batch node. |
+| active: `boolean` | 指示粒子系统是否被激活。 |
+| angle: `number` | 每个粒子设置器的角度。 |
+| angleVar: `number` | 每个粒子设置器的角度变化。 |
+| atlasIndex: `number` | 批处理节点数组中系统的索引。 |
+| autoRemoveOnFinish: `boolean` | 指示当节点没有剩余粒子时是否自动删除。 |
+| batchNode: `cc.SpriteBatchNode` | 对精灵批处理节点的弱引用。 |
 | drawMode: `number` | — |
-| duration: `number` | How many seconds the emitter wil run. -1 means 'forever' |
-| emissionRate: `number` | Emission rate of the particles. |
-| emitterMode: `number` | Emitter modes: CCParticleSystem.MODE_GRAVITY: uses gravity, speed, radial and tangential acceleration; CCParticleSystem.MODE_RADIUS: uses radius movement + rotation. |
-| endColor: `cc.Color` | Ending color of each particle. |
-| endColorVar: `cc.Color` | Variation of the end color. |
-| endRadius: `number` | Ending radius of the particles. Only available in 'Radius' mode. |
-| endRadiusVar: `number` | Variation of the ending radius. |
-| endSize: `number` | End size in pixels of each particle. |
-| endSizeVar: `number` | Variation of end size in pixels. |
-| endSpin: `number` | End angle of each particle. |
-| endSpinVar: `number` | Variation of end angle. |
-| gravity: `cc.Point` | Gravity of the emitter. |
-| life: `number` | Life of each particle setter. |
-| lifeVar: `number` | Variation of life. |
-| opacityModifyRGB: `boolean` | Indicate whether the alpha value modify color. |
-| particleCount: `number` | Current quantity of particles that are being simulated. |
-| positionType: `number` | Particles movement type: cc.ParticleSystem.TYPE_FREE \| cc.ParticleSystem.TYPE_GROUPED. |
-| posVar: `cc.Point` | Variation of source position. |
+| duration: `number` | 发射器将运行多少秒。 -1 表示“永远” |
+| emissionRate: `number` | 颗粒物的排放率。 |
+| emitterMode: `number` | 发射器模式： CCParticleSystem.MODE_GRAVITY：使用重力、速度、径向和切向加速度； CCParticleSystem.MODE_RADIUS：使用半径移动+旋转。 |
+| endColor: `cc.Color` | 每个粒子的结束颜色。 |
+| endColorVar: `cc.Color` | 最终颜色的变化。 |
+| endRadius: `number` | 粒子的结束半径。仅在“半径”模式下可用。 |
+| endRadiusVar: `number` | 结束半径的变化。 |
+| endSize: `number` | 每个粒子的最终大小（以像素为单位）。 |
+| endSizeVar: `number` | 末端尺寸的变化（以像素为单位）。 |
+| endSpin: `number` | 每个粒子的结束角。 |
+| endSpinVar: `number` | 端角的变化。 |
+| gravity: `cc.Point` | 发射器的重力。 |
+| life: `number` | 每个粒子设置器的寿命。 |
+| lifeVar: `number` | 生活的变化。 |
+| opacityModifyRGB: `boolean` | 指示 alpha 值是否修改颜色。 |
+| particleCount: `number` | 当前正在模拟的粒子数量。 |
+| positionType: `number` | 粒子运动类型：cc.ParticleSystem.TYPE_FREE \| cc.ParticleSystem.TYPE_GROUPED。 |
+| posVar: `cc.Point` | 源位置的变化。 |
 | radialAccel: `number` | — |
 | radialAccelVar: `number` | — |
-| rotatePerS: `number` | Number of degress to rotate a particle around the source pos per second. Only available in 'Radius' mode. |
-| rotatePerSVar: `number` | Variation of the degress to rotate a particle around the source pos per second. |
-| rotationIsDir: `boolean` | Indicate whether the rotation of each particle equals to its direction. Only available in 'Gravity' mode. |
-| shapeType: `number` | ShapeType of ParticleSystem : cc.ParticleSystem.BALL_SHAPE \| cc.ParticleSystem.STAR_SHAPE. |
-| sourcePos: `cc.Point` | Source position of the emitter. |
-| speed: `cc.Point` | Speed of the emitter. |
-| speedVar: `cc.Point` | Variation of the speed. |
-| startColor: `cc.Color` | Start color of each particle. |
-| startColorVar: `cc.Color` | Variation of the start color. |
-| startRadius: `number` | Starting radius of the particles. Only available in 'Radius' mode. |
-| startRadiusVar: `number` | Variation of the starting radius. |
-| startSize: `number` | Start size in pixels of each particle. |
-| startSizeVar: `number` | Variation of start size in pixels. |
-| startSpin: `number` | Start angle of each particle. |
-| startSpinVar: `number` | Variation of start angle. |
-| tangentialAccel: `number` | Tangential acceleration of each particle. Only available in 'Gravity' mode. |
-| tangentialAccelVar: `number` | Variation of the tangential acceleration. |
-| texture: `cc.Texture2D \| HTMLImageElement \| HTMLCanvasElement` | Texture of Particle System. |
-| totalParticles: `number` | Maximum particles of the system. |
+| rotatePerS: `number` | 粒子每秒绕源 pos 旋转的度数。仅在“半径”模式下可用。 |
+| rotatePerSVar: `number` | 粒子每秒绕源 pos 旋转的度数变化。 |
+| rotationIsDir: `boolean` | 指示每个粒子的旋转是否等于其方向。仅在“重力”模式下可用。 |
+| shapeType: `number` | 粒子系统的形状类型：cc.ParticleSystem.BALL_SHAPE \| cc.ParticleSystem.STAR_SHAPE。 |
+| sourcePos: `cc.Point` | 发射器的源位置。 |
+| speed: `cc.Point` | 发射器的速度。 |
+| speedVar: `cc.Point` | 速度的变化。 |
+| startColor: `cc.Color` | 每个粒子的起始颜色。 |
+| startColorVar: `cc.Color` | 起始颜色的变化。 |
+| startRadius: `number` | 粒子的起始半径。仅在“半径”模式下可用。 |
+| startRadiusVar: `number` | 起始半径的变化。 |
+| startSize: `number` | 每个粒子的起始大小（以像素为单位）。 |
+| startSizeVar: `number` | 起始大小的变化（以像素为单位）。 |
+| startSpin: `number` | 每个粒子的起始角度。 |
+| startSpinVar: `number` | 起始角度的变化。 |
+| tangentialAccel: `number` | 每个粒子的切向加速度。仅在“重力”模式下可用。 |
+| tangentialAccelVar: `number` | 切向加速度的变化。 |
+| texture: `cc.Texture2D \| HTMLImageElement \| HTMLCanvasElement` | 粒子系统的纹理。 |
+| totalParticles: `number` | 系统的最大粒子数。 |
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| addParticle() → `boolean` | Add a particle to the emitter |
-| clone() → `cc.ParticleSystem` | to copy object with deep copy. |
-| ctor(plistFile?: `any`) → `any` | \*\*\*\*\*\*\*\*variables\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| destroyParticleSystem() → `any` | Unschedules the "update" method. |
-| getAngle() → `number` | Return angle of each particle |
-| getAngleVar() → `number` | Return angle variance of each particle |
-| getAtlasIndex() → `number` | return index of system in batch node array |
-| getBatchNode() → `cc.ParticleBatchNode` | return weak reference to the cc.SpriteBatchNode that renders the cc.Sprite |
-| getBlendFunc() → `cc.BlendFunc` | get BlendFunc of Particle System |
-| getBoundingBoxToWorld() → `cc.Rect` | return bounding box of particle system in world space |
-| getDrawMode() → `number` | Return DrawMode of ParticleSystem (Canvas Mode only) |
-| getDuration() → `number` | How many seconds the emitter wil run. -1 means 'forever' |
-| getEmissionRate() → `number` | get emission rate of the particles |
-| getEmitterMode() → `number` | return kind of emitter modes |
-| getEndColor() → `cc.Color` | get end color and end color variation of each particle |
-| getEndColorVar() → `cc.Color` | get end color variance of each particle |
-| getEndRadius() → `number` | Return ending radius of the particles. Only available in 'Radius' mode. |
-| getEndRadiusVar() → `number` | Return ending radius variance of the particles. Only available in 'Radius' mode. |
-| getEndSize() → `number` | get end size in pixels of each particle |
-| getEndSizeVar() → `number` | get end size variance in pixels of each particle |
-| getEndSpin() → `number` | get end angle of each particle |
-| getEndSpinVar() → `number` | get end angle variance of each particle |
-| getGravity() → `cc.Point` | Return Gravity of emitter |
-| getLife() → `number` | Return life of each particle |
-| getLifeVar() → `number` | Return life variance of each particle |
-| getParticleCount() → `number` | Quantity of particles that are being simulated at the moment |
-| getPositionType() → `number` | get particles movement type: Free or Grouped |
-| getPosVar() → `cc.Point \| any` | Return Position variance of the emitter |
-| getRadialAccel() → `number` | Return radial acceleration of each particle. Only available in 'Gravity' mode. |
-| getRadialAccelVar() → `number` | Return radial acceleration variance of each particle. Only available in 'Gravity' mode. |
-| getRotatePerSecond() → `number` | get Number of degress to rotate a particle around the source pos per second. Only available in 'Radius' mode. |
-| getRotatePerSecondVar() → `number` | Return Variance in degrees for rotatePerSecond. Only available in 'Radius' mode. |
-| getRotationIsDir() → `boolean` | get the rotation of each particle to its direction Only available in 'Gravity' mode. |
-| getShapeType() → `number` | Return ShapeType of ParticleSystem (Canvas Mode only) |
-| getSourcePosition() → `cc.Point \| any` | Return sourcePosition of the emitter |
-| getSpeed() → `number` | Return Speed of each particle |
-| getSpeedVar() → `number` | return speed variance of each particle. Only available in 'Gravity' mode. |
-| getStartColor() → `cc.Color` | set start color of each particle |
-| getStartColorVar() → `cc.Color` | get start color variance of each particle |
-| getStartRadius() → `number` | Return starting radius of the particles. Only available in 'Radius' mode. |
-| getStartRadiusVar() → `number` | Return starting radius variance of the particles. Only available in 'Radius' mode. |
-| getStartSize() → `number` | get start size in pixels of each particle |
-| getStartSizeVar() → `number` | get size variance in pixels of each particle |
-| getStartSpin() → `number` | get initial angle of each particle |
-| getStartSpinVar() → `number` | get initial angle variance of each particle |
-| getTangentialAccel() → `number` | Return tangential acceleration of each particle. Only available in 'Gravity' mode. |
-| getTangentialAccelVar() → `number` | Return tangential acceleration variance of each particle. Only available in 'Gravity' mode. |
-| getTexture() → `cc.Texture2D` | get Texture of Particle System |
-| getTotalParticles() → `number` | get maximum particles of the system |
-| ignoreColor(ignore: `boolean`) → `any` | This is a hack function for performance, it's only available on Canvas mode. |
-| init() → `any` | initializes a cc.ParticleSystem |
-| initParticle(particle: `cc.Particle`) → `any` | Initializes a particle |
-| initTexCoordsWithRect(pointRect: `cc.Rect`) → `any` | initializes the texture with a rectangle measured Points |
-| initWithDictionary(dictionary: `object`, dirname: `string`) → `boolean` | initializes a particle system from a NSDictionary and the path from where to load the png |
+| addParticle() → `boolean` | 将粒子添加到发射器 |
+| clone() → `cc.ParticleSystem` | 使用深复制来复制对象。 |
+| ctor(plistFile?: `any`) → `any` | \*\*\*\*\*\*\*\*变量\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| destroyParticleSystem() → `any` | 取消安排“更新”方法。 |
+| getAngle() → `number` | 每个粒子的返回角 |
+| getAngleVar() → `number` | 每个粒子的返回角方差 |
+| getAtlasIndex() → `number` | 返回系统在批处理节点数组中的索引 |
+| getBatchNode() → `cc.ParticleBatchNode` | 返回对渲染 cc.Sprite 的 cc.SpriteBatchNode 的弱引用 |
+| getBlendFunc() → `cc.BlendFunc` | 获取粒子系统的BlendFunc |
+| getBoundingBoxToWorld() → `cc.Rect` | 返回世界空间中粒子系统的边界框 |
+| getDrawMode() → `number` | 返回粒子系统的DrawMode（仅限画布模式） |
+| getDuration() → `number` | 发射器将运行多少秒。 -1 表示“永远” |
+| getEmissionRate() → `number` | 获取粒子的发射率 |
+| getEmitterMode() → `number` | 返回发射器模式类型 |
+| getEndColor() → `cc.Color` | 获取每个粒子的最终颜色和最终颜色变化 |
+| getEndColorVar() → `cc.Color` | 获取每个粒子的最终颜色方差 |
+| getEndRadius() → `number` | 返回粒子的结束半径。仅在“半径”模式下可用。 |
+| getEndRadiusVar() → `number` | 返回粒子的结束半径方差。仅在“半径”模式下可用。 |
+| getEndSize() → `number` | 获取每个粒子的最终大小（以像素为单位） |
+| getEndSizeVar() → `number` | 获取每个粒子的最终尺寸方差（以像素为单位） |
+| getEndSpin() → `number` | 获取每个粒子的结束角度 |
+| getEndSpinVar() → `number` | 获取每个粒子的结束角度方差 |
+| getGravity() → `cc.Point` | 发射器返回重力 |
+| getLife() → `number` | 返回每个粒子的寿命 |
+| getLifeVar() → `number` | 返回每个粒子的寿命方差 |
+| getParticleCount() → `number` | 当前正在模拟的粒子数量 |
+| getPositionType() → `number` | 获取粒子运动类型：自由或分组 |
+| getPosVar() → `cc.Point \| any` | 返回发射器的位置方差 |
+| getRadialAccel() → `number` | 返回每个粒子的径向加速度。仅在“重力”模式下可用。 |
+| getRadialAccelVar() → `number` | 返回每个粒子的径向加速度方差。仅在“重力”模式下可用。 |
+| getRotatePerSecond() → `number` | 获取粒子每秒围绕源 pos 旋转的度数。仅在“半径”模式下可用。 |
+| getRotatePerSecondVar() → `number` | 返回rotatePerSecond 的度数方差。仅在“半径”模式下可用。 |
+| getRotationIsDir() → `boolean` | 获取每个粒子向其方向的旋转仅在“重力”模式下可用。 |
+| getShapeType() → `number` | 返回粒子系统的 ShapeType（仅限画布模式） |
+| getSourcePosition() → `cc.Point \| any` | 返回发射器的源位置 |
+| getSpeed() → `number` | 每个粒子的返回速度 |
+| getSpeedVar() → `number` | 每个粒子的返回速度方差。仅在“重力”模式下可用。 |
+| getStartColor() → `cc.Color` | 设置每个粒子的起始颜色 |
+| getStartColorVar() → `cc.Color` | 获取每个粒子的起始颜色方差 |
+| getStartRadius() → `number` | 返回粒子的起始半径。仅在“半径”模式下可用。 |
+| getStartRadiusVar() → `number` | 返回粒子的起始半径方差。仅在“半径”模式下可用。 |
+| getStartSize() → `number` | 获取每个粒子的起始大小（以像素为单位） |
+| getStartSizeVar() → `number` | 获取每个粒子的像素大小方差 |
+| getStartSpin() → `number` | 获取每个粒子的初始角度 |
+| getStartSpinVar() → `number` | 获取每个粒子的初始角度方差 |
+| getTangentialAccel() → `number` | 返回每个粒子的切向加速度。仅在“重力”模式下可用。 |
+| getTangentialAccelVar() → `number` | 返回每个粒子的切向加速度方差。仅在“重力”模式下可用。 |
+| getTexture() → `cc.Texture2D` | 获取粒子系统的纹理 |
+| getTotalParticles() → `number` | 获取系统的最大粒子数 |
+| ignoreColor(ignore: `boolean`) → `any` | 这是一个针对性能的 hack 功能，仅在 Canvas 模式下可用。 |
+| init() → `any` | 初始化一个 cc.ParticleSystem |
+| initParticle(particle: `cc.Particle`) → `any` | 初始化一个粒子 |
+| initTexCoordsWithRect(pointRect: `cc.Rect`) → `any` | 使用矩形测量点初始化纹理 |
+| initWithDictionary(dictionary: `object`, dirname: `string`) → `boolean` | 从 NSDictionary 和加载 png 的路径初始化粒子系统 |
 | initWithFile(plistFile: `string`) → `boolean` | — |
-| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | Initializes a system with a fixed number of particles |
-| isActive() → `boolean` | Return ParticleSystem is active |
-| isAutoRemoveOnFinish() → `boolean` | return whether or not the node will be auto-removed when it has no particles left. |
-| isBlendAdditive() → `boolean` | whether or not the particles are using blend additive. |
-| isFull() → `boolean` | whether or not the system is full |
-| isOpacityModifyRGB() → `boolean` | does the alpha value modify color getter |
-| listenBackToForeground(obj: `cc.Class`) → `any` | listen the event that coming to foreground on Android (An empty function for native) |
-| postStep() → `any` | should be overridden by subclasses |
-| resetSystem() → `any` | Kill all living particles. |
-| setAngle(angle: `number`) → `any` | angle of each particle setter |
-| setAngleVar(angleVar: `any`) → `any` | angle variance of each particle setter |
-| setAtlasIndex(atlasIndex: `number`) → `any` | set index of system in batch node array |
-| setAutoRemoveOnFinish(isAutoRemoveOnFinish: `boolean`) → `any` | set whether or not the node will be auto-removed when it has no particles left. |
-| setBatchNode(batchNode: `cc.ParticleBatchNode`) → `any` | set weak reference to the cc.SpriteBatchNode that renders the cc.Sprite |
-| setBlendAdditive(isBlendAdditive: `boolean`) → `any` | whether or not the particles are using blend additive. |
-| setBlendFunc(src: `number`, dst: `number`) → `any` | set BlendFunc of Particle System |
-| setDisplayFrame(spriteFrame: `cc.SpriteFrame`) → `any` | Sets a new CCSpriteFrame as particle. |
-| setDrawMode(drawMode: `number`) → `any` | DrawMode of ParticleSystem setter (Canvas Mode only) |
-| setDuration(duration: `number`) → `any` | set run seconds of the emitter |
-| setEmissionRate(emissionRate: `number`) → `any` | set emission rate of the particles |
-| setEmitterMode(emitterMode: `number`) → `any` | Switch between different kind of emitter modes: |
-| setEndColor(endColor: `cc.Color`) → `any` | set end color and end color variation of each particle |
-| setEndColorVar(endColorVar: `cc.Color`) → `any` | set end color variance of each particle |
-| setEndRadius(endRadius: `number`) → `any` | ending radius of the particles setter. Only available in 'Radius' mode. |
-| setEndRadiusVar(endRadiusVar: `any`) → `any` | ending radius variance of the particles setter. Only available in 'Radius' mode. |
-| setEndSize(endSize: `any`) → `any` | set end size in pixels of each particle |
-| setEndSizeVar(endSizeVar: `number`) → `any` | set end size variance in pixels of each particle |
-| setEndSpin(endSpin: `number`) → `any` | set end angle of each particle |
-| setEndSpinVar(endSpinVar: `number`) → `any` | set end angle variance of each particle |
-| setGravity(gravity: `cc.Point`) → `any` | Gravity of emitter setter |
-| setLife(life: `number`) → `any` | life of each particle setter |
-| setLifeVar(lifeVar: `number`) → `any` | life variance of each particle setter |
-| setOpacityModifyRGB(newValue?: `any`) → `any` | does the alpha value modify color setter |
-| setParticleCount(particleCount: `number`) → `any` | Quantity of particles setter |
-| setPositionType(positionType: `number`) → `any` | set particles movement type: Free or Grouped |
-| setPosVar(posVar: `cc.Point`) → `any` | Position variance of the emitter setter |
-| setRadialAccel(radialAccel: `number`) → `any` | radial acceleration of each particle setter. Only available in 'Gravity' mode. |
-| setRadialAccelVar(radialAccelVar: `number`) → `any` | radial acceleration variance of each particle setter. Only available in 'Gravity' mode. |
-| setRotatePerSecond(degrees: `number`) → `any` | set Number of degress to rotate a particle around the source pos per second. Only available in 'Radius' mode. |
-| setRotatePerSecondVar(degrees: `any`) → `any` | Variance in degrees for rotatePerSecond setter. Only available in 'Radius' mode. |
+| initWithTotalParticles(numberOfParticles: `number`) → `boolean` | 用固定数量的粒子初始化系统 |
+| isActive() → `boolean` | 返回粒子系统处于活动状态 |
+| isAutoRemoveOnFinish() → `boolean` | 返回当节点没有剩余粒子时是否自动删除。 |
+| isBlendAdditive() → `boolean` | 颗粒是否使用混合添加剂。 |
+| isFull() → `boolean` | 系统是否已满 |
+| isOpacityModifyRGB() → `boolean` | alpha 值是否会修改颜色获取器 |
+| listenBackToForeground(obj: `cc.Class`) → `any` | Android 上监听进入前台的事件（native 的空函数） |
+| postStep() → `any` | 应该被子类覆盖 |
+| resetSystem() → `any` | 杀死所有生命粒子。 |
+| setAngle(angle: `number`) → `any` | 每个粒子设置器的角度 |
+| setAngleVar(angleVar: `any`) → `any` | 每个粒子设置器的角度变化 |
+| setAtlasIndex(atlasIndex: `number`) → `any` | 设置系统在批处理节点数组中的索引 |
+| setAutoRemoveOnFinish(isAutoRemoveOnFinish: `boolean`) → `any` | 设置当节点没有剩余粒子时是否自动删除。 |
+| setBatchNode(batchNode: `cc.ParticleBatchNode`) → `any` | 设置对渲染 cc.Sprite 的 cc.SpriteBatchNode 的弱引用 |
+| setBlendAdditive(isBlendAdditive: `boolean`) → `any` | 颗粒是否使用混合添加剂。 |
+| setBlendFunc(src: `number`, dst: `number`) → `any` | 设置粒子系统的BlendFunc |
+| setDisplayFrame(spriteFrame: `cc.SpriteFrame`) → `any` | 将新的 CCSpriteFrame 设置为粒子。 |
+| setDrawMode(drawMode: `number`) → `any` | 粒子系统设置器的 DrawMode（仅限画布模式） |
+| setDuration(duration: `number`) → `any` | 设置发射器的运行秒数 |
+| setEmissionRate(emissionRate: `number`) → `any` | 设置粒子的发射率 |
+| setEmitterMode(emitterMode: `number`) → `any` | 在不同类型的发射器模式之间切换： |
+| setEndColor(endColor: `cc.Color`) → `any` | 设置每个粒子的结束颜色和结束颜色变化 |
+| setEndColorVar(endColorVar: `cc.Color`) → `any` | 设置每个粒子的最终颜色方差 |
+| setEndRadius(endRadius: `number`) → `any` | 粒子设置器的结束半径。仅在“半径”模式下可用。 |
+| setEndRadiusVar(endRadiusVar: `any`) → `any` | 粒子设置器的最终半径变化。仅在“半径”模式下可用。 |
+| setEndSize(endSize: `any`) → `any` | 设置每个粒子的最终大小（以像素为单位） |
+| setEndSizeVar(endSizeVar: `number`) → `any` | 设置每个粒子的最终大小差异（以像素为单位） |
+| setEndSpin(endSpin: `number`) → `any` | 设置每个粒子的结束角度 |
+| setEndSpinVar(endSpinVar: `number`) → `any` | 设置每个粒子的结束角度方差 |
+| setGravity(gravity: `cc.Point`) → `any` | 发射器设置器重力 |
+| setLife(life: `number`) → `any` | 每个粒子设置器的寿命 |
+| setLifeVar(lifeVar: `number`) → `any` | 每个粒子设置器的寿命差异 |
+| setOpacityModifyRGB(newValue?: `any`) → `any` | alpha 值是否会修改颜色设置器 |
+| setParticleCount(particleCount: `number`) → `any` | 颗粒沉降器数量 |
+| setPositionType(positionType: `number`) → `any` | 设置粒子运动类型：自由或分组 |
+| setPosVar(posVar: `cc.Point`) → `any` | 发射器设置器的位置变化 |
+| setRadialAccel(radialAccel: `number`) → `any` | 每个粒子设置器的径向加速度。仅在“重力”模式下可用。 |
+| setRadialAccelVar(radialAccelVar: `number`) → `any` | 每个粒子设置器的径向加速度方差。仅在“重力”模式下可用。 |
+| setRotatePerSecond(degrees: `number`) → `any` | 设置粒子每秒绕源 pos 旋转的度数。仅在“半径”模式下可用。 |
+| setRotatePerSecondVar(degrees: `any`) → `any` | rotatePerSecond setter 的度数变化。仅在“半径”模式下可用。 |
 | setRotation(newRotation?: `any`) → `any` | — |
-| setRotationIsDir(t: `boolean`) → `any` | set the rotation of each particle to its direction Only available in 'Gravity' mode. |
+| setRotationIsDir(t: `boolean`) → `any` | 将每个粒子的旋转设置为其方向仅在“重力”模式下可用。 |
 | setScale(scale?: `any`, scaleY?: `any`) → `any` | — |
 | setScaleX(newScaleX?: `any`) → `any` | — |
 | setScaleY(newScaleY?: `any`) → `any` | — |
-| setShapeType(shapeType: `number`) → `any` | ShapeType of ParticleSystem setter (Canvas Mode only) |
-| setSourcePosition(sourcePosition: `any`) → `any` | sourcePosition of the emitter setter |
-| setSpeed(speed: `number`) → `any` | Speed of each particle setter |
-| setSpeedVar(speedVar: `number`) → `any` | speed variance of each particle setter. Only available in 'Gravity' mode. |
-| setStartColor(startColor: `cc.Color`) → `any` | get start color of each particle |
-| setStartColorVar(startColorVar: `cc.Color`) → `any` | set start color variance of each particle |
-| setStartRadius(startRadius: `number`) → `any` | starting radius of the particles setter. Only available in 'Radius' mode. |
-| setStartRadiusVar(startRadiusVar: `number`) → `any` | starting radius variance of the particles setter. Only available in 'Radius' mode. |
-| setStartSize(startSize: `number`) → `any` | set start size in pixels of each particle |
-| setStartSizeVar(startSizeVar: `number`) → `any` | set size variance in pixels of each particle |
-| setStartSpin(startSpin: `number`) → `any` | set initial angle of each particle |
-| setStartSpinVar(startSpinVar: `number`) → `any` | set initial angle variance of each particle |
-| setTangentialAccel(tangentialAccel: `number`) → `any` | Tangential acceleration of each particle setter. Only available in 'Gravity' mode. |
-| setTangentialAccelVar(tangentialAccelVar: `number`) → `any` | tangential acceleration variance of each particle setter. Only available in 'Gravity' mode. |
-| setTexture(texture: `cc.Texture2D`) → `any` | set Texture of Particle System |
-| setTextureWithRect(texture: `cc.Texture2D`, rect: `cc.Rect`) → `any` | Sets a new texture with a rect. The rect is in Points. |
-| setTotalParticles(tp: `number`) → `any` | set maximum particles of the system |
-| stopSystem() → `any` | stop emitting particles. Running particles will continue to run until they die |
-| update(dt: `number`) → `any` | update emitter's status |
-| updateQuadWithParticle(particle: `cc.Particle`, newPosition: `cc.Point`) → `any` | should be overridden by subclasses |
-| updateWithNoTime() → `any` | update emitter's status (dt = 0) |
+| setShapeType(shapeType: `number`) → `any` | 粒子系统设置器的形状类型（仅限画布模式） |
+| setSourcePosition(sourcePosition: `any`) → `any` | 发射器设置器的源位置 |
+| setSpeed(speed: `number`) → `any` | 每个粒子设定器的速度 |
+| setSpeedVar(speedVar: `number`) → `any` | 每个粒子设置器的速度差异。仅在“重力”模式下可用。 |
+| setStartColor(startColor: `cc.Color`) → `any` | 获取每个粒子的起始颜色 |
+| setStartColorVar(startColorVar: `cc.Color`) → `any` | 设置每个粒子的起始颜色方差 |
+| setStartRadius(startRadius: `number`) → `any` | 粒子设置器的起始半径。仅在“半径”模式下可用。 |
+| setStartRadiusVar(startRadiusVar: `number`) → `any` | 粒子设置器的起始半径变化。仅在“半径”模式下可用。 |
+| setStartSize(startSize: `number`) → `any` | 设置每个粒子的起始大小（以像素为单位） |
+| setStartSizeVar(startSizeVar: `number`) → `any` | 设置每个粒子的像素大小方差 |
+| setStartSpin(startSpin: `number`) → `any` | 设置每个粒子的初始角度 |
+| setStartSpinVar(startSpinVar: `number`) → `any` | 设置每个粒子的初始角度方差 |
+| setTangentialAccel(tangentialAccel: `number`) → `any` | 每个粒子设置器的切向加速度。仅在“重力”模式下可用。 |
+| setTangentialAccelVar(tangentialAccelVar: `number`) → `any` | 每个粒子设置器的切向加速度方差。仅在“重力”模式下可用。 |
+| setTexture(texture: `cc.Texture2D`) → `any` | 设置粒子系统的纹理 |
+| setTextureWithRect(texture: `cc.Texture2D`, rect: `cc.Rect`) → `any` | 用矩形设置新纹理。矩形以点为单位。 |
+| setTotalParticles(tp: `number`) → `any` | 设置系统最大粒子数 |
+| stopSystem() → `any` | 停止发射粒子。运行的粒子将继续运行直至死亡 |
+| update(dt: `number`) → `any` | 更新发射器的状态 |
+| updateQuadWithParticle(particle: `cc.Particle`, newPosition: `cc.Point`) → `any` | 应该被子类覆盖 |
+| updateWithNoTime() → `any` | 更新发射器的状态（dt = 0） |
 
 ## `cc.ParticleSystem.ModeA`
 
-Mode A: gravity, direction, radial accel, tangential accel
+模式A：重力、方向、径向加速度、切向加速度
 
 > 定义于 `src/cocos2d/particle/CCParticleSystem.js`
 
@@ -483,18 +483,18 @@ Mode A: gravity, direction, radial accel, tangential accel
 
 | 签名 | 说明 |
 | --- | --- |
-| gravity: `any` | Gravity value. Only available in 'Gravity' mode. |
-| radialAccel: `any` | radial acceleration of each particle. Only available in 'Gravity' mode. |
-| radialAccelVar: `any` | radial acceleration variance of each particle. Only available in 'Gravity' mode. |
-| rotationIsDir: `any` | set the rotation of each particle to its direction Only available in 'Gravity' mode. |
-| speed: `any` | speed of each particle. Only available in 'Gravity' mode. |
-| speedVar: `any` | speed variance of each particle. Only available in 'Gravity' mode. |
-| tangentialAccel: `any` | tangential acceleration of each particle. Only available in 'Gravity' mode. |
-| tangentialAccelVar: `any` | tangential acceleration variance of each particle. Only available in 'Gravity' mode. |
+| gravity: `any` | 重力值。仅在“重力”模式下可用。 |
+| radialAccel: `any` | 每个粒子的径向加速度。仅在“重力”模式下可用。 |
+| radialAccelVar: `any` | 每个粒子的径向加速度方差。仅在“重力”模式下可用。 |
+| rotationIsDir: `any` | 将每个粒子的旋转设置为其方向仅在“重力”模式下可用。 |
+| speed: `any` | 每个粒子的速度。仅在“重力”模式下可用。 |
+| speedVar: `any` | 每个粒子的速度方差。仅在“重力”模式下可用。 |
+| tangentialAccel: `any` | 每个粒子的切向加速度。仅在“重力”模式下可用。 |
+| tangentialAccelVar: `any` | 每个粒子的切向加速度方差。仅在“重力”模式下可用。 |
 
 ## `cc.ParticleSystem.ModeB`
 
-Mode B: radius mode
+模式B：半径模式
 
 > 定义于 `src/cocos2d/particle/CCParticleSystem.js`
 
@@ -504,16 +504,16 @@ Mode B: radius mode
 
 | 签名 | 说明 |
 | --- | --- |
-| endRadius: `any` | The ending radius of the particles. Only available in 'Radius' mode. |
-| endRadiusVar: `any` | The ending radius variance of the particles. Only available in 'Radius' mode. |
-| rotatePerSecond: `any` | Number of degress to rotate a particle around the source pos per second. Only available in 'Radius' mode. |
-| rotatePerSecondVar: `any` | Variance in degrees for rotatePerSecond. Only available in 'Radius' mode. |
-| startRadius: `any` | The starting radius of the particles. Only available in 'Radius' mode. |
-| startRadiusVar: `any` | The starting radius variance of the particles. Only available in 'Radius' mode. |
+| endRadius: `any` | 粒子的结束半径。仅在“半径”模式下可用。 |
+| endRadiusVar: `any` | 粒子的结束半径方差。仅在“半径”模式下可用。 |
+| rotatePerSecond: `any` | 粒子每秒绕源 pos 旋转的度数。仅在“半径”模式下可用。 |
+| rotatePerSecondVar: `any` | rotatePerSecond 的度数变化。仅在“半径”模式下可用。 |
+| startRadius: `any` | 粒子的起始半径。仅在“半径”模式下可用。 |
+| startRadiusVar: `any` | 粒子的起始半径方差。仅在“半径”模式下可用。 |
 
 ## `cc.PNGReader`
 
-A png file reader
+png 文件阅读器
 
 > 定义于 `src/cocos2d/particle/CCPNGReader.js`
 
@@ -534,7 +534,7 @@ A png file reader
 
 ## `cc.tiffReader`
 
-cc.tiffReader is a singleton object, it's a tiff file reader, it can parse byte array to draw into a canvas
+cc.tiffReader 是一个单例对象，它是一个 tiff 文件阅读器，它可以解析字节数组以绘制到画布中
 
 > 定义于 `src/cocos2d/particle/CCTIFFReader.js`
 
@@ -561,40 +561,40 @@ cc.tiffReader is a singleton object, it's a tiff file reader, it can parse byte 
 
 | 签名 | 说明 |
 | --- | --- |
-| cc.ParticleBatchNode.CanvasRenderCmd() → `any` | cc.ParticleBatchNode's rendering objects of Canvas |
-| cc.ParticleBatchNode.create(fileImage: `string \| cc.Texture2D`, capacity: `number`) → `cc.ParticleBatchNode` | initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles **已弃用**：since v3.0 please use new cc.ParticleBatchNode(filename, capacity) instead. |
-| cc.ParticleBatchNode.WebGLRenderCmd() → `any` | cc.ParticleBatchNode's rendering objects of WebGL |
-| cc.ParticleExplosion.create() → `cc.ParticleExplosion` | Create an explosion particle system **已弃用**：since v3.0 please use new cc.ParticleExplosion() instead. |
-| cc.ParticleFire.create() → `cc.ParticleFire` | Create a fire particle system **已弃用**：since v3.0 please use new cc.ParticleFire() instead |
-| cc.ParticleFireworks.create() → `cc.ParticleFireworks` | Create a fireworks particle system **已弃用**：since v3.0 please use new cc.ParticleFireworks() instead. |
-| cc.ParticleFlower.create() → `cc.ParticleFlower` | Create a flower particle system **已弃用**：since v3.0 please use new cc.ParticleFlower() instead. |
-| cc.ParticleGalaxy.create() → `cc.ParticleGalaxy` | Create a galaxy particle system **已弃用**：since v3.0 please use new cc.OarticleGalaxy() instead. |
-| cc.ParticleMeteor.create() → `cc.ParticleMeteor` | Create a meteor particle system **已弃用**：since v3.0 please use new cc.ParticleMeteor() instead. |
-| cc.ParticleRain.create() → `cc.ParticleRain` | Create a rain particle system **已弃用**：since v3.0 please use cc.ParticleRain() instead. |
-| cc.ParticleSmoke.create() → `cc.ParticleSmoke` | Create a smoke particle system **已弃用**：since v3.0 please use new cc.ParticleSmoke() instead. |
-| cc.ParticleSnow.create() → `cc.ParticleSnow` | Create a snow particle system **已弃用**：since v3.0 please use new cc.ParticleSnow() instead. |
-| cc.ParticleSpiral.create() → `cc.ParticleSpiral` | Create a spiral particle system **已弃用**：since v3.0 please use new cc.ParticleSpiral() instead. |
-| cc.ParticleSun.create() → `cc.ParticleSun` | Create a sun particle system **已弃用**：since v3.0 please use new cc.ParticleSun() instead. |
+| cc.ParticleBatchNode.CanvasRenderCmd() → `any` | cc.ParticleBatchNode的Canvas渲染对象 |
+| cc.ParticleBatchNode.create(fileImage: `string \| cc.Texture2D`, capacity: `number`) → `cc.ParticleBatchNode` | 使用磁盘上的文件名（有关支持的格式列表，请参阅 cc.Texture2D 类）、粒子容量来初始化粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleBatchNode(filename,capacity) 代替。 |
+| cc.ParticleBatchNode.WebGLRenderCmd() → `any` | cc.ParticleBatchNode的WebGL渲染对象 |
+| cc.ParticleExplosion.create() → `cc.ParticleExplosion` | 创建爆炸粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleExplosion() 代替。 |
+| cc.ParticleFire.create() → `cc.ParticleFire` | 创建火焰粒子系统 **已弃用**：从 v3.0 开始请使用 new cc.ParticleFire() 代替 |
+| cc.ParticleFireworks.create() → `cc.ParticleFireworks` | 创建烟花粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleFireworks() 代替。 |
+| cc.ParticleFlower.create() → `cc.ParticleFlower` | 创建花朵粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleFlower() 代替。 |
+| cc.ParticleGalaxy.create() → `cc.ParticleGalaxy` | 创建星系粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.OarticleGalaxy() 代替。 |
+| cc.ParticleMeteor.create() → `cc.ParticleMeteor` | 创建流星粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleMeteor() 代替。 |
+| cc.ParticleRain.create() → `cc.ParticleRain` | 创建雨粒子系统 **已弃用**：从 v3.0 开始，请使用 cc.ParticleRain() 代替。 |
+| cc.ParticleSmoke.create() → `cc.ParticleSmoke` | 创建烟雾粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleSmoke() 代替。 |
+| cc.ParticleSnow.create() → `cc.ParticleSnow` | 创建雪粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleSnow() 代替。 |
+| cc.ParticleSpiral.create() → `cc.ParticleSpiral` | 创建螺旋粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleSpiral() 代替。 |
+| cc.ParticleSun.create() → `cc.ParticleSun` | 创建太阳粒子系统 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleSun() 代替。 |
 | cc.ParticleSystem.CanvasRenderCmd() → `any` | — |
-| cc.ParticleSystem.create(plistFile: `string \| number`) → `cc.ParticleSystem` | return the string found by key in dict. **已弃用**：since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
-| cc.ParticleSystem.createWithTotalParticles(plistFile: `string \| number`) → `cc.ParticleSystem` | return the string found by key in dict. **已弃用**：since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
-| cc.ParticleSystem.WebGLRenderCmd() → `any` | ParticleSystem's WebGL render command |
+| cc.ParticleSystem.create(plistFile: `string \| number`) → `cc.ParticleSystem` | 返回 dict 中通过 key 找到的字符串。 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleSysytem(plistFile) 代替。 |
+| cc.ParticleSystem.createWithTotalParticles(plistFile: `string \| number`) → `cc.ParticleSystem` | 返回 dict 中通过 key 找到的字符串。 **已弃用**：从 v3.0 开始，请使用 new cc.ParticleSysytem(plistFile) 代替。 |
+| cc.ParticleSystem.WebGLRenderCmd() → `any` | ParticleSystem 的 WebGL 渲染命令 |
 
 ## 常量与变量
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
-| `cc.PARTICLE_DEFAULT_CAPACITY` | `number` | paticle default capacity |
-| `cc.Particle.TemporaryPoints` | `any[]` | Array of Point instances used to optimize particle updates |
-| `cc.ParticleSystem.BALL_SHAPE` | `number` | Ball Shape for ShapeMode of Particle |
-| `cc.ParticleSystem.DURATION_INFINITY` | `number` | The Particle emitter lives forever |
-| `cc.ParticleSystem.MODE_GRAVITY` | `number` | Gravity mode (A mode) |
-| `cc.ParticleSystem.MODE_RADIUS` | `number` | Radius mode (B mode) |
-| `cc.ParticleSystem.SHAPE_MODE` | `number` | Shape Mode of Particle Draw |
-| `cc.ParticleSystem.STAR_SHAPE` | `number` | Star Shape for ShapeMode of Particle |
-| `cc.ParticleSystem.START_RADIUS_EQUAL_TO_END_RADIUS` | `number` | The starting radius of the particle is equal to the ending radius |
-| `cc.ParticleSystem.START_SIZE_EQUAL_TO_END_SIZE` | `number` | The starting size of the particle is equal to the ending size |
-| `cc.ParticleSystem.TEXTURE_MODE` | `number` | Texture Mode of Particle Draw |
-| `cc.ParticleSystem.TYPE_FREE` | `number` | Living particles are attached to the world and are unaffected by emitter repositioning. |
-| `cc.ParticleSystem.TYPE_GROUPED` | `number` | Living particles are attached to the emitter and are translated along with it. |
-| `cc.ParticleSystem.TYPE_RELATIVE` | `number` | Living particles are attached to the world but will follow the emitter repositioning. |
+| `cc.PARTICLE_DEFAULT_CAPACITY` | `number` | 粒子默认容量 |
+| `cc.Particle.TemporaryPoints` | `any[]` | 用于优化粒子更新的 Point 实例数组 |
+| `cc.ParticleSystem.BALL_SHAPE` | `number` | 粒子形状模式的球形 |
+| `cc.ParticleSystem.DURATION_INFINITY` | `number` | 粒子发射器永远存在 |
+| `cc.ParticleSystem.MODE_GRAVITY` | `number` | 重力模式（A模式） |
+| `cc.ParticleSystem.MODE_RADIUS` | `number` | 半径模式（B模式） |
+| `cc.ParticleSystem.SHAPE_MODE` | `number` | 粒子绘制形状模式 |
+| `cc.ParticleSystem.STAR_SHAPE` | `number` | 粒子形状模式的星形 |
+| `cc.ParticleSystem.START_RADIUS_EQUAL_TO_END_RADIUS` | `number` | 粒子的起始半径等于终止半径 |
+| `cc.ParticleSystem.START_SIZE_EQUAL_TO_END_SIZE` | `number` | 粒子的起始尺寸等于结束尺寸 |
+| `cc.ParticleSystem.TEXTURE_MODE` | `number` | 粒子绘制的纹理模式 |
+| `cc.ParticleSystem.TYPE_FREE` | `number` | 生命粒子附着在世界上，并且不受发射器重新定位的影响。 |
+| `cc.ParticleSystem.TYPE_GROUPED` | `number` | 生命粒子附着在发射器上并随之平移。 |
+| `cc.ParticleSystem.TYPE_RELATIVE` | `number` | 生命粒子附着在世界上，但会跟随发射器重新定位。 |

@@ -6,12 +6,12 @@
 
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
-| [cc.EditBox](#cceditbox) | `cc.Node` | cc.EditBox is a brief Class for edit box. |
+| [cc.EditBox](#cceditbox) | `cc.Node` | cc.EditBox 是一个简单的编辑框类。 |
 | [cc.EditBoxDelegate](#cceditboxdelegate) | `cc.Class` | — |
 
 ## `cc.EditBox`
 
-cc.EditBox is a brief Class for edit box.
+cc.EditBox 是一个简单的编辑框类。
 
 > 继承自 `cc.Node` · 定义于 `src/extensions/editbox/CCEditBox.js`
 
@@ -21,26 +21,26 @@ cc.EditBox is a brief Class for edit box.
 
 | 签名 | 说明 |
 | --- | --- |
-| delegate: `any` | Delegate of edit box |
-| font: `string` | Config font of edit box |
-| fontColor: `cc.Color` | Config font color of edit box |
-| fontName: `string` | Config font name of edit box |
-| fontSize: `number` | Config font size of edit box |
-| inputFlag: `number` | Input flag of edit box, one of the EditBoxInputFlag constants. e.g.cc.EDITBOX_INPUT_FLAG_PASSWORD |
-| inputMode: `number` | Input mode of the edit box. Value should be one of the EditBoxInputMode constants. |
-| maxLength: `string` | Max length of the content string |
+| delegate: `any` | 编辑框的委托 |
+| font: `string` | 配置编辑框字体 |
+| fontColor: `cc.Color` | 配置编辑框的字体颜色 |
+| fontName: `string` | 配置编辑框的字体名称 |
+| fontSize: `number` | 配置编辑框的字体大小 |
+| inputFlag: `number` | 编辑框的输入标志，EditBoxInputFlag 常量之一。例如 cc.EDITBOX_INPUT_FLAG_PASSWORD |
+| inputMode: `number` | 编辑框的输入模式。值应该是 EditBoxInputMode 常量之一。 |
+| maxLength: `string` | 内容字符串的最大长度 |
 | placeholder: `string` | — |
-| placeHolder: `string` | Place holder of edit box |
+| placeHolder: `string` | 编辑框占位符 |
 | placeholderFont: `any` | — |
-| placeHolderFont: `string` | Config font of place holder |
+| placeHolderFont: `string` | 配置占位符的字体 |
 | placeholderFontColor: `any` | — |
-| placeHolderFontColor: `cc.Color` | Config font color of place holder |
+| placeHolderFontColor: `cc.Color` | 配置占位符的字体颜色 |
 | placeholderFontName: `any` | — |
-| placeHolderFontName: `string` | Config font name of place holder |
+| placeHolderFontName: `string` | 配置占位符的字体名称 |
 | placeholderFontSize: `any` | — |
-| placeHolderFontSize: `number` | Config font size of place holder |
-| returnType: `number` | Return type of edit box, value should be one of the KeyboardReturnType constants. |
-| string: `string` | Content string of edit box |
+| placeHolderFontSize: `number` | 配置占位符的字体大小 |
+| returnType: `number` | 编辑框的返回类型，值应为 KeyboardReturnType 常量之一。 |
+| string: `string` | 编辑框内容字符串 |
 
 **方法**
 
@@ -48,33 +48,33 @@ cc.EditBox is a brief Class for edit box.
 | --- | --- |
 | cleanup() → `any` | — |
 | createDomElementIfNeeded() → `any` | — |
-| ctor(size?: `any`, normal9SpriteBg?: `any`, press9SpriteBg?: `any`, disabled9SpriteBg?: `any`) → `any` | constructor of cc.EditBox |
+| ctor(size?: `any`, normal9SpriteBg?: `any`, press9SpriteBg?: `any`, disabled9SpriteBg?: `any`) → `any` | cc.EditBox 的构造函数 |
 | getBackgroundSprite() → `any` | — |
-| getMaxLength() → `number` | Gets the maximum input length of the edit box. |
-| getPlaceHolder() → `string` | Gets the text in the edit box that acts as a placeholder when an |
-| getString() → `string` | Gets the input string of the edit box. |
+| getMaxLength() → `number` | 获取编辑框的最大输入长度。 |
+| getPlaceHolder() → `string` | 获取编辑框中的文本，该文本充当占位符 |
+| getString() → `string` | 获取编辑框的输入字符串。 |
 | getTabIndex() → `any` | — |
 | initWithBackgroundColor(size: `cc.Size`, bgColor: `cc.color`) → `any` | — |
-| initWithSizeAndBackgroundSprite(size: `cc.Size`, normal9SpriteBg: `cc.Color \| cc.Scale9Sprite`) → `any` | Init edit box with specified size. |
+| initWithSizeAndBackgroundSprite(size: `cc.Size`, normal9SpriteBg: `cc.Color \| cc.Scale9Sprite`) → `any` | 初始化具有指定大小的编辑框。 |
 | isFocused() → `any` | — |
 | setContentSize(width?: `any`, height?: `any`) → `any` | — |
-| setDelegate(delegate: `cc.EditBoxDelegate`) → `any` | Sets the delegate for edit box. |
+| setDelegate(delegate: `cc.EditBoxDelegate`) → `any` | 设置编辑框的委托。 |
 | setFocus() → `any` | — |
-| setFont(fontName: `string`, fontSize: `number`) → `any` | Sets the font. |
-| setFontColor(color: `cc.Color`) → `any` | Sets the font color of the widget's text. |
-| setFontName(fontName: `string`) → `any` | Sets fontName |
-| setFontSize(fontSize: `number`) → `any` | Sets fontSize |
-| setInputFlag(inputFlag: `number`) → `any` | Sets the input flags that are to be applied to the edit box. |
-| setInputMode(inputMode: `number`) → `any` | Sets the input mode of the edit box. |
+| setFont(fontName: `string`, fontSize: `number`) → `any` | 设置字体。 |
+| setFontColor(color: `cc.Color`) → `any` | 设置小部件文本的字体颜色。 |
+| setFontName(fontName: `string`) → `any` | 设置字体名称 |
+| setFontSize(fontSize: `number`) → `any` | 设置字体大小 |
+| setInputFlag(inputFlag: `number`) → `any` | 设置要应用于编辑框的输入标志。 |
+| setInputMode(inputMode: `number`) → `any` | 设置编辑框的输入模式。 |
 | setLineHeight(lineHeight: `any`) → `any` | — |
-| setMaxLength(maxLength: `number`) → `any` | Sets the maximum input length of the edit box. |
-| setPlaceHolder(text: `string`) → `any` | Sets a text in the edit box that acts as a placeholder when an edit box is empty. |
-| setPlaceholderFont(fontName: `string`, fontSize: `number`) → `any` | Sets the placeholder's font. |
-| setPlaceholderFontColor(color: `cc.Color`) → `any` | Sets the font color of the placeholder text when the edit box is empty. |
-| setPlaceholderFontName(fontName: `string`) → `any` | Sets the placeholder's fontName. |
-| setPlaceholderFontSize(fontSize: `number`) → `any` | Sets the placeholder's fontSize. |
-| setReturnType(returnType: `number`) → `any` | Sets the return type that are to be applied to the edit box. |
-| setString(text: `string`) → `any` | Sets the text entered in the edit box. |
+| setMaxLength(maxLength: `number`) → `any` | 设置编辑框的最大输入长度。 |
+| setPlaceHolder(text: `string`) → `any` | 在编辑框中设置文本，当编辑框为空时，该文本充当占位符。 |
+| setPlaceholderFont(fontName: `string`, fontSize: `number`) → `any` | 设置占位符的字体。 |
+| setPlaceholderFontColor(color: `cc.Color`) → `any` | 设置编辑框为空时占位符文本的字体颜色。 |
+| setPlaceholderFontName(fontName: `string`) → `any` | 设置占位符的字体名称。 |
+| setPlaceholderFontSize(fontSize: `number`) → `any` | 设置占位符的字体大小。 |
+| setReturnType(returnType: `number`) → `any` | 设置要应用于编辑框的返回类型。 |
+| setString(text: `string`) → `any` | 设置在编辑框中输入的文本。 |
 | setTabIndex(index: `any`) → `any` | — |
 | setTouchEnabled(enable: `any`) → `any` | — |
 | setVisible(visible?: `any`) → `any` | — |
@@ -90,35 +90,35 @@ cc.EditBox is a brief Class for edit box.
 
 | 签名 | 说明 |
 | --- | --- |
-| editBoxEditingDidBegin(sender: `cc.EditBox`) → `any` | This method is called when an edit box gains focus after keyboard is shown. |
-| editBoxEditingDidEnd(sender: `cc.EditBox`) → `any` | This method is called when an edit box loses focus after keyboard is hidden. |
-| editBoxReturn(sender: `cc.EditBox`) → `any` | This method is called when the return button was pressed. |
-| editBoxTextChanged(sender: `cc.EditBox`, text: `string`) → `any` | This method is called when the edit box text was changed. |
+| editBoxEditingDidBegin(sender: `cc.EditBox`) → `any` | 当显示键盘后编辑框获得焦点时调用此方法。 |
+| editBoxEditingDidEnd(sender: `cc.EditBox`) → `any` | 当键盘隐藏后编辑框失去焦点时调用此方法。 |
+| editBoxReturn(sender: `cc.EditBox`) → `any` | 当按下返回按钮时调用此方法。 |
+| editBoxTextChanged(sender: `cc.EditBox`, text: `string`) → `any` | 当编辑框文本更改时调用此方法。 |
 
 ## 全局函数
 
 | 签名 | 说明 |
 | --- | --- |
 | cc.EditBox.CanvasRenderCmd() → `any` | — |
-| cc.EditBox.create(size: `cc.Size`, normal9SpriteBg: `cc.Scale9Sprite`, press9SpriteBg?: `cc.Scale9Sprite`, disabled9SpriteBg?: `cc.Scale9Sprite`) → `cc.EditBox` | create a edit box with size and background-color or **已弃用**：since v3.0, please use new cc.EditBox(size, normal9SpriteBg, press9SpriteBg, disabled9SpriteBg) instead |
+| cc.EditBox.create(size: `cc.Size`, normal9SpriteBg: `cc.Scale9Sprite`, press9SpriteBg?: `cc.Scale9Sprite`, disabled9SpriteBg?: `cc.Scale9Sprite`) → `cc.EditBox` | 创建一个具有大小和背景颜色的编辑框或 **已弃用**：从 v3.0 开始，请使用 new cc.EditBox(size, normal9SpriteBg, press9SpriteBg,disabled9SpriteBg) 代替 |
 | cc.EditBox.WebGLRenderCmd() → `any` | — |
 
 ## 常量与变量
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
-| `cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_ALL_CHARACTERS` | `number` | Capitalize all characters automatically. |
-| `cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_SENTENCE` | `number` | This flag is a hint to the implementation that during text editing, |
-| `cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_WORD` | `number` | This flag is a hint to the implementation that during text editing, |
-| `cc.EDITBOX_INPUT_FLAG_PASSWORD` | `number` | Indicates that the text entered is confidential data that should be |
-| `cc.EDITBOX_INPUT_FLAG_SENSITIVE` | `number` | Indicates that the text entered is sensitive data that the |
-| `cc.EDITBOX_INPUT_MODE_ANY` | `number` | The EditBoxInputMode defines the type of text that the user is allowed \* to enter. |
-| `cc.EDITBOX_INPUT_MODE_DECIMAL` | `number` | The user is allowed to enter a real number value. |
-| `cc.EDITBOX_INPUT_MODE_EMAILADDR` | `number` | The user is allowed to enter an e-mail address. |
-| `cc.EDITBOX_INPUT_MODE_NUMERIC` | `number` | The user is allowed to enter an integer value. |
-| `cc.EDITBOX_INPUT_MODE_PHONENUMBER` | `number` | The user is allowed to enter a phone number. |
-| `cc.EDITBOX_INPUT_MODE_SINGLELINE` | `number` | The user is allowed to enter any text, except for line breaks. |
-| `cc.EDITBOX_INPUT_MODE_URL` | `number` | The user is allowed to enter a URL. |
+| `cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_ALL_CHARACTERS` | `number` | 自动将所有字符大写。 |
+| `cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_SENTENCE` | `number` | 该标志是在文本编辑期间实现的提示， |
+| `cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_WORD` | `number` | 该标志是在文本编辑期间实现的提示， |
+| `cc.EDITBOX_INPUT_FLAG_PASSWORD` | `number` | 表示输入的文本是机密数据，应 |
+| `cc.EDITBOX_INPUT_FLAG_SENSITIVE` | `number` | 表明输入的文本是敏感数据， |
+| `cc.EDITBOX_INPUT_MODE_ANY` | `number` | EditBoxInputMode 定义允许用户输入的文本类型。 |
+| `cc.EDITBOX_INPUT_MODE_DECIMAL` | `number` | 允许用户输入实数值。 |
+| `cc.EDITBOX_INPUT_MODE_EMAILADDR` | `number` | 允许用户输入电子邮件地址。 |
+| `cc.EDITBOX_INPUT_MODE_NUMERIC` | `number` | 允许用户输入整数值。 |
+| `cc.EDITBOX_INPUT_MODE_PHONENUMBER` | `number` | 允许用户输入电话号码。 |
+| `cc.EDITBOX_INPUT_MODE_SINGLELINE` | `number` | 允许用户输入除换行符之外的任何文本。 |
+| `cc.EDITBOX_INPUT_MODE_URL` | `number` | 允许用户输入 URL。 |
 | `cc.KEYBOARD_RETURNTYPE_DEFAULT` | `number` | — |
 | `cc.KEYBOARD_RETURNTYPE_DONE` | `number` | — |
 | `cc.KEYBOARD_RETURNTYPE_GO` | `number` | — |

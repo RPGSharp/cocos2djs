@@ -22,7 +22,7 @@
 | createObject() → `gaf.Object` | — |
 | createObjectAndRun(looped: `boolean`) → `gaf.Object` | — |
 | ctor() → `any` | — |
-| desiredAtlasScale() → `number` | Desired atlas scale. |
+| desiredAtlasScale() → `number` | 所需的图集比例。 |
 | getGAFFileName() → `any` | — |
 | getHeader() → `GAFHeader` | — |
 | getSceneColor() → `cc.color4b` | — |
@@ -33,7 +33,7 @@
 | initWithGAFFile(filePath: `string`, textureLoadDelegate: `String function(String)`) → `boolean` | — |
 | isAssetVersionPlayable() → `any` | — |
 | isLoaded() → `any` | — |
-| setDesiredAtlasScale(desiredAtlasScale: `any`) → `any` | Sets desired atlas scale. Will choose nearest atlas scale from available. |
+| setDesiredAtlasScale(desiredAtlasScale: `any`) → `any` | 设置所需的图集比例。将从可用的地图集比例中选择最近的。 |
 | setRootTimelineWithName(name: `string`) → `any` | — |
 | setSceneColor(color4B: `color4b_object`) → `any` | — |
 | setSceneFps(fps: `number`) → `any` | — |
@@ -148,7 +148,7 @@
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
-| `gaf._AtlasLoader` | `any` | Created by admiral on 19.02.2015. |
+| `gaf._AtlasLoader` | `any` | 由海军上将于2015年2月19日创建。 |
 | `gaf._initialized` | `boolean` | — |
 | `gaf._Shaders` | `any` | — |
 | `gaf._Uniforms` | `any` | — |

@@ -24,7 +24,7 @@
 | DecodeValue(currentTree: `any`) → `any` | — |
 | DeflateLoop() → `any` | — |
 | flushBuffer() → `any` | — |
-| gunzip() → `any[]` | gunzip |
+| gunzip() → `any[]` | 枪拉链 |
 | IsPat() → `any` | — |
 | nextFile() → `any` | — |
 | readBit() → `any` | — |
@@ -40,15 +40,15 @@
 | --- | --- |
 | cc.Codec.Base64.decode(input: `string`) → `string` | — |
 | cc.Codec.Base64.decodeAsArray(input: `string`, bytes: `number`) → `any[]` | — |
-| cc.Codec.GZip(data: `any[] \| string`) → `any` | See cc.Codec.GZip.gunzip. |
-| cc.Codec.GZip.gunzip(The: `string`) → `string` | Unzips the gzipped data of the 'data' argument. |
+| cc.Codec.GZip(data: `any[] \| string`) → `any` | 请参阅 cc.Codec.GZip.gunzip。 |
+| cc.Codec.GZip.gunzip(The: `string`) → `string` | 解压缩“data”参数的 gzip 数据。 |
 | cc.Codec.GZip.HufNode() → `any` | — |
-| cc.StringToArray(input: `string`) → `any[]` | string to array |
+| cc.StringToArray(input: `string`) → `any[]` | 字符串到数组 |
 | cc.uint8ArrayToUint32Array() → `any` | — |
-| cc.unzip(input: `any[]`) → `string` | Unpack a gzipped byte array |
-| cc.unzipAsArray(input: `any[]`, bytes: `number`) → `any[]` | Unpack a gzipped byte array |
-| cc.unzipBase64(input: `string`) → `string` | Unpack a gzipped byte string encoded as base64 |
-| cc.unzipBase64AsArray(input: `string`, bytes: `number`) → `any[]` | Unpack a gzipped byte string encoded as base64 |
+| cc.unzip(input: `any[]`) → `string` | 解压 gzip 字节数组 |
+| cc.unzipAsArray(input: `any[]`, bytes: `number`) → `any[]` | 解压 gzip 字节数组 |
+| cc.unzipBase64(input: `string`) → `string` | 解压编码为 base64 的 gzip 字节字符串 |
+| cc.unzipBase64AsArray(input: `string`, bytes: `number`) → `any[]` | 解压编码为 base64 的 gzip 字节字符串 |
 
 ## 常量与变量
 

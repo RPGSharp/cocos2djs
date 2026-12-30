@@ -6,14 +6,14 @@
 
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
-| [cc.Grabber](#ccgrabber) | `cc.Class` | FBO class that grabs the the contents of the screen |
-| [cc.Grid3D](#ccgrid3d) | `cc.GridBase` | cc.Grid3D is a 3D grid implementation. Each vertex has 3 dimensions: x,y,z |
-| [cc.GridBase](#ccgridbase) | `cc.Class` | Base class for cc.Grid |
-| [cc.TiledGrid3D](#cctiledgrid3d) | `cc.GridBase` | cc.TiledGrid3D is a 3D grid implementation. It differs from Grid3D in that |
+| [cc.Grabber](#ccgrabber) | `cc.Class` | 抓取屏幕内容的 FBO 类 |
+| [cc.Grid3D](#ccgrid3d) | `cc.GridBase` | cc.Grid3D 是一个 3D 网格实现。每个顶点都有 3 个维度：x、y、z |
+| [cc.GridBase](#ccgridbase) | `cc.Class` | cc.Grid 的基类 |
+| [cc.TiledGrid3D](#cctiledgrid3d) | `cc.GridBase` | cc.TiledGrid3D 是 3D 网格实现。它与 Grid3D 的不同之处在于 |
 
 ## `cc.Grabber`
 
-FBO class that grabs the the contents of the screen
+抓取屏幕内容的 FBO 类
 
 > 继承自 `cc.Class` · 定义于 `src/cocos2d/effects/CCGrabber.js`
 
@@ -23,15 +23,15 @@ FBO class that grabs the the contents of the screen
 
 | 签名 | 说明 |
 | --- | --- |
-| afterRender(texture: `cc.Texture2D`) → `any` | should be invoked after drawing |
-| beforeRender(texture: `cc.Texture2D`) → `any` | should be invoked before drawing |
-| ctor() → `any` | constructor of cc.Grabber |
-| destroy() → `any` | delete FBO |
-| grab(texture: `cc.Texture2D`) → `any` | grab |
+| afterRender(texture: `cc.Texture2D`) → `any` | 应该在绘制后调用 |
+| beforeRender(texture: `cc.Texture2D`) → `any` | 应该在绘图之前调用 |
+| ctor() → `any` | cc.Grabber 的构造函数 |
+| destroy() → `any` | 删除固定基地运营基地 |
+| grab(texture: `cc.Texture2D`) → `any` | 抢 |
 
 ## `cc.Grid3D`
 
-cc.Grid3D is a 3D grid implementation. Each vertex has 3 dimensions: x,y,z
+cc.Grid3D 是一个 3D 网格实现。每个顶点都有 3 个维度：x、y、z
 
 > 继承自 `cc.GridBase` · 定义于 `src/cocos2d/effects/CCGrid.js`
 
@@ -45,19 +45,19 @@ cc.Grid3D is a 3D grid implementation. Each vertex has 3 dimensions: x,y,z
 | beforeBlit() → `any` | — |
 | blit(target?: `any`) → `any` | — |
 | calculateVertexPoints() → `any` | — |
-| ctor(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect?: `cc.Rect`) → `any` | create one Grid3D object |
+| ctor(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect?: `cc.Rect`) → `any` | 创建一个 Grid3D 对象 |
 | getNeedDepthTestForBlit() → `any` | — |
-| getOriginalVertex(pos: `cc.Point`) → `cc.Vertex3F` | returns the original (non-transformed) vertex at a given position |
-| getVertex(pos: `cc.Point`) → `cc.Vertex3F` | returns the vertex at a given position |
-| originalVertex(pos: `cc.Point`) → `cc.Vertex3F` | returns the original (non-transformed) vertex at a given position |
+| getOriginalVertex(pos: `cc.Point`) → `cc.Vertex3F` | 返回给定位置处的原始（未变换）顶点 |
+| getVertex(pos: `cc.Point`) → `cc.Vertex3F` | 返回给定位置的顶点 |
+| originalVertex(pos: `cc.Point`) → `cc.Vertex3F` | 返回给定位置处的原始（未变换）顶点 |
 | reuse() → `any` | — |
 | setNeedDepthTestForBlit(needDepthTest: `any`) → `any` | — |
-| setVertex(pos: `cc.Point`, vertex: `cc.Vertex3F`) → `any` | sets a new vertex at a given position |
-| vertex(pos: `cc.Point`) → `cc.Vertex3F` | returns the vertex at a given position |
+| setVertex(pos: `cc.Point`, vertex: `cc.Vertex3F`) → `any` | 在给定位置设置新顶点 |
+| vertex(pos: `cc.Point`) → `cc.Vertex3F` | 返回给定位置的顶点 |
 
 ## `cc.GridBase`
 
-Base class for cc.Grid
+cc.Grid 的基类
 
 > 继承自 `cc.Class` · 定义于 `src/cocos2d/effects/CCGrid.js`
 
@@ -73,26 +73,26 @@ Base class for cc.Grid
 | beforeDraw() → `any` | — |
 | blit() → `any` | — |
 | calculateVertexPoints() → `any` | — |
-| ctor(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect: `cc.Rect`) → `any` | create one cc.GridBase Object |
-| getGridRect() → `cc.Rect` | get rect of the grid |
-| getGridSize() → `cc.Size` | get size of the grid |
-| getReuseGrid() → `number` | get number of times that the grid will be reused |
-| getStep() → `cc.Point` | get pixels between the grids |
+| ctor(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect: `cc.Rect`) → `any` | 创建一个 cc.GridBase 对象 |
+| getGridRect() → `cc.Rect` | 获取网格的矩形 |
+| getGridSize() → `cc.Size` | 获取网格的大小 |
+| getReuseGrid() → `number` | 获取网格被重复使用的次数 |
+| getStep() → `cc.Point` | 获取网格之间的像素 |
 | initWithSize(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect?: `cc.Rect`) → `boolean` | — |
-| isActive() → `boolean` | whether or not the grid is active |
-| isTextureFlipped() → `boolean` | get whether or not the texture is flipped |
+| isActive() → `boolean` | 网格是否处于活动状态 |
+| isTextureFlipped() → `boolean` | 获取纹理是否翻转 |
 | reuse() → `any` | — |
 | set2DProjection() → `any` | — |
-| setActive(active: `number`) → `any` | whether or not the grid is active |
-| setGridRect(rect: `cc.Rect`) → `any` | set rect of the grid |
-| setGridSize(gridSize: `cc.Size`) → `any` | set size of the grid |
-| setReuseGrid(reuseGrid: `any`) → `any` | set number of times that the grid will be reused |
-| setStep(step: `cc.Point`) → `any` | set pixels between the grids |
-| setTextureFlipped(flipped: `boolean`) → `any` | set whether or not the texture is flipped |
+| setActive(active: `number`) → `any` | 网格是否处于活动状态 |
+| setGridRect(rect: `cc.Rect`) → `any` | 设置网格的矩形 |
+| setGridSize(gridSize: `cc.Size`) → `any` | 设置网格的大小 |
+| setReuseGrid(reuseGrid: `any`) → `any` | 设置网格重复使用的次数 |
+| setStep(step: `cc.Point`) → `any` | 设置网格之间的像素 |
+| setTextureFlipped(flipped: `boolean`) → `any` | 设置纹理是否翻转 |
 
 ## `cc.TiledGrid3D`
 
-cc.TiledGrid3D is a 3D grid implementation. It differs from Grid3D in that
+cc.TiledGrid3D 是 3D 网格实现。它与 Grid3D 的不同之处在于
 
 > 继承自 `cc.GridBase` · 定义于 `src/cocos2d/effects/CCGrid.js`
 
@@ -104,18 +104,18 @@ cc.TiledGrid3D is a 3D grid implementation. It differs from Grid3D in that
 | --- | --- |
 | blit(target?: `any`) → `any` | — |
 | calculateVertexPoints() → `any` | — |
-| ctor(gridSize?: `any`, texture?: `any`, flipped?: `any`, rect?: `any`) → `any` | create one TiledGrid3D object |
-| getOriginalTile(pos: `cc.Point`) → `cc.Quad3` | returns the original tile (untransformed) at the given position |
-| getTile(pos: `cc.Point`) → `cc.Quad3` | returns the tile at the given position |
-| originalTile(pos: `cc.Point`) → `cc.Quad3` | returns the original tile (untransformed) at the given position. |
+| ctor(gridSize?: `any`, texture?: `any`, flipped?: `any`, rect?: `any`) → `any` | 创建一个 TiledGrid3D 对象 |
+| getOriginalTile(pos: `cc.Point`) → `cc.Quad3` | 返回给定位置的原始图块（未转换） |
+| getTile(pos: `cc.Point`) → `cc.Quad3` | 返回给定位置的图块 |
+| originalTile(pos: `cc.Point`) → `cc.Quad3` | 返回给定位置的原始图块（未转换）。 |
 | reuse() → `any` | — |
-| setTile(pos: `cc.Point`, coords: `cc.Quad3`) → `any` | sets a new tile |
-| tile(pos: `cc.Point`) → `cc.Quad3` | returns the tile at the given position |
+| setTile(pos: `cc.Point`, coords: `cc.Quad3`) → `any` | 设置新图块 |
+| tile(pos: `cc.Point`) → `cc.Quad3` | 返回给定位置的图块 |
 
 ## 全局函数
 
 | 签名 | 说明 |
 | --- | --- |
-| cc.Grid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.Grid3D` | create one Grid3D object |
-| cc.GridBase.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect?: `cc.Rect`) → `cc.GridBase` | create one cc.GridBase Object |
-| cc.TiledGrid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.TiledGrid3D` | create one TiledGrid3D object **已弃用**：since v3.0, please use new cc.TiledGrid3D(gridSize, texture, flipped) instead |
+| cc.Grid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.Grid3D` | 创建一个 Grid3D 对象 |
+| cc.GridBase.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect?: `cc.Rect`) → `cc.GridBase` | 创建一个 cc.GridBase 对象 |
+| cc.TiledGrid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.TiledGrid3D` | 创建一个 TiledGrid3D 对象 **已弃用**：从 v3.0 开始，请使用 new cc.TiledGrid3D(gridSize,texture,flipped) 代替 |
