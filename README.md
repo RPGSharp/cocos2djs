@@ -32,19 +32,19 @@ A Web-only 2D game engine project based on Cocos2d-html5. It targets browsers ex
 
 Online documentation: <https://rpgsharp.github.io/cocos2djs/>
 
-Documentation is built with VitePress and deployed by GitHub Actions on pushes to `develop`:
+Documentation is built with VitePress and deployed by GitHub Actions on pushes to `develop`. Bun is used as the package manager and bundler (`bun.lock`):
 
-    npm install
-    npm run docs:dev      # local dev server
-    npm run docs:build    # static site in docs/.vitepress/dist
-    npm run docs:preview  # preview built site
+    bun install
+    bun run docs:dev      # local dev server
+    bun run docs:build    # static site in docs/.vitepress/dist
+    bun run docs:preview  # preview built site
 
 ## Build and Generation Scripts
 
-    npm run build         # bundle engine into cocos2d.js (optional modules: node scripts/build-cocos2d.mjs cocos2d ccui)
-    npm run check         # verify src/@types 1:1 mapping, module references and JS syntax
-    npm run types:gen     # regenerate @types/ from src/ JSDoc
-    npm run docs:api      # regenerate docs/api/ from the source model
+    bun run build         # bundle engine into cocos2d.js (optional modules: bun scripts/build-cocos2d.mjs cocos2d ccui)
+    bun run check         # verify src/@types 1:1 mapping, module references and JS syntax
+    bun run types:gen     # regenerate @types/ from src/ JSDoc
+    bun run docs:api      # regenerate docs/api/ from the source model
 
 `cocos2d.js` and `scripts/.model-stats.json` are generated artifacts and ignored by Git.
 

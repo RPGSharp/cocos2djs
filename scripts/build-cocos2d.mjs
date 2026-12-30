@@ -1,14 +1,14 @@
-#!/usr/bin/env node
+#!/usr/bin/env bun
 'use strict';
-// Bundle the Web-only Cocos2d-JS engine into a single classic script (cocos2d.js).
-// Source files rely on global namespaces and strict load order, so they are
-// concatenated in the exact order defined by src/moduleConfig.json rather than
-// resolved as ES modules.
+// Bundle the Web-only Cocos2d-JS engine into a single classic script (cocos2d.js)
+// using Bun's built-in transpiler/minifier. Source files rely on global namespaces
+// and strict load order, so they are concatenated in the exact order defined by
+// src/moduleConfig.json, then minified with identifiers preserved so that globals
+// such as `cc`, `ccui` and `ccs` remain accessible to game scripts.
 
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { build } from 'esbuild';
 
 const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const config = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'moduleConfig.json'), 'utf8'));
@@ -55,13 +55,22 @@ const sources = files
     .map(rel => `/* === src/${rel} === */\n` + fs.readFileSync(path.join(ROOT, 'src', rel), 'utf8'))
     .join('\n;\n');
 
-await build({
-    stdin: { contents: sources, resolveDir: ROOT, sourcefile: 'cocos2d.bundle.js' },
-    bundle: false,
-    minify,
-    legalComments: 'eof',
-    target: ['es2015'],
-    outfile: path.resolve(ROOT, outfile)
-});
+let output = sources;
+if (minify) {
+    const transpiler = new Bun.Transpiler({
+        loader: 'js',
+        minifyWhitespace: true,
+        minifySyntax: true,
+        minifyIdentifiers: false
+    });
+    output = transpiler.transformSync(sources);
+}
+
+const license = fs.readFileSync(path.join(ROOT, 'LICENSE'), 'utf8').trim()
+    .split('\n').map(line => ' * ' + line).join('\n');
+const banner = `/*!\n${license}\n */\n`;
+const outPath = path.resolve(ROOT, outfile);
+fs.mkdirSync(path.dirname(outPath), { recursive: true });
+fs.writeFileSync(outPath, banner + output);
 
 console.log(`Built ${outfile} from ${files.length} source files`);

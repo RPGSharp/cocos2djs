@@ -32,19 +32,19 @@
 
 在线文档：<https://rpgsharp.github.io/cocos2djs/>
 
-文档基于 VitePress 构建，由 GitHub Actions 在推送到 `develop` 时自动部署：
+文档基于 VitePress 构建，由 GitHub Actions 在推送到 `develop` 时自动部署。项目使用 Bun 作为包管理器与打包器（`bun.lock`）：
 
-    npm install
-    npm run docs:dev      # 本地开发预览
-    npm run docs:build    # 生成静态站点到 docs/.vitepress/dist
-    npm run docs:preview  # 预览构建产物
+    bun install
+    bun run docs:dev      # 本地开发预览
+    bun run docs:build    # 生成静态站点到 docs/.vitepress/dist
+    bun run docs:preview  # 预览构建产物
 
 ## 构建与生成脚本
 
-    npm run build         # 按模块清单打包引擎为 cocos2d.js（可指定模块：node scripts/build-cocos2d.mjs cocos2d ccui）
-    npm run check         # 校验 src/@types 1:1 对应、模块引用与 JS 语法
-    npm run types:gen     # 从 src/ JSDoc 重新生成 @types/
-    npm run docs:api      # 从源码模型重新生成 docs/api/
+    bun run build         # 按模块清单打包引擎为 cocos2d.js（可指定模块：bun scripts/build-cocos2d.mjs cocos2d ccui）
+    bun run check         # 校验 src/@types 1:1 对应、模块引用与 JS 语法
+    bun run types:gen     # 从 src/ JSDoc 重新生成 @types/
+    bun run docs:api      # 从源码模型重新生成 docs/api/
 
 `cocos2d.js` 与 `scripts/.model-stats.json` 为生成产物，已加入 `.gitignore`。
 

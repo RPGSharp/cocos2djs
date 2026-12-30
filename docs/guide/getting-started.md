@@ -84,8 +84,8 @@ var MyScene = cc.Scene.extend({
 本仓库使用 VitePress 维护文档：
 
 ```bash
-npm install
-npm run docs:dev       # 本地预览
-npm run docs:build     # 生成静态站点到 docs/.vitepress/dist
-npm run docs:preview   # 预览构建产物
+bun install
+bun run docs:dev       # 本地预览
+bun run docs:build     # 生成静态站点到 docs/.vitepress/dist
+bun run docs:preview   # 预览构建产物
 ```

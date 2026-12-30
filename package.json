@@ -4,17 +4,17 @@
   "private": true,
   "description": "Web-only Cocos2d-JS engine with TypeScript declarations",
   "types": "@types/index.d.ts",
+  "packageManager": "bun@1.5.0",
   "scripts": {
-    "build": "node scripts/build-cocos2d.mjs",
-    "types:gen": "node scripts/generate-types.mjs",
-    "docs:api": "node scripts/generate-api-docs.mjs",
+    "build": "bun scripts/build-cocos2d.mjs",
+    "types:gen": "bun scripts/generate-types.mjs",
+    "docs:api": "bun scripts/generate-api-docs.mjs",
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs",
-    "check": "node scripts/check.mjs"
+    "check": "bun scripts/check.mjs"
   },
   "devDependencies": {
-    "esbuild": "^0.28.2",
     "vitepress": "^1.6.4"
   }
 }

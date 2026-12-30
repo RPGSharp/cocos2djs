@@ -12,7 +12,7 @@ const MODEL_CACHE = path.join(ROOT, 'scripts', '.model-stats.json');
 const API_ROOT = path.join(ROOT, 'docs', 'api');
 
 if (!fs.existsSync(MODEL_CACHE)) {
-    console.error('Missing model cache. Run `npm run types:gen` first.');
+    console.error('Missing model cache. Run `bun run types:gen` first.');
     process.exit(1);
 }
 const MODEL = JSON.parse(fs.readFileSync(MODEL_CACHE, 'utf8'));

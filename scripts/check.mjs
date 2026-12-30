@@ -4,7 +4,6 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
@@ -68,12 +67,13 @@ for (const m of html.matchAll(/<script[^>]+src="([^"]+)"/g)) {
     if (!fs.existsSync(path.join(ROOT, m[1]))) errors.push(`Missing script in index.html: ${m[1]}`);
 }
 
-// 5. JavaScript syntax
+// 5. JavaScript syntax via Bun's parser
+const transpiler = new Bun.Transpiler({ loader: 'js' });
 for (const rel of jsFiles) {
     try {
-        execFileSync(process.execPath, ['--check', path.join(ROOT, rel)], { stdio: 'pipe' });
+        transpiler.transformSync(fs.readFileSync(path.join(ROOT, rel), 'utf8'));
     } catch (err) {
-        errors.push(`Syntax error in ${rel}: ${String(err.stderr || err.message).split('\n')[0]}`);
+        errors.push(`Syntax error in ${rel}: ${String(err.message || err).split('\n')[0]}`);
     }
 }
 
