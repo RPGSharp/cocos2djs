@@ -68,7 +68,7 @@ function categoryItems(group, prefix, langIndex) {
 }
 
 function makeThemeConfig(locale) {
-  const zh = locale === 'zh-CN'
+  const zh = locale === 'zh'
   const prefix = zh ? '/zh/' : '/'
   const idx = zh ? 1 : 0
   const t = (en, cn) => zh ? cn : en
@@ -77,6 +77,13 @@ function makeThemeConfig(locale) {
     return pair ? pair[idx] : key
   }
   return {
+    skipToContentLabel: t('Skip to content', '跳转到正文'),
+    darkModeSwitchLabel: t('Appearance', '外观'),
+    lightModeSwitchTitle: t('Switch to light theme', '切换到浅色主题'),
+    darkModeSwitchTitle: t('Switch to dark theme', '切换到深色主题'),
+    langMenuLabel: t('Change language', '切换语言'),
+    returnToTopLabel: t('Return to top', '返回顶部'),
+    sidebarMenuLabel: t('Menu', '菜单'),
     nav: [
       { text: t('Guide', '指南'), link: `${prefix}guide/getting-started` },
       { text: t('API Reference', 'API 参考'), link: `${prefix}api/` },
@@ -157,21 +164,15 @@ export default defineConfig({
       label: 'English',
       lang: 'en-US'
     },
-    'zh-CN': {
+    // VitePress matches locale keys against the route path prefix (/zh/).
+    zh: {
       label: '简体中文',
       lang: 'zh-CN',
       link: '/zh/',
-      themeConfig: makeThemeConfig('zh-CN')
+      themeConfig: makeThemeConfig('zh')
     }
   },
   markdown: {
     lineNumbers: true
-  },
-  // VitePress SSR emits the root locale's lang on every page; set the
-  // Chinese locale's lang explicitly for /zh/ pages.
-  transformHtml(code, id, { page }) {
-    if (page.startsWith('zh/')) {
-      return code.replace(/<html lang="[^"]*"/, '<html lang="zh-CN"')
-    }
   }
 })
