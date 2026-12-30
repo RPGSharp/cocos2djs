@@ -1,10 +1,10 @@
-# 进度计时器 Progress Timer
+# Progress Timer
 
-源码目录：`src/cocos2d/progress-timer/` · 类 3 个 · 函数 5 个 · 常量/变量 6 个
+Source: `src/cocos2d/progress-timer/` · classes 3 · functions 5 · constants / vars 6
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.ProgressFromTo](#ccprogressfromto) | `cc.ActionInterval` | Progress from a percentage to another percentage |
 | [cc.ProgressTimer](#ccprogresstimer) | `cc.Node` | cc.Progresstimer is a subclass of cc.Node. |
@@ -14,13 +14,13 @@
 
 Progress from a percentage to another percentage
 
-> 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/progress-timer/CCActionProgressTimer.js`
+> Inherits from `cc.ActionInterval` · Defined in `src/cocos2d/progress-timer/CCActionProgressTimer.js`
 
-**构造函数**：new cc.ProgressFromTo(duration: `number`, fromPercentage: `number`, toPercentage: `number`)
+**Constructor**:new cc.ProgressFromTo(duration: `number`, fromPercentage: `number`, toPercentage: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | return a new cc.ProgressTo, all the configuration is the same as the original |
 | ctor(duration?: `any`, fromPercentage?: `any`, toPercentage?: `any`) → `any` | Creates and initializes the action with a duration, a "from" percentage and a "to" percentage |
@@ -33,13 +33,13 @@ Progress from a percentage to another percentage
 
 cc.Progresstimer is a subclass of cc.Node.
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/progress-timer/CCProgressTimer.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/progress-timer/CCProgressTimer.js`
 
-**构造函数**：new cc.ProgressTimer()
+**Constructor**:new cc.ProgressTimer()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | barChangeRate: `cc.Point` | This allows the bar type to move the component at a specific rate. |
 | midPoint: `cc.Point` | - Midpoint is used to modify the progress start position. If you're using radials type then the midpoint changes the center point If you're using bar type the the midpoint changes the bar growth it expands from the center but clamps to the sprites edge so:… |
@@ -48,9 +48,9 @@ cc.Progresstimer is a subclass of cc.Node.
 | sprite: `cc.Sprite` | The sprite to show the progress percentage. |
 | type: `enum` | Type of the progress timer: cc.ProgressTimer.TYPE_RADIAL\|cc.ProgressTimer.TYPE_BAR. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cleanup() → `any` | — |
 | ctor(sprite?: `any`) → `any` | constructor of cc.cc.ProgressTimer |
@@ -78,13 +78,13 @@ cc.Progresstimer is a subclass of cc.Node.
 
 Progress to percentage
 
-> 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/progress-timer/CCActionProgressTimer.js`
+> Inherits from `cc.ActionInterval` · Defined in `src/cocos2d/progress-timer/CCActionProgressTimer.js`
 
-**构造函数**：new cc.ProgressTo(duration: `number`, percent: `number`)
+**Constructor**:new cc.ProgressTo(duration: `number`, percent: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | return a new cc.ProgressTo, all the configuration is the same as the original |
 | ctor(duration?: `any`, percent?: `any`) → `any` | Creates a ProgressTo action with a duration and a percent |
@@ -93,23 +93,23 @@ Progress to percentage
 | startWithTarget(target: `cc.Node`) → `any` | start with a target |
 | update(time: `number`) → `any` | custom update |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.progressFromTo(duration: `number`, fromPercentage: `number`, toPercentage: `number`) → `cc.ProgressFromTo` | Creates and initializes the action with a duration, a "from" percentage and a "to" percentage |
 | cc.ProgressTimer.CanvasRenderCmd() → `any` | — |
-| cc.ProgressTimer.create(sprite: `cc.Sprite`) → `cc.ProgressTimer` | create a progress timer object with image file name that renders the inner sprite according to the percentage **已弃用**：since v3.0,please use new cc.ProgressTimer(sprite) instead. |
+| cc.ProgressTimer.create(sprite: `cc.Sprite`) → `cc.ProgressTimer` | create a progress timer object with image file name that renders the inner sprite according to the percentage **Deprecated**:since v3.0,please use new cc.ProgressTimer(sprite) instead. |
 | cc.ProgressTimer.WebGLRenderCmd() → `any` | — |
 | cc.progressTo(duration: `number`, percent: `number`) → `cc.ProgressTo` | Creates and initializes with a duration and a percent |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
-| `cc.ProgressFromTo.create` | `any` | Creates and initializes the action with a duration, a "from" percentage and a "to" percentage **已弃用**：since v3.0,please use cc.ProgressFromTo(duration, fromPercentage, toPercentage) instead. |
+| `cc.ProgressFromTo.create` | `any` | Creates and initializes the action with a duration, a "from" percentage and a "to" percentage **Deprecated**:since v3.0,please use cc.ProgressFromTo(duration, fromPercentage, toPercentage) instead. |
 | `cc.ProgressTimer.TEXTURE_COORDS` | `number` | — |
 | `cc.ProgressTimer.TEXTURE_COORDS_COUNT` | `number` | — |
 | `cc.ProgressTimer.TYPE_BAR` | `number` | Bar |
 | `cc.ProgressTimer.TYPE_RADIAL` | `number` | Radial Counter-Clockwise |
-| `cc.ProgressTo.create` | `any` | Please use cc.progressTo instead **已弃用**：since v3.0,please use cc.progressTo instead. |
+| `cc.ProgressTo.create` | `any` | Please use cc.progressTo instead **Deprecated**:since v3.0,please use cc.progressTo instead. |

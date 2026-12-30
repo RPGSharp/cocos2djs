@@ -1,23 +1,23 @@
 # GAF
 
-源码目录：`src/external/gaf/` · 类 2 个 · 函数 48 个 · 常量/变量 44 个
+Source: `src/external/gaf/` · classes 2 · functions 48 · constants / vars 44
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [gaf.Asset](#gafasset) | `—` | — |
 | [gaf.Object](#gafobject) | `—` | — |
 
 ## `gaf.Asset`
 
-> 定义于 `src/external/gaf/Library/GAFAsset.js`
+> Defined in `src/external/gaf/Library/GAFAsset.js`
 
-**构造函数**：new gaf.Asset()
+**Constructor**:new gaf.Asset()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | createObject() → `gaf.Object` | — |
 | createObjectAndRun(looped: `boolean`) → `gaf.Object` | — |
@@ -43,13 +43,13 @@
 
 ## `gaf.Object`
 
-> 定义于 `src/external/gaf/Library/GAFObject.js`
+> Defined in `src/external/gaf/Library/GAFObject.js`
 
-**构造函数**：new gaf.Object()
+**Constructor**:new gaf.Object()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clearSequence() → `any` | — |
 | ctor(scale: `any`) → `any` | — |
@@ -91,9 +91,9 @@
 | stop() → `any` | — |
 | visit(parentCmd: `any`) → `any` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | gaf._AssetPreload() → `any` | — |
 | gaf._AtlasLoader.checkAtlas() → `any` | — |
@@ -144,9 +144,9 @@
 | gaf.Tag.DefineTimeline.doParse() → `any` | — |
 | gaf.TimeLine.rearrangeSubobject() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `gaf._AtlasLoader` | `any` | Created by admiral on 19.02.2015. |
 | `gaf._initialized` | `boolean` | — |

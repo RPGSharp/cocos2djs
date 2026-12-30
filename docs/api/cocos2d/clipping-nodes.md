@@ -1,30 +1,30 @@
-# 裁剪节点 Clipping Nodes
+# Clipping Nodes
 
-源码目录：`src/cocos2d/clipping-nodes/` · 类 1 个 · 函数 4 个 · 常量/变量 4 个
+Source: `src/cocos2d/clipping-nodes/` · classes 1 · functions 4 · constants / vars 4
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.ClippingNode](#ccclippingnode) | `cc.Node` | — |
 
 ## `cc.ClippingNode`
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/clipping-nodes/CCClippingNode.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/clipping-nodes/CCClippingNode.js`
 
-**构造函数**：new cc.ClippingNode(stencil?: `cc.Node`)
+**Constructor**:new cc.ClippingNode(stencil?: `cc.Node`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | alphaThreshold: `number` | Threshold for alpha value. |
 | inverted: `boolean` | Indicate whether in inverted mode. |
 | stencil: `cc.Node` | he cc.Node to use as a stencil to do the clipping. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(stencil?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getAlphaThreshold() → `number` | — |
@@ -39,18 +39,18 @@
 | setStencil(stencil: `cc.Node`) → `any` | Set stencil. |
 | visit(parent?: `any`) → `any` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.ClippingNode.CanvasRenderCmd() → `any` | — |
 | cc.ClippingNode.CanvasRenderCmd._getSharedCache() → `any` | — |
-| cc.ClippingNode.create(stencil?: `cc.Node`) → `cc.ClippingNode` | Creates and initializes a clipping node with an other node as its stencil. **已弃用**：since v3.0, please use "new cc.ClippingNode(stencil)" instead |
+| cc.ClippingNode.create(stencil?: `cc.Node`) → `cc.ClippingNode` | Creates and initializes a clipping node with an other node as its stencil. **Deprecated**:since v3.0, please use "new cc.ClippingNode(stencil)" instead |
 | cc.ClippingNode.WebGLRenderCmd() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.ClippingNode.WebGLRenderCmd._init_once` | `boolean` | — |
 | `cc.ClippingNode.WebGLRenderCmd._layer` | `number` | — |

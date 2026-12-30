@@ -1,10 +1,10 @@
-# 输入框 EditBox
+# EditBox
 
-源码目录：`src/extensions/editbox/` · 类 2 个 · 函数 3 个 · 常量/变量 17 个
+Source: `src/extensions/editbox/` · classes 2 · functions 3 · constants / vars 17
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.EditBox](#cceditbox) | `cc.Node` | cc.EditBox is a brief Class for edit box. |
 | [cc.EditBoxDelegate](#cceditboxdelegate) | `cc.Class` | — |
@@ -13,13 +13,13 @@
 
 cc.EditBox is a brief Class for edit box.
 
-> 继承自 `cc.Node` · 定义于 `src/extensions/editbox/CCEditBox.js`
+> Inherits from `cc.Node` · Defined in `src/extensions/editbox/CCEditBox.js`
 
-**构造函数**：new cc.EditBox()
+**Constructor**:new cc.EditBox()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | delegate: `any` | Delegate of edit box |
 | font: `string` | Config font of edit box |
@@ -42,9 +42,9 @@ cc.EditBox is a brief Class for edit box.
 | returnType: `number` | Return type of edit box, value should be one of the KeyboardReturnType constants. |
 | string: `string` | Content string of edit box |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cleanup() → `any` | — |
 | createDomElementIfNeeded() → `any` | — |
@@ -82,30 +82,30 @@ cc.EditBox is a brief Class for edit box.
 
 ## `cc.EditBoxDelegate`
 
-> 继承自 `cc.Class` · 定义于 `src/extensions/editbox/CCEditBox.js`
+> Inherits from `cc.Class` · Defined in `src/extensions/editbox/CCEditBox.js`
 
-**构造函数**：new cc.EditBoxDelegate()
+**Constructor**:new cc.EditBoxDelegate()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | editBoxEditingDidBegin(sender: `cc.EditBox`) → `any` | This method is called when an edit box gains focus after keyboard is shown. |
 | editBoxEditingDidEnd(sender: `cc.EditBox`) → `any` | This method is called when an edit box loses focus after keyboard is hidden. |
 | editBoxReturn(sender: `cc.EditBox`) → `any` | This method is called when the return button was pressed. |
 | editBoxTextChanged(sender: `cc.EditBox`, text: `string`) → `any` | This method is called when the edit box text was changed. |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.EditBox.CanvasRenderCmd() → `any` | — |
-| cc.EditBox.create(size: `cc.Size`, normal9SpriteBg: `cc.Scale9Sprite`, press9SpriteBg?: `cc.Scale9Sprite`, disabled9SpriteBg?: `cc.Scale9Sprite`) → `cc.EditBox` | create a edit box with size and background-color or **已弃用**：since v3.0, please use new cc.EditBox(size, normal9SpriteBg, press9SpriteBg, disabled9SpriteBg) instead |
+| cc.EditBox.create(size: `cc.Size`, normal9SpriteBg: `cc.Scale9Sprite`, press9SpriteBg?: `cc.Scale9Sprite`, disabled9SpriteBg?: `cc.Scale9Sprite`) → `cc.EditBox` | create a edit box with size and background-color or **Deprecated**:since v3.0, please use new cc.EditBox(size, normal9SpriteBg, press9SpriteBg, disabled9SpriteBg) instead |
 | cc.EditBox.WebGLRenderCmd() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_ALL_CHARACTERS` | `number` | Capitalize all characters automatically. |
 | `cc.EDITBOX_INPUT_FLAG_INITIAL_CAPS_SENTENCE` | `number` | This flag is a hint to the implementation that during text editing, |

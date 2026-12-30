@@ -1,10 +1,10 @@
-# 特效 Effects
+# Effects
 
-源码目录：`src/cocos2d/effects/` · 类 4 个 · 函数 3 个 · 常量/变量 0 个
+Source: `src/cocos2d/effects/` · classes 4 · functions 3 · constants / vars 0
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.Grabber](#ccgrabber) | `cc.Class` | FBO class that grabs the the contents of the screen |
 | [cc.Grid3D](#ccgrid3d) | `cc.GridBase` | cc.Grid3D is a 3D grid implementation. Each vertex has 3 dimensions: x,y,z |
@@ -15,13 +15,13 @@
 
 FBO class that grabs the the contents of the screen
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/effects/CCGrabber.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/effects/CCGrabber.js`
 
-**构造函数**：new cc.Grabber()
+**Constructor**:new cc.Grabber()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | afterRender(texture: `cc.Texture2D`) → `any` | should be invoked after drawing |
 | beforeRender(texture: `cc.Texture2D`) → `any` | should be invoked before drawing |
@@ -33,13 +33,13 @@ FBO class that grabs the the contents of the screen
 
 cc.Grid3D is a 3D grid implementation. Each vertex has 3 dimensions: x,y,z
 
-> 继承自 `cc.GridBase` · 定义于 `src/cocos2d/effects/CCGrid.js`
+> Inherits from `cc.GridBase` · Defined in `src/cocos2d/effects/CCGrid.js`
 
-**构造函数**：new cc.Grid3D()
+**Constructor**:new cc.Grid3D()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | afterBlit() → `any` | — |
 | beforeBlit() → `any` | — |
@@ -59,13 +59,13 @@ cc.Grid3D is a 3D grid implementation. Each vertex has 3 dimensions: x,y,z
 
 Base class for cc.Grid
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/effects/CCGrid.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/effects/CCGrid.js`
 
-**构造函数**：new cc.GridBase()
+**Constructor**:new cc.GridBase()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | afterBlit() → `any` | — |
 | afterDraw(target: `any`) → `any` | — |
@@ -94,13 +94,13 @@ Base class for cc.Grid
 
 cc.TiledGrid3D is a 3D grid implementation. It differs from Grid3D in that
 
-> 继承自 `cc.GridBase` · 定义于 `src/cocos2d/effects/CCGrid.js`
+> Inherits from `cc.GridBase` · Defined in `src/cocos2d/effects/CCGrid.js`
 
-**构造函数**：new cc.TiledGrid3D()
+**Constructor**:new cc.TiledGrid3D()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | blit(target?: `any`) → `any` | — |
 | calculateVertexPoints() → `any` | — |
@@ -112,10 +112,10 @@ cc.TiledGrid3D is a 3D grid implementation. It differs from Grid3D in that
 | setTile(pos: `cc.Point`, coords: `cc.Quad3`) → `any` | sets a new tile |
 | tile(pos: `cc.Point`) → `cc.Quad3` | returns the tile at the given position |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.Grid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.Grid3D` | create one Grid3D object |
 | cc.GridBase.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect?: `cc.Rect`) → `cc.GridBase` | create one cc.GridBase Object |
-| cc.TiledGrid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.TiledGrid3D` | create one TiledGrid3D object **已弃用**：since v3.0, please use new cc.TiledGrid3D(gridSize, texture, flipped) instead |
+| cc.TiledGrid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.TiledGrid3D` | create one TiledGrid3D object **Deprecated**:since v3.0, please use new cc.TiledGrid3D(gridSize, texture, flipped) instead |

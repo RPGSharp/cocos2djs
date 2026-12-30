@@ -1,10 +1,10 @@
 # Chipmunk
 
-源码目录：`src/external/chipmunk/` · 类 0 个 · 函数 14 个 · 常量/变量 1 个
+Source: `src/external/chipmunk/` · classes 0 · functions 14 · constants / vars 1
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cp.areaForCircle() → `any` | — |
 | cp.areaForPoly() → `any` | — |
@@ -21,8 +21,8 @@
 | cp.resetShapeIdCounter() → `any` | — |
 | cp.v() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cp.SHAPE_FILTER_ALL` | `any` | — |

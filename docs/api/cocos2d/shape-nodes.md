@@ -1,10 +1,10 @@
-# 图形节点 Shape Nodes
+# Shape Nodes
 
-源码目录：`src/cocos2d/shape-nodes/` · 类 1 个 · 函数 4 个 · 常量/变量 3 个
+Source: `src/cocos2d/shape-nodes/` · classes 1 · functions 4 · constants / vars 3
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.DrawNode](#ccdrawnode) | `cc.Node` | CCDrawNode |
 
@@ -12,13 +12,13 @@
 
 CCDrawNode
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/shape-nodes/CCDrawNode.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/shape-nodes/CCDrawNode.js`
 
-**构造函数**：new cc.DrawNode()
+**Constructor**:new cc.DrawNode()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clear() → `any` | Clear the geometry in the node's buffer. |
 | ctor() → `any` | The cc.DrawNodeCanvas's constructor. |
@@ -41,18 +41,18 @@ CCDrawNode
 | setLineWidth(width: `number`) → `any` | line width setter |
 | setLocalBB(rectorX: `any`, y: `any`, width: `any`, height: `any`) → `any` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc._DrawNodeElement() → `any` | — |
 | cc.DrawNode.CanvasRenderCmd() → `any` | — |
-| cc.DrawNode.create() → `cc.DrawNode` | Creates a DrawNode **已弃用**：since v3.0 please use `new cc.DrawNode()` instead. |
+| cc.DrawNode.create() → `cc.DrawNode` | Creates a DrawNode **Deprecated**:since v3.0 please use `new cc.DrawNode()` instead. |
 | cc.DrawNode.WebGLRenderCmd() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.DrawNode.TYPE_DOT` | `number` | — |
 | `cc.DrawNode.TYPE_POLY` | `number` | — |

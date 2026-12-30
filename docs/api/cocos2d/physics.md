@@ -1,10 +1,10 @@
-# 物理 Physics
+# Physics
 
-源码目录：`src/cocos2d/physics/` · 类 2 个 · 函数 10 个 · 常量/变量 4 个
+Source: `src/cocos2d/physics/` · classes 2 · functions 10 · constants / vars 4
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.PhysicsDebugNode](#ccphysicsdebugnode) | `cc.DrawNode` | A Node that draws the components of a physics engine. |
 | [cc.PhysicsSprite](#ccphysicssprite) | `—` | — |
@@ -13,19 +13,19 @@
 
 A Node that draws the components of a physics engine.
 
-> 继承自 `cc.DrawNode` · 定义于 `src/cocos2d/physics/CCPhysicsDebugNode.js`
+> Inherits from `cc.DrawNode` · Defined in `src/cocos2d/physics/CCPhysicsDebugNode.js`
 
-**构造函数**：new cc.PhysicsDebugNode()
+**Constructor**:new cc.PhysicsDebugNode()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | space: `cp.Space` | Physic world space |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(space?: `any`) → `any` | constructor of cc.PhysicsDebugNode |
 | draw(context?: `any`) → `any` | draw |
@@ -34,37 +34,37 @@ A Node that draws the components of a physics engine.
 
 ## `cc.PhysicsSprite`
 
-> 定义于 `src/cocos2d/physics/CCPhysicsSprite.js`
+> Defined in `src/cocos2d/physics/CCPhysicsSprite.js`
 
-**构造函数**：new cc.PhysicsSprite()
+**Constructor**:new cc.PhysicsSprite()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | body: `any` | — |
 | dirty: `boolean` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.__convertVerts() → `any` | Converts an array of numbers into an array of vectors(x,y) |
 | cc.ColorForBody(body: `cp.Body`) → `cc.color` | color for body |
 | cc.DrawConstraint(constraint: `cp.Constraint`) → `any` | draw constraint |
 | cc.DrawShape(shape: `cp.Shape`) → `any` | draw shape |
 | cc.PhysicsDebugNode.CanvasRenderCmd() → `any` | — |
-| cc.PhysicsDebugNode.create(space: `cp.Space`) → `cc.PhysicsDebugNode` | Create a debug node for a regular Chipmunk space. **已弃用**：since v3.0, please use new cc.PhysicsDebugNode(space) |
+| cc.PhysicsDebugNode.create(space: `cp.Space`) → `cc.PhysicsDebugNode` | Create a debug node for a regular Chipmunk space. **Deprecated**:since v3.0, please use new cc.PhysicsDebugNode(space) |
 | cc.PhysicsDebugNode.WebGLRenderCmd() → `any` | — |
 | cc.PhysicsSprite.CanvasRenderCmd() → `any` | — |
-| cc.PhysicsSprite.create(fileName: `string \| cc.Texture2D \| cc.SpriteFrame`, rect: `cc.Rect`) → `cc.PhysicsSprite` | Create a PhysicsSprite with filename and rect **已弃用**：since v3.0, please use new cc.PhysicsSprite(fileName, rect) instead |
+| cc.PhysicsSprite.create(fileName: `string \| cc.Texture2D \| cc.SpriteFrame`, rect: `cc.Rect`) → `cc.PhysicsSprite` | Create a PhysicsSprite with filename and rect **Deprecated**:since v3.0, please use new cc.PhysicsSprite(fileName, rect) instead |
 | cc.PhysicsSprite.WebGLRenderCmd() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.CONSTRAINT_COLOR` | `cc.color` | — |
 | `cc.PhysicsSprite._className` | `string` | — |
-| `cc.PhysicsSprite.createWithSpriteFrame` | `Function` | **已弃用**：since v3.0, please use new cc.PhysicsSprite(spriteFrame) instead |
-| `cc.PhysicsSprite.createWithSpriteFrameName` | `Function` | **已弃用**：since v3.0, please use new cc.PhysicsSprite(spriteFrameName) instead |
+| `cc.PhysicsSprite.createWithSpriteFrame` | `Function` | **Deprecated**:since v3.0, please use new cc.PhysicsSprite(spriteFrame) instead |
+| `cc.PhysicsSprite.createWithSpriteFrameName` | `Function` | **Deprecated**:since v3.0, please use new cc.PhysicsSprite(spriteFrameName) instead |

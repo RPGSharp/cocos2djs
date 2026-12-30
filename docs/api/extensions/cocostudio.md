@@ -1,10 +1,10 @@
 # CocosStudio
 
-源码目录：`src/extensions/cocostudio/` · 类 79 个 · 函数 98 个 · 常量/变量 152 个
+Source: `src/extensions/cocostudio/` · classes 79 · functions 98 · constants / vars 152
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.Component](#cccomponent) | `cc.Class` | The base class of component in CocoStudio |
 | [cc.ComponentContainer](#cccomponentcontainer) | `cc.Class` | The component container for Cocostudio, it has some components. |
@@ -90,13 +90,13 @@
 
 The base class of component in CocoStudio
 
-> 继承自 `cc.Class` · 定义于 `src/extensions/cocostudio/components/CCComponent.js`
+> Inherits from `cc.Class` · Defined in `src/extensions/cocostudio/components/CCComponent.js`
 
-**构造函数**：new cc.Component()
+**Constructor**:new cc.Component()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of cc.Component |
 | getName() → `string` | Returns the name of cc.Component. |
@@ -115,13 +115,13 @@ The base class of component in CocoStudio
 
 The component container for Cocostudio, it has some components.
 
-> 继承自 `cc.Class` · 定义于 `src/extensions/cocostudio/components/CCComponentContainer.js`
+> Inherits from `cc.Class` · Defined in `src/extensions/cocostudio/components/CCComponentContainer.js`
 
-**构造函数**：new cc.ComponentContainer()
+**Constructor**:new cc.ComponentContainer()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | add(component: `cc.Component`) → `boolean` | Adds a component to container |
 | ctor(node: `any`) → `any` | Construction of cc.ComponentContainer |
@@ -133,13 +133,13 @@ The component container for Cocostudio, it has some components.
 
 ## `ccs._parser`
 
-> 继承自 `cc.Class` · 定义于 `src/extensions/cocostudio/loader/load.js`
+> Inherits from `cc.Class` · Defined in `src/extensions/cocostudio/loader/load.js`
 
-**构造函数**：new ccs._parser()
+**Constructor**:new ccs._parser()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | deferred(json: `any`, resourcePath: `any`, node: `any`, file: `any`) → `any` | — |
@@ -154,13 +154,13 @@ The component container for Cocostudio, it has some components.
 
 The Cocostudio's fade action frame.
 
-> 继承自 `ccs.ActionFrame` · 定义于 `src/extensions/cocostudio/action/CCActionFrame.js`
+> Inherits from `ccs.ActionFrame` · Defined in `src/extensions/cocostudio/action/CCActionFrame.js`
 
-**构造函数**：new ccs.ActionFadeFrame()
+**Constructor**:new ccs.ActionFadeFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ActionFadeFrame |
 | getAction(duration?: `any`) → `any` | Returns a fade action with easing. |
@@ -171,22 +171,22 @@ The Cocostudio's fade action frame.
 
 The action frame of Cocostudio. It's the base class of ccs.ActionMoveFrame, ccs.ActionScaleFrame etc.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/action/CCActionFrame.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/action/CCActionFrame.js`
 
-**构造函数**：new ccs.ActionFrame()
+**Constructor**:new ccs.ActionFrame()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | easingType: `number` | easing type of ccs.ActionFrame |
 | frameIndex: `number` | frame index of ccs.ActionFrame |
 | frameType: `number` | frame type of ccs.ActionFrame |
 | time: `number` | time of ccs.ActionFrame |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The constructor of cc.ActionFrame. |
 | getAction(duration: `number`, srcFrame: `ccs.ActionFrame`) → `null` | Returns the action of ActionFrame. its subClass need override it. |
@@ -197,11 +197,11 @@ The action frame of Cocostudio. It's the base class of ccs.ActionMoveFrame, ccs.
 
 Base singleton object for ccs.ActionManager.
 
-> 定义于 `src/extensions/cocostudio/action/CCActionManager.js`
+> Defined in `src/extensions/cocostudio/action/CCActionManager.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clear() → `any` | Clear data: Release all actions. |
 | getActionByName(jsonName: `string`, actionName: `string`) → `ccs.ActionObject` | Gets an actionObject with a name. |
@@ -214,13 +214,13 @@ Base singleton object for ccs.ActionManager.
 
 The Cocostudio's move action frame.
 
-> 继承自 `ccs.ActionFrame` · 定义于 `src/extensions/cocostudio/action/CCActionFrame.js`
+> Inherits from `ccs.ActionFrame` · Defined in `src/extensions/cocostudio/action/CCActionFrame.js`
 
-**构造函数**：new ccs.ActionMoveFrame()
+**Constructor**:new ccs.ActionMoveFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ActionMoveFrame |
 | getAction(duration?: `any`) → `any` | Returns the CCAction of ActionFrame. |
@@ -231,13 +231,13 @@ The Cocostudio's move action frame.
 
 The Cocostudio's action node, it contains action target, action frame list and current frame index. it can be play action by calling playAciton.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/action/CCActionNode.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/action/CCActionNode.js`
 
-**构造函数**：new ccs.ActionNode()
+**Constructor**:new ccs.ActionNode()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addFrame(frame: `ccs.ActionFrame`) → `any` | Pushes back an ActionFrame to ccs.ActionNode. |
 | clearAllFrame() → `any` | Removes all ActionFrames from ccs.ActionNode. |
@@ -263,13 +263,13 @@ The Cocostudio's action node, it contains action target, action frame list and c
 
 The Cocostudio's action object.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/action/CCActionObject.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/action/CCActionObject.js`
 
-**构造函数**：new ccs.ActionObject()
+**Constructor**:new ccs.ActionObject()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addActionNode(node: `ccs.ActionNode`) → `any` | Adds a ActionNode to play the action. |
 | ctor() → `any` | Construction of ccs.ActionObject. |
@@ -295,13 +295,13 @@ The Cocostudio's action object.
 
 The Cocostudio's rotation action frame.
 
-> 继承自 `ccs.ActionFrame` · 定义于 `src/extensions/cocostudio/action/CCActionFrame.js`
+> Inherits from `ccs.ActionFrame` · Defined in `src/extensions/cocostudio/action/CCActionFrame.js`
 
-**构造函数**：new ccs.ActionRotationFrame()
+**Constructor**:new ccs.ActionRotationFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ActionRotationFrame |
 | getAction(duration?: `any`, srcFrame?: `any`) → `any` | Returns the CCAction of ActionFrame. |
@@ -312,13 +312,13 @@ The Cocostudio's rotation action frame.
 
 The Cocostudio's scale action frame
 
-> 继承自 `ccs.ActionFrame` · 定义于 `src/extensions/cocostudio/action/CCActionFrame.js`
+> Inherits from `ccs.ActionFrame` · Defined in `src/extensions/cocostudio/action/CCActionFrame.js`
 
-**构造函数**：new ccs.ActionScaleFrame()
+**Constructor**:new ccs.ActionScaleFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ActionScaleFrame |
 | getAction(duration?: `any`) → `any` | Returns the action of ActionFrame. |
@@ -331,13 +331,13 @@ The Cocostudio's scale action frame
 
 ActionTimeline
 
-> 继承自 `cc.Action` · 定义于 `src/extensions/cocostudio/timeline/ActionTimeline.js`
+> Inherits from `cc.Action` · Defined in `src/extensions/cocostudio/timeline/ActionTimeline.js`
 
-**构造函数**：new ccs.ActionTimeline()
+**Constructor**:new ccs.ActionTimeline()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addAnimationInfo(info: `any`) → `any` | Add animationInfo |
 | addTimeline(timeline: `ccs.Timeline`) → `any` | add Timeline to ActionTimeline |
@@ -376,13 +376,13 @@ ActionTimeline
 
 ActionTimelineData
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/timeline/ActionTimeline.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/timeline/ActionTimeline.js`
 
-**构造函数**：new ccs.ActionTimelineData()
+**Constructor**:new ccs.ActionTimelineData()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(actionTag: `any`) → `any` | — |
 | getActionTag() → `any` | Gets the action tag. |
@@ -392,13 +392,13 @@ ActionTimelineData
 
 The Cocostudio's tint action frame.
 
-> 继承自 `ccs.ActionFrame` · 定义于 `src/extensions/cocostudio/action/CCActionFrame.js`
+> Inherits from `ccs.ActionFrame` · Defined in `src/extensions/cocostudio/action/CCActionFrame.js`
 
-**构造函数**：new ccs.ActionTintFrame()
+**Constructor**:new ccs.ActionTintFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ActionTintFrame |
 | getAction(duration?: `any`) → `any` | Returns a tint action with easing. |
@@ -409,13 +409,13 @@ The Cocostudio's tint action frame.
 
 Alpha frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.AlphaFrame()
+**Constructor**:new ccs.AlphaFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | — |
 | ctor() → `any` | — |
@@ -427,13 +427,13 @@ Alpha frame
 
 AnchorPoint frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.AnchorPointFrame()
+**Constructor**:new ccs.AnchorPointFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -443,21 +443,21 @@ AnchorPoint frame
 
 ## `ccs.AnimationData`
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.AnimationData()
+**Constructor**:new ccs.AnimationData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | movementDataDic: `any` | — |
 | movementNames: `any` | — |
 | name: `any` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addMovement(moveData: `ccs.MovementData`) → `any` | adds movement data to the movement data dictionary |
 | getMovement(moveName: `string`) → `ccs.MovementData` | gets movement data from movement data dictionary |
@@ -467,13 +467,13 @@ AnchorPoint frame
 
 The animation event class, it has the callback, target and arguments.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/animation/CCArmatureAnimation.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/animation/CCArmatureAnimation.js`
 
-**构造函数**：new ccs.AnimationEvent()
+**Constructor**:new ccs.AnimationEvent()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | call() → `any` | — |
 | ctor(callFunc: `function`, target: `object`, data?: `object`) → `any` | Constructor of ccs.AnimationEvent |
@@ -483,13 +483,13 @@ The animation event class, it has the callback, target and arguments.
 
 The main class of Armature, it plays armature animation, manages and updates bones' state.
 
-> 继承自 `ccs.Node` · 定义于 `src/extensions/cocostudio/armature/CCArmature.js`
+> Inherits from `ccs.Node` · Defined in `src/extensions/cocostudio/armature/CCArmature.js`
 
-**构造函数**：new ccs.Armature()
+**Constructor**:new ccs.Armature()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | animation: `ccs.ArmatureAnimation` | The animation |
 | armatureData: `ccs.ArmatureData` | The armature data |
@@ -500,9 +500,9 @@ The main class of Armature, it plays armature animation, manages and updates bon
 | parentBone: `ccs.Bone` | The parent bone of the armature node |
 | version: `number` | The version |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addBone(bone: `ccs.Bone`, parentName: `string`) → `any` | Add a Bone to this Armature |
 | addChild(child: `any`, localZOrder: `any`, tag: `any`) → `any` | — |
@@ -544,13 +544,13 @@ The main class of Armature, it plays armature animation, manages and updates bon
 
 The Animation class for Armature, it plays armature animation, and controls speed scale and manages animation frame.
 
-> 继承自 `ccs.ProcessBase` · 定义于 `src/extensions/cocostudio/armature/animation/CCArmatureAnimation.js`
+> Inherits from `ccs.ProcessBase` · Defined in `src/extensions/cocostudio/armature/animation/CCArmatureAnimation.js`
 
-**构造函数**：new ccs.ArmatureAnimation(armature?: `ccs.Armature`)
+**Constructor**:new ccs.ArmatureAnimation(armature?: `ccs.Armature`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | animationData: `ccs.AnimationData` | Animation data |
 | animationScale: `number` | Animation play speed scale |
@@ -558,14 +558,14 @@ The Animation class for Armature, it plays armature animation, and controls spee
 | speedScale: `number` | Animation play speed scale |
 | userObject: `any` | User custom object |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(armature?: `any`) → `any` | — |
 | frameEvent(bone: `ccs.Bone`, frameEventName: `string`, originFrameIndex: `number`, currentFrameIndex: `number`) → `any` | Emits a frame event |
 | getAnimationData() → `ccs.AnimationData` | Returns animation data of animation. |
-| getAnimationScale() → `number` | Returns animation play speed scale. **已弃用**：since v3.0, please use getSpeedScale instead. |
+| getAnimationScale() → `number` | Returns animation play speed scale. **Deprecated**:since v3.0, please use getSpeedScale instead. |
 | getCurrentMovementID() → `string` | Returns the Id of current movement |
 | getMovementCount() → `number` | Returns the length of armature's movements |
 | getSpeedScale() → `number` | Returns animation play speed scale. |
@@ -577,13 +577,13 @@ The Animation class for Armature, it plays armature animation, and controls spee
 | movementEvent(armature: `ccs.Armature`, movementType: `number`, movementID: `string`) → `any` | Emits a movement event |
 | pause() → `any` | Pauses armature animation. |
 | play(animationName?: `any`, durationTo?: `any`, loop?: `any`) → `any` | play animation by animation name. |
-| playByIndex(animationIndex: `number`, durationTo: `number`, durationTween: `number`, loop: `number`, tweenEasing?: `number`) → `any` | Plays animation with index, the other param is the same to play. **已弃用**：since v3.0, please use playWithIndex instead. |
+| playByIndex(animationIndex: `number`, durationTo: `number`, durationTween: `number`, loop: `number`, tweenEasing?: `number`) → `any` | Plays animation with index, the other param is the same to play. **Deprecated**:since v3.0, please use playWithIndex instead. |
 | playWithIndex(animationIndex: `number \| any[]`, durationTo: `number`, loop: `number`) → `any` | Plays animation with index, the other param is the same to play. |
 | playWithIndexes(movementIndexes: `any[]`, durationTo: `number`, loop: `boolean`) → `any` | Plays animation by indexes |
 | playWithNames(movementNames: `any[]`, durationTo: `number`, loop: `boolean`) → `any` | Plays animation with names |
 | resume() → `any` | Resumes armature animation. |
 | setAnimationData(data: `ccs.AnimationData`) → `any` | Sets animation data to animation. |
-| setAnimationScale(animationScale: `number`) → `any` | Sets animation play speed scale. **已弃用**：since v3.0, please use setSpeedScale instead. |
+| setAnimationScale(animationScale: `number`) → `any` | Sets animation play speed scale. **Deprecated**:since v3.0, please use setSpeedScale instead. |
 | setFrameEventCallFunc(callFunc: `function`, target: `any`) → `any` | Sets frame event callback to animation. |
 | setMovementEventCallFunc(callFunc: `function`, target: `any`) → `any` | Sets movement event callback to animation. |
 | setSpeedScale(speedScale: `number`) → `any` | Sets animation play speed scale. |
@@ -595,21 +595,21 @@ The Animation class for Armature, it plays armature animation, and controls spee
 
 ## `ccs.ArmatureData`
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.ArmatureData()
+**Constructor**:new ccs.ArmatureData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | boneDataDic: `any` | the bone data dictionary |
 | dataVersion: `number` | the data version of armature data |
 | name: `string` | the name of armature data |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addBoneData(boneData: `ccs.BoneData`) → `any` | Adds bone data to dictionary |
 | ctor() → `any` | Construction of ccs.ArmatureData |
@@ -621,11 +621,11 @@ The Animation class for Armature, it plays armature animation, and controls spee
 
 ccs.armatureDataManager is a singleton object which format and manage armature configuration and armature animation
 
-> 定义于 `src/extensions/cocostudio/armature/utils/CCArmatureDataManager.js`
+> Defined in `src/extensions/cocostudio/armature/utils/CCArmatureDataManager.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addAnimationData(id: `string`, animationData: `ccs.AnimationData`, configFilePath: `any`) → `any` | Adds animation data to armature data manager. |
 | addArmatureData(id: `string`, armatureData: `ccs.ArmatureData`, configFilePath: `any`) → `any` | Adds armature data |
@@ -652,13 +652,13 @@ ccs.armatureDataManager is a singleton object which format and manage armature c
 
 The armature display data class
 
-> 继承自 `ccs.DisplayData` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.DisplayData` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.ArmatureDisplayData()
+**Constructor**:new ccs.ArmatureDisplayData()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ArmatureDisplayData |
 
@@ -666,13 +666,13 @@ The armature display data class
 
 The armature movement dispatcher for trigger manager.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/trigger/TriggerMng.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/trigger/TriggerMng.js`
 
-**构造函数**：new ccs.ArmatureMovementDispatcher()
+**Constructor**:new ccs.ArmatureMovementDispatcher()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addAnimationEventCallBack(callFunc: `function`, target?: `any \| null`) → `any` | Adds animation event callback to event animation list |
 | animationEvent(armature: `ccs.Armature`, movementType: `number`, movementID: `string`) → `any` | Calls armature movement events. |
@@ -681,13 +681,13 @@ The armature movement dispatcher for trigger manager.
 
 ## `ccs.BaseData`
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.BaseData()
+**Constructor**:new ccs.BaseData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | a: `number` | a of color |
 | b: `number` | b of color |
@@ -703,9 +703,9 @@ The armature movement dispatcher for trigger manager.
 | y: `number` | y |
 | zOrder: `number` | zOrder |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | copy(node: `ccs.BaseData`) → `any` | Copy data from node |
 | ctor() → `any` | Construction of ccs.BaseData |
@@ -717,13 +717,13 @@ The armature movement dispatcher for trigger manager.
 
 The base class of trigger action
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/trigger/TriggerObj.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/trigger/TriggerObj.js`
 
-**构造函数**：new ccs.BaseTriggerAction()
+**Constructor**:new ccs.BaseTriggerAction()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.BaseTriggerAction |
 | done() → `any` | Sets the action to done. |
@@ -735,13 +735,13 @@ The base class of trigger action
 
 The base class of trigger condition.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/trigger/TriggerObj.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/trigger/TriggerObj.js`
 
-**构造函数**：new ccs.BaseTriggerCondition()
+**Constructor**:new ccs.BaseTriggerCondition()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.BaseTriggerCondition |
 | detect() → `boolean` | Detects trigger condition |
@@ -753,13 +753,13 @@ The base class of trigger condition.
 
 A batchNode to Armature
 
-> 继承自 `cc.Node` · 定义于 `src/extensions/cocostudio/armature/display/CCBatchNode.js`
+> Inherits from `cc.Node` · Defined in `src/extensions/cocostudio/armature/display/CCBatchNode.js`
 
-**构造函数**：new ccs.BatchNode()
+**Constructor**:new ccs.BatchNode()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child?: `any`, zOrder?: `any`, tag?: `any`) → `any` | — |
 | ctor() → `any` | — |
@@ -770,13 +770,13 @@ A batchNode to Armature
 
 ## `ccs.BlendFuncFrame`
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.BlendFuncFrame()
+**Constructor**:new ccs.BlendFuncFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | — |
 | ctor() → `any` | — |
@@ -788,13 +788,13 @@ A batchNode to Armature
 
 The Bone of Armature, it has bone data, display manager and transform data for armature.
 
-> 继承自 `ccs.Node` · 定义于 `src/extensions/cocostudio/armature/CCBone.js`
+> Inherits from `ccs.Node` · Defined in `src/extensions/cocostudio/armature/CCBone.js`
 
-**构造函数**：new ccs.Bone(name?: `string`)
+**Constructor**:new ccs.Bone(name?: `string`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | armature: `ccs.Armature` | The armature |
 | blendDirty: `boolean` | Indicate whether the blend is dirty |
@@ -809,14 +809,14 @@ The Bone of Armature, it has bone data, display manager and transform data for a
 | tween: `ccs.Tween` | Tween |
 | tweenData: `ccs.FrameData` | The tween data |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChildBone(child: `ccs.Bone`) → `any` | Adds a child to this bone, and it will let this child call setParent(ccs.Bone) function to set self to it's parent |
 | addDisplay(displayData: `ccs.DisplayData`, index: `number`) → `any` | Add display and use _displayData init the display. |
-| changeDisplayByIndex(index: `number`, force: `boolean`) → `any` | Changes display by index **已弃用**：since v3.0, please use changeDisplayWithIndex instead. |
-| changeDisplayByName(name: `string`, force: `boolean`) → `any` | Changes display by name **已弃用**：since v3.0, please use changeDisplayWithName instead. |
+| changeDisplayByIndex(index: `number`, force: `boolean`) → `any` | Changes display by index **Deprecated**:since v3.0, please use changeDisplayWithIndex instead. |
+| changeDisplayByName(name: `string`, force: `boolean`) → `any` | Changes display by name **Deprecated**:since v3.0, please use changeDisplayWithName instead. |
 | changeDisplayWithIndex(index: `number`, force: `boolean`) → `any` | Changes display with index |
 | changeDisplayWithName(name: `string`, force: `boolean`) → `any` | Changes display with name |
 | ctor(name: `any`) → `any` | — |
@@ -824,14 +824,14 @@ The Bone of Armature, it has bone data, display manager and transform data for a
 | getBlendFunc() → `cc.BlendFunc` | Returns the blendFunc of ccs.Bone. |
 | getBoneData() → `ccs.BoneData` | Returns boneData of ccs.Bone. |
 | getChildArmature() → `ccs.Armature` | Returns ccs.Bone's child armature. |
-| getChildrenBone() → `any[]` | Returns the children of ccs.Bone **已弃用**：since v3.0, please use getChildren instead. |
-| getColliderBodyList() → `any[] \| null` | Returns the collider body list in this bone. **已弃用**：since v3.0, please use getColliderDetector to get a delector, and calls its getColliderBodyList instead. |
+| getChildrenBone() → `any[]` | Returns the children of ccs.Bone **Deprecated**:since v3.0, please use getChildren instead. |
+| getColliderBodyList() → `any[] \| null` | Returns the collider body list in this bone. **Deprecated**:since v3.0, please use getColliderDetector to get a delector, and calls its getColliderBodyList instead. |
 | getColliderDetector() → `*` | Returns the collide detector of ccs.Bone. |
 | getColliderFilter() → `cc.ColliderFilter` | Returns collider filter of ccs.Bone. |
 | getDisplayManager() → `ccs.DisplayManager` | displayManager dirty getter |
 | getDisplayRenderNode() → `cc.Node` | Returns the display render node. |
 | getDisplayRenderNodeType() → `number` | Returns the type of display render node |
-| getIgnoreMovementBoneData() → `boolean` | Returns whether is ignore movement bone data. **已弃用**：since v3.0, please isIgnoreMovementBoneData instead. |
+| getIgnoreMovementBoneData() → `boolean` | Returns whether is ignore movement bone data. **Deprecated**:since v3.0, please isIgnoreMovementBoneData instead. |
 | getNodeToArmatureTransform() → `cc.AffineTransform` | Return the worldTransform of ccs.Bone. |
 | getNodeToWorldTransform() → `cc.AffineTransform` | Returns the world transform of ccs.Bone. |
 | getParentBone() → `ccs.Bone` | Returns the parent bone of ccs.Bone. |
@@ -842,8 +842,8 @@ The Bone of Armature, it has bone data, display manager and transform data for a
 | isBlendDirty() → `boolean \| * \| ccs.Bone._blendDirty` | Returns the blend dirty flag whether is dirty. |
 | isIgnoreMovementBoneData() → `boolean` | Returns whether is ignore movement bone data. |
 | isTransformDirty() → `boolean` | Returns ccs.Bone's transform dirty flag whether is dirty. |
-| nodeToArmatureTransform() → `cc.AffineTransform` | Returns the worldTransform of ccs.Bone. **已弃用**：since v3.0, please use getNodeToArmatureTransform instead. |
-| nodeToWorldTransform() → `cc.AffineTransform` | **已弃用**：Returns the world affine transform matrix. The matrix is in Pixels. |
+| nodeToArmatureTransform() → `cc.AffineTransform` | Returns the worldTransform of ccs.Bone. **Deprecated**:since v3.0, please use getNodeToArmatureTransform instead. |
+| nodeToWorldTransform() → `cc.AffineTransform` | **Deprecated**:Returns the world affine transform matrix. The matrix is in Pixels. |
 | removeChildBone(bone: `ccs.Bone`, recursion: `boolean`) → `any` | Removes a child bone |
 | removeDisplay(index: `number`) → `any` | Removes display by index. |
 | removeFromParent(recursion: `boolean`) → `any` | Removes itself from its parent ccs.Bone. |
@@ -863,22 +863,22 @@ The Bone of Armature, it has bone data, display manager and transform data for a
 
 ## `ccs.BoneData`
 
-> 继承自 `ccs.BaseData` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.BaseData` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.BoneData()
+**Constructor**:new ccs.BoneData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | boneDataTransform: `cc.AffineTransform` | the bone transform data |
 | displayDataList: `any[]` | the display data list |
 | name: `string` | the name of Bone |
 | parentName: `string` | the parent name of bone |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addDisplayData(displayData: `ccs.DisplayData`) → `any` | Adds display data to list |
 | ctor() → `any` | Construction of ccs.BoneData |
@@ -889,13 +889,13 @@ The Bone of Armature, it has bone data, display manager and transform data for a
 
 BoneNode
 
-> 定义于 `src/extensions/cocostudio/timeline/CCBoneNode.js`
+> Defined in `src/extensions/cocostudio/timeline/CCBoneNode.js`
 
-**构造函数**：new ccs.BoneNode()
+**Constructor**:new ccs.BoneNode()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child: `any`, localZOrder: `any`, tag: `any`) → `any` | — |
 | addSkin(skin: `any`, display: `any`, hideOthers/*false*/: `any`) → `any` | — |
@@ -933,21 +933,21 @@ BoneNode
 
 Base class for ccs.ColliderBody
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/physics/CCColliderDetector.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/physics/CCColliderDetector.js`
 
-**构造函数**：new ccs.ColliderBody()
+**Constructor**:new ccs.ColliderBody()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | colliderFilter: `ccs.ColliderFilter` | The collider filter of collider body |
 | contourData: `ccs.ContourData` | The contour data of collider body |
 | shape: `ccs.Shape` | The shape of collider body |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(contourData: `any`) → `any` | — |
 | getB2Fixture() → `any` | — |
@@ -964,21 +964,21 @@ Base class for ccs.ColliderBody
 
 Base class for ccs.ColliderDetector
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/physics/CCColliderDetector.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/physics/CCColliderDetector.js`
 
-**构造函数**：new ccs.ColliderDetector(bone?: `ccs.Bone`)
+**Constructor**:new ccs.ColliderDetector(bone?: `ccs.Bone`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | active: `boolean` | Indicate whether the collider detector is active |
 | body: `any` | The collider body |
 | colliderFilter: `ccs.ColliderFilter` | The collider filter of the collider detector |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addContourData(contourData: `ccs.ContourData`) → `any` | add contourData |
 | addContourDataList(contourDataList: `any[]`) → `any` | add contourData |
@@ -999,13 +999,13 @@ Base class for ccs.ColliderDetector
 
 Base class for ccs.ColliderFilter
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/physics/CCColliderDetector.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/physics/CCColliderDetector.js`
 
-**构造函数**：new ccs.ColliderFilter()
+**Constructor**:new ccs.ColliderFilter()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(collisionType: `any`, group: `any`) → `any` | — |
 | updateShape(shape: `any`) → `any` | — |
@@ -1014,13 +1014,13 @@ Base class for ccs.ColliderFilter
 
 Color frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.ColorFrame()
+**Constructor**:new ccs.ColorFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -1032,13 +1032,13 @@ Color frame
 
 The attribute component for Cocostudio.
 
-> 继承自 `ccs.Component` · 定义于 `src/extensions/cocostudio/components/CCComAttribute.js`
+> Inherits from `ccs.Component` · Defined in `src/extensions/cocostudio/components/CCComAttribute.js`
 
-**构造函数**：new ccs.ComAttribute()
+**Constructor**:new ccs.ComAttribute()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ComAttribute |
 | getBool(key: `string`) → `boolean` | Returns boolean value from attribute |
@@ -1060,13 +1060,13 @@ The attribute component for Cocostudio.
 
 The audio component for Cocostudio.
 
-> 继承自 `ccs.Component` · 定义于 `src/extensions/cocostudio/components/CCComAudio.js`
+> Inherits from `ccs.Component` · Defined in `src/extensions/cocostudio/components/CCComAudio.js`
 
-**构造函数**：new ccs.ComAudio()
+**Constructor**:new ccs.ComAudio()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ComAudio |
 | end() → `any` | Stops all audios. |
@@ -1102,13 +1102,13 @@ The audio component for Cocostudio.
 
 The controller component for Cocostudio.
 
-> 继承自 `ccs.Component` · 定义于 `src/extensions/cocostudio/components/CCComController.js`
+> Inherits from `ccs.Component` · Defined in `src/extensions/cocostudio/components/CCComController.js`
 
-**构造函数**：new ccs.ComController()
+**Constructor**:new ccs.ComController()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ComController. |
 | isEnabled() → `boolean` | Returns controller component whether is enabled |
@@ -1117,13 +1117,13 @@ The controller component for Cocostudio.
 
 ## `ccs.ComExtensionData`
 
-> 继承自 `ccs.Component` · 定义于 `src/extensions/cocostudio/timeline/ActionTimeline.js`
+> Inherits from `ccs.Component` · Defined in `src/extensions/cocostudio/timeline/ActionTimeline.js`
 
-**构造函数**：new ccs.ComExtensionData()
+**Constructor**:new ccs.ComExtensionData()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | getActionTag() → `any` | — |
@@ -1135,13 +1135,13 @@ The controller component for Cocostudio.
 
 The render component for Cocostudio.
 
-> 继承自 `ccs.Component` · 定义于 `src/extensions/cocostudio/components/CCComRender.js`
+> Inherits from `ccs.Component` · Defined in `src/extensions/cocostudio/components/CCComRender.js`
 
-**构造函数**：new ccs.ComRender()
+**Constructor**:new ccs.ComRender()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(node: `cc.Node`, comName: `string`) → `any` | Construction of ccs.ComRender |
 | getNode() → `cc.Node` | Returns a render node |
@@ -1153,19 +1153,19 @@ The render component for Cocostudio.
 
 The Contour data information of Cocos Armature.
 
-> 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.ContourData()
+**Constructor**:new ccs.ContourData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | vertexList: `any` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addVertex(p: `cc.Point`) → `any` | add a vertex object to vertex list |
 | init() → `any` | — |
@@ -1174,13 +1174,13 @@ The Contour data information of Cocos Armature.
 
 contour vertex
 
-> 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.ContourVertex2(x: `number`, y: `number`)
+**Constructor**:new ccs.ContourVertex2(x: `number`, y: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | x: `any` | — |
 | y: `any` | — |
@@ -1189,11 +1189,11 @@ contour vertex
 
 ccs.dataReaderHelper is a singleton object for reading CocoStudio data
 
-> 定义于 `src/extensions/cocostudio/armature/utils/CCDataReaderHelper.js`
+> Defined in `src/extensions/cocostudio/armature/utils/CCDataReaderHelper.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addDataFromCache(skeleton: `any`, dataInfo: `ccs.DataInfo`) → `any` | Translate XML export from Dragon Bone flash tool to data, and save them. When you add a new xml, the data already saved will be keeped. |
 | addDataFromFile(filePath: `string`) → `any` | Add armature data from file. |
@@ -1229,13 +1229,13 @@ ccs.dataReaderHelper is a singleton object for reading CocoStudio data
 
 Decorative a display node for Cocos Armature
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/display/CCDecorativeDisplay.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/display/CCDecorativeDisplay.js`
 
-**构造函数**：new ccs.DecorativeDisplay()
+**Constructor**:new ccs.DecorativeDisplay()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | getColliderDetector() → `ccs.ColliderDetector` | Returns collide detector |
@@ -1251,20 +1251,20 @@ Decorative a display node for Cocos Armature
 
 The class use for save display data.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.DisplayData()
+**Constructor**:new ccs.DisplayData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | displayName: `string` | the display name |
 | displayType: `number` | the display type |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | changeDisplayToTexture(displayName: `string`) → `string` | Changes display name to texture type |
 | copy(displayData: `ccs.DisplayData`) → `any` | copy data |
@@ -1274,13 +1274,13 @@ The class use for save display data.
 
 The display manager for CocoStudio Armature bone.
 
-> 继承自 `cc.Class` · 定义于 `src/extensions/cocostudio/armature/display/CCDisplayManager.js`
+> Inherits from `cc.Class` · Defined in `src/extensions/cocostudio/armature/display/CCDisplayManager.js`
 
-**构造函数**：new ccs.DisplayManager(bone: `ccs.Bone`)
+**Constructor**:new ccs.DisplayManager(bone: `ccs.Bone`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addDisplay(display: `ccs.DisplayData \| cc.Node`, index: `number`) → `any` | — |
 | changeDisplayWithIndex(index: `number`, force: `boolean`) → `any` | — |
@@ -1310,13 +1310,13 @@ The display manager for CocoStudio Armature bone.
 
 Event frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.EventFrame()
+**Constructor**:new ccs.EventFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -1328,13 +1328,13 @@ Event frame
 
 Timeline Frame.
 
-> 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.Frame()
+**Constructor**:new ccs.Frame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | apply(percent: `number`) → `any` | Each frame logic |
 | clone() → `ccs.Frame` | to copy object with deep copy. |
@@ -1359,13 +1359,13 @@ Timeline Frame.
 
 FrameData saved the frame data needed for armature animation in this Armature.
 
-> 继承自 `ccs.BaseData` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.BaseData` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.FrameData()
+**Constructor**:new ccs.FrameData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | blendFunc: `any` | the blendFunc of frame. |
 | displayIndex: `number` | the display renderer index. |
@@ -1380,9 +1380,9 @@ FrameData saved the frame data needed for armature animation in this Armature.
 | soundEffect: `string` | the sound effect path. |
 | tweenEasing: `number` | the easing type of frame |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | copy(frameData?: `any`) → `any` | copy data |
 | ctor() → `any` | Construction of ccs.FrameData. |
@@ -1391,13 +1391,13 @@ FrameData saved the frame data needed for armature animation in this Armature.
 
 The frame event class for Armature.
 
-> 定义于 `src/extensions/cocostudio/armature/animation/CCArmatureAnimation.js`
+> Defined in `src/extensions/cocostudio/armature/animation/CCArmatureAnimation.js`
 
-**构造函数**：new ccs.FrameEvent()
+**Constructor**:new ccs.FrameEvent()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | bone: `ccs.Bone` | The bone reference of frame event. |
 | currentFrameIndex: `number` | The index of current frame. |
@@ -1408,13 +1408,13 @@ The frame event class for Armature.
 
 Inner action frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.InnerActionFrame()
+**Constructor**:new ccs.InnerActionFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -1433,13 +1433,13 @@ Inner action frame
 
 MovementBoneData saved the name, delay, frame list of Bone's movement.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.MovementBoneData()
+**Constructor**:new ccs.MovementBoneData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | delay: `number` | the delay of bone's movement. |
 | duration: `number` | the duration of bone's movement. |
@@ -1447,9 +1447,9 @@ MovementBoneData saved the name, delay, frame list of Bone's movement.
 | name: `string` | the name of bone's movement. |
 | scale: `number` | the scale of bone's movement. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addFrameData(frameData: `ccs.FrameData`) → `any` | Adds frame data to frame list. |
 | ctor() → `any` | Construction of ccs.MovementBoneData. |
@@ -1460,13 +1460,13 @@ MovementBoneData saved the name, delay, frame list of Bone's movement.
 
 The movement data information of Cocos Armature.
 
-> 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.MovementData()
+**Constructor**:new ccs.MovementData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | duration: `any` | — |
 | durationTo: `any` | Change to this movement will last durationTo frames. Use this effect can avoid too suddenly changing. |
@@ -1477,9 +1477,9 @@ The movement data information of Cocos Armature.
 | scale: `any` | — |
 | tweenEasing: `any` | Which tween easing effect the movement use |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addMovementBoneData(movBoneData: `ccs.MovementBoneData`) → `any` | add a movement bone data to dictionary |
 | getMovementBoneData(boneName: `any`) → `ccs.MovementBoneData` | add a movement bone data from dictionary by name |
@@ -1488,13 +1488,13 @@ The movement data information of Cocos Armature.
 
 The movement event class for Armature.
 
-> 定义于 `src/extensions/cocostudio/armature/animation/CCArmatureAnimation.js`
+> Defined in `src/extensions/cocostudio/armature/animation/CCArmatureAnimation.js`
 
-**构造函数**：new ccs.MovementEvent()
+**Constructor**:new ccs.MovementEvent()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | armature: `ccs.Armature` | The armature reference of movement event. |
 | movementID: `string` | The ID of movement. |
@@ -1504,11 +1504,11 @@ The movement event class for Armature.
 
 The singleton object that creating object factory, it creates object with class name, and manager the type mapping.
 
-> 定义于 `src/extensions/cocostudio/trigger/ObjectFactory.js`
+> Defined in `src/extensions/cocostudio/trigger/ObjectFactory.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | createGUI(name: `string`) → `ccui.Widget \| null` | Creates ccui widget object. |
 | createObject(className: `string`) → `*` | Creates object with class name. if the the class name without register in type map, it returns null. |
@@ -1519,13 +1519,13 @@ The singleton object that creating object factory, it creates object with class 
 
 The particle display data class.
 
-> 继承自 `ccs.DisplayData` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.DisplayData` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.ParticleDisplayData()
+**Constructor**:new ccs.ParticleDisplayData()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Construction of ccs.ParticleDisplayData |
 
@@ -1533,13 +1533,13 @@ The particle display data class.
 
 Position frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.PositionFrame()
+**Constructor**:new ccs.PositionFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -1555,13 +1555,13 @@ Position frame
 
 The Base Process class for Cocostudio.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/animation/CCProcessBase.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/animation/CCProcessBase.js`
 
-**构造函数**：new ccs.ProcessBase()
+**Constructor**:new ccs.ProcessBase()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | animationInterval: `number` | The animation internal |
 | completed: `boolean` | Indicate whether the process is done |
@@ -1574,9 +1574,9 @@ The Base Process class for Cocostudio.
 | rawDuration: `number` | The duration |
 | tweenEasing: `number` | The tween easing |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Constructor of ccs.ProcessBase |
 | getAnimationInternal() → `number` | Returns animation interval of ccs.ProcessBase |
@@ -1603,13 +1603,13 @@ The Base Process class for Cocostudio.
 
 RelativeData uses to save plist files, armature files, animations and textures for armature data manager.
 
-> 定义于 `src/extensions/cocostudio/armature/utils/CCArmatureDataManager.js`
+> Defined in `src/extensions/cocostudio/armature/utils/CCArmatureDataManager.js`
 
-**构造函数**：new ccs.RelativeData()
+**Constructor**:new ccs.RelativeData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | animations: `any` | — |
 | armatures: `any` | — |
@@ -1620,13 +1620,13 @@ RelativeData uses to save plist files, armature files, animations and textures f
 
 Rotation Frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.RotationFrame()
+**Constructor**:new ccs.RotationFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -1638,13 +1638,13 @@ Rotation Frame
 
 Rotation skew frame
 
-> 继承自 `ccs.SkewFrame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.SkewFrame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.RotationSkewFrame()
+**Constructor**:new ccs.RotationSkewFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | onEnter(nextFrame: `ccs.Frame`) → `any` | the execution of the callback |
@@ -1653,13 +1653,13 @@ Rotation skew frame
 
 Scale frame
 
-> 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.ScaleFrame()
+**Constructor**:new ccs.ScaleFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `ccs.ScaleFrame` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -1674,13 +1674,13 @@ Scale frame
 
 SkeletonNode
 
-> 定义于 `src/extensions/cocostudio/timeline/CCSkeletonNode.js`
+> Defined in `src/extensions/cocostudio/timeline/CCSkeletonNode.js`
 
-**构造函数**：new ccs.SkeletonNode()
+**Constructor**:new ccs.SkeletonNode()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addSkinGroup(groupName: `any`, boneSkinNameMap: `any`) → `any` | — |
 | changeSkins(boneSkinNameMap: `any`) → `any` | — |
@@ -1693,13 +1693,13 @@ SkeletonNode
 
 Skew frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.SkewFrame()
+**Constructor**:new ccs.SkewFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -1713,21 +1713,21 @@ Skew frame
 
 ccs.Bone uses ccs.Skin to displays on screen.
 
-> 继承自 `ccs.Sprite` · 定义于 `src/extensions/cocostudio/armature/display/CCSkin.js`
+> Inherits from `ccs.Sprite` · Defined in `src/extensions/cocostudio/armature/display/CCSkin.js`
 
-**构造函数**：new ccs.Skin(fileName?: `string`, rect?: `cc.Rect`)
+**Constructor**:new ccs.Skin(fileName?: `string`, rect?: `cc.Rect`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | bone: `ccs.Bone` | The bone of the skin |
 | displayName: `string` | The displayed name of skin |
 | skinData: `any` | The data of the skin |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(fileName: `any`, rect: `any`) → `any` | — |
 | getBone() → `null` | Returns the bone reference of ccs.Skin. |
@@ -1745,19 +1745,19 @@ ccs.Bone uses ccs.Skin to displays on screen.
 
 The sprite display data class.
 
-> 继承自 `ccs.DisplayData` · 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Inherits from `ccs.DisplayData` · Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.SpriteDisplayData()
+**Constructor**:new ccs.SpriteDisplayData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | skinData: `ccs.BaseData` | the skin data |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | copy(displayData?: `any`) → `any` | copy data |
 | ctor() → `any` | Construction of ccs.SpriteDisplayData |
@@ -1766,11 +1766,11 @@ The sprite display data class.
 
 ccs.spriteFrameCacheHelper is a singleton object, it's a sprite frame cache helper
 
-> 定义于 `src/extensions/cocostudio/armature/utils/CCSpriteFrameCacheHelper.js`
+> Defined in `src/extensions/cocostudio/armature/utils/CCSpriteFrameCacheHelper.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addSpriteFrameFromFile(plistPath: `any`, imagePath: `any`) → `any` | Adds sprite frame from file |
 | clear() → `any` | Clear the sprite frame cache's data. |
@@ -1780,13 +1780,13 @@ ccs.spriteFrameCacheHelper is a singleton object, it's a sprite frame cache help
 
 The texture data information of Cocos Armature
 
-> 定义于 `src/extensions/cocostudio/armature/datas/CCDatas.js`
+> Defined in `src/extensions/cocostudio/armature/datas/CCDatas.js`
 
-**构造函数**：new ccs.TextureData()
+**Constructor**:new ccs.TextureData()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | contourDataList: `any` | — |
 | height: `any` | — |
@@ -1795,9 +1795,9 @@ The texture data information of Cocos Armature
 | pivotY: `any` | — |
 | width: `any` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addContourData(contourData: `ccs.ContourData`) → `any` | Adds a contourData to contourDataList |
 | getContourData(index: `number`) → `ccs.ContourData` | gets a contourData from contourDataList by index |
@@ -1807,13 +1807,13 @@ The texture data information of Cocos Armature
 
 Texture frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.TextureFrame()
+**Constructor**:new ccs.TextureFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -1826,13 +1826,13 @@ Texture frame
 
 timeline object
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/timeline/Timeline.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/timeline/Timeline.js`
 
-**构造函数**：new ccs.Timeline()
+**Constructor**:new ccs.Timeline()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addFrame(frame: `ccs.Frame`) → `any` | push frame to frame list |
 | clone() → `ccs.Timeline` | to copy object with deep copy. |
@@ -1849,31 +1849,31 @@ timeline object
 
 ## `ccs.TInfo`
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/trigger/ObjectFactory.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/trigger/ObjectFactory.js`
 
-**构造函数**：new ccs.TInfo()
+**Constructor**:new ccs.TInfo()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(c: `any`, f: `any`) → `any` | — |
 
 ## `ccs.TransformHelp`
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/utils/CCTransformHelp.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/utils/CCTransformHelp.js`
 
-**构造函数**：new ccs.TransformHelp()
+**Constructor**:new ccs.TransformHelp()
 
 ## `ccs.triggerManager`
 
 The trigger manager of Cocostudio
 
-> 定义于 `src/extensions/cocostudio/trigger/TriggerMng.js`
+> Defined in `src/extensions/cocostudio/trigger/TriggerMng.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | add(event: `any`, triggerObj: `any`) → `any` | Adds event and trigger object to trigger manager. |
 | addArmatureMovementCallBack(armature: `ccs.Armature`, callFunc: `function`, target: `any`) → `any` | Adds an armature movement callback to manager. |
@@ -1893,13 +1893,13 @@ The trigger manager of Cocostudio
 
 The trigger object of Cocostudio.
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/trigger/TriggerObj.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/trigger/TriggerObj.js`
 
-**构造函数**：new ccs.TriggerObj()
+**Constructor**:new ccs.TriggerObj()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | detect() → `boolean` | Detects trigger's conditions. |
@@ -1915,19 +1915,19 @@ The trigger object of Cocostudio.
 
 The tween class for Armature.
 
-> 继承自 `ccs.ProcessBase` · 定义于 `src/extensions/cocostudio/armature/animation/CCTween.js`
+> Inherits from `ccs.ProcessBase` · Defined in `src/extensions/cocostudio/armature/animation/CCTween.js`
 
-**构造函数**：new ccs.Tween(The: `ccs.Bone`)
+**Constructor**:new ccs.Tween(The: `ccs.Bone`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | animation: `ccs.ArmatureAnimation` | The animation |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | arriveKeyFrame(keyFrameData: `ccs.FrameData`) → `any` | Update display index and process the key frame event when arrived a key frame |
 | ctor(bone?: `any`) → `any` | — |
@@ -1946,21 +1946,21 @@ The tween class for Armature.
 
 ## `ccs.TweenFunction`
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/utils/CCTweenFunction.js`
+> Inherits from `ccs.Class` · Defined in `src/extensions/cocostudio/armature/utils/CCTweenFunction.js`
 
-**构造函数**：new ccs.TweenFunction()
+**Constructor**:new ccs.TweenFunction()
 
 ## `ccs.VisibleFrame`
 
 Visible frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.VisibleFrame()
+**Constructor**:new ccs.VisibleFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor() → `any` | — |
@@ -1972,70 +1972,70 @@ Visible frame
 
 zOrder frame
 
-> 继承自 `ccs.Frame` · 定义于 `src/extensions/cocostudio/timeline/Frame.js`
+> Inherits from `ccs.Frame` · Defined in `src/extensions/cocostudio/timeline/Frame.js`
 
-**构造函数**：new ccs.ZOrderFrame()
+**Constructor**:new ccs.ZOrderFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | getZOrder() → `number` | Gets the zOrder |
 | onEnter(nextFrame: `ccs.Frame`) → `any` | the execution of the callback |
 | setZOrder(zorder: `number`) → `any` | Set the zOrder |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
-| cc.Component.create() → `cc.Component` | Allocates and initializes a component. **已弃用**：since v3.0, please use new construction instead. |
-| ccs.ActionTimeline.create() → `ccs.ActionTimeline` | create new ActionTimeline **已弃用**：v3.0, please use new ccs.ActionTimeline() instead. |
-| ccs.ActionTimelineData.create() → `ccs.ActionTimelineData` | Create new ActionTimelineData. **已弃用**：v3.0, please use new ccs.ActionTimelineData() instead. |
-| ccs.AnchorPointFrame.create() → `ccs.AnchorPointFrame` | Create the AnchorPoint frame **已弃用**：v3.0, please use new ccs.AnchorPointFrame() instead. |
+| cc.Component.create() → `cc.Component` | Allocates and initializes a component. **Deprecated**:since v3.0, please use new construction instead. |
+| ccs.ActionTimeline.create() → `ccs.ActionTimeline` | create new ActionTimeline **Deprecated**:v3.0, please use new ccs.ActionTimeline() instead. |
+| ccs.ActionTimelineData.create() → `ccs.ActionTimelineData` | Create new ActionTimelineData. **Deprecated**:v3.0, please use new ccs.ActionTimelineData() instead. |
+| ccs.AnchorPointFrame.create() → `ccs.AnchorPointFrame` | Create the AnchorPoint frame **Deprecated**:v3.0, please use new ccs.AnchorPointFrame() instead. |
 | ccs.AnimationInfo() → `any` | — |
 | ccs.Armature.CanvasRenderCmd() → `any` | — |
-| ccs.Armature.create(name?: `string`, parentBone?: `ccs.Bone`) → `ccs.Armature` | Allocates an armature, and use the ArmatureData named name in ArmatureDataManager to initializes the armature. **已弃用**：since v3.1, please use new construction instead |
+| ccs.Armature.create(name?: `string`, parentBone?: `ccs.Bone`) → `ccs.Armature` | Allocates an armature, and use the ArmatureData named name in ArmatureDataManager to initializes the armature. **Deprecated**:since v3.1, please use new construction instead |
 | ccs.Armature.WebGLRenderCmd() → `any` | — |
-| ccs.ArmatureAnimation.create() → `ccs.ArmatureAnimation` | Allocates and initializes a ArmatureAnimation. **已弃用**：since v3.1, please use new construction instead |
+| ccs.ArmatureAnimation.create() → `ccs.ArmatureAnimation` | Allocates and initializes a ArmatureAnimation. **Deprecated**:since v3.1, please use new construction instead |
 | ccs.armatureVersion() → `string` | Returns the version of Armature. |
-| ccs.BatchNode.create() → `ccs.BatchNode` | **已弃用**：since v3.1, please use new construction instead |
+| ccs.BatchNode.create() → `ccs.BatchNode` | **Deprecated**:since v3.1, please use new construction instead |
 | ccs.BlendFuncFrame.create() → `any` | — |
 | ccs.Bone.CanvasRenderCmd() → `any` | — |
-| ccs.Bone.create() → `ccs.Bone` | Allocates and initializes a bone. **已弃用**：since v3.1, please use new construction instead |
+| ccs.Bone.create() → `ccs.Bone` | Allocates and initializes a bone. **Deprecated**:since v3.1, please use new construction instead |
 | ccs.Bone.WebGLRenderCmd() → `any` | — |
 | ccs.bounceTime() → `any` | — |
 | ccs.ColliderDetector.create() → `any` | — |
-| ccs.ColorFrame.create() → `ccs.ColorFrame` | Create the Color frame **已弃用**：v3.0, please use new ccs.ColorFrame() instead. |
-| ccs.ComAttribute.create() → `ccs.ComAttribute` | allocates and initializes a ComAttribute. **已弃用**：since v3.0, please use new construction instead. |
-| ccs.ComAudio.create() → `ccs.ComAudio` | allocates and initializes a ComAudio. **已弃用**：since v3.0, please use new construction instead. |
-| ccs.ComController.create() → `ccs.ComController` | Allocates and initializes a ComController. **已弃用**：since v3.0, please use new construction instead. |
+| ccs.ColorFrame.create() → `ccs.ColorFrame` | Create the Color frame **Deprecated**:v3.0, please use new ccs.ColorFrame() instead. |
+| ccs.ComAttribute.create() → `ccs.ComAttribute` | allocates and initializes a ComAttribute. **Deprecated**:since v3.0, please use new construction instead. |
+| ccs.ComAudio.create() → `ccs.ComAudio` | allocates and initializes a ComAudio. **Deprecated**:since v3.0, please use new construction instead. |
+| ccs.ComController.create() → `ccs.ComController` | Allocates and initializes a ComController. **Deprecated**:since v3.0, please use new construction instead. |
 | ccs.ComExtensionData.create() → `any` | — |
-| ccs.ComRender.create() → `ccs.ComRender` | allocates and initializes a ComRender. **已弃用**：since v3.0, please use new construction instead. |
+| ccs.ComRender.create() → `ccs.ComRender` | allocates and initializes a ComRender. **Deprecated**:since v3.0, please use new construction instead. |
 | ccs.DataInfo() → `any` | — |
-| ccs.DecorativeDisplay.create() → `ccs.DecorativeDisplay` | Allocates and initializes a decorative display. **已弃用**：since v3.1, please use new construction instead |
-| ccs.DisplayManager.create(bone: `ccs.Bone`) → `ccs.DisplayManager` | Allocates and initializes a display manager with ccs.Bone. **已弃用**：since v3.1, please use new construction instead |
-| ccs.EventFrame.create() → `ccs.EventFrame` | Create the Event frame **已弃用**：v3.0, please use new ccs.EventFrame() instead. |
+| ccs.DecorativeDisplay.create() → `ccs.DecorativeDisplay` | Allocates and initializes a decorative display. **Deprecated**:since v3.1, please use new construction instead |
+| ccs.DisplayManager.create(bone: `ccs.Bone`) → `ccs.DisplayManager` | Allocates and initializes a display manager with ccs.Bone. **Deprecated**:since v3.1, please use new construction instead |
+| ccs.EventFrame.create() → `ccs.EventFrame` | Create the Event frame **Deprecated**:v3.0, please use new ccs.EventFrame() instead. |
 | ccs.extBezierTo() → `any` | — |
 | ccs.extCircleTo() → `any` | — |
 | ccs.fmodf() → `any` | — |
-| ccs.InnerActionFrame.create() → `ccs.InnerActionFrame` | Create the InnerAction frame **已弃用**：v3.0, please use new ccs.InnerActionFrame() instead. |
+| ccs.InnerActionFrame.create() → `ccs.InnerActionFrame` | Create the InnerAction frame **Deprecated**:v3.0, please use new ccs.InnerActionFrame() instead. |
 | ccs.isSpriteContainPoint() → `any` | — |
 | ccs.load(file: `string`, path?: `string`) → `{node: cc.Node, action: cc.Action}` | Analysis of studio JSON file |
 | ccs.loadWithVisibleSize(file: `string`, path?: `string`) → `{node: cc.Node, action: cc.Action}` | Analysis of studio JSON file and layout ui widgets by visible size. |
-| ccs.PositionFrame.create() → `ccs.PositionFrame` | Create the Position frame **已弃用**：v3.0, please use new ccs.PositionFrame() instead. |
+| ccs.PositionFrame.create() → `ccs.PositionFrame` | Create the Position frame **Deprecated**:v3.0, please use new ccs.PositionFrame() instead. |
 | ccs.registerTriggerClass(className: `string`, func: `function`) → `any` | Registers a trigger class to objectFactory type map. |
-| ccs.RotationFrame.create() → `ccs.RotationFrame` | Create the Rotation frame **已弃用**：v3.0, please use new ccs.RotationFrame() instead. |
-| ccs.RotationSkewFrame.create() → `ccs.RotationSkewFrame` | Create the RotationSkew frame **已弃用**：v3.0, please use new ccs.RotationSkewFrame() instead. |
-| ccs.ScaleFrame.create() → `ccs.ScaleFrame` | Create the Scale frame **已弃用**：v3.0, please use new ccs.ScaleFrame() instead. |
+| ccs.RotationFrame.create() → `ccs.RotationFrame` | Create the Rotation frame **Deprecated**:v3.0, please use new ccs.RotationFrame() instead. |
+| ccs.RotationSkewFrame.create() → `ccs.RotationSkewFrame` | Create the RotationSkew frame **Deprecated**:v3.0, please use new ccs.RotationSkewFrame() instead. |
+| ccs.ScaleFrame.create() → `ccs.ScaleFrame` | Create the Scale frame **Deprecated**:v3.0, please use new ccs.ScaleFrame() instead. |
 | ccs.sendEvent(event: `number`) → `any` | Sends event by trigger manager. |
-| ccs.SkewFrame.create() → `ccs.SkewFrame` | Create the Skew frame **已弃用**：v3.0, please use new ccs.SkewFrame() instead. |
+| ccs.SkewFrame.create() → `ccs.SkewFrame` | Create the Skew frame **Deprecated**:v3.0, please use new ccs.SkewFrame() instead. |
 | ccs.Skin.CanvasRenderCmd() → `any` | — |
-| ccs.Skin.create(fileName?: `string`, rect?: `cc.Rect`) → `ccs.Skin` | allocates and initializes a skin. **已弃用**：since v3.1, please use new construction instead |
-| ccs.Skin.createWithSpriteFrameName(spriteFrameName: `string`) → `ccs.Skin` | allocates and initializes a skin. **已弃用**：since v3.1, please use new construction instead |
+| ccs.Skin.create(fileName?: `string`, rect?: `cc.Rect`) → `ccs.Skin` | allocates and initializes a skin. **Deprecated**:since v3.1, please use new construction instead |
+| ccs.Skin.createWithSpriteFrameName(spriteFrameName: `string`) → `ccs.Skin` | allocates and initializes a skin. **Deprecated**:since v3.1, please use new construction instead |
 | ccs.Skin.WebGLRenderCmd() → `any` | — |
-| ccs.TextureFrame.create() → `ccs.TextureFrame` | Create the Texture frame **已弃用**：v3.0, please use new ccs.TextureFrame() instead. |
-| ccs.Timeline.create() → `ccs.Timeline` | Create the Timeline **已弃用**：v3.0, please use new ccs.Timeline() instead. |
+| ccs.TextureFrame.create() → `ccs.TextureFrame` | Create the Texture frame **Deprecated**:v3.0, please use new ccs.TextureFrame() instead. |
+| ccs.Timeline.create() → `ccs.Timeline` | Create the Timeline **Deprecated**:v3.0, please use new ccs.Timeline() instead. |
 | ccs.TransformHelp.matrixToNode(matrix: `cc.AffineTransform`, node: `ccs.BaseData`) → `any` | — |
 | ccs.TransformHelp.nodeConcat(target: `ccs.BaseData`, source: `ccs.BaseData`) → `any` | — |
 | ccs.TransformHelp.nodeSub(target: `ccs.BaseData`, source: `ccs.BaseData`) → `any` | — |
@@ -2045,7 +2045,7 @@ zOrder frame
 | ccs.TransformHelp.transformToParent() → `any` | — |
 | ccs.TransformHelp.transformToParentWithoutScale() → `any` | — |
 | ccs.TriggerObj.create() → `any` | — |
-| ccs.Tween.create(bone: `ccs.Bone`) → `ccs.Tween` | Allocates and initializes a ArmatureAnimation. **已弃用**：since v3.1, please use new construction instead |
+| ccs.Tween.create(bone: `ccs.Bone`) → `ccs.Tween` | Allocates and initializes a ArmatureAnimation. **Deprecated**:since v3.1, please use new construction instead |
 | ccs.TweenFunction.backEaseIn() → `any` | — |
 | ccs.TweenFunction.backEaseInOut() → `any` | — |
 | ccs.TweenFunction.backEaseOut() → `any` | — |
@@ -2085,12 +2085,12 @@ zOrder frame
 | ccs.TweenFunction.sineEaseInOut() → `any` | — |
 | ccs.TweenFunction.sineEaseOut() → `any` | — |
 | ccs.TweenFunction.tweenTo() → `any` | — |
-| ccs.VisibleFrame.create() → `ccs.VisibleFrame` | Create the visible frame **已弃用**：v3.0, please use new ccs.VisibleFrame() instead. |
-| ccs.ZOrderFrame.create() → `ccs.ZOrderFrame` | Create the ZOrder frame **已弃用**：v3.0, please use new ccs.ZOrderFrame() instead. |
+| ccs.VisibleFrame.create() → `ccs.VisibleFrame` | Create the visible frame **Deprecated**:v3.0, please use new ccs.VisibleFrame() instead. |
+| ccs.ZOrderFrame.create() → `ccs.ZOrderFrame` | Create the ZOrder frame **Deprecated**:v3.0, please use new ccs.ZOrderFrame() instead. |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `ccs` | `any` | The main namespace of Cocostudio, all classes, functions, properties and constants of Spine are defined in this namespace |
 | `ccs._load` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |

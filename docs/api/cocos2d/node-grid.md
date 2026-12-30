@@ -1,10 +1,10 @@
-# 节点网格 Node Grid
+# Node Grid
 
-源码目录：`src/cocos2d/node-grid/` · 类 1 个 · 函数 2 个 · 常量/变量 0 个
+Source: `src/cocos2d/node-grid/` · classes 1 · functions 2 · constants / vars 0
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.NodeGrid](#ccnodegrid) | `—` | NodeGrid class is a class serves as a decorator of cc.Node, |
 
@@ -12,20 +12,20 @@
 
 NodeGrid class is a class serves as a decorator of cc.Node,
 
-> 定义于 `src/cocos2d/node-grid/CCNodeGrid.js`
+> Defined in `src/cocos2d/node-grid/CCNodeGrid.js`
 
-**构造函数**：new cc.NodeGrid()
+**Constructor**:new cc.NodeGrid()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | grid: `cc.GridBase` | Grid object that is used when applying effects |
 | target: `cc.Node` | Target |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(rect: `any`) → `any` | — |
 | getGrid() → `cc.GridBase` | Gets the grid object. |
@@ -34,9 +34,9 @@ NodeGrid class is a class serves as a decorator of cc.Node,
 | setGridRect(rect: `cc.Rect`) → `any` | — |
 | setTarget(target: `cc.Node`) → `any` | Set the target |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
-| cc.NodeGrid.create() → `cc.NodeGrid` | Creates a NodeGrid. **已弃用**：since v3.0 please new cc.NodeGrid instead. |
+| cc.NodeGrid.create() → `cc.NodeGrid` | Creates a NodeGrid. **Deprecated**:since v3.0 please new cc.NodeGrid instead. |
 | cc.NodeGrid.WebGLRenderCmd() → `any` | — |

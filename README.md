@@ -23,16 +23,16 @@ A Web-only 2D game engine project based on Cocos2d-html5. It targets browsers ex
         extensions/      Extension modules
         external/        Third-party libraries
     @types/              TypeScript declarations (1:1 with src/)
-    docs/                VitePress documentation (API in docs/api/)
+    docs/                VitePress documentation (English default; zh/ Chinese translation)
     scripts/             Build, generation and integrity-check scripts
     licenses/            Third-party license files
     LICENSE              MIT license for cocos2djs
 
 ## Documentation
 
-Online documentation: <https://rpgsharp.github.io/cocos2djs/>
+Online documentation: <https://rpgsharp.github.io/cocos2djs/> ([简体中文](https://rpgsharp.github.io/cocos2djs/zh/))
 
-Documentation is built with VitePress and deployed by GitHub Actions on pushes to `develop`. Bun is used as the package manager and bundler (`bun.lock`):
+Documentation is bilingual: English is the default and baseline, and the Chinese edition under `/zh/` is translated from it. It is built with VitePress and deployed by GitHub Actions on pushes to `develop`. Bun is used as the package manager and bundler (`bun.lock`):
 
     bun install
     bun run docs:dev      # local dev server
@@ -44,7 +44,7 @@ Documentation is built with VitePress and deployed by GitHub Actions on pushes t
     bun run build         # bundle engine into cocos2d.js (optional modules: bun scripts/build-cocos2d.mjs cocos2d ccui)
     bun run check         # verify src/@types 1:1 mapping, module references and JS syntax
     bun run types:gen     # regenerate @types/ from src/ JSDoc
-    bun run docs:api      # regenerate docs/api/ from the source model
+    bun run docs:api      # regenerate English docs/api/ and Chinese docs/zh/api/
 
 `cocos2d.js` and `scripts/.model-stats.json` are generated artifacts and ignored by Git.
 

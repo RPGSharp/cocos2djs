@@ -1,10 +1,10 @@
-# 视差 Parallax
+# Parallax
 
-源码目录：`src/cocos2d/parallax/` · 类 2 个 · 函数 4 个 · 常量/变量 0 个
+Source: `src/cocos2d/parallax/` · classes 2 · functions 4 · constants / vars 0
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.ParallaxNode](#ccparallaxnode) | `cc.Node` | cc.ParallaxNode: A node that simulates a parallax scroller |
 | [cc.PointObject](#ccpointobject) | `cc.Class` | Parallax Object. |
@@ -13,19 +13,19 @@
 
 cc.ParallaxNode: A node that simulates a parallax scroller
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/parallax/CCParallaxNode.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/parallax/CCParallaxNode.js`
 
-**构造函数**：new cc.ParallaxNode()
+**Constructor**:new cc.ParallaxNode()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | parallaxArray: `any[]` | Parallax nodes array |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child?: `any`, z?: `any`, ratio?: `any`, offset?: `any`) → `any` | Adds a child to the container with a z-order, a parallax ratio and a position offset |
 | ctor() → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
@@ -38,13 +38,13 @@ cc.ParallaxNode: A node that simulates a parallax scroller
 
 Parallax Object.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/parallax/CCParallaxNode.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/parallax/CCParallaxNode.js`
 
-**构造函数**：new cc.PointObject()
+**Constructor**:new cc.PointObject()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(ratio: `any`, offset: `any`) → `any` | — |
 | getChild() → `cc.Node` | Gets the child. |
@@ -55,11 +55,11 @@ Parallax Object.
 | setOffset(value: `cc.Point`) → `any` | Set the offset. |
 | setRatio(value: `cc.Point`) → `any` | Set the ratio. |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.ParallaxNode.CanvasRenderCmd() → `any` | — |
-| cc.ParallaxNode.create() → `cc.ParallaxNode` | Create new parallax node. **已弃用**：since v3.0 please use new cc.ParallaxNode() instead. |
+| cc.ParallaxNode.create() → `cc.ParallaxNode` | Create new parallax node. **Deprecated**:since v3.0 please use new cc.ParallaxNode() instead. |
 | cc.ParallaxNode.WebGLRenderCmd() → `any` | — |
-| cc.PointObject.create(ratio: `cc.Point`, offset: `cc.Point`) → `cc.PointObject` | Create a object to stored parallax data. **已弃用**：since v3.0 please use new cc.PointObject() instead. |
+| cc.PointObject.create(ratio: `cc.Point`, offset: `cc.Point`) → `cc.PointObject` | Create a object to stored parallax data. **Deprecated**:since v3.0 please use new cc.PointObject() instead. |

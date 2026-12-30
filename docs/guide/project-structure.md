@@ -1,60 +1,62 @@
-# 目录结构与模块
+# Project Structure & Modules
 
-## 目录结构
+## Directory Layout
 
 ```text
 .
-├── index.html           Web 入口页面
-├── project.json         引擎与游戏脚本配置（engineDir: "src/"）
-├── main.js              游戏启动脚本
-├── resource.js          示例资源清单
-├── myApp.js             示例场景
-├── res/                 示例资源
-├── src/                 全部引擎源码
-│   ├── CCBoot.js        引导与模块加载器
-│   ├── CCDebugger.js    调试与日志
-│   ├── Base64Images.js  内置图片数据
-│   ├── moduleConfig.json 模块与脚本加载清单
-│   ├── cocos2d/         引擎核心模块
-│   ├── extensions/      扩展模块
-│   └── external/        第三方库
-├── @types/              与 src/ 1:1 对应的 TypeScript 声明
-│   └── index.d.ts       声明汇总入口
-├── docs/                VitePress 文档（API 位于 docs/api/）
-├── licenses/            第三方许可证
-├── LICENSE              本项目 MIT 协议
-├── tsconfig.json        TypeScript 声明校验配置
-└── package.json         TS 入口与文档脚本
+├── index.html           Web entry page
+├── project.json         Engine and game script config (engineDir: "src/")
+├── main.js              Game bootstrap script
+├── resource.js          Example asset manifest
+├── myApp.js             Example game scene
+├── res/                 Example assets
+├── src/                 All engine source
+│   ├── CCBoot.js        Bootstrapping and loader
+│   ├── CCDebugger.js    Debugging and logging
+│   ├── Base64Images.js  Embedded image data
+│   ├── moduleConfig.json Module and script load list
+│   ├── cocos2d/         Engine core modules
+│   ├── extensions/      Extension modules
+│   └── external/        Third-party libraries
+├── @types/              TypeScript declarations (1:1 with src/)
+├── docs/                VitePress documentation (English baseline; zh/ for Chinese)
+├── scripts/             Build, generation and integrity-check scripts
+├── licenses/            Third-party license files
+├── LICENSE              Project MIT license
+├── tsconfig.json        TypeScript declaration check config
+└── package.json         Bun scripts and package metadata
 ```
 
-## 引导流程
+## Bootstrap Flow
 
-`src/CCBoot.js` 负责：
+`src/CCBoot.js` performs the following steps:
 
-1. 读取 `project.json`（或外部传入的配置），默认 `engineDir` 为 `src`。
-2. 读取 `src/moduleConfig.json`，将 `modules` 展开为有序的脚本列表。
-3. 依次加载引擎脚本，再加载 `jsList` 中的游戏脚本。
-4. 调用 `cc.game.onStart` 启动渲染与场景循环。
+1. Reads `project.json` (or an externally supplied config); `engineDir` defaults to `src`.
+2. Reads `src/moduleConfig.json` and expands `modules` into an ordered script list.
+3. Loads engine scripts in order, then loads the game scripts listed in `jsList`.
+4. Calls `cc.game.onStart` to start rendering and the scene loop.
 
-## 模块清单
+If a prebuilt single-file engine (`cocos2d.js`) is loaded instead, `cc.Class` is already defined and step 2–3 are skipped; only `jsList` is loaded.
 
-`src/moduleConfig.json` 的 `module` 字段定义了模块依赖与脚本路径，路径均相对 `engineDir`（即 `src/`）：
+## Module List
 
-| 分组 | 模块 |
+The `module` object in `src/moduleConfig.json` defines module dependencies and script paths relative to `engineDir` (`src/`):
+
+| Group | Modules |
 | --- | --- |
-| 核心 | `core`, `actions`, `actions3d`, `audio`, `clipping-nodes`, `compression`, `effects`, `kazmath`, `kazmathSIMD`, `labels`, `menus`, `motion-streak`, `node-grid`, `parallax`, `particle`, `physics`, `progress-timer`, `render-texture`, `shaders`, `shape-nodes`, `text-input`, `tilemap`, `transitions`, `base4webgl`, `cocos2d` |
-| 扩展 | `ccbreader`, `ccpool`, `ccui`, `cocostudio`, `editbox`, `gui`, `runtime`, `spine`, `pluginx`, `extensions` |
-| 第三方 | `box2d`, `chipmunk`, `gaf`, `socketio`, `external` |
+| Core | `core`, `actions`, `actions3d`, `audio`, `clipping-nodes`, `compression`, `effects`, `kazmath`, `kazmathSIMD`, `labels`, `menus`, `motion-streak`, `node-grid`, `parallax`, `particle`, `physics`, `progress-timer`, `render-texture`, `shaders`, `shape-nodes`, `text-input`, `tilemap`, `transitions`, `base4webgl`, `cocos2d` |
+| Extensions | `ccbreader`, `ccpool`, `ccui`, `cocostudio`, `editbox`, `gui`, `runtime`, `spine`, `pluginx`, `extensions` |
+| Third-party | `box2d`, `chipmunk`, `gaf`, `socketio`, `external` |
 
-`cocos2d` 与 `extensions` 是聚合模块，会自动纳入各自的子模块；`core` 始终会被加载。
+`cocos2d` and `extensions` are aggregate modules that include their submodules; `core` is always loaded.
 
-## 与 @types/ 的对应
+## Correspondence with @types/
 
-`src/` 下每个 `.js` 文件在 `@types/` 中都有同相对路径的 `.d.ts` 文件，例如：
+Every `.js` file under `src/` has a `.d.ts` file at the same relative path under `@types/`, for example:
 
 ```text
 src/cocos2d/core/base-nodes/CCNode.js
 @types/cocos2d/core/base-nodes/CCNode.d.ts
 ```
 
-`@types/index.d.ts` 通过 `/// <reference path="..." />` 汇总所有声明，详见 [TypeScript 支持](/guide/typescript)。
+`@types/index.d.ts` aggregates all declarations via `/// <reference path="..." />`. See [TypeScript Support](/guide/typescript).

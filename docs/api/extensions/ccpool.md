@@ -1,20 +1,20 @@
-# 对象池 CCPool
+# Object Pool
 
-源码目录：`src/extensions/ccpool/` · 类 1 个 · 函数 0 个 · 常量/变量 0 个
+Source: `src/extensions/ccpool/` · classes 1 · functions 0 · constants / vars 0
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.pool](#ccpool) | `—` | — |
 
 ## `cc.pool`
 
-> 定义于 `src/extensions/ccpool/CCPool.js`
+> Defined in `src/extensions/ccpool/CCPool.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | drainAllPools() → `any` | remove all objs in pool and reset the pool |
 | getFromPool(objClass/*: `any`, args*/: `any`) → `*` | Get the obj from pool |

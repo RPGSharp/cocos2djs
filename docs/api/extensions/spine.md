@@ -1,23 +1,23 @@
-# Spine 骨骼动画
+# Spine
 
-源码目录：`src/extensions/spine/` · 类 2 个 · 函数 6 个 · 常量/变量 4 个
+Source: `src/extensions/spine/` · classes 2 · functions 6 · constants / vars 4
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [sp.Skeleton](#spskeleton) | `cc.Node` | — |
 | [sp.SkeletonAnimation](#spskeletonanimation) | `sp.Skeleton` | The skeleton animation of spine. It updates animation's state and skeleton's world transform. |
 
 ## `sp.Skeleton`
 
-> 继承自 `cc.Node` · 定义于 `src/extensions/spine/CCSkeleton.js`
+> Inherits from `cc.Node` · Defined in `src/extensions/spine/CCSkeleton.js`
 
-**构造函数**：new sp.Skeleton()
+**Constructor**:new sp.Skeleton()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(skeletonDataFile?: `any`, atlasFile?: `any`, scale?: `any`) → `any` | The constructor of sp.Skeleton. override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | findBone(boneName: `string`) → `sp.spine.Bone` | Finds a bone by name. This does a string comparison for every bone. |
@@ -54,13 +54,13 @@
 
 The skeleton animation of spine. It updates animation's state and skeleton's world transform.
 
-> 继承自 `sp.Skeleton` · 定义于 `src/extensions/spine/CCSkeletonAnimation.js`
+> Inherits from `sp.Skeleton` · Defined in `src/extensions/spine/CCSkeletonAnimation.js`
 
-**构造函数**：new sp.SkeletonAnimation()
+**Constructor**:new sp.SkeletonAnimation()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addAnimation(trackIndex: `number`, name: `string`, loop: `boolean`, delay?: `number`) → `sp.spine.TrackEntry \| null` | Adds an animation to be played delay seconds after the current or last queued animation. |
 | clearTrack(trackIndex: `number`) → `any` | Clears track of animation state by trackIndex. |
@@ -87,22 +87,22 @@ The skeleton animation of spine. It updates animation's state and skeleton's wor
 | setTrackStartListener(entry: `any`, listener: `any`) → `any` | — |
 | update(dt: `number`) → `any` | Update will be called automatically every frame if "scheduleUpdate" is called when the node is "live". |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | sp.Skeleton.CanvasRenderCmd() → `any` | — |
-| sp.Skeleton.create(skeletonDataFile: `spine.SkeletonData \| string`, atlasFile: `string \| spine.Atlas \| spine.SkeletonData`, scale?: `number`) → `sp.Skeleton` | Creates a skeleton object. **已弃用**：since v3.0, please use new sp.Skeleton(skeletonDataFile, atlasFile, scale) instead. |
+| sp.Skeleton.create(skeletonDataFile: `spine.SkeletonData \| string`, atlasFile: `string \| spine.Atlas \| spine.SkeletonData`, scale?: `number`) → `sp.Skeleton` | Creates a skeleton object. **Deprecated**:since v3.0, please use new sp.Skeleton(skeletonDataFile, atlasFile, scale) instead. |
 | sp.Skeleton.WebGLRenderCmd() → `any` | — |
 | sp.SkeletonTexture() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | sp.TrackEntryListeners() → `any` | — |
 | sp.TrackEntryListeners.getListeners() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `sp` | `any` | The main namespace of Spine, all classes, functions, properties and constants of Spine are defined in this namespace |
 | `sp._atlasLoader` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | `sp.ANIMATION_EVENT_TYPE` | `{START: number, END: number, COMPLETE: number, EVENT: number}` | The event type of spine skeleton animation. It contains event types: START(0), END(1), COMPLETE(2), EVENT(3). |
-| `sp.SkeletonAnimation.createWithJsonFile` | `any` | Creates a skeleton animation object. **已弃用**：since v3.0, please use new sp.SkeletonAnimation(skeletonDataFile, atlasFile, scale) instead. |
+| `sp.SkeletonAnimation.createWithJsonFile` | `any` | Creates a skeleton animation object. **Deprecated**:since v3.0, please use new sp.SkeletonAnimation(skeletonDataFile, atlasFile, scale) instead. |

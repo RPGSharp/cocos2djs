@@ -1,10 +1,10 @@
-# 粒子 Particle
+# Particle
 
-源码目录：`src/cocos2d/particle/` · 类 20 个 · 函数 18 个 · 常量/变量 14 个
+Source: `src/cocos2d/particle/` · classes 20 · functions 18 · constants / vars 14
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.Particle](#ccparticle) | `—` | Structure that contains the values of each particle |
 | [cc.Particle.ModeA](#ccparticlemodea) | `—` | Mode A: gravity, direction, radial accel, tangential accel |
@@ -31,13 +31,13 @@
 
 Structure that contains the values of each particle
 
-> 定义于 `src/cocos2d/particle/CCParticleSystem.js`
+> Defined in `src/cocos2d/particle/CCParticleSystem.js`
 
-**构造函数**：new cc.Particle(pos?: `cc.Point`, startPos?: `cc.Point`, color?: `cc.Color`, deltaColor?: `cc.Color`, size?: `cc.Size`, deltaSize?: `cc.Size`, rotation?: `number`, deltaRotation?: `number`, timeToLive?: `number`, atlasIndex?: `number`, modeA?: `cc.Particle.ModeA`, modeB?: `cc.Particle.ModeA`)
+**Constructor**:new cc.Particle(pos?: `cc.Point`, startPos?: `cc.Point`, color?: `cc.Color`, deltaColor?: `cc.Color`, size?: `cc.Size`, deltaSize?: `cc.Size`, rotation?: `number`, deltaRotation?: `number`, timeToLive?: `number`, atlasIndex?: `number`, modeA?: `cc.Particle.ModeA`, modeB?: `cc.Particle.ModeA`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | atlasIndex: `any` | — |
 | color: `any` | — |
@@ -58,13 +58,13 @@ Structure that contains the values of each particle
 
 Mode A: gravity, direction, radial accel, tangential accel
 
-> 定义于 `src/cocos2d/particle/CCParticleSystem.js`
+> Defined in `src/cocos2d/particle/CCParticleSystem.js`
 
-**构造函数**：new cc.Particle.ModeA(dir: `cc.Point`, radialAccel: `number`, tangentialAccel: `number`)
+**Constructor**:new cc.Particle.ModeA(dir: `cc.Point`, radialAccel: `number`, tangentialAccel: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | dir: `any` | — |
 | radialAccel: `any` | — |
@@ -74,13 +74,13 @@ Mode A: gravity, direction, radial accel, tangential accel
 
 Mode B: radius mode
 
-> 定义于 `src/cocos2d/particle/CCParticleSystem.js`
+> Defined in `src/cocos2d/particle/CCParticleSystem.js`
 
-**构造函数**：new cc.Particle.ModeB(angle: `number`, degreesPerSecond: `number`, radius: `number`, deltaRadius: `number`)
+**Constructor**:new cc.Particle.ModeB(angle: `number`, degreesPerSecond: `number`, radius: `number`, deltaRadius: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | angle: `any` | — |
 | degreesPerSecond: `any` | — |
@@ -89,20 +89,20 @@ Mode B: radius mode
 
 ## `cc.ParticleBatchNode`
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleBatchNode.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleBatchNode.js`
 
-**构造函数**：new cc.ParticleBatchNode(fileImage: `string \| cc.Texture2D`, capacity: `number`)
+**Constructor**:new cc.ParticleBatchNode(fileImage: `string \| cc.Texture2D`, capacity: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | texture: `cc.Texture2D \| HTMLImageElement \| HTMLCanvasElement` | The used texture |
 | textureAtlas: `cc.TextureAtlas` | The texture atlas used for drawing the quads |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child?: `any`, zOrder?: `any`, tag?: `any`) → `any` | Add a child into the cc.ParticleBatchNode |
 | ctor(fileImage?: `any`, capacity?: `any`) → `any` | initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles |
@@ -127,13 +127,13 @@ Mode B: radius mode
 
 An explosion particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleExplosion()
+**Constructor**:new cc.ParticleExplosion()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleExplosion's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize an explosion particle system with number Of Particles |
@@ -142,13 +142,13 @@ An explosion particle system
 
 A fire particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleFire()
+**Constructor**:new cc.ParticleFire()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleFire's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a fire particle system with number Of Particles |
@@ -157,13 +157,13 @@ A fire particle system
 
 A fireworks particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleFireworks()
+**Constructor**:new cc.ParticleFireworks()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleFireworks's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a fireworks particle system with number Of Particles |
@@ -172,13 +172,13 @@ A fireworks particle system
 
 A flower particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleFlower()
+**Constructor**:new cc.ParticleFlower()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleFlower's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a flower particle system with number Of Particles |
@@ -187,13 +187,13 @@ A flower particle system
 
 A galaxy particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleGalaxy()
+**Constructor**:new cc.ParticleGalaxy()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleGalaxy's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a galaxy particle system with number Of Particles |
@@ -202,13 +202,13 @@ A galaxy particle system
 
 A meteor particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleMeteor()
+**Constructor**:new cc.ParticleMeteor()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleMeteor's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a meteor particle system with number Of Particles |
@@ -217,13 +217,13 @@ A meteor particle system
 
 A rain particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleRain()
+**Constructor**:new cc.ParticleRain()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleRain's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a rain particle system with number Of Particles |
@@ -232,13 +232,13 @@ A rain particle system
 
 A smoke particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleSmoke()
+**Constructor**:new cc.ParticleSmoke()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleSmoke's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a smoke particle system with number Of Particles |
@@ -247,13 +247,13 @@ A smoke particle system
 
 A snow particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleSnow()
+**Constructor**:new cc.ParticleSnow()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleSnow's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a snow particle system with number Of Particles |
@@ -262,13 +262,13 @@ A snow particle system
 
 A spiral particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleSpiral()
+**Constructor**:new cc.ParticleSpiral()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleSpiral's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a spiral particle system with number Of Particles |
@@ -277,26 +277,26 @@ A spiral particle system
 
 A sun particle system
 
-> 继承自 `cc.ParticleSystem` · 定义于 `src/cocos2d/particle/CCParticleExamples.js`
+> Inherits from `cc.ParticleSystem` · Defined in `src/cocos2d/particle/CCParticleExamples.js`
 
-**构造函数**：new cc.ParticleSun()
+**Constructor**:new cc.ParticleSun()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.ParticleSun's constructor. |
 | initWithTotalParticles(numberOfParticles: `number`) → `boolean` | initialize a sun particle system with number Of Particles |
 
 ## `cc.ParticleSystem`
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/particle/CCParticleSystem.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/particle/CCParticleSystem.js`
 
-**构造函数**：new cc.ParticleSystem()
+**Constructor**:new cc.ParticleSystem()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | active: `boolean` | Indicate whether the particle system is activated. |
 | angle: `number` | Angle of each particle setter. |
@@ -345,9 +345,9 @@ A sun particle system
 | texture: `cc.Texture2D \| HTMLImageElement \| HTMLCanvasElement` | Texture of Particle System. |
 | totalParticles: `number` | Maximum particles of the system. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addParticle() → `boolean` | Add a particle to the emitter |
 | clone() → `cc.ParticleSystem` | to copy object with deep copy. |
@@ -475,13 +475,13 @@ A sun particle system
 
 Mode A: gravity, direction, radial accel, tangential accel
 
-> 定义于 `src/cocos2d/particle/CCParticleSystem.js`
+> Defined in `src/cocos2d/particle/CCParticleSystem.js`
 
-**构造函数**：new cc.ParticleSystem.ModeA(gravity?: `cc.Point`, speed?: `number`, speedVar?: `number`, tangentialAccel?: `number`, tangentialAccelVar?: `number`, radialAccel?: `number`, radialAccelVar?: `number`, rotationIsDir?: `boolean`)
+**Constructor**:new cc.ParticleSystem.ModeA(gravity?: `cc.Point`, speed?: `number`, speedVar?: `number`, tangentialAccel?: `number`, tangentialAccelVar?: `number`, radialAccel?: `number`, radialAccelVar?: `number`, rotationIsDir?: `boolean`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | gravity: `any` | Gravity value. Only available in 'Gravity' mode. |
 | radialAccel: `any` | radial acceleration of each particle. Only available in 'Gravity' mode. |
@@ -496,13 +496,13 @@ Mode A: gravity, direction, radial accel, tangential accel
 
 Mode B: radius mode
 
-> 定义于 `src/cocos2d/particle/CCParticleSystem.js`
+> Defined in `src/cocos2d/particle/CCParticleSystem.js`
 
-**构造函数**：new cc.ParticleSystem.ModeB(startRadius?: `number`, startRadiusVar?: `number`, endRadius?: `number`, endRadiusVar?: `number`, rotatePerSecond?: `number`, rotatePerSecondVar?: `number`)
+**Constructor**:new cc.ParticleSystem.ModeB(startRadius?: `number`, startRadiusVar?: `number`, endRadius?: `number`, endRadiusVar?: `number`, rotatePerSecond?: `number`, rotatePerSecondVar?: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | endRadius: `any` | The ending radius of the particles. Only available in 'Radius' mode. |
 | endRadiusVar: `any` | The ending radius variance of the particles. Only available in 'Radius' mode. |
@@ -515,13 +515,13 @@ Mode B: radius mode
 
 A png file reader
 
-> 定义于 `src/cocos2d/particle/CCPNGReader.js`
+> Defined in `src/cocos2d/particle/CCPNGReader.js`
 
-**构造函数**：new cc.PNGReader()
+**Constructor**:new cc.PNGReader()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | copyToImageData(imageData: `any`, pixels: `any`) → `any` | — |
 | ctor(data: `any`) → `any` | — |
@@ -536,11 +536,11 @@ A png file reader
 
 cc.tiffReader is a singleton object, it's a tiff file reader, it can parse byte array to draw into a canvas
 
-> 定义于 `src/cocos2d/particle/CCTIFFReader.js`
+> Defined in `src/cocos2d/particle/CCTIFFReader.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkLittleEndian() → `any` | — |
 | clampColorSample(colorSample: `any`, bitsPerSample: `any`) → `any` | — |
@@ -557,32 +557,32 @@ cc.tiffReader is a singleton object, it's a tiff file reader, it can parse byte 
 | parseFileDirectory(byteOffset: `any`) → `any` | — |
 | parseTIFF(tiffData: `any[]`, canvas: `HTMLCanvasElement`) → `*` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.ParticleBatchNode.CanvasRenderCmd() → `any` | cc.ParticleBatchNode's rendering objects of Canvas |
-| cc.ParticleBatchNode.create(fileImage: `string \| cc.Texture2D`, capacity: `number`) → `cc.ParticleBatchNode` | initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles **已弃用**：since v3.0 please use new cc.ParticleBatchNode(filename, capacity) instead. |
+| cc.ParticleBatchNode.create(fileImage: `string \| cc.Texture2D`, capacity: `number`) → `cc.ParticleBatchNode` | initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles **Deprecated**:since v3.0 please use new cc.ParticleBatchNode(filename, capacity) instead. |
 | cc.ParticleBatchNode.WebGLRenderCmd() → `any` | cc.ParticleBatchNode's rendering objects of WebGL |
-| cc.ParticleExplosion.create() → `cc.ParticleExplosion` | Create an explosion particle system **已弃用**：since v3.0 please use new cc.ParticleExplosion() instead. |
-| cc.ParticleFire.create() → `cc.ParticleFire` | Create a fire particle system **已弃用**：since v3.0 please use new cc.ParticleFire() instead |
-| cc.ParticleFireworks.create() → `cc.ParticleFireworks` | Create a fireworks particle system **已弃用**：since v3.0 please use new cc.ParticleFireworks() instead. |
-| cc.ParticleFlower.create() → `cc.ParticleFlower` | Create a flower particle system **已弃用**：since v3.0 please use new cc.ParticleFlower() instead. |
-| cc.ParticleGalaxy.create() → `cc.ParticleGalaxy` | Create a galaxy particle system **已弃用**：since v3.0 please use new cc.OarticleGalaxy() instead. |
-| cc.ParticleMeteor.create() → `cc.ParticleMeteor` | Create a meteor particle system **已弃用**：since v3.0 please use new cc.ParticleMeteor() instead. |
-| cc.ParticleRain.create() → `cc.ParticleRain` | Create a rain particle system **已弃用**：since v3.0 please use cc.ParticleRain() instead. |
-| cc.ParticleSmoke.create() → `cc.ParticleSmoke` | Create a smoke particle system **已弃用**：since v3.0 please use new cc.ParticleSmoke() instead. |
-| cc.ParticleSnow.create() → `cc.ParticleSnow` | Create a snow particle system **已弃用**：since v3.0 please use new cc.ParticleSnow() instead. |
-| cc.ParticleSpiral.create() → `cc.ParticleSpiral` | Create a spiral particle system **已弃用**：since v3.0 please use new cc.ParticleSpiral() instead. |
-| cc.ParticleSun.create() → `cc.ParticleSun` | Create a sun particle system **已弃用**：since v3.0 please use new cc.ParticleSun() instead. |
+| cc.ParticleExplosion.create() → `cc.ParticleExplosion` | Create an explosion particle system **Deprecated**:since v3.0 please use new cc.ParticleExplosion() instead. |
+| cc.ParticleFire.create() → `cc.ParticleFire` | Create a fire particle system **Deprecated**:since v3.0 please use new cc.ParticleFire() instead |
+| cc.ParticleFireworks.create() → `cc.ParticleFireworks` | Create a fireworks particle system **Deprecated**:since v3.0 please use new cc.ParticleFireworks() instead. |
+| cc.ParticleFlower.create() → `cc.ParticleFlower` | Create a flower particle system **Deprecated**:since v3.0 please use new cc.ParticleFlower() instead. |
+| cc.ParticleGalaxy.create() → `cc.ParticleGalaxy` | Create a galaxy particle system **Deprecated**:since v3.0 please use new cc.OarticleGalaxy() instead. |
+| cc.ParticleMeteor.create() → `cc.ParticleMeteor` | Create a meteor particle system **Deprecated**:since v3.0 please use new cc.ParticleMeteor() instead. |
+| cc.ParticleRain.create() → `cc.ParticleRain` | Create a rain particle system **Deprecated**:since v3.0 please use cc.ParticleRain() instead. |
+| cc.ParticleSmoke.create() → `cc.ParticleSmoke` | Create a smoke particle system **Deprecated**:since v3.0 please use new cc.ParticleSmoke() instead. |
+| cc.ParticleSnow.create() → `cc.ParticleSnow` | Create a snow particle system **Deprecated**:since v3.0 please use new cc.ParticleSnow() instead. |
+| cc.ParticleSpiral.create() → `cc.ParticleSpiral` | Create a spiral particle system **Deprecated**:since v3.0 please use new cc.ParticleSpiral() instead. |
+| cc.ParticleSun.create() → `cc.ParticleSun` | Create a sun particle system **Deprecated**:since v3.0 please use new cc.ParticleSun() instead. |
 | cc.ParticleSystem.CanvasRenderCmd() → `any` | — |
-| cc.ParticleSystem.create(plistFile: `string \| number`) → `cc.ParticleSystem` | return the string found by key in dict. **已弃用**：since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
-| cc.ParticleSystem.createWithTotalParticles(plistFile: `string \| number`) → `cc.ParticleSystem` | return the string found by key in dict. **已弃用**：since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
+| cc.ParticleSystem.create(plistFile: `string \| number`) → `cc.ParticleSystem` | return the string found by key in dict. **Deprecated**:since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
+| cc.ParticleSystem.createWithTotalParticles(plistFile: `string \| number`) → `cc.ParticleSystem` | return the string found by key in dict. **Deprecated**:since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
 | cc.ParticleSystem.WebGLRenderCmd() → `any` | ParticleSystem's WebGL render command |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.PARTICLE_DEFAULT_CAPACITY` | `number` | paticle default capacity |
 | `cc.Particle.TemporaryPoints` | `any[]` | Array of Point instances used to optimize particle updates |

@@ -1,10 +1,10 @@
 # Box2D
 
-源码目录：`src/external/box2d/` · 类 0 个 · 函数 0 个 · 常量/变量 87 个
+Source: `src/external/box2d/` · classes 0 · functions 0 · constants / vars 87
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `Box2D.Collision.b2Collision.b2CollidePolyTempVec` | `b2Vec2` | — |
 | `Box2D.Collision.b2Collision.s_edgeAO` | `Vector_a2j_Number` | — |

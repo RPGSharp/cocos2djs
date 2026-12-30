@@ -1,10 +1,10 @@
-# 音频 Audio
+# Audio
 
-源码目录：`src/cocos2d/audio/` · 类 1 个 · 函数 2 个 · 常量/变量 3 个
+Source: `src/cocos2d/audio/` · classes 1 · functions 2 · constants / vars 3
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.Audio](#ccaudio) | `—` | Encapsulate DOM and webAudio |
 
@@ -12,13 +12,13 @@
 
 Encapsulate DOM and webAudio
 
-> 定义于 `src/cocos2d/audio/CCAudio.js`
+> Defined in `src/cocos2d/audio/CCAudio.js`
 
-**构造函数**：new cc.Audio()
+**Constructor**:new cc.Audio()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cloneNode() → `any` | — |
 | ctor(url: `any`) → `any` | — |
@@ -32,16 +32,16 @@ Encapsulate DOM and webAudio
 | setVolume(volume: `any`) → `any` | — |
 | stop() → `any` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.Audio.touchStart() → `any` | — |
 | cc.Audio.WebAudio() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.Audio.bindTouch` | `boolean` | — |
 | `cc.Audio.touchPlayList` | `any[]` | — |

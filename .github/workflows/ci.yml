@@ -33,7 +33,7 @@ jobs:
         run: |
           bun run types:gen
           bun run docs:api
-          git diff --exit-code -- @types docs/api
+          git diff --exit-code -- @types docs/api docs/zh/api
 
       - name: Build documentation
         run: bun run docs:build

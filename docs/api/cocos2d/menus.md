@@ -1,10 +1,10 @@
-# 菜单 Menus
+# Menus
 
-源码目录：`src/cocos2d/menus/` · 类 8 个 · 函数 12 个 · 常量/变量 7 个
+Source: `src/cocos2d/menus/` · classes 8 · functions 12 · constants / vars 7
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.Menu](#ccmenu) | `cc.Layer` | Features and Limitation: |
 | [cc.MenuItem](#ccmenuitem) | `cc.Node` | Subclass cc.MenuItem (or any subclass) to create your custom cc.MenuItem objects. |
@@ -19,13 +19,13 @@
 
 Features and Limitation:
 
-> 继承自 `cc.Layer` · 定义于 `src/cocos2d/menus/CCMenu.js`
+> Inherits from `cc.Layer` · Defined in `src/cocos2d/menus/CCMenu.js`
 
-**构造函数**：new cc.Menu(menuItems: `...cc.MenuItem \| null`)
+**Constructor**:new cc.Menu(menuItems: `...cc.MenuItem \| null`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child?: `any`, zOrder?: `any`, tag?: `any`) → `any` | add a child for cc.Menu |
 | alignItemsHorizontally() → `any` | align items horizontally with default padding |
@@ -48,13 +48,13 @@ Features and Limitation:
 
 Subclass cc.MenuItem (or any subclass) to create your custom cc.MenuItem objects.
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/menus/CCMenuItem.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/menus/CCMenuItem.js`
 
-**构造函数**：new cc.MenuItem(callback: `function \| string`, target: `cc.Node`)
+**Constructor**:new cc.MenuItem(callback: `function \| string`, target: `cc.Node`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | activate() → `any` | call the selector with target |
 | ctor(callback?: `any`, target?: `any`) → `any` | Constructor of cc.MenuItem |
@@ -65,20 +65,20 @@ Subclass cc.MenuItem (or any subclass) to create your custom cc.MenuItem objects
 | selected() → `any` | set the cc.MenuItem selected same as setIsSelected(true) |
 | setCallback(callback: `function \| string`, target: `cc.Node`) → `any` | set the callback to the menu item |
 | setEnabled(enable: `boolean`) → `any` | set enable value of MenuItem |
-| setTarget(selector: `function \| string`, rec: `cc.Node`) → `any` | set the target/selector of the menu item **已弃用**：since v3.0 |
+| setTarget(selector: `function \| string`, rec: `cc.Node`) → `any` | set the target/selector of the menu item **Deprecated**:since v3.0 |
 | unselected() → `any` | set the cc.MenuItem unselected same as setIsSelected(false) |
 
 ## `cc.MenuItemAtlasFont`
 
 Helper class that creates a MenuItemLabel class with a LabelAtlas
 
-> 继承自 `cc.MenuItemLabel` · 定义于 `src/cocos2d/menus/CCMenuItem.js`
+> Inherits from `cc.MenuItemLabel` · Defined in `src/cocos2d/menus/CCMenuItem.js`
 
-**构造函数**：new cc.MenuItemAtlasFont(value: `string`, charMapFile: `string`, itemWidth: `number`, itemHeight: `number`, startCharMap: `string`, callback: `function \| string \| Null`, target: `cc.Node \| Null`)
+**Constructor**:new cc.MenuItemAtlasFont(value: `string`, charMapFile: `string`, itemWidth: `number`, itemHeight: `number`, startCharMap: `string`, callback: `function \| string \| Null`, target: `cc.Node \| Null`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(value?: `any`, charMapFile?: `any`, itemWidth?: `any`, itemHeight?: `any`, startCharMap?: `any`, callback?: `any`, target?: `any`) → `any` | the contructor of cc.MenuItemAtlasFont |
 | initWithString(value: `string`, charMapFile: `string`, itemWidth: `number`, itemHeight: `number`, startCharMap: `string`, callback: `function \| string \| Null`, target: `cc.Node \| Null`) → `boolean` | initializes a cc.MenuItemAtlasFont with string |
@@ -87,20 +87,20 @@ Helper class that creates a MenuItemLabel class with a LabelAtlas
 
 Helper class that creates a CCMenuItemLabel class with a Label
 
-> 继承自 `cc.MenuItemLabel` · 定义于 `src/cocos2d/menus/CCMenuItem.js`
+> Inherits from `cc.MenuItemLabel` · Defined in `src/cocos2d/menus/CCMenuItem.js`
 
-**构造函数**：new cc.MenuItemFont(value: `string`, callback: `function \| string`, target: `cc.Node`)
+**Constructor**:new cc.MenuItemFont(value: `string`, callback: `function \| string`, target: `cc.Node`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | fontName: `string` | Font name of font item |
 | fontSize: `number` | Font size of font item |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(value?: `any`, callback?: `any`, target?: `any`) → `any` | Constructor of cc.MenuItemFont |
 | getFontName() → `string` | return the font name for cc.MenuItemFont |
@@ -113,13 +113,13 @@ Helper class that creates a CCMenuItemLabel class with a Label
 
 cc.MenuItemImage accepts images as items.
 
-> 继承自 `cc.MenuItemSprite` · 定义于 `src/cocos2d/menus/CCMenuItem.js`
+> Inherits from `cc.MenuItemSprite` · Defined in `src/cocos2d/menus/CCMenuItem.js`
 
-**构造函数**：new cc.MenuItemImage(normalImage: `string \| null`, selectedImage: `string \| null`, disabledImage: `string \| null`, callback: `function \| string \| null`, target: `cc.Node \| null`)
+**Constructor**:new cc.MenuItemImage(normalImage: `string \| null`, selectedImage: `string \| null`, disabledImage: `string \| null`, callback: `function \| string \| null`, target: `cc.Node \| null`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(normalImage?: `any`, selectedImage?: `any`, three?: `any`, four?: `any`, five?: `any`) → `any` | Constructor of cc.MenuItemImage |
 | initWithNormalImage(normalImage: `string \| null`, selectedImage: `string \| null`, disabledImage: `string \| null`, callback: `function \| string \| null`, target: `cc.Node \| null`) → `boolean` | initializes a cc.MenuItemImage |
@@ -131,21 +131,21 @@ cc.MenuItemImage accepts images as items.
 
 Any cc.Node that supports the cc.LabelProtocol protocol can be added.
 
-> 继承自 `cc.MenuItem` · 定义于 `src/cocos2d/menus/CCMenuItem.js`
+> Inherits from `cc.MenuItem` · Defined in `src/cocos2d/menus/CCMenuItem.js`
 
-**构造函数**：new cc.MenuItemLabel(label: `cc.Node`, selector: `function \| string`, target: `cc.Node`)
+**Constructor**:new cc.MenuItemLabel(label: `cc.Node`, selector: `function \| string`, target: `cc.Node`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | disabledColor: `cc.Color` | Color of label when it's disabled |
 | label: `cc.Node` | Label of label item |
 | string: `string` | Content string of label item |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | activate() → `any` | activate the menu item |
 | ctor(label?: `any`, selector?: `any`, target?: `any`) → `any` | Constructor of cc.MenuItemLabel |
@@ -164,21 +164,21 @@ Any cc.Node that supports the cc.LabelProtocol protocol can be added.
 
 CCMenuItemSprite accepts CCNode objects as items.
 
-> 继承自 `cc.MenuItem` · 定义于 `src/cocos2d/menus/CCMenuItem.js`
+> Inherits from `cc.MenuItem` · Defined in `src/cocos2d/menus/CCMenuItem.js`
 
-**构造函数**：new cc.MenuItemSprite(normalSprite: `Image \| Null`, selectedSprite: `Image \| Null`, three: `Image \| cc.Node \| Null`, four: `string \| function \| cc.Node \| Null`, five: `string \| function \| Null`)
+**Constructor**:new cc.MenuItemSprite(normalSprite: `Image \| Null`, selectedSprite: `Image \| Null`, three: `Image \| cc.Node \| Null`, four: `string \| function \| cc.Node \| Null`, five: `string \| function \| Null`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | disabledImage: `cc.Sprite` | Sprite in disabled state |
 | normalImage: `cc.Sprite` | Sprite in normal state |
 | selectedImage: `cc.Sprite` | Sprite in selected state |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(normalSprite?: `any`, selectedSprite?: `any`, three?: `any`, four?: `any`, five?: `any`) → `any` | Constructor of cc.MenuItemSprite |
 | getDisabledImage() → `cc.Sprite` | return the disabled status of cc.MenuItemSprite |
@@ -196,13 +196,13 @@ CCMenuItemSprite accepts CCNode objects as items.
 
 A simple container class that "toggles" it's inner items
 
-> 继承自 `cc.MenuItem` · 定义于 `src/cocos2d/menus/CCMenuItem.js`
+> Inherits from `cc.MenuItem` · Defined in `src/cocos2d/menus/CCMenuItem.js`
 
-**构造函数**：new cc.MenuItemToggle()
+**Constructor**:new cc.MenuItemToggle()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | disabledColor: `cc.Color` | — |
 | disabledImage: `cc.Sprite` | — |
@@ -216,9 +216,9 @@ A simple container class that "toggles" it's inner items
 | string: `string` | — |
 | subItems: `any[]` | Sub items |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | activate() → `any` | activate the menu item |
 | addSubItem(item: `cc.MenuItem`) → `any` | add the subitem for cc.MenuItemToggle |
@@ -239,26 +239,26 @@ A simple container class that "toggles" it's inner items
 | setSubItems(subItems: `cc.MenuItem`) → `any` | set the subitem for cc.MenuItemToggle |
 | unselected() → `any` | menu item goes back to unselected state |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
-| cc.Menu.create(menuItems: `...cc.MenuItem \| null`) → `cc.Menu` | create a new menu **已弃用**：since v3.0, please use new cc.Menu(menuitem1, menuitem2, menuitem3) to create a new menu |
-| cc.MenuItem.create(callback: `function \| string`, target: `cc.Node`) → `cc.MenuItem` | creates an empty menu item with target and callback **已弃用**：since v3.0, please use new cc.MenuItem(callback,target) instead |
-| cc.MenuItemAtlasFont.create(value: `string`, charMapFile: `string`, itemWidth: `number`, itemHeight: `number`, startCharMap: `string`, callback?: `function \| string \| Null`, target?: `cc.Node \| Null`) → `cc.MenuItemAtlasFont` | create menu item from string with font **已弃用**：since v3.0 ,please use new cc.MenuItemAtlasFont() instead. |
-| cc.MenuItemFont.create(value: `string`, callback: `string \| function \| Null`, target: `cc.Node \| Null`) → `cc.MenuItemFont` | create a menu item from string **已弃用**：since v3.0, please use new construction instead |
+| cc.Menu.create(menuItems: `...cc.MenuItem \| null`) → `cc.Menu` | create a new menu **Deprecated**:since v3.0, please use new cc.Menu(menuitem1, menuitem2, menuitem3) to create a new menu |
+| cc.MenuItem.create(callback: `function \| string`, target: `cc.Node`) → `cc.MenuItem` | creates an empty menu item with target and callback **Deprecated**:since v3.0, please use new cc.MenuItem(callback,target) instead |
+| cc.MenuItemAtlasFont.create(value: `string`, charMapFile: `string`, itemWidth: `number`, itemHeight: `number`, startCharMap: `string`, callback?: `function \| string \| Null`, target?: `cc.Node \| Null`) → `cc.MenuItemAtlasFont` | create menu item from string with font **Deprecated**:since v3.0 ,please use new cc.MenuItemAtlasFont() instead. |
+| cc.MenuItemFont.create(value: `string`, callback: `string \| function \| Null`, target: `cc.Node \| Null`) → `cc.MenuItemFont` | create a menu item from string **Deprecated**:since v3.0, please use new construction instead |
 | cc.MenuItemFont.fontName() → `string` | a shared function to get the font name for menuitem font |
 | cc.MenuItemFont.fontSize() → `number` | a shared function to get the font size for menuitem font |
 | cc.MenuItemFont.setFontName() → `any` | a shared function to set the fontsize for menuitem font |
 | cc.MenuItemFont.setFontSize(fontSize: `number`) → `any` | a shared function to set the fontSize for menuitem font |
-| cc.MenuItemImage.create(normalImage: `string`, selectedImage: `string`, three: `string \| cc.Node`, four?: `string \| function \| Null`, five?: `cc.Node \| string \| function \| Null`) → `cc.MenuItemImage` | creates a new menu item image **已弃用**：since v3.0, please use new cc.MenuItemImage(normalImage, selectedImage, three, four, five) instead. |
-| cc.MenuItemLabel.create(label: `cc.Node`, selector?: `function \| string \| Null`, target?: `cc.Node \| Null`) → `cc.MenuItemLabel` | **已弃用**：since v3.0 ,please use new cc.MenuItemLabel(label,selector,target) instead |
-| cc.MenuItemSprite.create(normalSprite: `Image`, selectedSprite: `Image \| Null`, three: `Image \| cc.Node \| Null`, four: `string \| function \| cc.Node \| Null`, five: `string \| function \| Null`) → `cc.MenuItemSprite` | create a menu item from sprite **已弃用**：since v3.0 please use new cc.MenuItemSprite(normalSprite, selectedSprite, three, four, five) instead |
-| cc.MenuItemToggle.create() → `cc.MenuItemToggle` | create a simple container class that "toggles" it's inner items **已弃用**：since v3.0 please use new cc.MenuItemToggle(params) instead |
+| cc.MenuItemImage.create(normalImage: `string`, selectedImage: `string`, three: `string \| cc.Node`, four?: `string \| function \| Null`, five?: `cc.Node \| string \| function \| Null`) → `cc.MenuItemImage` | creates a new menu item image **Deprecated**:since v3.0, please use new cc.MenuItemImage(normalImage, selectedImage, three, four, five) instead. |
+| cc.MenuItemLabel.create(label: `cc.Node`, selector?: `function \| string \| Null`, target?: `cc.Node \| Null`) → `cc.MenuItemLabel` | **Deprecated**:since v3.0 ,please use new cc.MenuItemLabel(label,selector,target) instead |
+| cc.MenuItemSprite.create(normalSprite: `Image`, selectedSprite: `Image \| Null`, three: `Image \| cc.Node \| Null`, four: `string \| function \| cc.Node \| Null`, five: `string \| function \| Null`) → `cc.MenuItemSprite` | create a menu item from sprite **Deprecated**:since v3.0 please use new cc.MenuItemSprite(normalSprite, selectedSprite, three, four, five) instead |
+| cc.MenuItemToggle.create() → `cc.MenuItemToggle` | create a simple container class that "toggles" it's inner items **Deprecated**:since v3.0 please use new cc.MenuItemToggle(params) instead |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc._globalFontName` | `string` | — |
 | `cc._globalFontNameRelease` | `boolean` | — |

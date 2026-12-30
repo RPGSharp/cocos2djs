@@ -1,10 +1,10 @@
-# 文本输入 Text Input
+# Text Input
 
-源码目录：`src/cocos2d/text-input/` · 类 6 个 · 函数 2 个 · 常量/变量 0 个
+Source: `src/cocos2d/text-input/` · classes 6 · functions 2 · constants / vars 0
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.IMEDelegate](#ccimedelegate) | `cc.Class` | Input method editor delegate. |
 | [cc.imeDispatcher](#ccimedispatcher) | `—` | — |
@@ -17,13 +17,13 @@
 
 Input method editor delegate.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/text-input/CCIMEDispatcher.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/text-input/CCIMEDispatcher.js`
 
-**构造函数**：new cc.IMEDelegate()
+**Constructor**:new cc.IMEDelegate()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | attachWithIME() → `boolean` | Remove delegate |
 | canAttachWithIME() → `boolean` | Decide the delegate instance is ready for receive ime message or not. |
@@ -43,13 +43,13 @@ Input method editor delegate.
 
 ## `cc.imeDispatcher`
 
-> 定义于 `src/cocos2d/text-input/CCIMEDispatcher.js`
+> Defined in `src/cocos2d/text-input/CCIMEDispatcher.js`
 
-**构造函数**：new cc.imeDispatcher()
+**Constructor**:new cc.imeDispatcher()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addDelegate(delegate: `cc.IMEDelegate`) → `any` | Add delegate to concern ime msg |
 | attachDelegateWithIME(delegate: `cc.IMEDelegate`) → `boolean` | Attach the pDeleate with ime. |
@@ -70,13 +70,13 @@ Input method editor delegate.
 
 cc.imeDispatcher is a singleton object which manage input message dispatching.
 
-> 定义于 `src/cocos2d/text-input/CCIMEDispatcher.js`
+> Defined in `src/cocos2d/text-input/CCIMEDispatcher.js`
 
-**构造函数**：new cc.IMEDispatcher()
+**Constructor**:new cc.IMEDispatcher()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addDelegate(delegate: `any`) → `any` | — |
 | attachDelegateWithIME(delegate: `any`) → `any` | — |
@@ -97,13 +97,13 @@ cc.imeDispatcher is a singleton object which manage input message dispatching.
 
 Create the cc.IMEDispatcher.Imp Object.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/text-input/CCIMEDispatcher.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/text-input/CCIMEDispatcher.js`
 
-**构造函数**：new cc.IMEDispatcher.Impl()
+**Constructor**:new cc.IMEDispatcher.Impl()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | findDelegate(delegate: `cc.IMEDelegate`) → `number \| Null` | Find delegate |
@@ -112,13 +112,13 @@ Create the cc.IMEDispatcher.Imp Object.
 
 Text field delegate
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/text-input/CCTextFieldTTF.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/text-input/CCTextFieldTTF.js`
 
-**构造函数**：new cc.TextFieldDelegate()
+**Constructor**:new cc.TextFieldDelegate()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | onDraw(sender: `cc.TextFieldTTF`) → `boolean` | If doesn't want draw sender as default, return true. |
 | onTextFieldAttachWithIME(sender: `cc.TextFieldTTF`) → `boolean` | If the sender doesn't want to attach with IME, return true; |
@@ -130,22 +130,22 @@ Text field delegate
 
 A simple text input field with TTF font.
 
-> 继承自 `cc.LabelTTF` · 定义于 `src/cocos2d/text-input/CCTextFieldTTF.js`
+> Inherits from `cc.LabelTTF` · Defined in `src/cocos2d/text-input/CCTextFieldTTF.js`
 
-**构造函数**：new cc.TextFieldTTF(placeholder: `string`, dimensions: `cc.Size`, alignment: `number`, fontName: `string`, fontSize: `number`)
+**Constructor**:new cc.TextFieldTTF(placeholder: `string`, dimensions: `cc.Size`, alignment: `number`, fontName: `string`, fontSize: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | charCount: `number` | Characators count |
 | colorSpaceHolder: `cc.Color` | — |
 | delegate: `cc.Node` | Delegate |
 | placeHolder: `string` | Place holder for the field |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | attachWithIME() → `boolean` | Open keyboard and receive input text. |
 | canAttachWithIME() → `boolean` | Return whether to allow attach with IME. |
@@ -179,9 +179,9 @@ A simple text input field with TTF font.
 | setTextColor(textColor: `cc.Color`) → `any` | Sets the color of cc.TextFieldTTF's text. |
 | setTipMessage(tipMessage: `string`) → `any` | Sets the input tip message to show on mobile browser. (mobile Web only) |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.IMEKeyboardNotificationInfo(begin: `cc.Rect`, end: `cc.Rect`, duration: `number`) → `any` | IME Keyboard Notification Info structure |
-| cc.TextFieldTTF.create(placeholder: `string`, dimensions: `cc.Size`, alignment: `number`, fontName: `string`, fontSize: `number`) → `cc.TextFieldTTF \| Null` | Please use new TextFieldTTF instead. **已弃用**：since v3.0 Please use new TextFieldTTF instead. |
+| cc.TextFieldTTF.create(placeholder: `string`, dimensions: `cc.Size`, alignment: `number`, fontName: `string`, fontSize: `number`) → `cc.TextFieldTTF \| Null` | Please use new TextFieldTTF instead. **Deprecated**:since v3.0 Please use new TextFieldTTF instead. |

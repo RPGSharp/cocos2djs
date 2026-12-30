@@ -1,10 +1,10 @@
-# 引导与加载
+# Boot & Loader
 
-源码目录：`src/` · 类 7 个 · 函数 21 个 · 常量/变量 16 个
+Source: `src/` · classes 7 · functions 21 · constants / vars 16
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc](#cc) | `—` | — |
 | [cc.async](#ccasync) | `—` | — |
@@ -16,21 +16,21 @@
 
 ## `cc`
 
-> 定义于 `src/CCBoot.js`
+> Defined in `src/CCBoot.js`
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | Loader: `any` | Resource loading management. Created by in CCBoot.js as a singleton |
 
 ## `cc.async`
 
-> 定义于 `src/CCBoot.js`
+> Defined in `src/CCBoot.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | map(tasks: `any[] \| any`, iterator: `function \| any`, callback?: `function`, target?: `any`) → `cc.AsyncPool` | Do tasks by iterator. |
 | mapLimit(tasks: `any[] \| any`, limit: `number`, iterator: `function`, cb: `function`, target?: `any`) → `any` | Do tasks by iterator limit. |
@@ -42,19 +42,19 @@
 
 Async Pool class, a helper of cc.async
 
-> 定义于 `src/CCBoot.js`
+> Defined in `src/CCBoot.js`
 
-**构造函数**：new cc.AsyncPool(srcObj: `any \| any[]`, limit: `number`, iterator: `function`, onEnd: `function`, target: `object`)
+**Constructor**:new cc.AsyncPool(srcObj: `any \| any[]`, limit: `number`, iterator: `function`, onEnd: `function`, target: `object`)
 
 ## `cc.game`
 
 An object to boot the game.
 
-> 定义于 `src/CCBoot.js`
+> Defined in `src/CCBoot.js`
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | canvas: `any` | The canvas of the game, equals to cc._canvas |
 | config: `any` | Config of game |
@@ -71,9 +71,9 @@ An object to boot the game.
 | RENDER_TYPE_OPENGL: `number` | @constant {Number} |
 | RENDER_TYPE_WEBGL: `number` | @constant {Number} |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | end() → `any` | End game, it will close the game window |
 | isPaused() → `any` | Check whether the game is paused. |
@@ -85,9 +85,9 @@ An object to boot the game.
 | setFrameRate(frameRate: `any`) → `any` | Set frameRate of game. |
 | step() → `any` | Run the game frame by frame. |
 
-**静态属性**
+**Static Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | DEBUG_MODE_ERROR: `number` | Debug mode: Error to console. |
 | DEBUG_MODE_ERROR_FOR_WEB_PAGE: `number` | Debug mode: Error to web page. |
@@ -99,21 +99,21 @@ An object to boot the game.
 
 ## `cc.Loader`
 
-> 定义于 `src/CCBoot.js`
+> Defined in `src/CCBoot.js`
 
-**构造函数**：new cc.Loader()
+**Constructor**:new cc.Loader()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | audioPath: `string` | Root path of audio resources |
 | cache: `any` | Cache for data loaded. |
 | resPath: `string` | Root path of resources. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | getRes(url: `any`) → `*` | Get resource data by url. |
 | getUrl(basePath: `string`, url?: `string`) → `*` | Get url with basePath. |
@@ -133,11 +133,11 @@ An object to boot the game.
 
 ## `cc.path`
 
-> 定义于 `src/CCBoot.js`
+> Defined in `src/CCBoot.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | basename(pathStr: `string`, extname?: `string`) → `*` | Get the file name of a file path. |
 | changeBasename(pathStr: `string`, basename: `string`, isSameExt?: `boolean`) → `string` | Change file name of a file path. |
@@ -149,11 +149,11 @@ An object to boot the game.
 
 ## `cc.sys`
 
-> 定义于 `src/CCBoot.js`
+> Defined in `src/CCBoot.js`
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | browserType: `string` | Indicate the running browser type |
 | browserVersion: `string` | Indicate the running browser version |
@@ -197,18 +197,18 @@ An object to boot the game.
 | platform: `number` | Indicate the running platform |
 | windowPixelResolution: `Size` | Indicate the real pixel resolution of the whole game window |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | dump() → `any` | Dump system informations |
 | isObjectValid(obj: `any`) → `boolean` | Check whether an object is valid, it will return true if the object exists |
 | now() → `number` | Get the number of milliseconds elapsed since 1 January 1970 00:00:00 UTC. |
 | openURL(url: `string`) → `any` | Open a url in browser |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc._formatString() → `any` | — |
 | cc._initDebugSetting(mode: `number`) → `any` | Init Debug setting. |
@@ -232,9 +232,9 @@ An object to boot the game.
 | cc.log() → `any` | — |
 | cc.warn() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc` | `any` | The main namespace of Cocos2d-JS, all engine core classes, functions, properties and constants are defined in this namespace |
 | `cc._canvas` | `HTMLCanvasElement` | Main canvas of game engine |

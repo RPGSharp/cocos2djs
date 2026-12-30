@@ -23,16 +23,16 @@
         extensions/      扩展模块
         external/        第三方库
     @types/              TypeScript 声明（与 src/ 1:1 对应）
-    docs/                VitePress 文档（API 位于 docs/api/）
+    docs/                VitePress 文档（英文为默认基准，zh/ 为中文翻译）
     scripts/             构建、生成与校验脚本
     licenses/            第三方许可证
     LICENSE              本项目 MIT 协议
 
 ## 文档
 
-在线文档：<https://rpgsharp.github.io/cocos2djs/>
+在线文档：<https://rpgsharp.github.io/cocos2djs/zh/>（[English](https://rpgsharp.github.io/cocos2djs/)）
 
-文档基于 VitePress 构建，由 GitHub Actions 在推送到 `develop` 时自动部署。项目使用 Bun 作为包管理器与打包器（`bun.lock`）：
+文档支持中英文双语：英文为默认文档与基准，中文文档位于 `/zh/`，由英文版翻译而来。文档基于 VitePress 构建，由 GitHub Actions 在推送到 `develop` 时自动部署。项目使用 Bun 作为包管理器与打包器（`bun.lock`）：
 
     bun install
     bun run docs:dev      # 本地开发预览
@@ -44,7 +44,7 @@
     bun run build         # 按模块清单打包引擎为 cocos2d.js（可指定模块：bun scripts/build-cocos2d.mjs cocos2d ccui）
     bun run check         # 校验 src/@types 1:1 对应、模块引用与 JS 语法
     bun run types:gen     # 从 src/ JSDoc 重新生成 @types/
-    bun run docs:api      # 从源码模型重新生成 docs/api/
+    bun run docs:api      # 从源码模型重新生成英文 docs/api/ 与中文 docs/zh/api/
 
 `cocos2d.js` 与 `scripts/.model-stats.json` 为生成产物，已加入 `.gitignore`。
 

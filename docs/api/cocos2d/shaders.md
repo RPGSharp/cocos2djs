@@ -1,10 +1,10 @@
-# 着色器 Shaders
+# Shaders
 
-源码目录：`src/cocos2d/shaders/` · 类 2 个 · 函数 20 个 · 常量/变量 28 个
+Source: `src/cocos2d/shaders/` · classes 2 · functions 20 · constants / vars 28
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.GLProgram](#ccglprogram) | `cc.Class` | Class that implements a WebGL program |
 | [cc.shaderCache](#ccshadercache) | `—` | cc.shaderCache is a singleton object that stores manages GL shaders |
@@ -13,13 +13,13 @@
 
 Class that implements a WebGL program
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/shaders/CCGLProgram.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/shaders/CCGLProgram.js`
 
-**构造函数**：new cc.GLProgram()
+**Constructor**:new cc.GLProgram()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addAttribute(attributeName: `string`, index: `number`) → `any` | It will add a new attribute to the shader |
 | ctor(vShaderFileName: `string`, fShaderFileName: `string`, glContext: `any`) → `cc.GLProgram` | Create a cc.GLProgram object |
@@ -70,11 +70,11 @@ Class that implements a WebGL program
 
 cc.shaderCache is a singleton object that stores manages GL shaders
 
-> 定义于 `src/cocos2d/shaders/CCShaderCache.js`
+> Defined in `src/cocos2d/shaders/CCShaderCache.js`
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | TYPE_MAX: `number` | — |
 | TYPE_POSITION_COLOR: `number` | — |
@@ -90,9 +90,9 @@ cc.shaderCache is a singleton object that stores manages GL shaders
 | TYPE_SPRITE_POSITION_TEXTURECOLOR_ALPHATEST: `number` | — |
 | TYPE_SPRITE_POSITION_TEXTURECOLOR_GRAY: `number` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addProgram(program: `cc.GLProgram`, key: `string`) → `any` | adds a CCGLProgram to the cache for a given name |
 | getProgram(shaderName: `string`) → `cc.GLProgram` | returns a GL program for a shader name |
@@ -100,9 +100,9 @@ cc.shaderCache is a singleton object that stores manages GL shaders
 | programForKey(key: `string`) → `any` | returns a GL program for a given key |
 | reloadDefaultShaders() → `any` | reload the default shaders |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.glBindTexture2D(textureId: `cc.Texture2D`) → `any` | If the texture is not already bound, it binds it. |
 | cc.glBindTexture2DN(textureUnit: `number`, textureId: `cc.Texture2D`) → `any` | If the texture is not already bound to a given unit, it binds it. |
@@ -116,7 +116,7 @@ cc.shaderCache is a singleton object that stores manages GL shaders
 | cc.glEnable(flags: `number`) → `any` | It will enable / disable the server side GL states. |
 | cc.glInvalidateStateCache() → `any` | Invalidates the GL state cache. |
 | cc.GLProgram._isHighpSupported() → `any` | — |
-| cc.GLProgram.create(vShaderFileName: `string`, fShaderFileName: `string`) → `cc.GLProgram` | Create a cc.GLProgram object **已弃用**：since v3.0, please use new cc.GLProgram(vShaderFileName, fShaderFileName) instead |
+| cc.GLProgram.create(vShaderFileName: `string`, fShaderFileName: `string`) → `cc.GLProgram` | Create a cc.GLProgram object **Deprecated**:since v3.0, please use new cc.GLProgram(vShaderFileName, fShaderFileName) instead |
 | cc.GLProgramState() → `any` | — |
 | cc.GLProgramState.getOrCreateWithGLProgram() → `any` | — |
 | cc.glUseProgram(program: `WebGLProgram`) → `any` | Uses the GL program in case program is different than the current one. |
@@ -125,9 +125,9 @@ cc.shaderCache is a singleton object that stores manages GL shaders
 | cc.setProjectionMatrixDirty() → `any` | sets the projection matrix as dirty |
 | cc.UniformValue() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc._blendingDest` | `number` | — |
 | `cc._blendingSource` | `number` | — |

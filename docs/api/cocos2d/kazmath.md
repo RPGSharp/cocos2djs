@@ -1,10 +1,10 @@
-# 数学 Kazmath
+# Kazmath
 
-源码目录：`src/cocos2d/kazmath/` · 类 6 个 · 函数 71 个 · 常量/变量 13 个
+Source: `src/cocos2d/kazmath/` · classes 6 · functions 71 · constants / vars 13
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.math.AABB](#ccmathaabb) | `—` | — |
 | [cc.math.Matrix3](#ccmathmatrix3) | `—` | — |
@@ -15,58 +15,58 @@
 
 ## `cc.math.AABB`
 
-> 定义于 `src/cocos2d/kazmath/aabb.js`
+> Defined in `src/cocos2d/kazmath/aabb.js`
 
-**构造函数**：new cc.math.AABB()
+**Constructor**:new cc.math.AABB()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | max: `any` | The min corner of the box |
 | min: `any` | The max corner of the box |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | assignFrom(aabb: `cc.math.AABB`) → `any` | Assigns aabb to current AABB object |
 | containsPoint(point: `cc.math.Vec3`) → `boolean` | Returns true if point is in the specified AABB, returns false otherwise. |
 
 ## `cc.math.Matrix3`
 
-> 定义于 `src/cocos2d/kazmath/mat3.js`
+> Defined in `src/cocos2d/kazmath/mat3.js`
 
-**构造函数**：new cc.math.Matrix3(mat3?: `cc.math.Matrix3`)
+**Constructor**:new cc.math.Matrix3(mat3?: `cc.math.Matrix3`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | mat: `any` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | fill(mat3: `cc.math.Matrix3`) → `cc.math.Matrix3` | Copy matrix. |
 | identity(pOut: `cc.math.Matrix3`) → `cc.math.Matrix3` | Sets pOut to an identity matrix returns pOut |
 
 ## `cc.math.Matrix4`
 
-> 定义于 `src/cocos2d/kazmath/mat4.js`
+> Defined in `src/cocos2d/kazmath/mat4.js`
 
-**构造函数**：new cc.math.Matrix4(mat4?: `cc.math.Matrix4`)
+**Constructor**:new cc.math.Matrix4(mat4?: `cc.math.Matrix4`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | mat: `any` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | assignFrom(mat4: `cc.math.Matrix4`) → `cc.math.Matrix4` | Assigns the value of current matrix from mat4 |
 | equals(mat4: `cc.math.Matrix4`) → `boolean` | Returns true if current matrix equal mat4 (approximately) |
@@ -86,13 +86,13 @@
 
 The stack of cc.math.Matrix4
 
-> 定义于 `src/cocos2d/kazmath/gl/mat4stack.js`
+> Defined in `src/cocos2d/kazmath/gl/mat4stack.js`
 
-**构造函数**：new cc.math.Matrix4Stack(top?: `cc.math.Matrix4`, stack?: `any[]`)
+**Constructor**:new cc.math.Matrix4Stack(top?: `cc.math.Matrix4`, stack?: `any[]`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | lastUpdated: `any` | — |
 | stack: `any` | — |
@@ -102,22 +102,22 @@ The stack of cc.math.Matrix4
 
 The Quaternion class
 
-> 定义于 `src/cocos2d/kazmath/quaternion.js`
+> Defined in `src/cocos2d/kazmath/quaternion.js`
 
-**构造函数**：new cc.math.Quaternion(x?: `number \| cc.math.Quaternion`, y?: `number`, z?: `number`, w?: `number`)
+**Constructor**:new cc.math.Quaternion(x?: `number \| cc.math.Quaternion`, y?: `number`, z?: `number`, w?: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | w: `any` | — |
 | x: `any` | — |
 | y: `any` | — |
 | z: `any` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | add(quaternion: `cc.math.Quaternion`) → `cc.math.Quaternion` | Adds other quaternion |
 | assignFrom(quaternion: `cc.math.Quaternion`) → `cc.math.Quaternion` | Assign current quaternion value from a quaternion. |
@@ -141,13 +141,13 @@ The Quaternion class
 
 A 3d vector.
 
-> 定义于 `src/cocos2d/kazmath/vec3.js`
+> Defined in `src/cocos2d/kazmath/vec3.js`
 
-**构造函数**：new cc.math.Vec3(x?: `number`, y?: `number`, z?: `number`)
+**Constructor**:new cc.math.Vec3(x?: `number`, y?: `number`, z?: `number`)
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.getMat4MultiplyValue() → `any` | — |
 | cc.getMat4MultiplyValueSIMD() → `any` | — |
@@ -221,9 +221,9 @@ A 3d vector.
 | cc.math.Vec4() → `any` | — |
 | cc.math.Vec4.transformArray() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.initialized` | `boolean` | — |
 | `cc.math.Plane.BOTTOM` | `number` | — |

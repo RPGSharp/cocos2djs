@@ -1,23 +1,23 @@
-# 运行时加载 Runtime
+# Runtime Loader
 
-源码目录：`src/extensions/runtime/` · 类 2 个 · 函数 13 个 · 常量/变量 11 个
+Source: `src/extensions/runtime/` · classes 2 · functions 13 · constants / vars 11
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.Dialog](#ccdialog) | `cc.Layer` | — |
 | [cc.LoaderLayer](#ccloaderlayer) | `cc.Layer` | — |
 
 ## `cc.Dialog`
 
-> 继承自 `cc.Layer` · 定义于 `src/extensions/runtime/CCLoaderLayer.js`
+> Inherits from `cc.Layer` · Defined in `src/extensions/runtime/CCLoaderLayer.js`
 
-**构造函数**：new cc.Dialog()
+**Constructor**:new cc.Dialog()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(config?: `any`) → `any` | — |
 | initView() → `any` | — |
@@ -27,13 +27,13 @@
 
 ## `cc.LoaderLayer`
 
-> 继承自 `cc.Layer` · 定义于 `src/extensions/runtime/CCLoaderLayer.js`
+> Inherits from `cc.Layer` · Defined in `src/extensions/runtime/CCLoaderLayer.js`
 
-**构造函数**：new cc.LoaderLayer()
+**Constructor**:new cc.LoaderLayer()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(config?: `any`) → `any` | — |
 | getLogoSprite() → `any` | — |
@@ -46,9 +46,9 @@
 | setTipsString(str: `any`) → `any` | — |
 | updateGroup(groupname: `any`, callback: `any`, target: `any`) → `any` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc._NetworkErrorDialog() → `any` | — |
 | cc._NetworkErrorDialog._setConfig() → `any` | — |
@@ -64,9 +64,9 @@
 | cc.LoaderLayer.setUseDefaultSource() → `any` | — |
 | cc.runtime.setOption() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc._NetworkErrorDialog._config` | `any` | — |
 | `cc.Dialog._defaultConfig` | `any` | — |

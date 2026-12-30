@@ -1,10 +1,10 @@
-# TypeScript 支持
+# TypeScript Support
 
-`@types/` 目录为 `src/` 下全部 331 个源码文件提供 1:1 对应的 `.d.ts` 声明，基于源码 JSDoc 与引擎公开 API 生成。
+`@types/` provides 1:1 `.d.ts` declarations for all 331 source files in `src/`, generated from JSDoc and the engine's public API.
 
-## 接入方式
+## Setup
 
-`package.json` 已提供 `types` 入口：
+`package.json` declares the entry point:
 
 ```json
 {
@@ -12,7 +12,7 @@
 }
 ```
 
-在 TypeScript 工程中包含声明入口即可（或使用 `tsconfig.json` 中的配置）：
+Include the declarations in a TypeScript project (or use the repository's `tsconfig.json`):
 
 ```json
 {
@@ -27,9 +27,9 @@
 }
 ```
 
-在业务代码中可直接引用全局命名空间 `cc`、`ccui`、`ccs`、`sp`、`gaf`、`Box2D`、`cp`、`io`。
+Global namespaces `cc`, `ccui`, `ccs`, `sp`, `gaf`, `Box2D`, `cp` and `io` are available directly.
 
-## 示例
+## Example
 
 ```ts
 const scene = new cc.Scene();
@@ -53,9 +53,9 @@ const button = new ccui.Button();
 button.setTitleFontColor(cc.color(255, 255, 255));
 ```
 
-## 声明结构
+## Declaration Shape
 
-声明使用 `class` + `interface` + `namespace` 合并表达运行时构造器、实例成员与静态成员，例如：
+Declaration merging (`class` + `interface` + `namespace`) expresses runtime constructors, instance members and static members:
 
 ```ts
 declare namespace cc {
@@ -73,12 +73,14 @@ declare namespace cc {
 }
 ```
 
-由于 Cocos2d-JS 的 API 大量使用动态参数与重载，无法从 JSDoc 精确推导的类型统一回落为 `any`，方法签名末尾附加 `...args: any[]` 以兼容动态调用。
+Because Cocos2d-JS APIs use dynamic arguments and overloads extensively, types that cannot be inferred reliably fall back to `any`, and method signatures end with `...args: any[]` to accommodate dynamic calls.
 
-## 校验
+## Regenerating and Checking
 
 ```bash
-npx -y typescript tsc --noEmit -p tsconfig.json
+bun run types:gen     # regenerate @types/ from src/ JSDoc
+bun run docs:api      # regenerate English and Chinese API pages
+bun run check         # verify 1:1 mapping, module references and JS syntax
 ```
 
-该命令用于校验 `@types/` 声明自身可无错误编译。各 API 的具体类型与签名可在 [API 参考](/api/) 中查阅。
+Type declarations can be compiled with `npx -y typescript tsc --noEmit -p tsconfig.json`. Detailed signatures are listed in the [API Reference](/api/).

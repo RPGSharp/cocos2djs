@@ -1,10 +1,10 @@
-# 扩展 GUI
+# Extended GUI
 
-源码目录：`src/extensions/gui/` · 类 23 个 · 函数 23 个 · 常量/变量 18 个
+Source: `src/extensions/gui/` · classes 23 · functions 23 · constants / vars 18
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.ArrayForObjectSorting](#ccarrayforobjectsorting) | `cc.Class` | Array for object sorting utils |
 | [cc.Control](#cccontrol) | `cc.Layer` | CCControl is inspired by the UIControl API class from the UIKit library of |
@@ -34,13 +34,13 @@
 
 Array for object sorting utils
 
-> 继承自 `cc.Class` · 定义于 `src/extensions/gui/scrollview/CCSorting.js`
+> Inherits from `cc.Class` · Defined in `src/extensions/gui/scrollview/CCSorting.js`
 
-**构造函数**：new cc.ArrayForObjectSorting()
+**Constructor**:new cc.ArrayForObjectSorting()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addObject(addObj: `any`) → `any` | — |
 | count() → `any` | — |
@@ -60,22 +60,22 @@ Array for object sorting utils
 
 CCControl is inspired by the UIControl API class from the UIKit library of
 
-> 继承自 `cc.Layer` · 定义于 `src/extensions/gui/control-extension/CCControl.js`
+> Inherits from `cc.Layer` · Defined in `src/extensions/gui/control-extension/CCControl.js`
 
-**构造函数**：new cc.Control()
+**Constructor**:new cc.Control()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | enabled: `boolean` | Indicate whether the control node is enbaled |
 | highlighted: `boolean` | Indicate whether the control node is highlighted |
 | selected: `boolean` | Indicate whether the control node is selected |
 | state: `number` | The current control state: cc.CONTROL_STATE_NORMAL \| cc.CONTROL_STATE_HIGHLIGHTED \| cc.CONTROL_STATE_DISABLED \| cc.CONTROL_STATE_SELECTED \| cc.CONTROL_STATE_INITIAL |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addTargetWithActionForControlEvents(target: `any`, action: `function`, controlEvents: `number`) → `any` | — |
 | ctor() → `any` | — |
@@ -101,13 +101,13 @@ CCControl is inspired by the UIControl API class from the UIKit library of
 
 CCControlButton: Button control for Cocos2D.
 
-> 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlButton.js`
+> Inherits from `cc.Control` · Defined in `src/extensions/gui/control-extension/CCControlButton.js`
 
-**构造函数**：new cc.ControlButton()
+**Constructor**:new cc.ControlButton()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | adjustBackground: `any` | — |
 | adjustBackgroundImage: `boolean` | Indicate whether the background image will be adjusted |
@@ -115,9 +115,9 @@ CCControlButton: Button control for Cocos2D.
 | preferredSize: `cc.Size` | The preferred size of the control button |
 | zoomOnTouchDown: `boolean` | Indicate whether the button will be zoomed while touch down |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(label?: `any`, backgroundSprite?: `any`, fontSize?: `any`) → `any` | — |
 | doesAdjustBackgroundImage() → `boolean` | Adjust the background image. YES by default. If the property is set to NO, the background will use the preferred size of the background image. |
@@ -166,19 +166,19 @@ CCControlButton: Button control for Cocos2D.
 
 ControlColourPicker: color picker ui component.
 
-> 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlColourPicker.js`
+> Inherits from `cc.Control` · Defined in `src/extensions/gui/control-extension/CCControlColourPicker.js`
 
-**构造函数**：new cc.ControlColourPicker()
+**Constructor**:new cc.ControlColourPicker()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | background: `cc.Sprite` | The background sprite |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | colourSliderValueChanged(sender: `any`, controlEvent: `any`) → `any` | — |
 | ctor() → `any` | — |
@@ -193,13 +193,13 @@ ControlColourPicker: color picker ui component.
 
 ControlHuePicker: HUE picker ui component.
 
-> 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlHuePicker.js`
+> Inherits from `cc.Control` · Defined in `src/extensions/gui/control-extension/CCControlHuePicker.js`
 
-**构造函数**：new cc.ControlHuePicker()
+**Constructor**:new cc.ControlHuePicker()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | background: `cc.Sprite` | The background sprite |
 | hue: `number` | The hue value |
@@ -207,9 +207,9 @@ ControlHuePicker: HUE picker ui component.
 | slider: `cc.Sprite` | The slider sprite |
 | startPos: `cc.Point` | The start position of the picker |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(target?: `any`, pos?: `any`) → `any` | The constructor of cc.ControlHuePicker |
 | getBackground() → `any` | — |
@@ -228,13 +228,13 @@ ControlHuePicker: HUE picker ui component.
 
 CCControlPotentiometer: Potentiometer control for Cocos2D.
 
-> 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlPotentiometer.js`
+> Inherits from `cc.Control` · Defined in `src/extensions/gui/control-extension/CCControlPotentiometer.js`
 
-**构造函数**：new cc.ControlPotentiometer()
+**Constructor**:new cc.ControlPotentiometer()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | maxValue: `number` | The maximum value of the potentionmeter |
 | minValue: `number` | The minimum value of the potentionmeter |
@@ -243,9 +243,9 @@ CCControlPotentiometer: Potentiometer control for Cocos2D.
 | thumbSprite: `cc.Sprite` | The thumb sprite of the potentionmeter |
 | value: `number` | The current value of the potentionmeter |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | angleInDegreesBetweenLineFromPoint_toPoint_toLineFromPoint_toPoint(beginLineA: `cc.Point`, endLineA: `cc.Point`, beginLineB: `cc.Point`, endLineB: `cc.Point`) → `number` | the angle in degree between line1 and line2. |
 | ctor(backgroundFile?: `any`, progressFile?: `any`, thumbFile?: `any`) → `any` | — |
@@ -276,13 +276,13 @@ CCControlPotentiometer: Potentiometer control for Cocos2D.
 
 ControlSaturationBrightnessPicker: Saturation brightness picker ui component.
 
-> 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlSaturationBrightnessPicker.js`
+> Inherits from `cc.Control` · Defined in `src/extensions/gui/control-extension/CCControlSaturationBrightnessPicker.js`
 
-**构造函数**：new cc.ControlSaturationBrightnessPicker()
+**Constructor**:new cc.ControlSaturationBrightnessPicker()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | background: `cc.Sprite` | The background sprite |
 | brightness: `number` | Brightness value of the picker |
@@ -292,9 +292,9 @@ ControlSaturationBrightnessPicker: Saturation brightness picker ui component.
 | slider: `cc.Sprite` | The slider sprite |
 | startPos: `cc.Point` | The start position of the picker |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(target?: `any`, pos?: `any`) → `any` | The constructor of cc.ControlSaturationBrightnessPicker |
 | getBackground() → `any` | — |
@@ -315,13 +315,13 @@ ControlSaturationBrightnessPicker: Saturation brightness picker ui component.
 
 ControlSlider: Slider ui component.
 
-> 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlSlider.js`
+> Inherits from `cc.Control` · Defined in `src/extensions/gui/control-extension/CCControlSlider.js`
 
-**构造函数**：new cc.ControlSlider()
+**Constructor**:new cc.ControlSlider()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | backgroundSprite: `cc.Sprite` | The overlay sprite |
 | maxAllowedValue: `number` | The maximum allowed value of the slider |
@@ -332,9 +332,9 @@ ControlSlider: Slider ui component.
 | thumbSprite: `number` | Brightness value of the picker |
 | value: `number` | The value of the slider |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(bgFile?: `any`, progressFile?: `any`, thumbFile?: `any`) → `any` | — |
 | getBackgroundSprite() → `any` | — |
@@ -368,13 +368,13 @@ ControlSlider: Slider ui component.
 
 ControlStepper: Stepper ui component.
 
-> 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlStepper.js`
+> Inherits from `cc.Control` · Defined in `src/extensions/gui/control-extension/CCControlStepper.js`
 
-**构造函数**：new cc.ControlStepper()
+**Constructor**:new cc.ControlStepper()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | continuous: `boolean` | Indicate whether the stepper value is continuous |
 | maxValue: `number` | The maximum value of the stepper control |
@@ -388,9 +388,9 @@ ControlStepper: Stepper ui component.
 | value: `number` | The value of the stepper control |
 | wraps: `boolean` | Indicate whether the stepper wraps |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(minusSprite?: `any`, plusSprite?: `any`) → `any` | — |
 | getMaximumValue() → `any` | — |
@@ -426,13 +426,13 @@ ControlStepper: Stepper ui component.
 
 CCControlSwitch: Switch control ui component
 
-> 继承自 `cc.Control` · 定义于 `src/extensions/gui/control-extension/CCControlSwitch.js`
+> Inherits from `cc.Control` · Defined in `src/extensions/gui/control-extension/CCControlSwitch.js`
 
-**构造函数**：new cc.ControlSwitch()
+**Constructor**:new cc.ControlSwitch()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(maskSprite?: `any`, onSprite?: `any`, offSprite?: `any`, thumbSprite?: `any`, onLabel?: `any`, offLabel?: `any`) → `any` | — |
 | hasMoved() → `any` | — |
@@ -450,13 +450,13 @@ CCControlSwitch: Switch control ui component
 
 ControlSwitchSprite: Sprite switch control ui component
 
-> 继承自 `cc.Sprite` · 定义于 `src/extensions/gui/control-extension/CCControlSwitch.js`
+> Inherits from `cc.Sprite` · Defined in `src/extensions/gui/control-extension/CCControlSwitch.js`
 
-**构造函数**：new cc.ControlSwitchSprite()
+**Constructor**:new cc.ControlSwitchSprite()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | maskPos: `cc.Point` | The position of the mask |
 | maskTexture: `cc.Texture2D` | The texture of the mask |
@@ -472,9 +472,9 @@ ControlSwitchSprite: Sprite switch control ui component
 | texturePos: `cc.Point` | The position of the texture |
 | thumbSprite: `cc.Sprite` | The thumb sprite of the switch control |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | getMaskLocation() → `any` | — |
@@ -507,13 +507,13 @@ ControlSwitchSprite: Sprite switch control ui component
 
 An Invocation class
 
-> 继承自 `cc.Class` · 定义于 `src/extensions/gui/control-extension/CCInvocation.js`
+> Inherits from `cc.Class` · Defined in `src/extensions/gui/control-extension/CCInvocation.js`
 
-**构造函数**：new cc.Invocation()
+**Constructor**:new cc.Invocation()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(target: `any`, action: `any`, controlEvent: `any`) → `any` | — |
 | getAction() → `any` | — |
@@ -525,13 +525,13 @@ An Invocation class
 
 MenuPassive: The menu passive ui component
 
-> 继承自 `cc.Layer` · 定义于 `src/extensions/gui/control-extension/CCMenuPassive.js`
+> Inherits from `cc.Layer` · Defined in `src/extensions/gui/control-extension/CCMenuPassive.js`
 
-**构造函数**：new cc.MenuPassive()
+**Constructor**:new cc.MenuPassive()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | alignItemsHorizontally() → `any` | align items horizontally |
 | alignItemsHorizontallyWithPadding(padding: `any`) → `any` | align items horizontally with padding |
@@ -552,13 +552,13 @@ MenuPassive: The menu passive ui component
 
 An RGBA color class, its value present as percent
 
-> 定义于 `src/extensions/gui/control-extension/CCControlUtils.js`
+> Defined in `src/extensions/gui/control-extension/CCControlUtils.js`
 
-**构造函数**：new cc.RGBA(r: `number`, g: `number`, b: `number`, a: `number`)
+**Constructor**:new cc.RGBA(r: `number`, g: `number`, b: `number`, a: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | a: `any` | — |
 | b: `any` | — |
@@ -569,13 +569,13 @@ An RGBA color class, its value present as percent
 
 ScrollView support for cocos2d -x.
 
-> 继承自 `cc.Layer` · 定义于 `src/extensions/gui/scrollview/CCScrollView.js`
+> Inherits from `cc.Layer` · Defined in `src/extensions/gui/scrollview/CCScrollView.js`
 
-**构造函数**：new cc.ScrollView()
+**Constructor**:new cc.ScrollView()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | bounceable: `boolean` | Indicate whether the scroll view is bounceable |
 | clippingToBounds: `boolean` | Indicate whether the scroll view clips its children |
@@ -586,9 +586,9 @@ ScrollView support for cocos2d -x.
 | minOffset: `cc.Point` | The current container's minimum offset |
 | viewSize: `cc.Size` | The size of the scroll view |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child: `any`, zOrder: `any`, tag: `any`) → `any` | — |
 | ctor(size?: `any`, container?: `any`) → `any` | — |
@@ -632,13 +632,13 @@ ScrollView support for cocos2d -x.
 
 ## `cc.ScrollViewDelegate`
 
-> 继承自 `cc.Class` · 定义于 `src/extensions/gui/scrollview/CCScrollView.js`
+> Inherits from `cc.Class` · Defined in `src/extensions/gui/scrollview/CCScrollView.js`
 
-**构造函数**：new cc.ScrollViewDelegate()
+**Constructor**:new cc.ScrollViewDelegate()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | scrollViewDidScroll(view: `any`) → `any` | — |
 | scrollViewDidZoom(view: `any`) → `any` | — |
@@ -647,13 +647,13 @@ ScrollView support for cocos2d -x.
 
 The sortable object interface
 
-> 继承自 `cc.Class` · 定义于 `src/extensions/gui/scrollview/CCSorting.js`
+> Inherits from `cc.Class` · Defined in `src/extensions/gui/scrollview/CCSorting.js`
 
-**构造函数**：new cc.SortableObject()
+**Constructor**:new cc.SortableObject()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | getObjectID() → `any` | — |
 | setObjectID(objectId: `any`) → `any` | — |
@@ -662,13 +662,13 @@ The sortable object interface
 
 The SortedObject class
 
-> 继承自 `cc.SortableObject` · 定义于 `src/extensions/gui/scrollview/CCSorting.js`
+> Inherits from `cc.SortableObject` · Defined in `src/extensions/gui/scrollview/CCSorting.js`
 
-**构造函数**：new cc.SortedObject()
+**Constructor**:new cc.SortedObject()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | getObjectID() → `any` | — |
@@ -678,30 +678,30 @@ The SortedObject class
 
 The Spacer class
 
-> 继承自 `cc.Layer` · 定义于 `src/extensions/gui/control-extension/CCMenuPassive.js`
+> Inherits from `cc.Layer` · Defined in `src/extensions/gui/control-extension/CCMenuPassive.js`
 
-**构造函数**：new cc.Spacer()
+**Constructor**:new cc.Spacer()
 
 ## `cc.TableView`
 
 UITableView counterpart for cocos2d for iphone.
 
-> 继承自 `cc.ScrollView` · 定义于 `src/extensions/gui/scrollview/CCTableView.js`
+> Inherits from `cc.ScrollView` · Defined in `src/extensions/gui/scrollview/CCTableView.js`
 
-**构造函数**：new cc.TableView()
+**Constructor**:new cc.TableView()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | dataSource: `cc.TableViewDataSource` | The data source of the table view |
 | delegate: `any` | The event delegate of the table view |
 | objectId: `any` | — |
 | verticalFillOrder: `number` | The index to determine how cell is ordered and filled in the view |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cellAtIndex(idx: `idx`) → `cc.TableViewCell` | Returns an existing cell at a given index. Returns nil if a cell is nonexistent at the moment of query. |
 | ctor(dataSource?: `any`, size?: `any`, container?: `any`) → `any` | The |
@@ -728,19 +728,19 @@ UITableView counterpart for cocos2d for iphone.
 
 Abstract class for SWTableView cell node
 
-> 继承自 `cc.Node` · 定义于 `src/extensions/gui/scrollview/CCTableView.js`
+> Inherits from `cc.Node` · Defined in `src/extensions/gui/scrollview/CCTableView.js`
 
-**构造函数**：new cc.TableViewCell()
+**Constructor**:new cc.TableViewCell()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | objectId: `number` | The index used internally by SWTableView and its subclasses |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | getIdx() → `any` | The index used internally by SWTableView and its subclasses |
 | getObjectID() → `any` | — |
@@ -752,13 +752,13 @@ Abstract class for SWTableView cell node
 
 Data source that governs table backend data.
 
-> 定义于 `src/extensions/gui/scrollview/CCTableView.js`
+> Defined in `src/extensions/gui/scrollview/CCTableView.js`
 
-**构造函数**：new cc.TableViewDataSource()
+**Constructor**:new cc.TableViewDataSource()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cellSizeForTable(table: `cc.TableView`) → `cc.Size` | cell height for a given table. |
 | numberOfCellsInTableView(table: `cc.TableView`) → `number` | Returns number of cells in a given table view. |
@@ -769,22 +769,22 @@ Data source that governs table backend data.
 
 Sole purpose of this delegate is to single touch event in this version.
 
-> 定义于 `src/extensions/gui/scrollview/CCTableView.js`
+> Defined in `src/extensions/gui/scrollview/CCTableView.js`
 
-**构造函数**：new cc.TableViewDelegate()
+**Constructor**:new cc.TableViewDelegate()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | tableCellHighlight(table: `cc.TableView`, cell: `cc.TableViewCell`) → `any` | Delegate to respond a table cell press event. |
 | tableCellTouched(table: `cc.TableView`, cell: `cc.TableViewCell`) → `any` | Delegate to respond touch event |
 | tableCellUnhighlight(table: `cc.TableView`, cell: `cc.TableViewCell`) → `any` | Delegate to respond a table cell release event |
 | tableCellWillRecycle(table: `table`, cell: `cell`) → `any` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.Control.create() → `any` | — |
 | cc.ControlButton.create() → `ControlButton` | — |
@@ -810,9 +810,9 @@ Sole purpose of this delegate is to single touch event in this version.
 | cc.Spacer.verticalSpacer() → `any` | — |
 | cc.TableView.create(dataSource: `cc.TableViewDataSource`, size: `cc.Size`, container?: `cc.Node`) → `cc.TableView` | An initialized table view object |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.AUTOREPEAT_DELTATIME` | `number` | — |
 | `cc.AUTOREPEAT_INCREASETIME_INCREMENT` | `number` | — |

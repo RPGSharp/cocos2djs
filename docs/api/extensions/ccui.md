@@ -1,10 +1,10 @@
-# UI 组件 CCUI
+# CCUI Widgets
 
-源码目录：`src/extensions/ccui/` · 类 42 个 · 函数 44 个 · 常量/变量 202 个
+Source: `src/extensions/ccui/` · classes 42 · functions 44 · constants / vars 202
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.ProtectedNode](#ccprotectednode) | `cc.Node` | A class inhert from cc.Node, use for saving some protected children in other list. |
 | [ccui._FocusNavigationController](#ccui_focusnavigationcontroller) | `—` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
@@ -53,13 +53,13 @@
 
 A class inhert from cc.Node, use for saving some protected children in other list.
 
-> 继承自 `cc.Node` · 定义于 `src/extensions/ccui/base-classes/CCProtectedNode.js`
+> Inherits from `cc.Node` · Defined in `src/extensions/ccui/base-classes/CCProtectedNode.js`
 
-**构造函数**：new cc.ProtectedNode()
+**Constructor**:new cc.ProtectedNode()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addProtectedChild(child: `cc.Node`, localZOrder?: `number`, tag?: `number`) → `any` | — |
 | ctor() → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
@@ -76,23 +76,23 @@ A class inhert from cc.Node, use for saving some protected children in other lis
 
 \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
 
-> 定义于 `src/extensions/ccui/base-classes/UIWidget.js`
+> Defined in `src/extensions/ccui/base-classes/UIWidget.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | enableFocusNavigation(flag: `any`) → `any` | — |
 
 ## `ccui._TextFieldRenderer`
 
-> 继承自 `cc.TextFieldTTF` · 定义于 `src/extensions/ccui/uiwidgets/UITextField.js`
+> Inherits from `cc.TextFieldTTF` · Defined in `src/extensions/ccui/uiwidgets/UITextField.js`
 
-**构造函数**：new ccui._TextFieldRenderer()
+**Constructor**:new ccui._TextFieldRenderer()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | closeIME() → `any` | — |
 | ctor() → `any` | — |
@@ -127,13 +127,13 @@ A class inhert from cc.Node, use for saving some protected children in other lis
 
 The button controls of Cocos UI.
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UIButton.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UIButton.js`
 
-**构造函数**：new ccui.Button()
+**Constructor**:new ccui.Button()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | pressedActionEnabled: `boolean` | Indicate whether button has zoom effect when clicked |
 | titleColor: `cc.Color` | The content string font color of the button title |
@@ -143,9 +143,9 @@ The button controls of Cocos UI.
 | titleFontSize: `number` | The content string font size of the button title |
 | titleText: `string` | The content string of the button title |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(normalImage?: `any`, selectedImage?: `any`, disableImage?: `any`, texType?: `any`) → `any` | Allocates and initializes a UIButton. |
 | getCapInsetsDisabledRenderer() → `cc.Rect` | Returns disable renderer cap insets. |
@@ -183,25 +183,25 @@ The button controls of Cocos UI.
 
 The CheckBox control of Cocos UI.
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UICheckBox.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UICheckBox.js`
 
-**构造函数**：new ccui.CheckBox()
+**Constructor**:new ccui.CheckBox()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | selected: `boolean` | Indicate whether the check box has been selected |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addEventListener(selector: `Function`, target?: `any`) → `any` | add a call back function would called when checkbox is selected or unselected. |
-| addEventListenerCheckBox(selector: `Function`, target?: `any`) → `any` | add event listener to ccui.CheckBox. it would called when checkbox is selected or unselected. **已弃用**：since v3.0, please use addEventListener instead. |
+| addEventListenerCheckBox(selector: `Function`, target?: `any`) → `any` | add event listener to ccui.CheckBox. it would called when checkbox is selected or unselected. **Deprecated**:since v3.0, please use addEventListener instead. |
 | ctor(backGround?: `any`, backGroundSelected?: `any`, cross?: `any`, backGroundDisabled?: `any`, frontCrossDisabled?: `any`, texType?: `any`) → `any` | allocates and initializes a UICheckBox. |
 | getDescription() → `string` | Returns the "class name" of widget. |
-| getSelectedState() → `any` | **已弃用**：since v3.1, please use isSelected. |
+| getSelectedState() → `any` | **Deprecated**:since v3.1, please use isSelected. |
 | getVirtualRenderer() → `any` | override "getVirtualRenderer" method of widget. |
 | getVirtualRendererSize() → `any` | Returns the content size of Renderer. |
 | getZoomScale() → `any` | — |
@@ -213,20 +213,20 @@ The CheckBox control of Cocos UI.
 | loadTextureFrontCrossDisabled(frontCrossDisabled: `string`, texType: `ccui.Widget.LOCAL_TEXTURE \| ccui.Widget.PLIST_TEXTURE`) → `any` | Loads frontCrossDisabled texture for checkbox. |
 | loadTextures(backGround: `string`, backGroundSelected: `string`, cross: `string`, backGroundDisabled: `string`, frontCrossDisabled: `string`, texType: `ccui.Widget.LOCAL_TEXTURE \| ccui.Widget.PLIST_TEXTURE`) → `any` | Loads textures for checkbox. |
 | setSelected(selected: `boolean`) → `any` | Sets the selected state to ccui.CheckBox |
-| setSelectedState(selected: `any`) → `any` | **已弃用**：since v3.1, please use setSelected. |
+| setSelectedState(selected: `any`) → `any` | **Deprecated**:since v3.1, please use setSelected. |
 | setZoomScale(scale: `any`) → `any` | — |
 
 ## `ccui.HBox`
 
 The horizontal box of Cocos UI. Its layout type is ccui.Layout.LINEAR_HORIZONTAL.
 
-> 继承自 `ccui.Layout` · 定义于 `src/extensions/ccui/layouts/UIHBox.js`
+> Inherits from `ccui.Layout` · Defined in `src/extensions/ccui/layouts/UIHBox.js`
 
-**构造函数**：new ccui.HBox()
+**Constructor**:new ccui.HBox()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(size?: `any`) → `any` | The constructor of ccui.HBox |
 
@@ -234,19 +234,19 @@ The horizontal box of Cocos UI. Its layout type is ccui.Layout.LINEAR_HORIZONTAL
 
 ccui.helper is the singleton object which is the Helper object contains some functions for seek widget
 
-> 定义于 `src/extensions/ccui/system/UIHelper.js`
+> Defined in `src/extensions/ccui/system/UIHelper.js`
 
 ## `ccui.ImageView`
 
 The ImageView control of Cocos GUI
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UIImageView.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UIImageView.js`
 
-**构造函数**：new ccui.ImageView()
+**Constructor**:new ccui.ImageView()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(imageFileName?: `any`, texType?: `any`) → `any` | allocates and initializes a ccui.ImageView. |
 | getCapInsets() → `cc.Rect` | Returns cap insets of ccui.ImageView. |
@@ -265,13 +265,13 @@ The ImageView control of Cocos GUI
 
 The TextBMFont control of Cocos UI, it rendered by LabelBMFont.
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UITextBMFont.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UITextBMFont.js`
 
-**构造函数**：new ccui.LabelBMFont()
+**Constructor**:new ccui.LabelBMFont()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | string: `string` | Content string of the label |
 
@@ -279,21 +279,21 @@ The TextBMFont control of Cocos UI, it rendered by LabelBMFont.
 
 ccui.Layout is the base class of ccui.PageView and ccui.ScrollView, it does layout by layout manager
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/layouts/UILayout.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/layouts/UILayout.js`
 
-**构造函数**：new ccui.Layout()
+**Constructor**:new ccui.Layout()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clippingEnabled: `boolean` | Indicate whether clipping is enabled |
 | clippingType: `ccui.Layout.CLIPPING_STENCIL \| ccui.Layout.CLIPPING_SCISSOR` | — |
 | layoutType: `ccui.Layout.ABSOLUTE \| ccui.Layout.LINEAR_VERTICAL \| ccui.Layout.LINEAR_HORIZONTAL \| ccui.Layout.RELATIVE` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(widget: `ccui.Widget`, zOrder?: `number`, tag?: `number \| string`) → `any` | Adds a widget to the container. |
 | ctor() → `any` | Allocates and initializes an UILayout. |
@@ -342,13 +342,13 @@ ccui.Layout is the base class of ccui.PageView and ccui.ScrollView, it does layo
 
 ## `ccui.LayoutComponent`
 
-> 继承自 `cc.Component` · 定义于 `src/extensions/ccui/layouts/UILayoutComponent.js`
+> Inherits from `cc.Component` · Defined in `src/extensions/ccui/layouts/UILayoutComponent.js`
 
-**构造函数**：new ccui.LayoutComponent()
+**Constructor**:new ccui.LayoutComponent()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | getAnchorPosition() → `any` | — |
@@ -407,13 +407,13 @@ ccui.Layout is the base class of ccui.PageView and ccui.ScrollView, it does layo
 
 Layout parameter contains a margin and layout parameter type. It uses for ccui.LayoutManager.
 
-> 继承自 `ccui.Class` · 定义于 `src/extensions/ccui/layouts/UILayoutParameter.js`
+> Inherits from `ccui.Class` · Defined in `src/extensions/ccui/layouts/UILayoutParameter.js`
 
-**构造函数**：new ccui.LayoutParameter()
+**Constructor**:new ccui.LayoutParameter()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `ccui.LayoutParameter` | Clones a ccui.LayoutParameter object from itself. |
 | ctor() → `any` | The constructor of ccui.LayoutParameter. |
@@ -425,25 +425,25 @@ Layout parameter contains a margin and layout parameter type. It uses for ccui.L
 
 allocates and initializes a LayoutParameter.
 
-> 定义于 `src/extensions/ccui/layouts/UILayoutParameter.js`
+> Defined in `src/extensions/ccui/layouts/UILayoutParameter.js`
 
 ## `ccui.linearHorizontalLayoutManager`
 
 ccui.linearHorizontalLayoutManager is a singleton object which is the linear horizontal layout manager for ccui.Layout
 
-> 定义于 `src/extensions/ccui/layouts/UILayoutManager.js`
+> Defined in `src/extensions/ccui/layouts/UILayoutManager.js`
 
 ## `ccui.LinearLayoutParameter`
 
 The linear of Layout parameter. its parameter type is ccui.LayoutParameter.LINEAR.
 
-> 继承自 `ccui.LayoutParameter` · 定义于 `src/extensions/ccui/layouts/UILayoutParameter.js`
+> Inherits from `ccui.LayoutParameter` · Defined in `src/extensions/ccui/layouts/UILayoutParameter.js`
 
-**构造函数**：new ccui.LinearLayoutParameter()
+**Constructor**:new ccui.LinearLayoutParameter()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The constructor of ccui.LinearLayoutParameter. |
 | getGravity() → `number` | Gets LinearGravity of LayoutParameter. |
@@ -453,29 +453,29 @@ The linear of Layout parameter. its parameter type is ccui.LayoutParameter.LINEA
 
 allocates and initializes a LayoutParameter.
 
-> 定义于 `src/extensions/ccui/layouts/UILayoutParameter.js`
+> Defined in `src/extensions/ccui/layouts/UILayoutParameter.js`
 
 ## `ccui.linearVerticalLayoutManager`
 
 ccui.linearVerticalLayoutManager is a singleton object which is the linear vertical layout manager for ccui.Layout.
 
-> 定义于 `src/extensions/ccui/layouts/UILayoutManager.js`
+> Defined in `src/extensions/ccui/layouts/UILayoutManager.js`
 
 ## `ccui.ListView`
 
 The list view control of Cocos UI.
 
-> 继承自 `ccui.ScrollView` · 定义于 `src/extensions/ccui/uiwidgets/scroll-widget/UIListView.js`
+> Inherits from `ccui.ScrollView` · Defined in `src/extensions/ccui/uiwidgets/scroll-widget/UIListView.js`
 
-**构造函数**：new ccui.ListView()
+**Constructor**:new ccui.ListView()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(widget?: `any`, zOrder?: `any`, tag?: `any`) → `any` | add child to ListView |
 | addEventListener(selector: `Function`) → `any` | Adds callback function called ListView event triggered |
-| addEventListenerListView(selector: `Function`, target?: `any`) → `any` | Adds event listener to ccui.ListView. **已弃用**：since v3.0, please use addEventListener instead. |
+| addEventListenerListView(selector: `Function`, target?: `any`) → `any` | Adds event listener to ccui.ListView. **Deprecated**:since v3.0, please use addEventListener instead. |
 | ctor() → `any` | allocates and initializes a UIListView. |
 | doLayout() → `any` | provides a public _doLayout function for Editor. it calls _doLayout. |
 | getBottommostItemInCurrentView() → `?ccui.Widget` | Query the topmost item in horizontal list |
@@ -510,7 +510,7 @@ The list view control of Cocos UI.
 | jumpToTopRight() → `any` | — |
 | pushBackCustomItem(item: `ccui.Widget`) → `any` | Push back custom item into ListView. |
 | pushBackDefaultItem() → `any` | Push back a default item(create by a cloned model) into ListView. |
-| refreshView() → `any` | Refreshes list view. **已弃用**：Use method forceDoLayout() instead |
+| refreshView() → `any` | Refreshes list view. **Deprecated**:Use method forceDoLayout() instead |
 | removeAllChildren() → `any` | Removes all children from ccui.ListView. |
 | removeAllChildrenWithCleanup(cleanup: `boolean`) → `any` | Removes all children from ccui.ListView and do a cleanup all running actions depending on the cleanup parameter. |
 | removeAllItems() → `any` | Removes all items from ccui.ListView. |
@@ -518,7 +518,7 @@ The list view control of Cocos UI.
 | removeItem(index: `number`) → `any` | Removes a item whose index is same as the parameter. |
 | removeLastItem() → `any` | Removes the last item of ccui.ListView. |
 | requestDoLayout() → `any` | — |
-| requestRefreshView() → `any` | Requests refresh list view. **已弃用**：Use method requestDoLayout() instead |
+| requestRefreshView() → `any` | Requests refresh list view. **Deprecated**:Use method requestDoLayout() instead |
 | scrollToItem(itemIndex: `number`, positionRatioInView: `cc.Point`, itemAnchorPoint: `cc.Point`, timeInSec?: `number`) → `any` | Scroll to specific item |
 | setDirection(dir: `ccui.ScrollView.DIR_NONE \| ccui.ScrollView.DIR_VERTICAL \| ccui.ScrollView.DIR_HORIZONTAL \| ccui.ScrollView.DIR_BOTH`) → `any` | Changes scroll direction of ccui.ListView. |
 | setGravity(gravity: `ccui.ListView.GRAVITY_LEFT \| ccui.ListView.GRAVITY_RIGHT \| ccui.ListView.GRAVITY_CENTER_HORIZONTAL \| ccui.ListView.GRAVITY_BOTTOM \| ccui.ListView.GRAVITY_CENTER_VERTICAL`) → `any` | Changes the gravity of ListView. |
@@ -531,20 +531,20 @@ The list view control of Cocos UI.
 
 The LoadingBar control of Cocos UI.
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UILoadingBar.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UILoadingBar.js`
 
-**构造函数**：new ccui.LoadingBar()
+**Constructor**:new ccui.LoadingBar()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | direction: `ccui.LoadingBar.TYPE_LEFT \| ccui.LoadingBar.TYPE_RIGHT` | The progress direction of loadingbar |
 | percent: `number` | The current progress of loadingbar |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(textureName?: `any`, percentage?: `any`) → `any` | allocates and initializes a UILoadingBar. |
 | getCapInsets() → `cc.Rect` | Returns cap insets for loadingBar. |
@@ -566,22 +566,22 @@ The LoadingBar control of Cocos UI.
 
 Base class for ccui.Margin
 
-> 继承自 `ccui.Class` · 定义于 `src/extensions/ccui/layouts/UILayoutParameter.js`
+> Inherits from `ccui.Class` · Defined in `src/extensions/ccui/layouts/UILayoutParameter.js`
 
-**构造函数**：new ccui.Margin()
+**Constructor**:new ccui.Margin()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | bottom: `number` | bottom of margin |
 | left: `number` | Left of margin |
 | right: `number` | right of margin |
 | top: `number` | Top of margin |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(margin: `number \| ccui.Margin`, top?: `number`, right?: `number`, bottom?: `number`) → `any` | Constructor of ccui.Margin. |
 | equals(target: `ccui.Margin`) → `boolean` | Checks target whether equals itself. |
@@ -591,22 +591,22 @@ Base class for ccui.Margin
 
 The PageView control of Cocos UI.
 
-> 继承自 `ccui.ListView` · 定义于 `src/extensions/ccui/uiwidgets/scroll-widget/UIPageView.js`
+> Inherits from `ccui.ListView` · Defined in `src/extensions/ccui/uiwidgets/scroll-widget/UIPageView.js`
 
-**构造函数**：new ccui.PageView()
+**Constructor**:new ccui.PageView()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addEventListener(selector?: `any`) → `any` | — |
-| addEventListenerPageView(selector: `Function`, target?: `any`) → `any` | Adds event listener to ccui.PageView. **已弃用**：since v3.0, please use addEventListener instead. |
+| addEventListenerPageView(selector: `Function`, target?: `any`) → `any` | Adds event listener to ccui.PageView. **Deprecated**:since v3.0, please use addEventListener instead. |
 | addPage(page: `ccui.Widget`) → `any` | Insert a page into the end of PageView. |
-| addWidgetToPage(widget: `ccui.Widget`, pageIdx: `number`, forceCreate: `boolean`) → `any` | Add a widget to a page of PageView. **已弃用**：since v3.9, please use 'insertPage(Widget\* page, int idx)' instead. |
+| addWidgetToPage(widget: `ccui.Widget`, pageIdx: `number`, forceCreate: `boolean`) → `any` | Add a widget to a page of PageView. **Deprecated**:since v3.9, please use 'insertPage(Widget\* page, int idx)' instead. |
 | ctor() → `any` | Allocates and initializes a UIPageView. |
-| getCurPageIndex() → `number` | Returns current page index **已弃用**：since v3.9, this is deprecated. Use `getCurrentPageIndex()` instead. |
+| getCurPageIndex() → `number` | Returns current page index **Deprecated**:since v3.9, this is deprecated. Use `getCurrentPageIndex()` instead. |
 | getCurrentPageIndex() → `number` | Returns current page index |
-| getCustomScrollThreshold() → `any` | Returns user defined scroll page threshold. **已弃用**：Since v3.9, this method always returns 0. |
+| getCustomScrollThreshold() → `any` | Returns user defined scroll page threshold. **Deprecated**:Since v3.9, this method always returns 0. |
 | getDescription() → `string` | Returns the "class name" of ccui.PageView. |
 | getIndicatorEnabled() → `boolean` | Query page indicator state. |
 | getIndicatorIndexNodesColor() → `cc.Color` | Get the color of page indicator's index nodes. |
@@ -618,15 +618,15 @@ The PageView control of Cocos UI.
 | getPage(index: `number`) → `ccui.Layout` | Returns a page from PageView by index |
 | getPages() → `any[]` | Returns all pages of PageView |
 | insertPage(page: `ccui.Widget`, idx: `number`) → `any` | Insert a page into PageView at a given index. |
-| isUsingCustomScrollThreshold() → `any` | Queries whether we are using user defined scroll page threshold or not **已弃用**：Since v3.9, this method always returns false. |
+| isUsingCustomScrollThreshold() → `any` | Queries whether we are using user defined scroll page threshold or not **Deprecated**:Since v3.9, this method always returns false. |
 | removeAllPages() → `any` | Removes all pages from PageView |
 | removePage(page: `ccui.Widget`) → `any` | Removes a page from PageView. |
 | removePageAtIndex(index: `number`) → `any` | Removes a page at index of PageView. |
 | scrollToItem(idx?: `any`) → `any` | scroll PageView to index. |
 | scrollToPage(idx: `number`) → `any` | scroll PageView to index. |
-| setCurPageIndex(index: `number`) → `any` | Jump to a page with a given index without scrolling. **已弃用**：since v3.9, this is deprecated. Use `setCurrentPageIndex()` instead. |
+| setCurPageIndex(index: `number`) → `any` | Jump to a page with a given index without scrolling. **Deprecated**:since v3.9, this is deprecated. Use `setCurrentPageIndex()` instead. |
 | setCurrentPageIndex(index: `number`) → `any` | Jump to a page with a given index without scrolling. |
-| setCustomScrollThreshold(threshold: `any`) → `any` | Set custom scroll threshold to page view. If you don't specify the value, the pageView will scroll when half page view width reached. **已弃用**：Since v3.9, this method has no effect. |
+| setCustomScrollThreshold(threshold: `any`) → `any` | Set custom scroll threshold to page view. If you don't specify the value, the pageView will scroll when half page view width reached. **Deprecated**:Since v3.9, this method has no effect. |
 | setDirection(direction: `ccui.ScrollView.DIR_NONE \| ccui.ScrollView.DIR_VERTICAL \| ccui.ScrollView.DIR_HORIZONTAL \| ccui.ScrollView.DIR_BOTH`) → `any` | Changes scroll direction of ccui.PageView. |
 | setIndicatorEnabled(enabled: `boolean`) → `any` | Toggle page indicator enabled. |
 | setIndicatorIndexNodesColor(color: `cc.Color`) → `any` | Set color of page indicator's index nodes. |
@@ -636,25 +636,25 @@ The PageView control of Cocos UI.
 | setIndicatorPositionAsAnchorPoint(positionAsAnchorPoint: `cc.Point`) → `any` | Set the page indicator's position using anchor point. |
 | setIndicatorSelectedIndexColor(color: `cc.Color`) → `any` | Set color of page indicator's selected index. |
 | setIndicatorSpaceBetweenIndexNodes(spaceBetweenIndexNodes: `number`) → `any` | Set space between page indicator's index nodes. |
-| setUsingCustomScrollThreshold(flag: `any`) → `any` | Set using user defined scroll page threshold or not. If you set it to false, then the default scroll threshold is pageView.width / 2. **已弃用**：Since v3.9, this method has no effect. |
+| setUsingCustomScrollThreshold(flag: `any`) → `any` | Set using user defined scroll page threshold or not. If you set it to false, then the default scroll threshold is pageView.width / 2. **Deprecated**:Since v3.9, this method has no effect. |
 
 ## `ccui.PageViewIndicator`
 
 The PageViewIndicator control of Cocos UI
 
-> 继承自 `ccui.ProtectedNode` · 定义于 `src/extensions/ccui/uiwidgets/scroll-widget/UIPageViewIndicator.js`
+> Inherits from `ccui.ProtectedNode` · Defined in `src/extensions/ccui/uiwidgets/scroll-widget/UIPageViewIndicator.js`
 
-**构造函数**：new ccui.PageViewIndicator()
+**Constructor**:new ccui.PageViewIndicator()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | spaceBetweenIndexNodes: `number` | Space between index nodes in PageViewIndicator |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clear() → `any` | Removes all index nodes. |
 | ctor() → `any` | Allocates and initializes a PageViewIndicator. |
@@ -675,13 +675,13 @@ The PageViewIndicator control of Cocos UI
 
 The Relative box for Cocos UI layout. Its layout type is ccui.Layout.RELATIVE.
 
-> 继承自 `ccui.Layout` · 定义于 `src/extensions/ccui/layouts/UIRelativeBox.js`
+> Inherits from `ccui.Layout` · Defined in `src/extensions/ccui/layouts/UIRelativeBox.js`
 
-**构造函数**：new ccui.RelativeBox()
+**Constructor**:new ccui.RelativeBox()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(size?: `any`) → `any` | The constructor of ccui.RelativeBox |
 
@@ -689,19 +689,19 @@ The Relative box for Cocos UI layout. Its layout type is ccui.Layout.RELATIVE.
 
 ccui.relativeLayoutManager is the singleton object which is the relative layout manager for ccui.Layout, it has a _doLayout function to do layout.
 
-> 定义于 `src/extensions/ccui/layouts/UILayoutManager.js`
+> Defined in `src/extensions/ccui/layouts/UILayoutManager.js`
 
 ## `ccui.RelativeLayoutParameter`
 
 The relative of layout parameter. Its layout parameter type is ccui.LayoutParameter.RELATIVE.
 
-> 继承自 `ccui.LayoutParameter` · 定义于 `src/extensions/ccui/layouts/UILayoutParameter.js`
+> Inherits from `ccui.LayoutParameter` · Defined in `src/extensions/ccui/layouts/UILayoutParameter.js`
 
-**构造函数**：new ccui.RelativeLayoutParameter()
+**Constructor**:new ccui.RelativeLayoutParameter()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The constructor of ccui.RelativeLayoutParameter |
 | getAlign() → `number` | Gets RelativeAlign parameter for LayoutParameter. |
@@ -715,13 +715,13 @@ The relative of layout parameter. Its layout parameter type is ccui.LayoutParame
 
 ccui.RichElement is the base class of RichElementText, RichElementImage etc. It has type, tag, color and opacity attributes.
 
-> 继承自 `ccui.Class` · 定义于 `src/extensions/ccui/uiwidgets/UIRichText.js`
+> Inherits from `ccui.Class` · Defined in `src/extensions/ccui/uiwidgets/UIRichText.js`
 
-**构造函数**：new ccui.RichElement()
+**Constructor**:new ccui.RichElement()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(tag: `any`, color: `any`, opacity: `any`) → `any` | Constructor of ccui.RichElement |
 
@@ -729,13 +729,13 @@ ccui.RichElement is the base class of RichElementText, RichElementImage etc. It 
 
 The custom node element for RichText.
 
-> 继承自 `ccui.RichElement` · 定义于 `src/extensions/ccui/uiwidgets/UIRichText.js`
+> Inherits from `ccui.RichElement` · Defined in `src/extensions/ccui/uiwidgets/UIRichText.js`
 
-**构造函数**：new ccui.RichElementCustomNode()
+**Constructor**:new ccui.RichElementCustomNode()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(tag?: `any`, color?: `any`, opacity?: `any`, customNode?: `any`) → `any` | Constructor of ccui.RichElementCustomNode |
 
@@ -743,13 +743,13 @@ The custom node element for RichText.
 
 The image element for RichText, it has filePath, textureRect, textureType attributes.
 
-> 继承自 `ccui.RichElement` · 定义于 `src/extensions/ccui/uiwidgets/UIRichText.js`
+> Inherits from `ccui.RichElement` · Defined in `src/extensions/ccui/uiwidgets/UIRichText.js`
 
-**构造函数**：new ccui.RichElementImage()
+**Constructor**:new ccui.RichElementImage()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(tag?: `any`, color?: `any`, opacity?: `any`, filePath?: `any`) → `any` | Constructor of ccui.RichElementImage |
 
@@ -757,13 +757,13 @@ The image element for RichText, it has filePath, textureRect, textureType attrib
 
 The text element for RichText, it has text, fontName, fontSize attributes.
 
-> 继承自 `ccui.RichElement` · 定义于 `src/extensions/ccui/uiwidgets/UIRichText.js`
+> Inherits from `ccui.RichElement` · Defined in `src/extensions/ccui/uiwidgets/UIRichText.js`
 
-**构造函数**：new ccui.RichElementText()
+**Constructor**:new ccui.RichElementText()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(tag?: `any`, colorOrFontDef?: `any`, opacity?: `any`, text?: `any`, fontName?: `any`, fontSize?: `any`) → `any` | Usage Example using FontDefinition: |
 
@@ -771,13 +771,13 @@ The text element for RichText, it has text, fontName, fontSize attributes.
 
 The rich text control of Cocos UI. It receives text, image, and custom node as its children to display.
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UIRichText.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UIRichText.js`
 
-**构造函数**：new ccui.RichText()
+**Constructor**:new ccui.RichText()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | create a rich text |
 | formatRenderers() → `any` | Formats richText's renderer. |
@@ -799,13 +799,13 @@ The rich text control of Cocos UI. It receives text, image, and custom node as i
 
 ## `ccui.Scale9Sprite`
 
-> 继承自 `cc.Node` · 定义于 `src/extensions/ccui/base-classes/UIScale9Sprite.js`
+> Inherits from `cc.Node` · Defined in `src/extensions/ccui/base-classes/UIScale9Sprite.js`
 
-**构造函数**：new ccui.Scale9Sprite()
+**Constructor**:new ccui.Scale9Sprite()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | capInsets: `cc.Rect` | The cap insets of the 9-slice sprite |
 | insetBottom: `number` | The bottom inset of the 9-slice sprite |
@@ -814,11 +814,11 @@ The rich text control of Cocos UI. It receives text, image, and custom node as i
 | insetTop: `number` | The top inset of the 9-slice sprite |
 | preferredSize: `cc.Size` | The preferred size of the 9-slice sprite |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
-| addLoadedEventListener(callback: `Function`, target?: `any`) → `any` | Add a texture loaded event listener. **已弃用**：since 3.1, please use addEventListener instead |
+| addLoadedEventListener(callback: `Function`, target?: `any`) → `any` | Add a texture loaded event listener. **Deprecated**:since 3.1, please use addEventListener instead |
 | ctor(file?: `any`, rectOrCapInsets?: `any`, capInsets?: `any`) → `any` | Constructor function. |
 | getBlendFunc() → `A` | Returns the blending function that is currently being used. |
 | getCapInsets() → `any` | — |
@@ -865,13 +865,13 @@ The rich text control of Cocos UI. It receives text, image, and custom node as i
 
 The ScrollView control of Cocos UI
 
-> 继承自 `ccui.Layout` · 定义于 `src/extensions/ccui/uiwidgets/scroll-widget/UIScrollView.js`
+> Inherits from `ccui.Layout` · Defined in `src/extensions/ccui/uiwidgets/scroll-widget/UIScrollView.js`
 
-**构造函数**：new ccui.ScrollView()
+**Constructor**:new ccui.ScrollView()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | bounceEnabled: `boolean` | Indicate whether bounce is enabled |
 | direction: `ccui.ScrollView.DIR_NONE \| ccui.ScrollView.DIR_VERTICAL \| ccui.ScrollView.DIR_HORIZONTAL \| ccui.ScrollView.DIR_BOTH` | Scroll direction of the scroll view |
@@ -880,14 +880,14 @@ The ScrollView control of Cocos UI
 | innerWidth: `number` | Inner container width of the scroll view |
 | touchTotalTimeThreshold: `number` | Touch total time threshold |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(widget?: `any`, zOrder?: `any`, tag?: `any`) → `any` | Add child to ccui.ScrollView. |
 | addEventListener(selector: `Function`) → `any` | Adds callback function called ScrollView event triggered |
-| addEventListenerScrollView(selector: `Function`, target?: `any`) → `any` | Adds callback function called ScrollView event triggered **已弃用**：since v3.0, please use addEventListener instead. |
-| addNode(node: `cc.Node`, zOrder: `number`, tag: `number`) → `any` | Add node for scrollView **已弃用**：since v3.0, please use addChild instead. |
+| addEventListenerScrollView(selector: `Function`, target?: `any`) → `any` | Adds callback function called ScrollView event triggered **Deprecated**:since v3.0, please use addEventListener instead. |
+| addNode(node: `cc.Node`, zOrder: `number`, tag: `number`) → `any` | Add node for scrollView **Deprecated**:since v3.0, please use addChild instead. |
 | ctor() → `any` | Allocates and initializes a UIScrollView. |
 | findNextFocusedWidget(direction?: `any`, current?: `any`) → `any` | When a widget is in a layout, you could call this method to get the next focused widget within a specified _direction. |
 | getChildByName(name: `string`) → `ccui.Widget` | Gets a child from the container given its name |
@@ -900,8 +900,8 @@ The ScrollView control of Cocos UI
 | getInnerContainerPosition() → `The` | Get inner container position |
 | getInnerContainerSize() → `cc.Size` | Returns inner container size of ScrollView. |
 | getLayoutType() → `any` | Returns the layout type of ccui.ScrollView. |
-| getNodeByTag(tag: `number`) → `cc.Node` | Returns a node by tag **已弃用**：since v3.0, please use getChildByTag instead. |
-| getNodes() → `any[]` | Returns all nodes of inner container **已弃用**：since v3.0, please use getChildren instead. |
+| getNodeByTag(tag: `number`) → `cc.Node` | Returns a node by tag **Deprecated**:since v3.0, please use getChildByTag instead. |
+| getNodes() → `any[]` | Returns all nodes of inner container **Deprecated**:since v3.0, please use getChildren instead. |
 | getScrollBarAutoHideTime() → `number` | Get the scroll bar's auto hide time |
 | getScrollBarColor() → `cc.Color` | Get the scroll bar's color |
 | getScrollBarOpacity() → `number` | Get the scroll bar's opacity |
@@ -933,10 +933,10 @@ The ScrollView control of Cocos UI
 | onTouchMoved(touch: `cc.Touch`, event: `cc.Event`) → `any` | The touch moved event callback handler of ccui.ScrollView. |
 | removeAllChildren() → `any` | Removes all children. |
 | removeAllChildrenWithCleanup(cleanup: `boolean`) → `any` | Removes all children. |
-| removeAllNodes() → `any` | Remove all node from ccui.ScrollView. **已弃用**：since v3.0, please use removeAllChildren instead. |
+| removeAllNodes() → `any` | Remove all node from ccui.ScrollView. **Deprecated**:since v3.0, please use removeAllChildren instead. |
 | removeChild(child: `ccui.Widget`, cleanup: `boolean`) → `boolean` | Removes widget child |
-| removeNode(node?: `any`) → `any` | Removes a node from ccui.ScrollView. **已弃用**：since v3.0, please use removeChild instead. |
-| removeNodeByTag(tag?: `any`) → `any` | Removes a node by tag **已弃用**：since v3.0, please use removeChildByTag instead. |
+| removeNode(node?: `any`) → `any` | Removes a node from ccui.ScrollView. **Deprecated**:since v3.0, please use removeChild instead. |
+| removeNodeByTag(tag?: `any`) → `any` | Removes a node by tag **Deprecated**:since v3.0, please use removeChildByTag instead. |
 | scrollToBottom(time: `number`, attenuated: `boolean`) → `any` | Scroll inner container to bottom boundary of ScrollView. |
 | scrollToBottomLeft(time: `number`, attenuated: `boolean`) → `any` | Scroll inner container to bottom and left boundary of ScrollView. |
 | scrollToBottomRight(time: `number`, attenuated: `boolean`) → `any` | Scroll inner container to bottom and right boundary of ScrollView. |
@@ -973,21 +973,21 @@ The ScrollView control of Cocos UI
 
 The ScrollViewBar control of Cocos UI
 
-> 继承自 `ccui.ProtectedNode` · 定义于 `src/extensions/ccui/uiwidgets/scroll-widget/UIScrollViewBar.js`
+> Inherits from `ccui.ProtectedNode` · Defined in `src/extensions/ccui/uiwidgets/scroll-widget/UIScrollViewBar.js`
 
-**构造函数**：new ccui.ScrollViewBar()
+**Constructor**:new ccui.ScrollViewBar()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | autoHideEnabled: `boolean` | Auto hide is enabled in the scroll view bar |
 | autoHideTime: `number` | Auto hide time of the scroll view bar |
 | opacity: `number` | Opacity of the scroll view bar |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(parent: `ccui.ScrollView`, direction: `ccui.ScrollView.DIR_NONE \| ccui.ScrollView.DIR_HORIZONTAL \| ccui.ScrollView.DIR_VERTICAL \| ccui.ScrollView.DIR_BOTH`) → `any` | Allocates and initializes a UIScrollViewBar. |
 | getOpacity() → `number` | Get scroll bar opacity |
@@ -1009,22 +1009,22 @@ The ScrollViewBar control of Cocos UI
 
 The Slider control of Cocos UI.
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UISlider.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UISlider.js`
 
-**构造函数**：new ccui.Slider()
+**Constructor**:new ccui.Slider()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | percent: `number` | The current progress of loadingbar |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addEventListener(selector: `Function`, target?: `any`) → `any` | Adds a callback |
-| addEventListenerSlider(selector: `Function`, target?: `any`) → `any` | add event listener **已弃用**：since v3.0, please use addEventListener instead. |
+| addEventListenerSlider(selector: `Function`, target?: `any`) → `any` | add event listener **Deprecated**:since v3.0, please use addEventListener instead. |
 | ctor(barTextureName?: `any`, normalBallTextureName?: `any`, resType?: `any`) → `any` | allocates and initializes a UISlider. |
 | getCapInsetsBarRenderer() → `cc.Rect` | Returns cap insets for slider. |
 | getCapInsetsProgressBarRenderer() → `cc.Rect` | Returns cap insets of ProgressBar for slider. |
@@ -1061,13 +1061,13 @@ The Slider control of Cocos UI.
 
 The text control of Cocos UI.
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UIText.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UIText.js`
 
-**构造函数**：new ccui.Text()
+**Constructor**:new ccui.Text()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | boundingHeight: `number` | Height of the bounding area of label, the real content height is limited by boundingHeight |
 | boundingWidth: `number` | Width of the bounding area of label, the real content width is limited by boundingWidth |
@@ -1080,9 +1080,9 @@ The text control of Cocos UI.
 | touchScaleEnabled: `boolean` | Indicate whether the label will scale when touching |
 | verticalAlign: `number` | Vertical Alignment of label: cc.VERTICAL_TEXT_ALIGNMENT_TOP\|cc.VERTICAL_TEXT_ALIGNMENT_CENTER\|cc.VERTICAL_TEXT_ALIGNMENT_BOTTOM |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(textContent?: `any`, fontName?: `any`, fontSize?: `any`) → `any` | allocates and initializes a UILabel. |
 | disableEffect() → `any` | Disables renderer's effect. |
@@ -1095,7 +1095,7 @@ The text control of Cocos UI.
 | getFontSize() → `number` | Returns font Size of ccui.Text |
 | getString() → `string` | Gets the string value of ccui.Text. |
 | getStringLength() → `number` | Gets the string length of ccui.Text. |
-| getStringValue() → `string` | Gets the string value of ccui.Text. **已弃用**：since v3.0, please use getString instead. |
+| getStringValue() → `string` | Gets the string value of ccui.Text. **Deprecated**:since v3.0, please use getString instead. |
 | getTextAreaSize() → `cc.Size` | Returns renderer's dimension. |
 | getTextColor() → `any` | — |
 | getTextHorizontalAlignment() → `TEXT_ALIGNMENT_LEFT \| TEXT_ALIGNMENT_CENTER \| TEXT_ALIGNMENT_RIGHT` | Returns Horizontal Alignment of label |
@@ -1108,7 +1108,7 @@ The text control of Cocos UI.
 | setFontName(name: `any`) → `string` | Sets font name |
 | setFontSize(size: `number`) → `any` | Sets fontSize |
 | setString(text: `string`) → `any` | Changes the value of ccui.Text. |
-| setText(text: `string`) → `any` | Changes the value of ccui.Text. **已弃用**：since v3.0, please use setString() instead. |
+| setText(text: `string`) → `any` | Changes the value of ccui.Text. **Deprecated**:since v3.0, please use setString() instead. |
 | setTextAreaSize(size: `cc.Size`) → `any` | Sets text Area Size |
 | setTextColor(color: `any`) → `any` | — |
 | setTextHorizontalAlignment(alignment: `cc.TEXT_ALIGNMENT_LEFT \| cc.TEXT_ALIGNMENT_CENTER \| cc.TEXT_ALIGNMENT_RIGHT`) → `any` | Sets Horizontal Alignment of cc.LabelTTF |
@@ -1119,46 +1119,46 @@ The text control of Cocos UI.
 
 The text atlas control of Cocos UI.
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UITextAtlas.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UITextAtlas.js`
 
-**构造函数**：new ccui.TextAtlas()
+**Constructor**:new ccui.TextAtlas()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | string: `string` | Content string of the label |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(stringValue?: `any`, charMapFile?: `any`, itemWidth?: `any`, itemHeight?: `any`, startCharMap?: `any`) → `any` | Allocates and initializes a UILabelAtlas. |
 | getDescription() → `string` | Returns the "class name" of ccui.TextAtlas. |
 | getString() → `string` | get string value for ui text atlas. |
 | getStringLength() → `* \| number \| long` | Returns the length of string. |
-| getStringValue() → `string` | get string value for text atlas. **已弃用**：since v3.0, please use getString instead. |
+| getStringValue() → `string` | get string value for text atlas. **Deprecated**:since v3.0, please use getString instead. |
 | getVirtualRenderer() → `any` | Returns the renderer of ccui.TextAtlas. |
 | getVirtualRendererSize() → `any` | Returns the renderer's content size |
 | setProperty(stringValue: `string`, charMapFile: `string`, itemWidth: `number`, itemHeight: `number`, startCharMap: `string`) → `any` | initializes the UILabelAtlas with a string, a char map file(the atlas), the width and height of each element and the starting char of the atlas |
 | setString(value: `string`) → `any` | Sets string value for ui text atlas. |
-| setStringValue(value: `string`) → `any` | Sets string value for text atlas. **已弃用**：since v3.0, please use setString instead. |
+| setStringValue(value: `string`) → `any` | Sets string value for text atlas. **Deprecated**:since v3.0, please use setString instead. |
 
 ## `ccui.TextBMFont`
 
-> 定义于 `src/extensions/ccui/uiwidgets/UITextBMFont.js`
+> Defined in `src/extensions/ccui/uiwidgets/UITextBMFont.js`
 
-**构造函数**：new ccui.TextBMFont()
+**Constructor**:new ccui.TextBMFont()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | string: `string` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(text: `string`, filename: `string`) → `any` | Allocates and initializes a TextBMFont. |
 | getDescription() → `string` | Returns the "class name" of ccui.TextBMFont. |
@@ -1168,17 +1168,17 @@ The text atlas control of Cocos UI.
 | getVirtualRendererSize() → `cc.Size` | Returns TextBMFont's content size |
 | setFntFile(fileName: `string`) → `any` | Initializes a bitmap font atlas with an initial string and the FNT file |
 | setString(value: `string`) → `any` | Sets string value for TextBMFont |
-| setText(value: `string`) → `any` | Sets string value for TextBMFont **已弃用**：since v3.0, please use setString instead. |
+| setText(value: `string`) → `any` | Sets string value for TextBMFont **Deprecated**:since v3.0, please use setString instead. |
 
 ## `ccui.TextField`
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UITextField.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UITextField.js`
 
-**构造函数**：new ccui.TextField()
+**Constructor**:new ccui.TextField()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | font: `string` | The text field font with a style string: e.g. "18px Verdana" |
 | fontName: `string` | The text field font name |
@@ -1189,12 +1189,12 @@ The text atlas control of Cocos UI.
 | placeHolder: `string` | The place holder of the text field |
 | string: `string` | The content string of the label |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addEventListener(selector?: `any`, target: `Function`) → `any` | Adds event listener callback. |
-| addEventListenerTextField(selector?: `any`, target: `Function`) → `any` | Adds event listener to cuci.TextField. **已弃用**：since v3.0, please use addEventListener instead. |
+| addEventListenerTextField(selector?: `any`, target: `Function`) → `any` | Adds event listener to cuci.TextField. **Deprecated**:since v3.0, please use addEventListener instead. |
 | attachWithIME() → `boolean` | Open keyboard and receive input text. |
 | ctor(placeholder?: `any`, fontName?: `any`, fontSize?: `any`) → `any` | allocates and initializes a UITextField. |
 | didNotSelectSelf() → `any` | detach with IME |
@@ -1212,7 +1212,7 @@ The text atlas control of Cocos UI.
 | getPlaceHolderColor() → `cc.Color` | Returns the color of ccui.TextField's place holder. |
 | getString() → `string` | Returns string value of ccui.TextField. |
 | getStringLength() → `number` | Returns the length of ccui.TextField. |
-| getStringValue() → `string` | Returns textField string value **已弃用**：since v3.0, please use getString instead. |
+| getStringValue() → `string` | Returns textField string value **Deprecated**:since v3.0, please use getString instead. |
 | getTouchSize() → `cc.Size` | Returns touch size of ccui.TextField. |
 | getVirtualRenderer() → `any` | Returns the renderer of ccui.TextField. |
 | getVirtualRendererSize() → `any` | Returns the ccui.TextField's content size. |
@@ -1234,7 +1234,7 @@ The text atlas control of Cocos UI.
 | setPlaceHolder(value: `string`) → `any` | Sets the placeholder string. |
 | setPlaceHolderColor(color: `any`) → `any` | Sets the place holder color to ccui.TextField. |
 | setString(text: `string`) → `any` | Changes the string value of textField. |
-| setText(text: `string`) → `any` | Changes the string value of textField. **已弃用**：since v3.0, please use setString instead. |
+| setText(text: `string`) → `any` | Changes the string value of textField. **Deprecated**:since v3.0, please use setString instead. |
 | setTextAreaSize(size: `cc.Size`) → `any` | Sets the text area size to ccui.TextField. |
 | setTextColor(textColor: `any`) → `any` | Sets the text color to ccui.TextField |
 | setTextHorizontalAlignment(alignment: `any`) → `any` | Sets the text horizontal alignment of ccui.TextField. |
@@ -1247,32 +1247,32 @@ The text atlas control of Cocos UI.
 
 The vertical box of Cocos UI. Its layout type is ccui.Layout.LINEAR_VERTICAL.
 
-> 继承自 `ccui.Layout` · 定义于 `src/extensions/ccui/layouts/UIVBox.js`
+> Inherits from `ccui.Layout` · Defined in `src/extensions/ccui/layouts/UIVBox.js`
 
-**构造函数**：new ccui.VBox()
+**Constructor**:new ccui.VBox()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(size?: `any`) → `any` | The constructor of ccui.VBox |
 | initWithSize(size: `cc.Size`) → `boolean` | Initializes a VBox with size. |
 
 ## `ccui.VideoPlayer`
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UIVideoPlayer.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UIVideoPlayer.js`
 
-**构造函数**：new ccui.VideoPlayer()
+**Constructor**:new ccui.VideoPlayer()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | path: `string` | The video path |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cleanup() → `any` | — |
 | ctor(path?: `any`) → `any` | — |
@@ -1298,19 +1298,19 @@ The vertical box of Cocos UI. Its layout type is ccui.Layout.LINEAR_VERTICAL.
 
 ## `ccui.WebView`
 
-> 继承自 `ccui.Widget` · 定义于 `src/extensions/ccui/uiwidgets/UIWebView.js`
+> Inherits from `ccui.Widget` · Defined in `src/extensions/ccui/uiwidgets/UIWebView.js`
 
-**构造函数**：new ccui.WebView()
+**Constructor**:new ccui.WebView()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | path: `string` | The url to be shown in the web view |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | canGoBack() → `any` | Determine whether to go back |
 | canGoForward() → `any` | Determine whether to go forward |
@@ -1335,13 +1335,13 @@ The vertical box of Cocos UI. Its layout type is ccui.Layout.LINEAR_VERTICAL.
 
 The base class for ccui controls and layout
 
-> 继承自 `ccui.ProtectedNode` · 定义于 `src/extensions/ccui/base-classes/UIWidget.js`
+> Inherits from `ccui.ProtectedNode` · Defined in `src/extensions/ccui/base-classes/UIWidget.js`
 
-**构造函数**：new ccui.Widget()
+**Constructor**:new ccui.Widget()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | actionTag: `number` | The action tag of the widget |
 | bright: `boolean` | Indicate whether the widget is bright |
@@ -1361,16 +1361,16 @@ The base class for ccui controls and layout
 | xPercent: `number` | Position x in percentage of width |
 | yPercent: `number` | Position y in percentage of height |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addCCSEventListener(callback: `function`) → `any` | Set a event handler to the widget in order to use cocostudio editor and framework |
 | addClickEventListener(callback: `any`) → `any` | — |
-| addNode(node: `cc.Node`, zOrder: `number`, tag: `number`) → `any` | Adds a node for widget (this function is deleted in -x) **已弃用**：since v3.0, please use addChild instead. |
+| addNode(node: `cc.Node`, zOrder: `number`, tag: `number`) → `any` | Adds a node for widget (this function is deleted in -x) **Deprecated**:since v3.0, please use addChild instead. |
 | addTouchEventListener(selector: `Function`, target: `any`) → `any` | Sets the touch event target/selector of the ccui.Widget |
 | checkChildInfo(handleState: `number`, sender: `ccui.Widget`, touchPoint: `cc.Point`) → `any` | Calls the checkChildInfo of widget's parent, its subclass will override it. |
-| clippingParentAreaContainPoint(pt: `cc.Point`) → `boolean` | Checks a point if in parent's area. **已弃用**：since v3.0, please use isClippingParentContainsPoint instead. |
+| clippingParentAreaContainPoint(pt: `cc.Point`) → `boolean` | Checks a point if in parent's area. **Deprecated**:since v3.0, please use isClippingParentContainsPoint instead. |
 | clone() → `ccui.Widget` | Clones a new widget. |
 | ctor() → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | didNotSelectSelf() → `any` | A call back function when widget lost of focus. |
@@ -1378,7 +1378,7 @@ The base class for ccui controls and layout
 | findNextFocusedWidget(direction: `direction`, current: `current`) → `the` | — |
 | getActionTag() → `any` | — |
 | getBottomBoundary() → `number` | Gets the bottom boundary position of this widget. |
-| getBottomInParent() → `number` | Gets the bottom boundary position of this widget. **已弃用**：since v3.0, please use getBottomBoundary instead. |
+| getBottomInParent() → `number` | Gets the bottom boundary position of this widget. **Deprecated**:since v3.0, please use getBottomBoundary instead. |
 | getCallbackName() → `string \| Null` | Gets callback name of widget |
 | getCallbackType() → `string \| null` | Gets callback type of widget |
 | getCurrentFocusedWidget() → `any` | no matter what widget object you call this method on , it will return you the exact one focused widget |
@@ -1387,27 +1387,27 @@ The base class for ccui controls and layout
 | getLayoutParameter(type: `ccui.LayoutParameter.NONE \| ccui.LayoutParameter.LINEAR \| ccui.LayoutParameter.RELATIVE`) → `ccui.LayoutParameter` | Gets layout parameter |
 | getLayoutSize() → `cc.Size` | Gets layout size of ccui.Widget. |
 | getLeftBoundary() → `number` | Gets the left boundary position of this widget. |
-| getLeftInParent() → `number` | Gets the left boundary position of this widget. **已弃用**：since v3.0, please use getLeftBoundary instead. |
-| getNodeByTag(tag: `number`) → `cc.Node` | Gets node by tag **已弃用**：since v3.0, please use getChildByTag instead. |
-| getNodes() → `any[]` | Returns all children. **已弃用**：since v3.0, please use getChildren instead. |
+| getLeftInParent() → `number` | Gets the left boundary position of this widget. **Deprecated**:since v3.0, please use getLeftBoundary instead. |
+| getNodeByTag(tag: `number`) → `cc.Node` | Gets node by tag **Deprecated**:since v3.0, please use getChildByTag instead. |
+| getNodes() → `any[]` | Returns all children. **Deprecated**:since v3.0, please use getChildren instead. |
 | getPositionPercent() → `cc.Point` | Gets the percent (x,y) of the widget |
 | getPositionType() → `number` | Gets the position type of the widget |
 | getRightBoundary() → `number` | Gets the right boundary position of this widget. |
-| getRightInParent() → `number` | Gets the right boundary position of this widget. **已弃用**：since v3.0, please use getRightBoundary instead. |
+| getRightInParent() → `number` | Gets the right boundary position of this widget. **Deprecated**:since v3.0, please use getRightBoundary instead. |
 | getScale() → `any` | — |
 | getScaleX() → `any` | — |
 | getScaleY() → `any` | — |
-| getSize() → `cc.Size` | Returns size of widget **已弃用**：since v3.0, please use getContentSize instead. |
+| getSize() → `cc.Size` | Returns size of widget **Deprecated**:since v3.0, please use getContentSize instead. |
 | getSizePercent() → `cc.Point` | Returns size percent of ccui.Widget |
 | getSizeType() → `ccui.Widget.SIZE_ABSOLUTE \| ccui.Widget.SIZE_PERCENT` | Gets the size type of widget. |
 | getTopBoundary() → `number` | Gets the top boundary position of this widget. |
-| getTopInParent() → `number` | Gets the top boundary position of this widget. **已弃用**：since v3.0, please use getTopBoundary instead. |
+| getTopInParent() → `number` | Gets the top boundary position of this widget. **Deprecated**:since v3.0, please use getTopBoundary instead. |
 | getTouchBeganPosition() → `cc.Point` | Gets the position of touch began event. |
-| getTouchEndPos() → `cc.Point` | Gets the touch end point of widget when widget is selected. **已弃用**：since v3.0, please use getTouchEndPosition instead. |
+| getTouchEndPos() → `cc.Point` | Gets the touch end point of widget when widget is selected. **Deprecated**:since v3.0, please use getTouchEndPosition instead. |
 | getTouchEndPosition() → `cc.Point` | Gets the position of touch end event |
-| getTouchMovePos() → `cc.Point` | Gets the touch move point of widget when widget is selected. **已弃用**：since v3.0, please use getTouchMovePosition instead. |
+| getTouchMovePos() → `cc.Point` | Gets the touch move point of widget when widget is selected. **Deprecated**:since v3.0, please use getTouchMovePosition instead. |
 | getTouchMovePosition() → `cc.Point` | Gets the position of touch moved event |
-| getTouchStartPos() → `cc.Point` | Gets the touch began point of widget when widget is selected. **已弃用**：since v3.0, please use getTouchBeganPosition instead. |
+| getTouchStartPos() → `cc.Point` | Gets the touch began point of widget when widget is selected. **Deprecated**:since v3.0, please use getTouchBeganPosition instead. |
 | getVirtualRenderer() → `ccui.Widget` | Gets the Virtual Renderer of widget. |
 | getVirtualRendererSize() → `any` | Gets the content size of widget. Content size is widget's texture size. |
 | getWidgetParent() → `ccui.Widget \| null` | The direct parent when it's a widget also, otherwise equals null |
@@ -1441,9 +1441,9 @@ The base class for ccui controls and layout
 | onTouchLongClicked(touchPoint: `cc.Point`) → `any` | A call back function called when widget is selected, and on touch long clicked. |
 | onTouchMoved(touch: `cc.Touch`, event: `cc.Event`) → `any` | — |
 | propagateTouchEvent(event: `any`, sender: `any`, touch: `any`) → `any` | — |
-| removeAllNodes() → `any` | Removes all node **已弃用**：since v3.0, please use removeAllChildren instead. |
-| removeNode(node: `cc.Node`, cleanup: `boolean`) → `any` | Removes a node from ccui.Widget **已弃用**：since v3.0, please use removeChild instead. |
-| removeNodeByTag(tag: `number`, cleanup?: `boolean`) → `any` | Removes node by tag **已弃用**：since v3.0, please use removeChildByTag instead. |
+| removeAllNodes() → `any` | Removes all node **Deprecated**:since v3.0, please use removeAllChildren instead. |
+| removeNode(node: `cc.Node`, cleanup: `boolean`) → `any` | Removes a node from ccui.Widget **Deprecated**:since v3.0, please use removeChild instead. |
+| removeNodeByTag(tag: `number`, cleanup?: `boolean`) → `any` | Removes node by tag **Deprecated**:since v3.0, please use removeChildByTag instead. |
 | requestFocus() → `any` | when a widget calls this method, it will get focus immediately. |
 | setActionTag(tag: `any`) → `any` | — |
 | setBright(bright: `boolean`) → `any` | Sets whether the widget is bright. The default value is true, a widget is default to bright |
@@ -1468,7 +1468,7 @@ The base class for ccui controls and layout
 | setScale(scaleX: `any`, scaleY: `any`) → `any` | — |
 | setScaleX(scaleX: `any`) → `any` | — |
 | setScaleY(scaleY: `any`) → `any` | — |
-| setSize(size: `cc.Size`) → `any` | Changes the size that is widget's size **已弃用**：since v3.0, please use setContentSize instead. |
+| setSize(size: `cc.Size`) → `any` | Changes the size that is widget's size **Deprecated**:since v3.0, please use setContentSize instead. |
 | setSizePercent(percent: `cc.Point`) → `any` | Changes the percent that is widget's percent size |
 | setSizeType(type: `ccui.Widget.SIZE_ABSOLUTE \| ccui.Widget.SIZE_PERCENT`) → `any` | TEXTURE_RES_TYPE |
 | setSwallowTouches(swallow: `boolean`) → `any` | Specify widget to swallow touches or not |
@@ -1476,46 +1476,46 @@ The base class for ccui controls and layout
 | setUnifySizeEnabled(enable: `boolean`) → `any` | — |
 | updateSizeAndPosition(parentSize?: `cc.Size`) → `any` | updates its size by size type and its position by position type. |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.ProtectedNode.CanvasRenderCmd() → `any` | — |
-| cc.ProtectedNode.create() → `cc.ProtectedNode` | create a cc.ProtectedNode object; **已弃用**：since v3.0, please use new cc.ProtectedNode() instead. |
+| cc.ProtectedNode.create() → `cc.ProtectedNode` | create a cc.ProtectedNode object; **Deprecated**:since v3.0, please use new cc.ProtectedNode() instead. |
 | cc.ProtectedNode.WebGLRenderCmd() → `any` | — |
 | ccui._TextFieldRenderer.create() → `any` | — |
-| ccui.Button.create(normalImage?: `string`, selectedImage?: `string`, disableImage?: `string`, texType?: `string`) → `ccui.Button` | allocates and initializes a UIButton. **已弃用**：since v3.0, please use new ccui.Button() instead. |
-| ccui.CheckBox.create(backGround?: `string`, backGroundSeleted?: `string`, cross?: `string`, backGroundDisabled?: `string`, frontCrossDisabled?: `string`, texType?: `number`) → `ccui.CheckBox` | allocates and initializes a UICheckBox. **已弃用**：since v3.0, please use new ccui.CheckBox() instead. |
+| ccui.Button.create(normalImage?: `string`, selectedImage?: `string`, disableImage?: `string`, texType?: `string`) → `ccui.Button` | allocates and initializes a UIButton. **Deprecated**:since v3.0, please use new ccui.Button() instead. |
+| ccui.CheckBox.create(backGround?: `string`, backGroundSeleted?: `string`, cross?: `string`, backGroundDisabled?: `string`, frontCrossDisabled?: `string`, texType?: `number`) → `ccui.CheckBox` | allocates and initializes a UICheckBox. **Deprecated**:since v3.0, please use new ccui.CheckBox() instead. |
 | ccui.getLayoutManager(type: `number`) → `ccui.linearVerticalLayoutManager \| ccui.linearHorizontalLayoutManager \| ccui.relativeLayoutManager \| null` | Gets the layout manager by ccui.Layout's layout type. |
-| ccui.HBox.create(size: `cc.Size`) → `ccui.HBox` | Creates a HBox object **已弃用**：since v3.0, please use new ccui.HBox(size) instead. |
-| ccui.ImageView.create(imageFileName: `string`, texType: `number`) → `ccui.ImageView` | Allocates and initializes a UIImageView. **已弃用**：since v3.0, please use new ccui.ImageView() instead. |
+| ccui.HBox.create(size: `cc.Size`) → `ccui.HBox` | Creates a HBox object **Deprecated**:since v3.0, please use new ccui.HBox(size) instead. |
+| ccui.ImageView.create(imageFileName: `string`, texType: `number`) → `ccui.ImageView` | Allocates and initializes a UIImageView. **Deprecated**:since v3.0, please use new ccui.ImageView() instead. |
 | ccui.Layout.CanvasRenderCmd() → `any` | — |
 | ccui.Layout.CanvasRenderCmd._getSharedCache() → `any` | — |
-| ccui.Layout.create() → `ccui.Layout` | allocates and initializes a UILayout. **已弃用**：since v3.0, please use new ccui.Layout() instead. |
+| ccui.Layout.create() → `ccui.Layout` | allocates and initializes a UILayout. **Deprecated**:since v3.0, please use new ccui.Layout() instead. |
 | ccui.Layout.WebGLRenderCmd() → `any` | — |
 | ccui.LayoutComponent.bindLayoutComponent() → `any` | — |
-| ccui.ListView.create() → `any` | allocates and initializes a UIListView. **已弃用**：since v3.0, please use new ccui.ListView() instead. |
-| ccui.LoadingBar.create(textureName: `string`, percentage: `number`) → `ccui.LoadingBar` | Allocates and initializes a UILoadingBar. **已弃用**：since v3.0, please use new ccui.LoadingBar() instead. |
+| ccui.ListView.create() → `any` | allocates and initializes a UIListView. **Deprecated**:since v3.0, please use new ccui.ListView() instead. |
+| ccui.LoadingBar.create(textureName: `string`, percentage: `number`) → `ccui.LoadingBar` | Allocates and initializes a UILoadingBar. **Deprecated**:since v3.0, please use new ccui.LoadingBar() instead. |
 | ccui.MarginZero() → `ccui.Margin` | Gets a zero margin object |
-| ccui.PageView.create() → `ccui.PageView` | allocates and initializes a UIPageView. **已弃用**：since v3.0, please use new ccui.PageView() instead. |
-| ccui.RelativeBox.create(size: `cc.Size`) → `ccui.RelativeBox` | Creates a relative box **已弃用**：since v3.0, please use new ccui.RelativeBox(size) instead. |
-| ccui.RelativeLayoutParameter.create() → `ccui.RelativeLayoutParameter` | Allocates and initializes a RelativeLayoutParameter. **已弃用**：since v3.0, please use new ccui.RelativeLayoutParameter() instead. |
-| ccui.RichElementCustomNode.create(tag: `number`, color: `number`, opacity: `number`, customNode: `cc.Node`) → `ccui.RichElementCustomNode` | Create a richElementCustomNode **已弃用**：since v3.0, please use new ccui.RichElementCustomNode() instead. |
-| ccui.RichElementImage.create(tag: `number`, color: `cc.Color`, opacity: `number`, filePath: `string`) → `ccui.RichElementImage` | Create a richElementImage **已弃用**：since v3.0, please use new ccui.RichElementImage() instead. |
-| ccui.RichElementText.create(tag: `number`, color: `cc.Color`, opacity: `number`, text: `string`, fontName: `string`, fontSize: `number`) → `ccui.RichElementText` | Create a richElementText **已弃用**：since v3.0, please use new ccui.RichElementText() instead. |
-| ccui.RichText.create() → `RichText` | create a rich text **已弃用**：since v3.0, please use new ccui.RichText() instead. |
+| ccui.PageView.create() → `ccui.PageView` | allocates and initializes a UIPageView. **Deprecated**:since v3.0, please use new ccui.PageView() instead. |
+| ccui.RelativeBox.create(size: `cc.Size`) → `ccui.RelativeBox` | Creates a relative box **Deprecated**:since v3.0, please use new ccui.RelativeBox(size) instead. |
+| ccui.RelativeLayoutParameter.create() → `ccui.RelativeLayoutParameter` | Allocates and initializes a RelativeLayoutParameter. **Deprecated**:since v3.0, please use new ccui.RelativeLayoutParameter() instead. |
+| ccui.RichElementCustomNode.create(tag: `number`, color: `number`, opacity: `number`, customNode: `cc.Node`) → `ccui.RichElementCustomNode` | Create a richElementCustomNode **Deprecated**:since v3.0, please use new ccui.RichElementCustomNode() instead. |
+| ccui.RichElementImage.create(tag: `number`, color: `cc.Color`, opacity: `number`, filePath: `string`) → `ccui.RichElementImage` | Create a richElementImage **Deprecated**:since v3.0, please use new ccui.RichElementImage() instead. |
+| ccui.RichElementText.create(tag: `number`, color: `cc.Color`, opacity: `number`, text: `string`, fontName: `string`, fontSize: `number`) → `ccui.RichElementText` | Create a richElementText **Deprecated**:since v3.0, please use new ccui.RichElementText() instead. |
+| ccui.RichText.create() → `RichText` | create a rich text **Deprecated**:since v3.0, please use new ccui.RichText() instead. |
 | ccui.Scale9Sprite.CanvasRenderCmd() → `any` | — |
-| ccui.Scale9Sprite.create(file: `string \| cc.SpriteFrame`, rect: `cc.Rect`, capInsets: `cc.Rect`) → `ccui.Scale9Sprite` | Creates a 9-slice sprite with a texture file, a delimitation zone and **已弃用**：since v3.0, please use new ccui.Scale9Sprite(file, rect, capInsets) instead. |
-| ccui.Scale9Sprite.createWithSpriteFrame(spriteFrame: `cc.SpriteFrame`, capInsets: `cc.Rect`) → `ccui.Scale9Sprite` | create a ccui.Scale9Sprite with Sprite frame. **已弃用**：since v3.0, please use "new ccui.Scale9Sprite(spriteFrame, capInsets)" instead. |
-| ccui.Scale9Sprite.createWithSpriteFrameName(spriteFrameName: `string`, capInsets: `cc.Rect`) → `Scale9Sprite` | create a ccui.Scale9Sprite with a Sprite frame name **已弃用**：since v3.0, please use "new ccui.Scale9Sprite(spriteFrameName, capInsets)" instead. |
+| ccui.Scale9Sprite.create(file: `string \| cc.SpriteFrame`, rect: `cc.Rect`, capInsets: `cc.Rect`) → `ccui.Scale9Sprite` | Creates a 9-slice sprite with a texture file, a delimitation zone and **Deprecated**:since v3.0, please use new ccui.Scale9Sprite(file, rect, capInsets) instead. |
+| ccui.Scale9Sprite.createWithSpriteFrame(spriteFrame: `cc.SpriteFrame`, capInsets: `cc.Rect`) → `ccui.Scale9Sprite` | create a ccui.Scale9Sprite with Sprite frame. **Deprecated**:since v3.0, please use "new ccui.Scale9Sprite(spriteFrame, capInsets)" instead. |
+| ccui.Scale9Sprite.createWithSpriteFrameName(spriteFrameName: `string`, capInsets: `cc.Rect`) → `Scale9Sprite` | create a ccui.Scale9Sprite with a Sprite frame name **Deprecated**:since v3.0, please use "new ccui.Scale9Sprite(spriteFrameName, capInsets)" instead. |
 | ccui.Scale9Sprite.WebGLRenderCmd() → `any` | — |
 | ccui.ScrollView.CanvasRenderCmd() → `any` | — |
-| ccui.ScrollView.create() → `ccui.ScrollView` | allocates and initializes a UIScrollView. **已弃用**：since v3.0, please use new ccui.ScrollView() instead. |
+| ccui.ScrollView.create() → `ccui.ScrollView` | allocates and initializes a UIScrollView. **Deprecated**:since v3.0, please use new ccui.ScrollView() instead. |
 | ccui.ScrollView.WebGLRenderCmd() → `any` | — |
-| ccui.Slider.create() → `ccui.Slider` | allocates and initializes a UISlider. **已弃用**：since v3.0, please use new ccui.Slider() instead. |
-| ccui.TextAtlas.create() → `ccui.TextAtlas` | allocates and initializes a UILabelAtlas. **已弃用**：since v3.0, please use new ccui.TextAtlas() instead. |
-| ccui.TextBMFont.create() → `ccui.TextBMFont` | allocates and initializes a UILabelBMFont. **已弃用**：since v3.0, please use new ccui.TextBMFont() instead. |
-| ccui.TextField.create(placeholder: `string`, fontName: `string`, fontSize: `number`) → `ccui.TextField` | Creates a ccui.TextField. **已弃用**：since v3.0, please use new ccui.TextField() instead. |
+| ccui.Slider.create() → `ccui.Slider` | allocates and initializes a UISlider. **Deprecated**:since v3.0, please use new ccui.Slider() instead. |
+| ccui.TextAtlas.create() → `ccui.TextAtlas` | allocates and initializes a UILabelAtlas. **Deprecated**:since v3.0, please use new ccui.TextAtlas() instead. |
+| ccui.TextBMFont.create() → `ccui.TextBMFont` | allocates and initializes a UILabelBMFont. **Deprecated**:since v3.0, please use new ccui.TextBMFont() instead. |
+| ccui.TextField.create(placeholder: `string`, fontName: `string`, fontSize: `number`) → `ccui.TextField` | Creates a ccui.TextField. **Deprecated**:since v3.0, please use new ccui.TextField() instead. |
 | ccui.VBox.create(size: `cc.Size`) → `ccui.VBox` | Creates a VBox |
 | ccui.VideoPlayer.RenderCmd() → `any` | — |
 | ccui.WebView.RenderCmd() → `any` | — |
@@ -1525,9 +1525,9 @@ The base class for ccui controls and layout
 | ccui.Widget.getCurrentFocusedWidget() → `null \| ccui.Widget` | Gets the focused widget of current stage. |
 | ccui.Widget.WebGLRenderCmd() → `any` | — |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.ProtectedNode.RenderCmd` | `any` | — |
 | `ccui` | `any` | The namespace of Cocos UI |
@@ -1548,7 +1548,7 @@ The base class for ccui controls and layout
 | `ccui.CheckBox.FRONT_CROSS_RENDERER_ZORDER` | `number` | The normal front renderer's zOrder |
 | `ccui.cocosGUIVersion` | `string` | Cocos UI version |
 | `ccui.ImageView.RENDERER_ZORDER` | `number` | The zOrder value of ccui.ImageView's renderer. |
-| `ccui.Label` | `any` | allocates and initializes a UILabel. **已弃用**：since v3.0, please use new ccui.Text() instead. |
+| `ccui.Label` | `any` | allocates and initializes a UILabel. **Deprecated**:since v3.0, please use new ccui.Text() instead. |
 | `ccui.Layout.ABSOLUTE` | `number` | The absolute of ccui.Layout's layout type. |
 | `ccui.Layout.BACKGROUND_IMAGE_ZORDER` | `number` | The zOrder value of ccui.Layout's image background. |
 | `ccui.Layout.BACKGROUND_RENDERER_ZORDER` | `number` | The zOrder value of ccui.Layout's color background. |

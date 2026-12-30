@@ -1,10 +1,10 @@
-# 场景转场 Transitions
+# Transitions
 
-源码目录：`src/cocos2d/transitions/` · 类 30 个 · 函数 30 个 · 常量/变量 7 个
+Source: `src/cocos2d/transitions/` · classes 30 · functions 30 · constants / vars 7
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.TransitionCrossFade](#cctransitioncrossfade) | `cc.TransitionScene` | Cross fades two scenes using the cc.RenderTexture object. |
 | [cc.TransitionFade](#cctransitionfade) | `cc.TransitionScene` | Fade out the outgoing scene and then fade in the incoming scene. |
@@ -41,13 +41,13 @@
 
 Cross fades two scenes using the cc.RenderTexture object.
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionCrossFade(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionCrossFade(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionCrossFade |
 | onEnter() → `any` | custom on enter |
@@ -57,13 +57,13 @@ Cross fades two scenes using the cc.RenderTexture object.
 
 Fade out the outgoing scene and then fade in the incoming scene.
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionFade(t: `number`, scene: `cc.Scene`, o: `cc.TRANSITION_ORIENTATION_LEFT_OVER \| cc.TRANSITION_ORIENTATION_RIGHT_OVER \| cc.TRANSITION_ORIENTATION_UP_OVER \| cc.TRANSITION_ORIENTATION_DOWN_OVER`)
+**Constructor**:new cc.TransitionFade(t: `number`, scene: `cc.Scene`, o: `cc.TRANSITION_ORIENTATION_LEFT_OVER \| cc.TRANSITION_ORIENTATION_RIGHT_OVER \| cc.TRANSITION_ORIENTATION_UP_OVER \| cc.TRANSITION_ORIENTATION_DOWN_OVER`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`, color?: `any`) → `any` | Constructor of TransitionFade |
 | initWithDuration(t?: `any`, scene?: `any`, color?: `any`) → `any` | initializes the transition with a duration and with an RGB color |
@@ -74,13 +74,13 @@ Fade out the outgoing scene and then fade in the incoming scene.
 
 Fade the tiles of the outgoing scene from the top-right corner to the bottom-left corner.
 
-> 继承自 `cc.TransitionFadeTR` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionFadeTR` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionFadeBL(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionFadeBL(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | actionWithSize(size: `cc.Size`) → `*` | — |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionFadeBL |
@@ -89,13 +89,13 @@ Fade the tiles of the outgoing scene from the top-right corner to the bottom-lef
 
 Fade the tiles of the outgoing scene from the top to the bottom.
 
-> 继承自 `cc.TransitionFadeTR` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionFadeTR` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionFadeDown(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionFadeDown(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | actionWithSize(size: `cc.Size`) → `*` | — |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionFadeDown |
@@ -104,13 +104,13 @@ Fade the tiles of the outgoing scene from the top to the bottom.
 
 Fade the tiles of the outgoing scene from the left-bottom corner the to top-right corner.
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionFadeTR(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionFadeTR(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | actionWithSize(size: `cc.Size`) → `*` | — |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionFadeTR |
@@ -122,13 +122,13 @@ Fade the tiles of the outgoing scene from the left-bottom corner the to top-righ
 
 Fade the tiles of the outgoing scene from the top-right corner to the bottom-left corner.
 
-> 继承自 `cc.TransitionFadeTR` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionFadeTR` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionFadeUp(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionFadeUp(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | actionWithSize(size?: `any`) → `any` | — |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionFadeUp |
@@ -137,13 +137,13 @@ Fade the tiles of the outgoing scene from the top-right corner to the bottom-lef
 
 Zoom out and jump the outgoing scene, and then jump and zoom in the incoming
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionJumpZoom(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionJumpZoom(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionJumpZoom |
 | onEnter() → `any` | Custom on enter |
@@ -152,13 +152,13 @@ Zoom out and jump the outgoing scene, and then jump and zoom in the incoming
 
 Move in from to the bottom the incoming scene.
 
-> 继承自 `cc.TransitionMoveInL` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionMoveInL` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionMoveInB(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionMoveInB(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionMoveInB |
 | initScenes() → `any` | init function |
@@ -167,13 +167,13 @@ Move in from to the bottom the incoming scene.
 
 Move in from to the left the incoming scene.
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionMoveInL(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionMoveInL(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | action() → `any` | returns the action that will be performed |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionMoveInL |
@@ -185,13 +185,13 @@ Move in from to the left the incoming scene.
 
 Move in from to the right the incoming scene.
 
-> 继承自 `cc.TransitionMoveInL` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionMoveInL` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionMoveInR(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionMoveInR(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionMoveInR |
 | initScenes() → `any` | Init function |
@@ -200,13 +200,13 @@ Move in from to the right the incoming scene.
 
 Move in from to the top the incoming scene.
 
-> 继承自 `cc.TransitionMoveInL` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionMoveInL` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionMoveInT(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionMoveInT(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionMoveInT |
 | initScenes() → `any` | init function |
@@ -215,13 +215,13 @@ Move in from to the top the incoming scene.
 
 A transition which peels back the bottom right hand corner of a scene
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransitionPageTurn.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransitionPageTurn.js`
 
-**构造函数**：new cc.TransitionPageTurn(t: `number`, scene: `cc.Scene`, backwards: `boolean`)
+**Constructor**:new cc.TransitionPageTurn(t: `number`, scene: `cc.Scene`, backwards: `boolean`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | actionWithSize(vector: `cc.Size`) → `cc.ReverseTime \| cc.TransitionScene` | — |
 | ctor(t?: `any`, scene?: `any`, backwards?: `any`) → `any` | — |
@@ -233,13 +233,13 @@ A transition which peels back the bottom right hand corner of a scene
 
 cc.TransitionProgress transition.
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransitionProgress.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransitionProgress.js`
 
-**构造函数**：new cc.TransitionProgress(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionProgress(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | — |
 | onEnter() → `any` | Custom on enter. |
@@ -249,13 +249,13 @@ cc.TransitionProgress transition.
 
 cc.TransitionProgressHorizontal transition.
 
-> 继承自 `cc.TransitionProgress` · 定义于 `src/cocos2d/transitions/CCTransitionProgress.js`
+> Inherits from `cc.TransitionProgress` · Defined in `src/cocos2d/transitions/CCTransitionProgress.js`
 
-**构造函数**：new cc.TransitionProgressHorizontal(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionProgressHorizontal(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | — |
 
@@ -263,13 +263,13 @@ cc.TransitionProgressHorizontal transition.
 
 cc.TransitionProgressInOut transition.
 
-> 继承自 `cc.TransitionProgress` · 定义于 `src/cocos2d/transitions/CCTransitionProgress.js`
+> Inherits from `cc.TransitionProgress` · Defined in `src/cocos2d/transitions/CCTransitionProgress.js`
 
-**构造函数**：new cc.TransitionProgressInOut()
+**Constructor**:new cc.TransitionProgressInOut()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | The constructor of cc.TransitionProgressInOut. override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 
@@ -277,13 +277,13 @@ cc.TransitionProgressInOut transition.
 
 cc.TransitionProgressOutIn transition.
 
-> 继承自 `cc.TransitionProgress` · 定义于 `src/cocos2d/transitions/CCTransitionProgress.js`
+> Inherits from `cc.TransitionProgress` · Defined in `src/cocos2d/transitions/CCTransitionProgress.js`
 
-**构造函数**：new cc.TransitionProgressOutIn()
+**Constructor**:new cc.TransitionProgressOutIn()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | The constructor of cc.TransitionProgressOutIn. override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 
@@ -291,13 +291,13 @@ cc.TransitionProgressOutIn transition.
 
 cc.TransitionRadialCCW transition.
 
-> 继承自 `cc.TransitionProgress` · 定义于 `src/cocos2d/transitions/CCTransitionProgress.js`
+> Inherits from `cc.TransitionProgress` · Defined in `src/cocos2d/transitions/CCTransitionProgress.js`
 
-**构造函数**：new cc.TransitionProgressRadialCCW(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionProgressRadialCCW(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | — |
 
@@ -305,13 +305,13 @@ cc.TransitionRadialCCW transition.
 
 cc.TransitionRadialCW transition.
 
-> 继承自 `cc.TransitionProgress` · 定义于 `src/cocos2d/transitions/CCTransitionProgress.js`
+> Inherits from `cc.TransitionProgress` · Defined in `src/cocos2d/transitions/CCTransitionProgress.js`
 
-**构造函数**：new cc.TransitionProgressRadialCW(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionProgressRadialCW(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | — |
 
@@ -319,13 +319,13 @@ cc.TransitionRadialCW transition.
 
 cc.TransitionProgressVertical transition.
 
-> 继承自 `cc.TransitionProgress` · 定义于 `src/cocos2d/transitions/CCTransitionProgress.js`
+> Inherits from `cc.TransitionProgress` · Defined in `src/cocos2d/transitions/CCTransitionProgress.js`
 
-**构造函数**：new cc.TransitionProgressVertical(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionProgressVertical(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | — |
 
@@ -333,26 +333,26 @@ cc.TransitionProgressVertical transition.
 
 Rotate and zoom out the outgoing scene, and then rotate and zoom in the incoming
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionRotoZoom(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionRotoZoom(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionRotoZoom |
 | onEnter() → `any` | Custom On Enter callback |
 
 ## `cc.TransitionScene`
 
-> 继承自 `cc.Scene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.Scene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionScene(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionScene(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cleanup() → `any` | custom cleanup |
 | ctor(t?: `any`, scene?: `any`) → `any` | creates a base transition with duration and incoming scene |
@@ -367,13 +367,13 @@ Rotate and zoom out the outgoing scene, and then rotate and zoom in the incoming
 
 A cc.Transition that supports orientation like.
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionSceneOriented(t: `number`, scene: `cc.Scene`, orientation: `cc.TRANSITION_ORIENTATION_LEFT_OVER \| cc.TRANSITION_ORIENTATION_RIGHT_OVER \| cc.TRANSITION_ORIENTATION_UP_OVER \| cc.TRANSITION_ORIENTATION_DOWN_OVER`)
+**Constructor**:new cc.TransitionSceneOriented(t: `number`, scene: `cc.Scene`, orientation: `cc.TRANSITION_ORIENTATION_LEFT_OVER \| cc.TRANSITION_ORIENTATION_RIGHT_OVER \| cc.TRANSITION_ORIENTATION_UP_OVER \| cc.TRANSITION_ORIENTATION_DOWN_OVER`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`, orientation?: `any`) → `any` | Constructor of TransitionSceneOriented |
 | initWithDuration(t?: `any`, scene?: `any`, orientation?: `any`) → `any` | initialize the transition |
@@ -382,13 +382,13 @@ A cc.Transition that supports orientation like.
 
 Shrink the outgoing scene while grow the incoming scene
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionShrinkGrow(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionShrinkGrow(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionShrinkGrow |
 | easeActionWithAction(action: `any`) → `cc.EaseOut` | — |
@@ -398,13 +398,13 @@ Shrink the outgoing scene while grow the incoming scene
 
 Slide in the incoming scene from the bottom border.
 
-> 继承自 `cc.TransitionSlideInL` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionSlideInL` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionSlideInB(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionSlideInB(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | action() → `cc.MoveBy` | returns the action that will be performed by the incoming and outgoing scene |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionSlideInB |
@@ -414,13 +414,13 @@ Slide in the incoming scene from the bottom border.
 
 a transition that a new scene is slided from left
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionSlideInL(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionSlideInL(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | action() → `cc.MoveBy` | returns the action that will be performed by the incoming and outgoing scene |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionSlideInL |
@@ -432,13 +432,13 @@ a transition that a new scene is slided from left
 
 Slide in the incoming scene from the right border.
 
-> 继承自 `cc.TransitionSlideInL` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionSlideInL` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionSlideInR(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionSlideInR(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | action() → `cc.MoveBy` | returns the action that will be performed by the incoming and outgoing scene |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionSlideInR |
@@ -448,13 +448,13 @@ Slide in the incoming scene from the right border.
 
 Slide in the incoming scene from the top border.
 
-> 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionSlideInT()
+**Constructor**:new cc.TransitionSlideInT()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | action() → `cc.MoveBy` | returns the action that will be performed by the incoming and outgoing scene |
 | ctor(t: `number`, scene: `cc.Scene`) → `any` | Constructor of TransitionSlideInT |
@@ -464,13 +464,13 @@ Slide in the incoming scene from the top border.
 
 The odd columns goes upwards while the even columns goes downwards.
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionSplitCols(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionSplitCols(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | action() → `*` | — |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionSplitCols |
@@ -483,13 +483,13 @@ The odd columns goes upwards while the even columns goes downwards.
 
 The odd rows goes to the left while the even rows goes to the right.
 
-> 继承自 `cc.TransitionSplitCols` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionSplitCols` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionSplitRows(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionSplitRows(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | action() → `*` | — |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionSplitRows |
@@ -498,57 +498,57 @@ The odd rows goes to the left while the even rows goes to the right.
 
 Turn off the tiles of the outgoing scene in random order
 
-> 继承自 `cc.TransitionScene` · 定义于 `src/cocos2d/transitions/CCTransition.js`
+> Inherits from `cc.TransitionScene` · Defined in `src/cocos2d/transitions/CCTransition.js`
 
-**构造函数**：new cc.TransitionTurnOffTiles(t: `number`, scene: `cc.Scene`)
+**Constructor**:new cc.TransitionTurnOffTiles(t: `number`, scene: `cc.Scene`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(t?: `any`, scene?: `any`) → `any` | Constructor of TransitionCrossFade |
 | easeActionWithAction(action: `cc.ActionInterval`) → `cc.ActionInterval` | — |
 | onEnter() → `any` | custom on enter |
 | visit() → `any` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
-| cc.TransitionCrossFade.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionCrossFade` | Cross fades two scenes using the cc.RenderTexture object. **已弃用**：since v3.0,please use new cc.TransitionCrossFade(t, scene) instead. |
-| cc.TransitionFade.create(t: `number`, scene: `cc.Scene`, color: `cc.Color`) → `cc.TransitionFade` | Fade out the outgoing scene and then fade in the incoming scene. **已弃用**：since v3.0,please use new cc.TransitionFade(time,scene,color) instead. |
-| cc.TransitionFadeBL.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionFadeBL` | Fade the tiles of the outgoing scene from the top-right corner to the bottom-left corner. **已弃用**：since v3.0,please use new cc.TransitionFadeBL(t, scene); |
-| cc.TransitionFadeDown.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionFadeDown` | Fade the tiles of the outgoing scene from the top to the bottom. **已弃用**：since v3.0,please use new cc.TransitionFadeDown(t, scene) instead. |
-| cc.TransitionFadeTR.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionFadeTR` | Fade the tiles of the outgoing scene from the left-bottom corner the to top-right corner. **已弃用**：since v3.0 please use new cc.TransitionFadeTR(t, scene) instead. |
-| cc.TransitionFadeUp.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionFadeUp` | Fade the tiles of the outgoing scene from the top-right corner to the bottom-left corner. **已弃用**：since v3.0,please use new cc.TransitionFadeUp(t, scene) instead. |
-| cc.TransitionJumpZoom.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionJumpZoom` | creates a scene transition that zooms then jump across the screen, the same for the incoming scene **已弃用**：since v3.0,please use new cc.TransitionJumpZoom(t, scene); |
-| cc.TransitionMoveInB.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionMoveInB` | create a scene transition that Move in from to the bottom the incoming scene. **已弃用**：since v3.0,please use new cc.TransitionMoveInB(t, scene) instead |
-| cc.TransitionMoveInL.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionMoveInL` | creates an action that Move in from to the left the incoming scene. **已弃用**：since v3.0,please use new cc.TransitionMoveInL(t, scene) instead |
-| cc.TransitionMoveInR.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionMoveInR` | create a scene transition that Move in from to the right the incoming scene. **已弃用**：since v3.0,please use new cc.TransitionMoveInR(t, scene) instead |
-| cc.TransitionMoveInT.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionMoveInT` | Move in from to the top the incoming scene. **已弃用**：since v3.0,please use new cc.TransitionMoveInT(t, scene) instead |
-| cc.TransitionPageTurn.create(t: `number`, scene: `cc.Scene`, backwards: `boolean`) → `cc.TransitionPageTurn` | Creates a base transition with duration and incoming scene. **已弃用**：since v3.0,please use new cc.TransitionPageTurn(t, scene, backwards) instead. |
-| cc.TransitionProgress.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgress` | create a cc.TransitionProgress object **已弃用**：since v3.0,please use new cc.TransitionProgress(t, scene) instead. |
-| cc.TransitionProgressHorizontal.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressHorizontal` | create a cc.TransitionProgressHorizontal object **已弃用**：since v3.0,please use new cc.TransitionProgressHorizontal(t, scene) instead. |
+| cc.TransitionCrossFade.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionCrossFade` | Cross fades two scenes using the cc.RenderTexture object. **Deprecated**:since v3.0,please use new cc.TransitionCrossFade(t, scene) instead. |
+| cc.TransitionFade.create(t: `number`, scene: `cc.Scene`, color: `cc.Color`) → `cc.TransitionFade` | Fade out the outgoing scene and then fade in the incoming scene. **Deprecated**:since v3.0,please use new cc.TransitionFade(time,scene,color) instead. |
+| cc.TransitionFadeBL.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionFadeBL` | Fade the tiles of the outgoing scene from the top-right corner to the bottom-left corner. **Deprecated**:since v3.0,please use new cc.TransitionFadeBL(t, scene); |
+| cc.TransitionFadeDown.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionFadeDown` | Fade the tiles of the outgoing scene from the top to the bottom. **Deprecated**:since v3.0,please use new cc.TransitionFadeDown(t, scene) instead. |
+| cc.TransitionFadeTR.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionFadeTR` | Fade the tiles of the outgoing scene from the left-bottom corner the to top-right corner. **Deprecated**:since v3.0 please use new cc.TransitionFadeTR(t, scene) instead. |
+| cc.TransitionFadeUp.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionFadeUp` | Fade the tiles of the outgoing scene from the top-right corner to the bottom-left corner. **Deprecated**:since v3.0,please use new cc.TransitionFadeUp(t, scene) instead. |
+| cc.TransitionJumpZoom.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionJumpZoom` | creates a scene transition that zooms then jump across the screen, the same for the incoming scene **Deprecated**:since v3.0,please use new cc.TransitionJumpZoom(t, scene); |
+| cc.TransitionMoveInB.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionMoveInB` | create a scene transition that Move in from to the bottom the incoming scene. **Deprecated**:since v3.0,please use new cc.TransitionMoveInB(t, scene) instead |
+| cc.TransitionMoveInL.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionMoveInL` | creates an action that Move in from to the left the incoming scene. **Deprecated**:since v3.0,please use new cc.TransitionMoveInL(t, scene) instead |
+| cc.TransitionMoveInR.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionMoveInR` | create a scene transition that Move in from to the right the incoming scene. **Deprecated**:since v3.0,please use new cc.TransitionMoveInR(t, scene) instead |
+| cc.TransitionMoveInT.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionMoveInT` | Move in from to the top the incoming scene. **Deprecated**:since v3.0,please use new cc.TransitionMoveInT(t, scene) instead |
+| cc.TransitionPageTurn.create(t: `number`, scene: `cc.Scene`, backwards: `boolean`) → `cc.TransitionPageTurn` | Creates a base transition with duration and incoming scene. **Deprecated**:since v3.0,please use new cc.TransitionPageTurn(t, scene, backwards) instead. |
+| cc.TransitionProgress.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgress` | create a cc.TransitionProgress object **Deprecated**:since v3.0,please use new cc.TransitionProgress(t, scene) instead. |
+| cc.TransitionProgressHorizontal.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressHorizontal` | create a cc.TransitionProgressHorizontal object **Deprecated**:since v3.0,please use new cc.TransitionProgressHorizontal(t, scene) instead. |
 | cc.TransitionProgressInOut.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressInOut` | create a cc.TransitionProgressInOut object |
 | cc.TransitionProgressOutIn.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressOutIn` | create a cc.TransitionProgressOutIn object |
-| cc.TransitionProgressRadialCCW.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressRadialCCW` | create a cc.TransitionProgressRadialCCW object **已弃用**：since v3.0,please use new cc.TransitionProgressRadialCCW(t, scene) instead. |
-| cc.TransitionProgressRadialCW.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressRadialCW` | create a cc.TransitionProgressRadialCW object **已弃用**：since v3.0,please use cc.TransitionProgressRadialCW(t, scene) instead. |
-| cc.TransitionProgressVertical.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressVertical` | create a cc.TransitionProgressVertical object **已弃用**：since v3.0,please use new cc.TransitionProgressVertical(t, scene) instead. |
-| cc.TransitionRotoZoom.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionRotoZoom` | Creates a Transition rotation and zoom **已弃用**：since v3.0,please use new cc.TransitionRotoZoom(t, scene) instead |
-| cc.TransitionScene.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionScene \| Null` | creates a base transition with duration and incoming scene **已弃用**：since v3.0, please use new cc.TransitionScene(t,scene) instead |
-| cc.TransitionSceneOriented.create(t: `number`, scene: `cc.Scene`, orientation: `cc.TRANSITION_ORIENTATION_LEFT_OVER \| cc.TRANSITION_ORIENTATION_RIGHT_OVER \| cc.TRANSITION_ORIENTATION_UP_OVER \| cc.TRANSITION_ORIENTATION_DOWN_OVER`) → `cc.TransitionSceneOriented` | creates a base transition with duration and incoming scene **已弃用**：since v3.0 ,please use new cc.TransitionSceneOriented(t, scene, orientation) instead. |
-| cc.TransitionShrinkGrow.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionShrinkGrow` | Shrink the outgoing scene while grow the incoming scene **已弃用**：since v3.0,please use new cc.TransitionShrinkGrow(t, scene) instead. |
-| cc.TransitionSlideInB.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSlideInB` | create a Slide in the incoming scene from the bottom border. **已弃用**：since v3.0,please use new cc.TransitionSlideInB(t, scene) instead. |
-| cc.TransitionSlideInL.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSlideInL` | create a transition that a new scene is slided from left **已弃用**：since v3.0,please use new cc.TransitionSlideInL(t, scene) instead |
-| cc.TransitionSlideInR.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSlideInR` | create Slide in the incoming scene from the right border. **已弃用**：since v3.0,please use new cc.TransitionSlideInR(t, scene) instead |
-| cc.TransitionSlideInT.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSlideInT` | create a Slide in the incoming scene from the top border. **已弃用**：since v3.0,please use new cc.TransitionSlideInT(t, scene) instead. |
-| cc.TransitionSplitCols.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSplitCols` | The odd columns goes upwards while the even columns goes downwards. **已弃用**：since v3.0,please use new cc.TransitionSplitCols(t, scene) instead. |
-| cc.TransitionSplitRows.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSplitRows` | The odd rows goes to the left while the even rows goes to the right. **已弃用**：since v3.0,please use new cc.TransitionSplitRows(t, scene) instead. |
-| cc.TransitionTurnOffTiles.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionTurnOffTiles` | Turn off the tiles of the outgoing scene in random order **已弃用**：since v3.0,please use new cc.TransitionTurnOffTiles(t, scene) instead. |
+| cc.TransitionProgressRadialCCW.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressRadialCCW` | create a cc.TransitionProgressRadialCCW object **Deprecated**:since v3.0,please use new cc.TransitionProgressRadialCCW(t, scene) instead. |
+| cc.TransitionProgressRadialCW.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressRadialCW` | create a cc.TransitionProgressRadialCW object **Deprecated**:since v3.0,please use cc.TransitionProgressRadialCW(t, scene) instead. |
+| cc.TransitionProgressVertical.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionProgressVertical` | create a cc.TransitionProgressVertical object **Deprecated**:since v3.0,please use new cc.TransitionProgressVertical(t, scene) instead. |
+| cc.TransitionRotoZoom.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionRotoZoom` | Creates a Transition rotation and zoom **Deprecated**:since v3.0,please use new cc.TransitionRotoZoom(t, scene) instead |
+| cc.TransitionScene.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionScene \| Null` | creates a base transition with duration and incoming scene **Deprecated**:since v3.0, please use new cc.TransitionScene(t,scene) instead |
+| cc.TransitionSceneOriented.create(t: `number`, scene: `cc.Scene`, orientation: `cc.TRANSITION_ORIENTATION_LEFT_OVER \| cc.TRANSITION_ORIENTATION_RIGHT_OVER \| cc.TRANSITION_ORIENTATION_UP_OVER \| cc.TRANSITION_ORIENTATION_DOWN_OVER`) → `cc.TransitionSceneOriented` | creates a base transition with duration and incoming scene **Deprecated**:since v3.0 ,please use new cc.TransitionSceneOriented(t, scene, orientation) instead. |
+| cc.TransitionShrinkGrow.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionShrinkGrow` | Shrink the outgoing scene while grow the incoming scene **Deprecated**:since v3.0,please use new cc.TransitionShrinkGrow(t, scene) instead. |
+| cc.TransitionSlideInB.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSlideInB` | create a Slide in the incoming scene from the bottom border. **Deprecated**:since v3.0,please use new cc.TransitionSlideInB(t, scene) instead. |
+| cc.TransitionSlideInL.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSlideInL` | create a transition that a new scene is slided from left **Deprecated**:since v3.0,please use new cc.TransitionSlideInL(t, scene) instead |
+| cc.TransitionSlideInR.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSlideInR` | create Slide in the incoming scene from the right border. **Deprecated**:since v3.0,please use new cc.TransitionSlideInR(t, scene) instead |
+| cc.TransitionSlideInT.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSlideInT` | create a Slide in the incoming scene from the top border. **Deprecated**:since v3.0,please use new cc.TransitionSlideInT(t, scene) instead. |
+| cc.TransitionSplitCols.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSplitCols` | The odd columns goes upwards while the even columns goes downwards. **Deprecated**:since v3.0,please use new cc.TransitionSplitCols(t, scene) instead. |
+| cc.TransitionSplitRows.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionSplitRows` | The odd rows goes to the left while the even rows goes to the right. **Deprecated**:since v3.0,please use new cc.TransitionSplitRows(t, scene) instead. |
+| cc.TransitionTurnOffTiles.create(t: `number`, scene: `cc.Scene`) → `cc.TransitionTurnOffTiles` | Turn off the tiles of the outgoing scene in random order **Deprecated**:since v3.0,please use new cc.TransitionTurnOffTiles(t, scene) instead. |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.ADJUST_FACTOR` | `number` | The adjust factor is needed to prevent issue #442 |
 | `cc.SCENE_FADE` | `number` | A tag constant for identifying fade scenes |

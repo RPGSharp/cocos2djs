@@ -1,22 +1,22 @@
-# 压缩 Compression
+# Compression
 
-源码目录：`src/cocos2d/compression/` · 类 1 个 · 函数 11 个 · 常量/变量 11 个
+Source: `src/cocos2d/compression/` · classes 1 · functions 11 · constants / vars 11
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.Codec.GZip](#cccodecgzip) | `—` | — |
 
 ## `cc.Codec.GZip`
 
-> 定义于 `src/cocos2d/compression/gzip.js`
+> Defined in `src/cocos2d/compression/gzip.js`
 
-**构造函数**：new cc.Codec.GZip()
+**Constructor**:new cc.Codec.GZip()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addBuffer(a: `any`) → `any` | — |
 | byteAlign() → `any` | — |
@@ -34,9 +34,9 @@
 | skipdir() → `any` | — |
 | unzipFile(name: `any`) → `any` | — |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.Codec.Base64.decode(input: `string`) → `string` | — |
 | cc.Codec.Base64.decodeAsArray(input: `string`, bytes: `number`) → `any[]` | — |
@@ -50,9 +50,9 @@
 | cc.unzipBase64(input: `string`) → `string` | Unpack a gzipped byte string encoded as base64 |
 | cc.unzipBase64AsArray(input: `string`, bytes: `number`) → `any[]` | Unpack a gzipped byte string encoded as base64 |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.Codec` | `any` | mixin cc.Codec |
 | `cc.Codec.Base64` | `any` | mixin cc.Codec.Base64 |

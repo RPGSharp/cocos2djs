@@ -1,10 +1,10 @@
-# 核心 Core
+# Core
 
-源码目录：`src/cocos2d/core/` · 类 79 个 · 函数 202 个 · 常量/变量 244 个
+Source: `src/cocos2d/core/` · classes 79 · functions 202 · constants / vars 244
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc._Dictionary](#cc_dictionary) | `cc.Class` | — |
 | [cc._EventListenerAcceleration](#cc_eventlisteneracceleration) | `cc.EventListener` | — |
@@ -88,13 +88,13 @@
 
 ## `cc._Dictionary`
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc._Dictionary()
+**Constructor**:new cc._Dictionary()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | allKeys() → `any` | — |
 | count() → `any` | — |
@@ -108,13 +108,13 @@
 
 ## `cc._EventListenerAcceleration`
 
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventExtension.js`
+> Inherits from `cc.EventListener` · Defined in `src/cocos2d/core/event-manager/CCEventExtension.js`
 
-**构造函数**：new cc._EventListenerAcceleration()
+**Constructor**:new cc._EventListenerAcceleration()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkAvailable() → `any` | — |
 | clone() → `any` | — |
@@ -122,13 +122,13 @@
 
 ## `cc._EventListenerCustom`
 
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+> Inherits from `cc.EventListener` · Defined in `src/cocos2d/core/event-manager/CCEventListener.js`
 
-**构造函数**：new cc._EventListenerCustom()
+**Constructor**:new cc._EventListenerCustom()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkAvailable() → `any` | — |
 | clone() → `any` | — |
@@ -136,13 +136,13 @@
 
 ## `cc._EventListenerFocus`
 
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+> Inherits from `cc.EventListener` · Defined in `src/cocos2d/core/event-manager/CCEventListener.js`
 
-**构造函数**：new cc._EventListenerFocus()
+**Constructor**:new cc._EventListenerFocus()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkAvailable() → `any` | — |
 | clone() → `any` | — |
@@ -150,13 +150,13 @@
 
 ## `cc._EventListenerKeyboard`
 
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventExtension.js`
+> Inherits from `cc.EventListener` · Defined in `src/cocos2d/core/event-manager/CCEventExtension.js`
 
-**构造函数**：new cc._EventListenerKeyboard()
+**Constructor**:new cc._EventListenerKeyboard()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkAvailable() → `any` | — |
 | clone() → `any` | — |
@@ -164,13 +164,13 @@
 
 ## `cc._EventListenerMouse`
 
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+> Inherits from `cc.EventListener` · Defined in `src/cocos2d/core/event-manager/CCEventListener.js`
 
-**构造函数**：new cc._EventListenerMouse()
+**Constructor**:new cc._EventListenerMouse()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkAvailable() → `any` | — |
 | clone() → `any` | — |
@@ -178,13 +178,13 @@
 
 ## `cc._EventListenerTouchAllAtOnce`
 
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+> Inherits from `cc.EventListener` · Defined in `src/cocos2d/core/event-manager/CCEventListener.js`
 
-**构造函数**：new cc._EventListenerTouchAllAtOnce()
+**Constructor**:new cc._EventListenerTouchAllAtOnce()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkAvailable() → `any` | — |
 | clone() → `any` | — |
@@ -192,13 +192,13 @@
 
 ## `cc._EventListenerTouchOneByOne`
 
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+> Inherits from `cc.EventListener` · Defined in `src/cocos2d/core/event-manager/CCEventListener.js`
 
-**构造函数**：new cc._EventListenerTouchOneByOne()
+**Constructor**:new cc._EventListenerTouchOneByOne()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkAvailable() → `any` | — |
 | clone() → `any` | — |
@@ -208,13 +208,13 @@
 
 ## `cc._EventListenerVector`
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/event-manager/CCEventManager.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/event-manager/CCEventManager.js`
 
-**构造函数**：new cc._EventListenerVector()
+**Constructor**:new cc._EventListenerVector()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clear() → `any` | — |
 | clearFixedListeners() → `any` | — |
@@ -228,18 +228,18 @@
 
 ## `cc.$`
 
-> 定义于 `src/cocos2d/core/platform/miniFramework.js`
+> Defined in `src/cocos2d/core/platform/miniFramework.js`
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | className: `any` | — |
 | rotation: `any` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | resize(x: `number`, y: `number`) → `cc.$` | resize the element |
 | rotate(x: `number`) → `cc.$` | rotate the element |
@@ -250,13 +250,13 @@
 
 the device accelerometer reports values for each axis in units of g-force
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.Acceleration(x: `number`, y: `number`, z: `number`, timestamp: `number`)
+**Constructor**:new cc.Acceleration(x: `number`, y: `number`, z: `number`, timestamp: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | timestamp: `any` | — |
 | x: `any` | — |
@@ -267,13 +267,13 @@ the device accelerometer reports values for each axis in units of g-force
 
 cc.ActionManager is a class that can manage actions.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/CCActionManager.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/CCActionManager.js`
 
-**构造函数**：new cc.ActionManager()
+**Constructor**:new cc.ActionManager()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addAction(action: `cc.Action`, target: `cc.Node`, paused: `boolean`) → `any` | Adds an action with a target. |
 | ctor() → `any` | — |
@@ -294,13 +294,13 @@ cc.ActionManager is a class that can manage actions.
 
 cc.AffineTransform class represent an affine transform matrix. It's composed basically by translation, rotation, scale transformations.
 
-> 定义于 `src/cocos2d/core/cocoa/CCAffineTransform.js`
+> Defined in `src/cocos2d/core/cocoa/CCAffineTransform.js`
 
-**构造函数**：new cc.AffineTransform(a: `number`, b: `number`, c: `number`, d: `number`, tx: `number`, ty: `number`)
+**Constructor**:new cc.AffineTransform(a: `number`, b: `number`, c: `number`, d: `number`, tx: `number`, ty: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | a: `any` | — |
 | b: `any` | — |
@@ -311,13 +311,13 @@ cc.AffineTransform class represent an affine transform matrix. It's composed bas
 
 ## `cc.Animation`
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/sprites/CCAnimation.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/sprites/CCAnimation.js`
 
-**构造函数**：new cc.Animation(frames: `any[]`, delay: `number`, loops?: `number`)
+**Constructor**:new cc.Animation(frames: `any[]`, delay: `number`, loops?: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addSpriteFrame(frame: `cc.SpriteFrame`) → `any` | Adds a frame to a cc.Animation, the frame will be added with one "delay unit". |
 | addSpriteFrameWithFile(fileName: `string`) → `any` | Adds a frame with an image filename. Internally it will create a cc.SpriteFrame and it will add it. The frame will be added with one "delay unit". |
@@ -341,11 +341,11 @@ cc.AffineTransform class represent an affine transform matrix. It's composed bas
 
 ## `cc.animationCache`
 
-> 定义于 `src/cocos2d/core/sprites/CCAnimationCache.js`
+> Defined in `src/cocos2d/core/sprites/CCAnimationCache.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addAnimation(animation: `cc.Animation`, name: `string`) → `any` | Adds a cc.Animation with a name. |
 | addAnimations(plist: `string`) → `any` | — |
@@ -354,13 +354,13 @@ cc.AffineTransform class represent an affine transform matrix. It's composed bas
 
 ## `cc.AnimationFrame`
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/sprites/CCAnimation.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/sprites/CCAnimation.js`
 
-**构造函数**：new cc.AnimationFrame()
+**Constructor**:new cc.AnimationFrame()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `AnimationFrame` | Create a new animation frame and copy all contents into it |
 | copy(pZone: `any`) → `AnimationFrame` | Create a new animation frame and copy all contents into it |
@@ -378,13 +378,13 @@ cc.AffineTransform class represent an affine transform matrix. It's composed bas
 
 cc.AtlasNode is a subclass of cc.Node, it knows how to render a TextureAtlas object.
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/core/base-nodes/CCAtlasNode.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/core/base-nodes/CCAtlasNode.js`
 
-**构造函数**：new cc.AtlasNode(tile: `string`, tileWidth: `number`, tileHeight: `number`, itemsToRender: `number`)
+**Constructor**:new cc.AtlasNode(tile: `string`, tileWidth: `number`, tileHeight: `number`, itemsToRender: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | color: `cc.Color` | — |
 | opacity: `any` | — |
@@ -392,9 +392,9 @@ cc.AtlasNode is a subclass of cc.Node, it knows how to render a TextureAtlas obj
 | texture: `cc.Texture2D` | Current used texture |
 | textureAtlas: `cc.TextureAtlas` | Texture atlas for cc.AtlasNode |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(tile?: `any`, tileWidth?: `any`, tileHeight?: `any`, itemsToRender?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getBlendFunc() → `cc.BlendFunc` | Get node's blend function |
@@ -418,13 +418,13 @@ cc.AtlasNode is a subclass of cc.Node, it knows how to render a TextureAtlas obj
 
 cc.BakeSprite is a type of sprite that will be cached.
 
-> 继承自 `cc.Sprite` · 定义于 `src/cocos2d/core/sprites/CCBakeSprite.js`
+> Inherits from `cc.Sprite` · Defined in `src/cocos2d/core/sprites/CCBakeSprite.js`
 
-**构造函数**：new cc.BakeSprite()
+**Constructor**:new cc.BakeSprite()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | getCacheCanvas() → `any` | — |
@@ -435,13 +435,13 @@ cc.BakeSprite is a type of sprite that will be cached.
 
 Blend Function used for textures
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.BlendFunc(src1: `number`, dst1: `number`)
+**Constructor**:new cc.BlendFunc(src1: `number`, dst1: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | dst: `any` | — |
 | src: `any` | — |
@@ -450,27 +450,27 @@ Blend Function used for textures
 
 The base Class implementation (does nothing)
 
-> 定义于 `src/cocos2d/core/platform/CCClass.js`
+> Defined in `src/cocos2d/core/platform/CCClass.js`
 
-**构造函数**：new cc.Class()
+**Constructor**:new cc.Class()
 
 ## `cc.Color`
 
 Color class, please use cc.color() to construct a color
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.Color(r: `number`, g: `number`, b: `number`, a: `number`)
+**Constructor**:new cc.Color(r: `number`, g: `number`, b: `number`, a: `number`)
 
 ## `cc.configuration`
 
 cc.configuration is a singleton object which contains some openGL variables
 
-> 定义于 `src/cocos2d/core/CCConfiguration.js`
+> Defined in `src/cocos2d/core/CCConfiguration.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkForGLExtension(searchName: `string`) → `any` | returns whether or not an OpenGL is supported |
 | dumpInfo() → `any` | Dumps the current configuration on the console |
@@ -494,13 +494,13 @@ cc.configuration is a singleton object which contains some openGL variables
 
 cc.ContainerStrategy class is the root strategy class of container's scale strategy,
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/platform/CCEGLView.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/platform/CCEGLView.js`
 
-**构造函数**：new cc.ContainerStrategy()
+**Constructor**:new cc.ContainerStrategy()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | apply(view: `cc.view`, designedResolution: `cc.Size`) → `any` | Function to apply this strategy |
 | postApply(view: `cc.view`) → `any` | Manipulation after applying the strategy |
@@ -510,13 +510,13 @@ cc.ContainerStrategy class is the root strategy class of container's scale strat
 
 cc.ContentStrategy class is the root strategy class of content's scale strategy,
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/platform/CCEGLView.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/platform/CCEGLView.js`
 
-**构造函数**：new cc.ContentStrategy()
+**Constructor**:new cc.ContentStrategy()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | apply(view: `cc.view`, designedResolution: `cc.Size`) → `object` | Function to apply this strategy |
 | postApply(view: `cc.view`) → `any` | Manipulation after applying the strategy |
@@ -524,13 +524,13 @@ cc.ContentStrategy class is the root strategy class of content's scale strategy,
 
 ## `cc.Director`
 
-> 定义于 `src/cocos2d/core/CCDirector.js`
+> Defined in `src/cocos2d/core/CCDirector.js`
 
-**构造函数**：new cc.Director()
+**Constructor**:new cc.Director()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | calculateDeltaTime() → `any` | calculates delta time since last time it was called |
 | convertToGL(uiPoint: `cc.Point`) → `cc.Point` | Converts a view coordinate to an WebGL coordinate |
@@ -593,13 +593,13 @@ cc.ContentStrategy class is the root strategy class of content's scale strategy,
 
 OpenGL projection protocol
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/CCDirectorWebGL.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/CCDirectorWebGL.js`
 
-**构造函数**：new cc.DirectorDelegate()
+**Constructor**:new cc.DirectorDelegate()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | updateProjection() → `any` | Called by CCDirector when the projection is updated, and "custom" projection is used |
 
@@ -607,13 +607,13 @@ OpenGL projection protocol
 
 \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
 
-> 定义于 `src/cocos2d/core/CCDirector.js`
+> Defined in `src/cocos2d/core/CCDirector.js`
 
-**构造函数**：new cc.DisplayLinkDirector()
+**Constructor**:new cc.DisplayLinkDirector()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | mainLoop() → `any` | — |
 | setAnimationInterval(value: `any`) → `any` | — |
@@ -624,13 +624,13 @@ OpenGL projection protocol
 
 Canvas of DrawingPrimitive implement version use for canvasMode
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/CCDrawingPrimitivesCanvas.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/CCDrawingPrimitivesCanvas.js`
 
-**构造函数**：new cc.DrawingPrimitiveCanvas(renderContext: `CanvasRenderingContext2D`)
+**Constructor**:new cc.DrawingPrimitiveCanvas(renderContext: `CanvasRenderingContext2D`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(renderContext: `cc.CanvasContextWrapper`) → `any` | Constructor of cc.DrawingPrimitiveCanvas |
 | drawCardinalSpline(config: `any[]`, tension: `number`, segments: `number`) → `any` | draw a cardinal spline path |
@@ -657,13 +657,13 @@ Canvas of DrawingPrimitive implement version use for canvasMode
 
 Canvas of DrawingPrimitive implement version use for WebGlMode
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/CCDrawingPrimitivesWebGL.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/CCDrawingPrimitivesWebGL.js`
 
-**构造函数**：new cc.DrawingPrimitiveWebGL()
+**Constructor**:new cc.DrawingPrimitiveWebGL()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(ctx: `ctx`) → `any` | contructor of cc.DrawingPrimitiveWebGL |
 | drawCardinalSpline(config: `any[]`, tension: `number`, segments: `number`) → `any` | draw a cardinal spline path |
@@ -688,13 +688,13 @@ Canvas of DrawingPrimitive implement version use for WebGlMode
 
 cc.view is the singleton object which represents the game window.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/platform/CCEGLView.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/platform/CCEGLView.js`
 
-**构造函数**：new cc.EGLView()
+**Constructor**:new cc.EGLView()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | adjustViewPort(enabled: `boolean`) → `any` | Sets whether the engine modify the "viewport" meta in your web page. |
 | canSetContentScaleFactor() → `boolean` | Returns whether developer can set content's scale factor. |
@@ -746,13 +746,13 @@ cc.view is the singleton object which represents the game window.
 
 Base class of all kinds of events.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/event-manager/CCEvent.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/event-manager/CCEvent.js`
 
-**构造函数**：new cc.Event()
+**Constructor**:new cc.Event()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(type: `any`) → `any` | — |
 | getCurrentTarget() → `cc.Node` | — |
@@ -764,13 +764,13 @@ Base class of all kinds of events.
 
 The acceleration event
 
-> 继承自 `cc.Event` · 定义于 `src/cocos2d/core/event-manager/CCEventExtension.js`
+> Inherits from `cc.Event` · Defined in `src/cocos2d/core/event-manager/CCEventExtension.js`
 
-**构造函数**：new cc.EventAcceleration()
+**Constructor**:new cc.EventAcceleration()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(acc: `any`) → `any` | — |
 
@@ -778,13 +778,13 @@ The acceleration event
 
 The Custom event
 
-> 继承自 `cc.Event` · 定义于 `src/cocos2d/core/event-manager/CCEvent.js`
+> Inherits from `cc.Event` · Defined in `src/cocos2d/core/event-manager/CCEvent.js`
 
-**构造函数**：new cc.EventCustom()
+**Constructor**:new cc.EventCustom()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(eventName: `any`) → `any` | — |
 | getEventName() → `string` | Gets event name |
@@ -795,13 +795,13 @@ The Custom event
 
 Focus change event for UI widget
 
-> 继承自 `cc.Event` · 定义于 `src/cocos2d/core/event-manager/CCEvent.js`
+> Inherits from `cc.Event` · Defined in `src/cocos2d/core/event-manager/CCEvent.js`
 
-**构造函数**：new cc.EventFocus()
+**Constructor**:new cc.EventFocus()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(widgetLoseFocus?: `any`, widgetGetFocus?: `any`) → `any` | — |
 
@@ -809,25 +809,25 @@ Focus change event for UI widget
 
 The keyboard event
 
-> 继承自 `cc.Event` · 定义于 `src/cocos2d/core/event-manager/CCEventExtension.js`
+> Inherits from `cc.Event` · Defined in `src/cocos2d/core/event-manager/CCEventExtension.js`
 
-**构造函数**：new cc.EventKeyboard()
+**Constructor**:new cc.EventKeyboard()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(keyCode?: `any`, isPressed?: `any`) → `any` | — |
 
 ## `cc.EventListener`
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/event-manager/CCEventListener.js`
 
-**构造函数**：new cc.EventListener()
+**Constructor**:new cc.EventListener()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | checkAvailable() → `boolean` | Checks whether the listener is available. |
 | clone() → `cc.EventListener` | Clones the listener, its subclasses have to override this method. |
@@ -837,11 +837,11 @@ The keyboard event
 
 ## `cc.eventManager`
 
-> 定义于 `src/cocos2d/core/event-manager/CCEventManager.js`
+> Defined in `src/cocos2d/core/event-manager/CCEventManager.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addCustomListener(eventName: `string`, callback: `function`, target: `any`) → `cc.EventListener` | Adds a Custom event listener. It will use a fixed priority of 1. |
 | addListener(listener: `cc.EventListener \| any`, nodeOrPriority: `cc.Node \| number`) → `cc.EventListener` | — |
@@ -862,13 +862,13 @@ The keyboard event
 
 The mouse event
 
-> 继承自 `cc.Event` · 定义于 `src/cocos2d/core/event-manager/CCEvent.js`
+> Inherits from `cc.Event` · Defined in `src/cocos2d/core/event-manager/CCEvent.js`
 
-**构造函数**：new cc.EventMouse()
+**Constructor**:new cc.EventMouse()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(eventType: `any`) → `any` | — |
 | getButton() → `number` | Returns mouse button |
@@ -889,13 +889,13 @@ The mouse event
 
 The touch event
 
-> 继承自 `cc.Event` · 定义于 `src/cocos2d/core/event-manager/CCEvent.js`
+> Inherits from `cc.Event` · Defined in `src/cocos2d/core/event-manager/CCEvent.js`
 
-**构造函数**：new cc.EventTouch()
+**Constructor**:new cc.EventTouch()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(widgetLoseFocus?: `any`, widgetGetFocus?: `any`) → `any` | Constructor function. |
 | getEventCode() → `number` | Returns event code |
@@ -905,29 +905,29 @@ The touch event
 
 Common usage:
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.FontDefinition(properties: `any`)
+**Constructor**:new cc.FontDefinition(properties: `any`)
 
 ## `cc.HashElement`
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/CCActionManager.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/CCActionManager.js`
 
-**构造函数**：new cc.HashElement()
+**Constructor**:new cc.HashElement()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Constructor of cc.HashElement. |
 
 ## `cc.inputManager`
 
-> 定义于 `src/cocos2d/core/platform/CCInputManager.js`
+> Defined in `src/cocos2d/core/platform/CCInputManager.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | getHTMLElementPosition(element: `HTMLElement`) → `any` | — |
 | getMouseEvent(location: `cc.Point`, pos: `cc.Point`, eventType: `number`) → `cc.EventMouse` | — |
@@ -948,13 +948,13 @@ Common usage:
 
 cc.LabelTTF is a subclass of cc.TextureNode that knows how to render text labels with system font or a ttf font file
 
-> 继承自 `cc.Sprite` · 定义于 `src/cocos2d/core/labelttf/CCLabelTTF.js`
+> Inherits from `cc.Sprite` · Defined in `src/cocos2d/core/labelttf/CCLabelTTF.js`
 
-**构造函数**：new cc.LabelTTF(text: `string`, fontName?: `string \| cc.FontDefinition`, fontSize?: `number`, dimensions?: `cc.Size`, hAlignment?: `number`, vAlignment?: `number`)
+**Constructor**:new cc.LabelTTF(text: `string`, fontName?: `string \| cc.FontDefinition`, fontSize?: `number`, dimensions?: `cc.Size`, hAlignment?: `number`, vAlignment?: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | boundingHeight: `number` | Height of the bounding box of label, the real content height is limited by boundingHeight |
 | boundingSize: `cc.Size` | — |
@@ -976,9 +976,9 @@ cc.LabelTTF is a subclass of cc.TextureNode that knows how to render text labels
 | textAlign: `number` | Horizontal Alignment of label: cc.TEXT_ALIGNMENT_LEFT\|cc.TEXT_ALIGNMENT_CENTER\|cc.TEXT_ALIGNMENT_RIGHT |
 | verticalAlign: `number` | Vertical Alignment of label: cc.VERTICAL_TEXT_ALIGNMENT_TOP\|cc.VERTICAL_TEXT_ALIGNMENT_CENTER\|cc.VERTICAL_TEXT_ALIGNMENT_BOTTOM |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(text?: `any`, fontName?: `any`, fontSize?: `any`, dimensions?: `any`, hAlignment?: `any`, vAlignment?: `any`) → `any` | — |
 | description() → `any` | — |
@@ -1020,13 +1020,13 @@ cc.LabelTTF is a subclass of cc.TextureNode that knows how to render text labels
 
 cc.Layer is a subclass of cc.Node that implements the TouchEventsDelegate protocol.
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/core/layers/CCLayer.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/core/layers/CCLayer.js`
 
-**构造函数**：new cc.Layer()
+**Constructor**:new cc.Layer()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child?: `any`, localZOrder?: `any`, tag?: `any`) → `any` | — |
 | bake() → `any` | Sets the layer to cache all of children to a bake sprite, and draw itself by bake sprite. recommend using it in UI. |
@@ -1037,17 +1037,17 @@ cc.Layer is a subclass of cc.Node that implements the TouchEventsDelegate protoc
 
 ## `cc.LayerColor`
 
-> 继承自 `cc.Layer` · 定义于 `src/cocos2d/core/layers/CCLayer.js`
+> Inherits from `cc.Layer` · Defined in `src/cocos2d/core/layers/CCLayer.js`
 
-**构造函数**：new cc.LayerColor(color?: `cc.Color`, width?: `number`, height?: `number`)
+**Constructor**:new cc.LayerColor(color?: `cc.Color`, width?: `number`, height?: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
-| changeHeight(h: `number`) → `any` | change height in Points **已弃用**：since v3.0 please use setContentSize instead |
-| changeWidth(w: `number`) → `any` | Changes width in Points **已弃用**：since v3.0 please use setContentSize instead |
-| changeWidthAndHeight(w: `number`, h: `number`) → `any` | Changes width and height **已弃用**：since v3.0 please use setContentSize instead |
+| changeHeight(h: `number`) → `any` | change height in Points **Deprecated**:since v3.0 please use setContentSize instead |
+| changeWidth(w: `number`) → `any` | Changes width in Points **Deprecated**:since v3.0 please use setContentSize instead |
+| changeWidthAndHeight(w: `number`, h: `number`) → `any` | Changes width and height **Deprecated**:since v3.0 please use setContentSize instead |
 | ctor(color?: `any`, width?: `any`, height?: `any`) → `any` | Constructor of cc.LayerColor |
 | getBlendFunc() → `cc.BlendFunc` | Returns the blend function |
 | init(color?: `any`, width?: `any`, height?: `any`) → `any` | Initialization of the layer, please do not call this function by yourself, you should pass the parameters to constructor to initialize a layer |
@@ -1058,13 +1058,13 @@ cc.Layer is a subclass of cc.Node that implements the TouchEventsDelegate protoc
 
 ## `cc.LayerGradient`
 
-> 继承自 `cc.LayerColor` · 定义于 `src/cocos2d/core/layers/CCLayer.js`
+> Inherits from `cc.LayerColor` · Defined in `src/cocos2d/core/layers/CCLayer.js`
 
-**构造函数**：new cc.LayerGradient(start: `cc.Color`, end: `cc.Color`, v?: `cc.Point`)
+**Constructor**:new cc.LayerGradient(start: `cc.Color`, end: `cc.Color`, v?: `cc.Point`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | colorStops: `any[]` | — |
 | compressedInterpolation: `number` | Indicate whether or not the interpolation will be compressed |
@@ -1076,9 +1076,9 @@ cc.Layer is a subclass of cc.Node that implements the TouchEventsDelegate protoc
 | vector: `number` | Direction vector of the color gradient |
 | width: `any` | — |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(start?: `any`, end?: `any`, v?: `any`, stops?: `any`) → `any` | Constructor of cc.LayerGradient |
 | getColorStops() → `any[]` | Return an array of Object representing a colorStop for the gradient, if no stops was specified |
@@ -1102,13 +1102,13 @@ cc.Layer is a subclass of cc.Node that implements the TouchEventsDelegate protoc
 
 CCMultipleLayer is a CCLayer with the ability to multiplex it's children.
 
-> 继承自 `cc.Layer` · 定义于 `src/cocos2d/core/layers/CCLayer.js`
+> Inherits from `cc.Layer` · Defined in `src/cocos2d/core/layers/CCLayer.js`
 
-**构造函数**：new cc.LayerMultiplex(layers: `any[]`)
+**Constructor**:new cc.LayerMultiplex(layers: `any[]`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addLayer(layer: `cc.Layer`) → `any` | Add a layer to the multiplex layers list |
 | ctor(layers?: `any`) → `any` | Constructor of cc.LayerMultiplex |
@@ -1120,13 +1120,13 @@ CCMultipleLayer is a CCLayer with the ability to multiplex it's children.
 
 cc.LoaderScene is a scene that you can load it when you loading files
 
-> 继承自 `cc.Scene` · 定义于 `src/cocos2d/core/scenes/CCLoaderScene.js`
+> Inherits from `cc.Scene` · Defined in `src/cocos2d/core/scenes/CCLoaderScene.js`
 
-**构造函数**：new cc.LoaderScene()
+**Constructor**:new cc.LoaderScene()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | init() → `boolean` | Contructor of cc.LoaderScene |
 | initWithResources(resources: `any[]`, cb: `Function \| string`, target: `any`) → `any` | init with resources |
@@ -1137,13 +1137,13 @@ cc.LoaderScene is a scene that you can load it when you loading files
 
 cc.Node is the root class of all node. Anything that gets drawn or contains things that get drawn is a cc.Node.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/base-nodes/CCNode.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/base-nodes/CCNode.js`
 
-**构造函数**：new cc.Node()
+**Constructor**:new cc.Node()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | actionManager: `cc.ActionManager` | The CCActionManager object that is used by all actions. |
 | anchorX: `number` | Anchor point's position on x axis |
@@ -1182,14 +1182,14 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | y: `number` | y axis position of node |
 | zIndex: `number` | Z order in depth which stands for the drawing order |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child: `cc.Node`, localZOrder?: `number`, tag?: `number \| string`) → `any` | "add" logic MUST only be in this method |
 | addComponent(component: `cc.Component`) → `any` | Adds a component to the node's component container. |
 | attr(attrs: `any`) → `any` | Properties configuration function |
-| boundingBox() → `cc.Rect` | Returns a "local" axis aligned bounding box of the node. **已弃用**：since v3.0, please use getBoundingBox instead |
+| boundingBox() → `cc.Rect` | Returns a "local" axis aligned bounding box of the node. **Deprecated**:since v3.0, please use getBoundingBox instead |
 | cleanup() → `any` | Stops all running actions and schedulers |
 | convertToNodeSpace(worldPoint: `cc.Point`) → `cc.Point` | Converts a Point to node (local) space coordinates. The result is in Points. |
 | convertToNodeSpaceAR(worldPoint: `cc.Point`) → `cc.Point` | Converts a Point to node (local) space coordinates. The result is in Points. |
@@ -1208,7 +1208,7 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | getAnchorPointInPoints() → `cc.Point` | Returns a copy of the anchor point in absolute pixels. |
 | getBoundingBox() → `cc.Rect` | Returns a "local" axis aligned bounding box of the node. |
 | getBoundingBoxToWorld() → `cc.Rect` | Returns a "world" axis aligned bounding box of the node. |
-| getCamera() → `null` | Returns null **已弃用**：since v3.0, no alternative function |
+| getCamera() → `null` | Returns null **Deprecated**:since v3.0, no alternative function |
 | getChildByName(name: `string`) → `cc.Node` | Returns a child from the container given its name |
 | getChildByTag(aTag: `number`) → `cc.Node` | Returns a child from the container given its tag |
 | getChildren() → `any[]` | Returns an array of all children |
@@ -1220,8 +1220,8 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | getDisplayedOpacity() → `number` | Returns the displayed opacity of Node, |
 | getGlobalZOrder() → `number` | Return the Node's Global Z Order. |
 | getGLProgramState() → `any` | — |
-| getGLServerState() → `number` | Returns the state of OpenGL server side. **已弃用**：since v3.0, no need anymore |
-| getGrid() → `cc.GridBase` | Returns a grid object that is used when applying effects. **已弃用**：since v3.0, no alternative function |
+| getGLServerState() → `number` | Returns the state of OpenGL server side. **Deprecated**:since v3.0, no need anymore |
+| getGrid() → `cc.GridBase` | Returns a grid object that is used when applying effects. **Deprecated**:since v3.0, no alternative function |
 | getLocalZOrder() → `number` | Returns the local Z order of this node. |
 | getName() → `string` | Returns a string that is used to identify the node. |
 | getNodeToParentAffineTransform(ancestor: `any`) → `any` | — |
@@ -1251,7 +1251,7 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | getUserObject() → `object` | Returns a user assigned cocos2d object. |
 | getVertexZ() → `number` | Returns WebGL Z vertex of this node. |
 | getWorldToNodeTransform() → `cc.AffineTransform` | Returns the inverse world affine transform matrix. The matrix is in Pixels. |
-| getZOrder() → `number` | Returns z order of this node **已弃用**：since 3.0, please use getLocalZOrder instead |
+| getZOrder() → `number` | Returns z order of this node **Deprecated**:since 3.0, please use getLocalZOrder instead |
 | ignoreAnchorPointForPosition(newValue: `boolean`) → `any` | — |
 | init() → `boolean` | Initializes the instance of cc.Node |
 | isCascadeColorEnabled() → `boolean` | Returns whether node's color value affect its child nodes. |
@@ -1260,15 +1260,15 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | isOpacityModifyRGB() → `boolean` | Get whether color should be changed with the opacity value |
 | isRunning() → `boolean` | — |
 | isVisible() → `boolean` | Returns if the node is visible |
-| nodeToParentTransform() → `cc.AffineTransform` | Returns the matrix that transform the node's (local) space coordinates into the parent's space coordinates. **已弃用**：since v3.0, please use getNodeToParentTransform instead |
-| nodeToWorldTransform() → `any` | **已弃用**：since v3.0, please use getNodeToWorldTransform instead |
+| nodeToParentTransform() → `cc.AffineTransform` | Returns the matrix that transform the node's (local) space coordinates into the parent's space coordinates. **Deprecated**:since v3.0, please use getNodeToParentTransform instead |
+| nodeToWorldTransform() → `any` | **Deprecated**:since v3.0, please use getNodeToWorldTransform instead |
 | onEnter() → `any` | — |
 | onEnterTransitionDidFinish() → `any` | — |
 | onExit() → `any` | — |
 | onExitTransitionDidStart() → `any` | callback that is called every time the cc.Node leaves the 'stage'. |
-| parentToNodeTransform() → `any` | **已弃用**：since v3.0, please use getParentToNodeTransform instead |
+| parentToNodeTransform() → `any` | **Deprecated**:since v3.0, please use getParentToNodeTransform instead |
 | pause() → `any` | Pauses all scheduled selectors and actions. |
-| pauseSchedulerAndActions() → `any` | Pauses all scheduled selectors and actions. **已弃用**：since v3.0, please use pause instead |
+| pauseSchedulerAndActions() → `any` | Pauses all scheduled selectors and actions. **Deprecated**:since v3.0, please use pause instead |
 | removeAllChildren(cleanup?: `boolean`) → `any` | Removes all children from the container and do a cleanup all running actions depending on the cleanup parameter. |
 | removeAllChildrenWithCleanup(cleanup?: `boolean`) → `any` | Removes all children from the container and do a cleanup all running actions depending on the cleanup parameter. |
 | removeAllComponents() → `any` | Removes all components of cc.Node, it called when cc.Node is exiting from stage. |
@@ -1276,10 +1276,10 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | removeChildByTag(tag: `number`, cleanup?: `boolean`) → `any` | Removes a child from the container by tag value. It will also cleanup all running actions depending on the cleanup parameter. |
 | removeComponent(component: `string \| cc.Component`) → `any` | Removes a component identified by the given name or removes the component object given |
 | removeFromParent(cleanup?: `boolean`) → `any` | Remove itself from its parent node. If cleanup is true, then also remove all actions and callbacks. |
-| removeFromParentAndCleanup(cleanup?: `boolean`) → `any` | Removes this node itself from its parent node. **已弃用**：since v3.0, please use removeFromParent() instead |
+| removeFromParentAndCleanup(cleanup?: `boolean`) → `any` | Removes this node itself from its parent node. **Deprecated**:since v3.0, please use removeFromParent() instead |
 | reorderChild(child: `cc.Node`, zOrder: `number`) → `any` | Reorders a child according to a new z value. |
 | resume() → `any` | Resumes all scheduled selectors and actions. |
-| resumeSchedulerAndActions() → `any` | Resumes all scheduled selectors and actions. **已弃用**：since v3.0, please use resume() instead |
+| resumeSchedulerAndActions() → `any` | Resumes all scheduled selectors and actions. **Deprecated**:since v3.0, please use resume() instead |
 | runAction(action: `cc.Action`) → `cc.Action` | Executes an action, and returns the action that is executed. |
 | schedule(callback: `function`, interval: `number`, repeat: `number`, delay: `number`, key: `string`) → `any` | Schedules a custom selector. |
 | scheduleOnce(callback: `function`, delay: `number`, key: `string`) → `any` | Schedules a callback function that runs only once, with a delay of 0 or larger |
@@ -1294,8 +1294,8 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | setContentSize(size: `cc.Size \| number`, height?: `number`) → `any` | — |
 | setGlobalZOrder(globalZOrder: `number`) → `any` | Defines the oder in which the nodes are renderer. |
 | setGLProgramState(glProgramState: `any`) → `any` | — |
-| setGLServerState(state: `number`) → `any` | Sets the state of OpenGL server side. **已弃用**：since v3.0, no need anymore |
-| setGrid(grid: `cc.GridBase`) → `any` | Changes a grid object that is used when applying effects **已弃用**：since v3.0, no alternative function |
+| setGLServerState(state: `number`) → `any` | Sets the state of OpenGL server side. **Deprecated**:since v3.0, no need anymore |
+| setGrid(grid: `cc.GridBase`) → `any` | Changes a grid object that is used when applying effects **Deprecated**:since v3.0, no alternative function |
 | setLocalZOrder(localZOrder: `number`) → `any` | LocalZOrder is the 'key' used to sort the node relative to its siblings. |
 | setName(name: `string`) → `any` | Changes the name that is used to identify the node easily. |
 | setNodeDirty() → `any` | — |
@@ -1322,7 +1322,7 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | setUserObject(newValue: `object`) → `any` | — |
 | setVertexZ(Var: `number`) → `any` | — |
 | setVisible(visible: `boolean`) → `any` | Sets whether the node is visible |
-| setZOrder(z: `number`) → `any` | **已弃用**：since 3.0, please use setLocalZOrder instead |
+| setZOrder(z: `number`) → `any` | **Deprecated**:since 3.0, please use setLocalZOrder instead |
 | sortAllChildren() → `any` | — |
 | stopAction(action: `cc.Action`) → `any` | Stops and removes an action from the running action list. |
 | stopActionByTag(tag: `number`) → `any` | Removes an action from the running action list by its tag. |
@@ -1337,15 +1337,15 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | updateDisplayedOpacity(parentOpacity: `number`) → `any` | Update displayed opacity |
 | updateTransform() → `any` | — |
 | visit(parent: `cc.Node`) → `any` | Recursive method that visit its children and draw them |
-| worldToNodeTransform() → `any` | **已弃用**：since v3.0, please use getWorldToNodeTransform instead |
+| worldToNodeTransform() → `any` | **Deprecated**:since v3.0, please use getWorldToNodeTransform instead |
 
 ## `cc.plistParser`
 
-> 定义于 `src/cocos2d/core/platform/CCSAXParser.js`
+> Defined in `src/cocos2d/core/platform/CCSAXParser.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | parse(xmlTxt: `string`) → `*` | parse a xml string as plist object. |
 
@@ -1353,13 +1353,13 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 
 cc.plistParser is a singleton object for parsing plist files
 
-> 继承自 `cc.SAXParser` · 定义于 `src/cocos2d/core/platform/CCSAXParser.js`
+> Inherits from `cc.SAXParser` · Defined in `src/cocos2d/core/platform/CCSAXParser.js`
 
-**构造函数**：new cc.PlistParser()
+**Constructor**:new cc.PlistParser()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | parse(xmlTxt: `any`) → `any` | — |
 
@@ -1367,34 +1367,34 @@ cc.plistParser is a singleton object for parsing plist files
 
 cc.Point is the class for point object, please do not use its constructor to create points, use cc.p() alias function instead.
 
-> 定义于 `src/cocos2d/core/cocoa/CCGeometry.js`
+> Defined in `src/cocos2d/core/cocoa/CCGeometry.js`
 
-**构造函数**：new cc.Point(x: `number`, y: `number`)
+**Constructor**:new cc.Point(x: `number`, y: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | x: `number` | — |
 | y: `number` | — |
 
 ## `cc.Quad2`
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.Quad2(tl: `cc.Vertex2F`, tr: `cc.Vertex2F`, bl: `cc.Vertex2F`, br: `cc.Vertex2F`, arrayBuffer: `any[]`, offset: `number`)
+**Constructor**:new cc.Quad2(tl: `cc.Vertex2F`, tr: `cc.Vertex2F`, bl: `cc.Vertex2F`, br: `cc.Vertex2F`, arrayBuffer: `any[]`, offset: `number`)
 
 ## `cc.Quad3`
 
 A 3D Quad. 4 \* 3 floats
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.Quad3(bl: `cc.Vertex3F`, br: `cc.Vertex3F`, tl: `cc.Vertex3F`, tr: `cc.Vertex3F`)
+**Constructor**:new cc.Quad3(bl: `cc.Vertex3F`, br: `cc.Vertex3F`, tl: `cc.Vertex3F`, tr: `cc.Vertex3F`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | bl: `any` | — |
 | br: `any` | — |
@@ -1405,13 +1405,13 @@ A 3D Quad. 4 \* 3 floats
 
 cc.Rect is the class for rect object, please do not use its constructor to create rects, use cc.rect() alias function instead.
 
-> 定义于 `src/cocos2d/core/cocoa/CCGeometry.js`
+> Defined in `src/cocos2d/core/cocoa/CCGeometry.js`
 
-**构造函数**：new cc.Rect(x: `number`, y: `number`, width: `number`, height: `number`)
+**Constructor**:new cc.Rect(x: `number`, y: `number`, width: `number`, height: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | height: `number` | — |
 | width: `number` | — |
@@ -1422,13 +1422,13 @@ cc.Rect is the class for rect object, please do not use its constructor to creat
 
 cc.ResolutionPolicy class is the root strategy class of scale strategy,
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/platform/CCEGLView.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/platform/CCEGLView.js`
 
-**构造函数**：new cc.ResolutionPolicy(containerStg: `cc.ContainerStrategy`, contentStg: `cc.ContentStrategy`)
+**Constructor**:new cc.ResolutionPolicy(containerStg: `cc.ContainerStrategy`, contentStg: `cc.ContentStrategy`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | apply(view: `cc.view`, designedResolution: `cc.Size`) → `object` | Function to apply this resolution policy |
 | ctor(containerStg: `cc.ContainerStrategy`, contentStg: `cc.ContentStrategy`) → `any` | Constructor of cc.ResolutionPolicy |
@@ -1439,13 +1439,13 @@ cc.ResolutionPolicy class is the root strategy class of scale strategy,
 
 ## `cc.saxParser`
 
-> 定义于 `src/cocos2d/core/platform/CCSAXParser.js`
+> Defined in `src/cocos2d/core/platform/CCSAXParser.js`
 
-**构造函数**：new cc.saxParser()
+**Constructor**:new cc.saxParser()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | Constructor of cc.SAXParser |
 | parse(xmlTxt: `string`) → `Document` | — |
@@ -1454,13 +1454,13 @@ cc.ResolutionPolicy class is the root strategy class of scale strategy,
 
 A SAX Parser
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/platform/CCSAXParser.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/platform/CCSAXParser.js`
 
-**构造函数**：new cc.SAXParser()
+**Constructor**:new cc.SAXParser()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | parse(xmlTxt: `any`) → `any` | — |
@@ -1469,25 +1469,25 @@ A SAX Parser
 
 cc.Scene is a subclass of cc.Node that is used only as an abstract concept.
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/core/scenes/CCScene.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/core/scenes/CCScene.js`
 
-**构造函数**：new cc.Scene()
+**Constructor**:new cc.Scene()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 
 ## `cc.Scheduler`
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/CCScheduler.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/CCScheduler.js`
 
-**构造函数**：new cc.Scheduler()
+**Constructor**:new cc.Scheduler()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | getTimeScale() → `number` | Returns time scale of scheduler |
@@ -1499,31 +1499,31 @@ cc.Scene is a subclass of cc.Node that is used only as an abstract concept.
 | resumeTarget(target: `cc.Class`) → `any` | Resumes the target. |
 | resumeTargets(targetsToResume: `any[]`) → `any` | Resume selectors on a set of targets. |
 | schedule(callback: `any`, target: `any`, interval: `any`, repeat: `any`, delay: `any`, paused: `any`, key: `any`) → `any` | — |
-| scheduleCallbackForTarget(target: `cc.Class`, callback_fn: `function`, interval: `number`, repeat: `number`, delay: `number`, paused: `boolean`) → `any` | **已弃用**：since v3.4 please use .schedule |
+| scheduleCallbackForTarget(target: `cc.Class`, callback_fn: `function`, interval: `number`, repeat: `number`, delay: `number`, paused: `boolean`) → `any` | **Deprecated**:since v3.4 please use .schedule |
 | scheduleUpdate(target: `any`, priority: `any`, paused: `any`) → `any` | — |
-| scheduleUpdateForTarget(target: `cc.Class`, priority: `number`, paused: `boolean`) → `any` | **已弃用**：since v3.4 please use .scheduleUpdate |
+| scheduleUpdateForTarget(target: `cc.Class`, priority: `number`, paused: `boolean`) → `any` | **Deprecated**:since v3.4 please use .scheduleUpdate |
 | setTimeScale(timeScale: `number`) → `any` | — |
 | unschedule(key: `any`, target: `any`) → `any` | — |
 | unscheduleAll() → `any` | — |
-| unscheduleAllCallbacks() → `any` | **已弃用**：since v3.4 please use .unscheduleAllWithMinPriority |
-| unscheduleAllCallbacksForTarget(target: `cc.Class`) → `any` | Unschedules all function callbacks for a given target. This also includes the "update" callback function. **已弃用**：since v3.4 please use .unscheduleAll |
-| unscheduleAllCallbacksWithMinPriority(minPriority: `number`) → `any` | **已弃用**：since v3.4 please use .unscheduleAllWithMinPriority |
+| unscheduleAllCallbacks() → `any` | **Deprecated**:since v3.4 please use .unscheduleAllWithMinPriority |
+| unscheduleAllCallbacksForTarget(target: `cc.Class`) → `any` | Unschedules all function callbacks for a given target. This also includes the "update" callback function. **Deprecated**:since v3.4 please use .unscheduleAll |
+| unscheduleAllCallbacksWithMinPriority(minPriority: `number`) → `any` | **Deprecated**:since v3.4 please use .unscheduleAllWithMinPriority |
 | unscheduleAllForTarget(target: `any`) → `any` | — |
 | unscheduleAllWithMinPriority(minPriority: `any`) → `any` | — |
-| unscheduleCallbackForTarget(target: `cc.Class`, callback: `function`) → `any` | **已弃用**：since v3.4 please use .unschedule |
+| unscheduleCallbackForTarget(target: `cc.Class`, callback: `function`) → `any` | **Deprecated**:since v3.4 please use .unschedule |
 | unscheduleUpdate(target: `any`) → `any` | — |
-| unscheduleUpdateForTarget(target: `cc.Class`) → `any` | Unschedules the update callback function for a given target **已弃用**：since v3.4 please use .unschedule |
+| unscheduleUpdateForTarget(target: `cc.Class`) → `any` | Unschedules the update callback function for a given target **Deprecated**:since v3.4 please use .unschedule |
 | update(dt: `number`) → `any` | 'update' the scheduler. (You should NEVER call this method, unless you know what you are doing.) |
 
 ## `cc.screen`
 
 The fullscreen API provides an easy way for web content to be presented using the user's entire screen.
 
-> 定义于 `src/cocos2d/core/platform/CCScreen.js`
+> Defined in `src/cocos2d/core/platform/CCScreen.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | autoFullScreen(element: `Element`, onFullScreenChange: `Function`) → `any` | Automatically request full screen with a touch/click event |
 | exitFullScreen() → `boolean` | exit the full mode. |
@@ -1535,13 +1535,13 @@ The fullscreen API provides an easy way for web content to be presented using th
 
 cc.Size is the class for size object, please do not use its constructor to create sizes, use cc.size() alias function instead.
 
-> 定义于 `src/cocos2d/core/cocoa/CCGeometry.js`
+> Defined in `src/cocos2d/core/cocoa/CCGeometry.js`
 
-**构造函数**：new cc.Size(width: `number`, height: `number`)
+**Constructor**:new cc.Size(width: `number`, height: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | height: `number` | — |
 | width: `number` | — |
@@ -1550,13 +1550,13 @@ cc.Size is the class for size object, please do not use its constructor to creat
 
 cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics) )
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/core/sprites/CCSprite.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/core/sprites/CCSprite.js`
 
-**构造函数**：new cc.Sprite(fileName: `string \| cc.SpriteFrame \| HTMLImageElement \| cc.Texture2D`, rect?: `cc.Rect`, rotated?: `boolean`)
+**Constructor**:new cc.Sprite(fileName: `string \| cc.SpriteFrame \| HTMLImageElement \| cc.Texture2D`, rect?: `cc.Rect`, rotated?: `boolean`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | atlasIndex: `number` | The index used on the TextureAtlas. |
 | batchNode: `cc.SpriteBatchNode` | The batch node object if this sprite is rendered by cc.SpriteBatchNode. |
@@ -1573,14 +1573,14 @@ cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics
 | textureAtlas: `cc.TextureAtlas` | The weak reference of the cc.TextureAtlas when the sprite is rendered using via cc.SpriteBatchNode. |
 | textureRectRotated: `boolean` | Indicate whether the texture rectangle is rotated. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child?: `any`, localZOrder?: `any`, tag?: `any`) → `any` | Add child to sprite (override cc.Node) |
-| addLoadedEventListener(callback: `Function`, target: `any`) → `any` | Add a event listener for texture loaded event. **已弃用**：since 3.1, please use addEventListener instead |
+| addLoadedEventListener(callback: `Function`, target: `any`) → `any` | Add a event listener for texture loaded event. **Deprecated**:since 3.1, please use addEventListener instead |
 | ctor(fileName?: `any`, rect?: `any`, rotated?: `any`) → `any` | — |
-| displayFrame() → `cc.SpriteFrame` | Returns the current displayed frame. **已弃用**：since 3.4, please use getSpriteFrame instead |
+| displayFrame() → `cc.SpriteFrame` | Returns the current displayed frame. **Deprecated**:since 3.4, please use getSpriteFrame instead |
 | getAtlasIndex() → `number` | Returns the index used on the TextureAtlas. |
 | getBatchNode() → `cc.SpriteBatchNode \| null` | Returns the batch node object if this sprite is rendered by cc.SpriteBatchNode |
 | getBlendFunc() → `cc.BlendFunc` | Returns the blend function |
@@ -1620,61 +1620,61 @@ cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics
 
 ## `cc.SpriteBatchNode`
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/core/sprites/CCSpriteBatchNode.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/core/sprites/CCSpriteBatchNode.js`
 
-**构造函数**：new cc.SpriteBatchNode(fileImage: `string \| cc.Texture2D`)
+**Constructor**:new cc.SpriteBatchNode(fileImage: `string \| cc.Texture2D`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | descendants: `any[]` | Descendants of sprite batch node |
 | shaderProgram: `cc.GLProgram` | — |
 | texture: `cc.Texture2D` | — |
 | textureAtlas: `cc.TextureAtlas` | The texture atlas |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child?: `any`, zOrder?: `any`, tag?: `any`) → `any` | Add child to the sprite batch node (override addChild of cc.Node) |
-| addSpriteWithoutQuad(child: `cc.Sprite`, z: `number`, aTag: `number`) → `cc.SpriteBatchNode` | **已弃用**：since v3.12 |
+| addSpriteWithoutQuad(child: `cc.Sprite`, z: `number`, aTag: `number`) → `cc.SpriteBatchNode` | **Deprecated**:since v3.12 |
 | appendChild(sprite: `cc.Sprite`) → `any` | Add child at the end |
-| atlasIndexForChild(sprite: `cc.Sprite`) → `number` | Returns index for child **已弃用**：since v3.12 |
+| atlasIndexForChild(sprite: `cc.Sprite`) → `number` | Returns index for child **Deprecated**:since v3.12 |
 | ctor(fileImage?: `any`) → `any` | — |
 | getBlendFunc() → `cc.BlendFunc` | Returns the blending function used for the texture |
-| getDescendants() → `any[]` | Return Descendants of cc.SpriteBatchNode **已弃用**：since v3.12 |
+| getDescendants() → `any[]` | Return Descendants of cc.SpriteBatchNode **Deprecated**:since v3.12 |
 | getTexture() → `cc.Texture2D` | Returns texture of the sprite batch node |
-| getTextureAtlas() → `cc.TextureAtlas` | Return null, no texture atlas is used any more **已弃用**：since v3.12 |
-| highestAtlasIndexInChild(sprite: `cc.Sprite`) → `number` | Returns highest atlas index in child **已弃用**：since v3.12 |
-| increaseAtlasCapacity() → `any` | Do nothing **已弃用**：since v3.12 |
+| getTextureAtlas() → `cc.TextureAtlas` | Return null, no texture atlas is used any more **Deprecated**:since v3.12 |
+| highestAtlasIndexInChild(sprite: `cc.Sprite`) → `number` | Returns highest atlas index in child **Deprecated**:since v3.12 |
+| increaseAtlasCapacity() → `any` | Do nothing **Deprecated**:since v3.12 |
 | init(fileImage?: `any`, capacity?: `any`) → `any` | — |
 | initWithFile(fileImage: `string`, capacity: `number`) → `boolean` | — |
 | initWithTexture(tex: `cc.Texture2D`) → `boolean` | Set the texture property |
-| insertChild(sprite: `cc.Sprite`, index: `number`) → `any` | Same as addChild(sprite, index) **已弃用**：since v3.12 |
-| insertQuadFromSprite(sprite: `cc.Sprite`, index: `number`) → `any` | **已弃用**：since v3.12 |
-| lowestAtlasIndexInChild(sprite: `cc.Sprite`) → `number` | Returns lowest atlas index in child **已弃用**：since v3.12 |
-| rebuildIndexInOrder(pobParent: `cc.Sprite`, index: `number`) → `number` | Do nothing **已弃用**：since v3.12 |
+| insertChild(sprite: `cc.Sprite`, index: `number`) → `any` | Same as addChild(sprite, index) **Deprecated**:since v3.12 |
+| insertQuadFromSprite(sprite: `cc.Sprite`, index: `number`) → `any` | **Deprecated**:since v3.12 |
+| lowestAtlasIndexInChild(sprite: `cc.Sprite`) → `number` | Returns lowest atlas index in child **Deprecated**:since v3.12 |
+| rebuildIndexInOrder(pobParent: `cc.Sprite`, index: `number`) → `number` | Do nothing **Deprecated**:since v3.12 |
 | removeChildAtIndex(index: `number`, doCleanup: `boolean`) → `any` | Removes a child given a certain index. It will also cleanup the running actions depending on the cleanup parameter. |
-| removeSpriteFromAtlas(sprite: `cc.Sprite`, cleanup?: `boolean`) → `any` | Same as removeChild **已弃用**：since v3.12 |
-| reorderBatch(reorder: `boolean`) → `any` | Sprites use this to start sortChildren, don't call this manually **已弃用**：since v3.12 |
+| removeSpriteFromAtlas(sprite: `cc.Sprite`, cleanup?: `boolean`) → `any` | Same as removeChild **Deprecated**:since v3.12 |
+| reorderBatch(reorder: `boolean`) → `any` | Sprites use this to start sortChildren, don't call this manually **Deprecated**:since v3.12 |
 | setBlendFunc(src: `number \| cc.BlendFunc`, dst: `number`) → `any` | Sets the source and destination blending function for the texture |
 | setShaderProgram(newShaderProgram?: `any`) → `any` | — |
 | setTexture(texture: `cc.Texture2D`) → `any` | Sets the texture of the sprite batch node. |
-| setTextureAtlas(textureAtlas: `cc.TextureAtlas`) → `any` | TextureAtlas of cc.SpriteBatchNode setter **已弃用**：since v3.12 |
+| setTextureAtlas(textureAtlas: `cc.TextureAtlas`) → `any` | TextureAtlas of cc.SpriteBatchNode setter **Deprecated**:since v3.12 |
 | updateQuadFromSprite(sprite: `cc.Sprite`, index: `number`) → `any` | — |
 
 ## `cc.SpriteFrame`
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/sprites/CCSpriteFrame.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/sprites/CCSpriteFrame.js`
 
-**构造函数**：new cc.SpriteFrame(filename: `string \| cc.Texture2D`, rect: `cc.Rect`, rotated?: `boolean`, offset?: `cc.Point`, originalSize?: `cc.Size`)
+**Constructor**:new cc.SpriteFrame(filename: `string \| cc.Texture2D`, rect: `cc.Rect`, rotated?: `boolean`, offset?: `cc.Point`, originalSize?: `cc.Size`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
-| addLoadedEventListener(callback: `Function`, target: `any`) → `any` | Add a event listener for texture loaded event. **已弃用**：since 3.1, please use addEventListener instead |
+| addLoadedEventListener(callback: `Function`, target: `any`) → `any` | Add a event listener for texture loaded event. **Deprecated**:since 3.1, please use addEventListener instead |
 | clone() → `SpriteFrame` | Clone the sprite frame |
 | copy() → `cc.SpriteFrame` | Copy the sprite frame |
 | copyWithZone() → `cc.SpriteFrame` | Copy the sprite frame |
@@ -1700,11 +1700,11 @@ cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics
 
 ## `cc.spriteFrameCache`
 
-> 定义于 `src/cocos2d/core/sprites/CCSpriteFrameCache.js`
+> Defined in `src/cocos2d/core/sprites/CCSpriteFrameCache.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addSpriteFrame(frame: `cc.SpriteFrame`, frameName: `string`) → `any` | — |
 | addSpriteFrames(url: `string`, texture?: `HTMLImageElement \| cc.Texture2D \| string`) → `any` | — |
@@ -1716,19 +1716,19 @@ cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics
 
 ## `cc.Tex2F`
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.Tex2F(u: `number`, v: `number`, arrayBuffer: `any[]`, offset: `number`)
+**Constructor**:new cc.Tex2F(u: `number`, v: `number`, arrayBuffer: `any[]`, offset: `number`)
 
 ## `cc.Texture2D`
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/textures/CCTexture2D.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/textures/CCTexture2D.js`
 
-**构造函数**：new cc.Texture2D()
+**Constructor**:new cc.Texture2D()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | height: `number` | Content height in points |
 | maxS: `number` | Texture max S |
@@ -1740,11 +1740,11 @@ cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics
 | shaderProgram: `cc.GLProgram` | The shader program used by drawAtPoint and drawInRect |
 | width: `number` | Content width in points |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
-| addLoadedEventListener(callback: `Function`, target: `cc.Node`) → `any` | add listener for loaded event **已弃用**：since 3.1, please use addEventListener instead |
+| addLoadedEventListener(callback: `Function`, target: `cc.Node`) → `any` | add listener for loaded event **Deprecated**:since 3.1, please use addEventListener instead |
 | bitsPerPixelForFormat(format: `any`) → `number` | returns the bits-per-pixel of the in-memory OpenGL texture |
 | ctor() → `any` | constructor of cc.Texture2D |
 | description() → `string` | description |
@@ -1784,9 +1784,9 @@ cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics
 | setTexParameters(texParams: `any \| number`, magFilter?: `number`, wrapS?: `number`, wrapT?: `number`) → `any` | sets the min filter, mag filter, wrap s and wrap t texture parameters. |
 | stringForFormat() → `string` | returns the pixel format. |
 
-**静态属性**
+**Static Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | PIXEL_FORMAT_A8: `number` | 8-bit textures used as masks |
 | PIXEL_FORMAT_AI88: `number` | 16-bit textures used as masks |
@@ -1804,13 +1804,13 @@ cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics
 
 A class that implements a Texture Atlas.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/textures/CCTextureAtlas.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/textures/CCTextureAtlas.js`
 
-**构造函数**：new cc.TextureAtlas()
+**Constructor**:new cc.TextureAtlas()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | capacity: `number` | Quantity of quads that can be stored with the current texture atlas size. |
 | dirty: `boolean` | Indicates whether or not the array buffer of the VBO needs to be updated. |
@@ -1819,9 +1819,9 @@ A class that implements a Texture Atlas.
 | texture: `Image` | Image texture for cc.TextureAtlas. |
 | totalQuads: `number` | Quantity of quads that are going to be drawn. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addImage(url: `string`, cb: `Function`, target: `any`) → `cc.Texture2D` | Returns a Texture2D object given an file image |
 | ctor(fileName: `string \| cc.Texture2D`, capacity: `number`) → `any` | Creates a TextureAtlas with an filename and with an initial capacity for Quads. |
@@ -1854,11 +1854,11 @@ A class that implements a Texture Atlas.
 
 cc.textureCache is a singleton object, it's the global cache for cc.Texture2D
 
-> 定义于 `src/cocos2d/core/textures/CCTextureCache.js`
+> Defined in `src/cocos2d/core/textures/CCTextureCache.js`
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addETCImage(filename: `string`) → `cc.Texture2D` | — |
 | addPVRImage(path: `string`) → `cc.Texture2D` | Returns a Texture2D object given an PVR filename |
@@ -1879,13 +1879,13 @@ cc.textureCache is a singleton object, it's the global cache for cc.Texture2D
 
 Light weight timer used by cc.Scheduler.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/CCScheduler.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/CCScheduler.js`
 
-**构造函数**：new cc.Timer()
+**Constructor**:new cc.Timer()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cancel() → `any` | — |
 | ctor() → `any` | Constructor of cc.Timer. |
@@ -1901,17 +1901,17 @@ Light weight timer used by cc.Scheduler.
 
 The touch event class
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/event-manager/CCTouch.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/core/event-manager/CCTouch.js`
 
-**构造函数**：new cc.Touch(x: `number`, y: `number`, id: `number`)
+**Constructor**:new cc.Touch(x: `number`, y: `number`, id: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(x: `any`, y: `any`, id: `any`) → `any` | — |
 | getDelta() → `cc.Point` | Returns the delta distance from the previous touche to the current one in screen coordinates |
-| getId() → `number` | Returns the id of cc.Touch **已弃用**：since v3.0, please use getID() instead |
+| getId() → `number` | Returns the id of cc.Touch **Deprecated**:since v3.0, please use getID() instead |
 | getID() → `number` | Returns the id of cc.Touch |
 | getLocation() → `cc.Point` | Returns the current touch location in OpenGL coordinates |
 | getLocationInView() → `cc.Point` | Returns the current touch location in screen coordinates |
@@ -1925,49 +1925,49 @@ The touch event class
 
 ## `cc.V2F_C4B_T2F`
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.V2F_C4B_T2F(vertices: `cc.Vertex2F`, colors: `cc.Color`, texCoords: `cc.Tex2F`, arrayBuffer: `any[]`, offset: `number`)
+**Constructor**:new cc.V2F_C4B_T2F(vertices: `cc.Vertex2F`, colors: `cc.Color`, texCoords: `cc.Tex2F`, arrayBuffer: `any[]`, offset: `number`)
 
 ## `cc.V2F_C4B_T2F_Triangle`
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.V2F_C4B_T2F_Triangle(a: `cc.V2F_C4B_T2F`, b: `cc.V2F_C4B_T2F`, c: `cc.V2F_C4B_T2F`, arrayBuffer: `any[]`, offset: `number`)
+**Constructor**:new cc.V2F_C4B_T2F_Triangle(a: `cc.V2F_C4B_T2F`, b: `cc.V2F_C4B_T2F`, c: `cc.V2F_C4B_T2F`, arrayBuffer: `any[]`, offset: `number`)
 
 ## `cc.V3F_C4B_T2F`
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.V3F_C4B_T2F(vertices: `cc.Vertex3F`, colors: `cc.Color`, texCoords: `cc.Tex2F`, arrayBuffer: `any[]`, offset: `number`)
+**Constructor**:new cc.V3F_C4B_T2F(vertices: `cc.Vertex3F`, colors: `cc.Color`, texCoords: `cc.Tex2F`, arrayBuffer: `any[]`, offset: `number`)
 
 ## `cc.V3F_C4B_T2F_Quad`
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.V3F_C4B_T2F_Quad(tl: `cc.V3F_C4B_T2F`, bl: `cc.V3F_C4B_T2F`, tr: `cc.V3F_C4B_T2F`, br: `cc.V3F_C4B_T2F`, arrayBuffer: `any[]`, offset: `number`)
+**Constructor**:new cc.V3F_C4B_T2F_Quad(tl: `cc.V3F_C4B_T2F`, bl: `cc.V3F_C4B_T2F`, tr: `cc.V3F_C4B_T2F`, br: `cc.V3F_C4B_T2F`, arrayBuffer: `any[]`, offset: `number`)
 
 ## `cc.Vertex2F`
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.Vertex2F(x: `number`, y: `number`, arrayBuffer: `any[]`, offset: `number`)
+**Constructor**:new cc.Vertex2F(x: `number`, y: `number`, arrayBuffer: `any[]`, offset: `number`)
 
 ## `cc.Vertex3F`
 
-> 定义于 `src/cocos2d/core/platform/CCTypes.js`
+> Defined in `src/cocos2d/core/platform/CCTypes.js`
 
-**构造函数**：new cc.Vertex3F(x: `number`, y: `number`, z: `number`, arrayBuffer: `any[]`, offset: `number`)
+**Constructor**:new cc.Vertex3F(x: `number`, y: `number`, z: `number`, arrayBuffer: `any[]`, offset: `number`)
 
 ## `cc.visibleRect`
 
 cc.visibleRect is a singleton object which defines the actual visible rect of the current view,
 
-> 定义于 `src/cocos2d/core/platform/CCVisibleRect.js`
+> Defined in `src/cocos2d/core/platform/CCVisibleRect.js`
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | bottom: `cc.Point` | Bottom center coordinate of the screen related to the game scene |
 | bottomLeft: `cc.Point` | Bottom left coordinate of the screen related to the game scene |
@@ -1981,9 +1981,9 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | topRight: `cc.Point` | Top right coordinate of the screen related to the game scene |
 | width: `number` | Width of the screen |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc._convertResponseBodyToText() → `any` | — |
 | cc._EventListenerAcceleration.create() → `any` | — |
@@ -2014,7 +2014,7 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | cc.affineTransformConcat(t1: `cc.AffineTransform`, t2: `cc.AffineTransform`) → `cc.AffineTransform` | Concatenate a transform matrix to another and return the result: |
 | cc.affineTransformConcatIn(t1: `cc.AffineTransform`, t2: `cc.AffineTransform`) → `cc.AffineTransform` | Concatenate a transform matrix to another |
 | cc.affineTransformEqualToTransform(t1: `cc.AffineTransform`, t2: `cc.AffineTransform`) → `boolean` | Return true if an affine transform equals to another, false otherwise. |
-| cc.affineTransformIdentity() → `cc.AffineTransform` | Create a identity transformation matrix: **已弃用**：since v3.0, please use cc.affineTransformMakeIdentity() instead |
+| cc.affineTransformIdentity() → `cc.AffineTransform` | Create a identity transformation matrix: **Deprecated**:since v3.0, please use cc.affineTransformMakeIdentity() instead |
 | cc.affineTransformInvert(t: `cc.AffineTransform`) → `cc.AffineTransform` | Get the invert transform of an AffineTransform object |
 | cc.affineTransformInvertOut() → `any` | — |
 | cc.affineTransformMake(a: `number`, b: `number`, c: `number`, d: `number`, tx: `number`, ty: `number`) → `cc.AffineTransform` | Create a cc.AffineTransform object with all contents in the matrix |
@@ -2022,14 +2022,14 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | cc.affineTransformRotate(aTransform: `cc.AffineTransform`, anAngle: `number`) → `cc.AffineTransform` | Create a new affine transformation with a base transformation matrix and a rotation based on it. |
 | cc.affineTransformScale(t: `cc.AffineTransform`, sx: `number`, sy: `number`) → `cc.AffineTransform` | Create a new affine transformation with a base transformation matrix and a scale based on it. |
 | cc.affineTransformTranslate(t: `cc.AffineTransform`, tx: `number`, ty: `number`) → `cc.AffineTransform` | Create a new affine transformation with a base transformation matrix and a translation based on it. |
-| cc.Animation.create(frames: `any[]`, delay: `number`, loops?: `number`) → `cc.Animation` | Creates an animation. **已弃用**：since v3.0, please use new construction instead |
-| cc.AnimationFrame.create(spriteFrame: `cc.SpriteFrame`, delayUnits: `number`, userInfo: `object`) → `any` | Creates an animation frame. **已弃用**：since v3.0, please use the new construction instead |
+| cc.Animation.create(frames: `any[]`, delay: `number`, loops?: `number`) → `cc.Animation` | Creates an animation. **Deprecated**:since v3.0, please use new construction instead |
+| cc.AnimationFrame.create(spriteFrame: `cc.SpriteFrame`, delayUnits: `number`, userInfo: `object`) → `any` | Creates an animation frame. **Deprecated**:since v3.0, please use the new construction instead |
 | cc.arrayAppendObjectsToIndex(arr: `any[]`, addObjs: `any[]`, index: `number`) → `any[]` | Inserts some objects at index |
 | cc.arrayRemoveArray(arr: `any[]`, minusArr: `any[]`) → `any` | Removes from arr all values in minusArr. For each Value in minusArr, the first matching instance in arr will be removed. |
 | cc.arrayRemoveObject(arr: `any[]`, delObj: `*`) → `any` | Searches for the first occurrence of object and removes it. If object is not found the function has no effect. |
 | cc.arrayVerifyType(arr: `any[]`, type: `function`) → `boolean` | Verify Array's Type |
 | cc.AtlasNode.CanvasRenderCmd() → `any` | — |
-| cc.AtlasNode.create(tile: `string`, tileWidth: `number`, tileHeight: `number`, itemsToRender: `number`) → `cc.AtlasNode` | Creates a cc.AtlasNode with an Atlas file the width and height of each item and the quantity of items to render **已弃用**：since v3.0, please use new construction instead |
+| cc.AtlasNode.create(tile: `string`, tileWidth: `number`, tileHeight: `number`, itemsToRender: `number`) → `cc.AtlasNode` | Creates a cc.AtlasNode with an Atlas file the width and height of each item and the quantity of items to render **Deprecated**:since v3.0, please use new construction instead |
 | cc.AtlasNode.WebGLRenderCmd() → `any` | — |
 | cc.BlendFunc._additive() → `any` | — |
 | cc.BlendFunc._alphaNonPremultiplied() → `any` | — |
@@ -2065,20 +2065,20 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | cc.LabelTTF.CacheCanvasRenderCmd() → `any` | — |
 | cc.LabelTTF.CacheRenderCmd() → `any` | — |
 | cc.LabelTTF.CanvasRenderCmd() → `any` | — |
-| cc.LabelTTF.create(text: `string`, fontName?: `string \| cc.FontDefinition`, fontSize?: `number`, dimensions?: `cc.Size`, hAlignment?: `number`, vAlignment?: `number`) → `cc.LabelTTF \| Null` | creates a cc.LabelTTF from a font name, alignment, dimension and font size **已弃用**：since v3.0, please use the new construction instead |
-| cc.LabelTTF.createWithFontDefinition() → `any` | **已弃用**：since v3.0, please use the new construction instead |
+| cc.LabelTTF.create(text: `string`, fontName?: `string \| cc.FontDefinition`, fontSize?: `number`, dimensions?: `cc.Size`, hAlignment?: `number`, vAlignment?: `number`) → `cc.LabelTTF \| Null` | creates a cc.LabelTTF from a font name, alignment, dimension and font size **Deprecated**:since v3.0, please use the new construction instead |
+| cc.LabelTTF.createWithFontDefinition() → `any` | **Deprecated**:since v3.0, please use the new construction instead |
 | cc.LabelTTF.RenderCmd() → `any` | — |
 | cc.LabelTTF.WebGLRenderCmd() → `any` | — |
 | cc.Layer.CanvasRenderCmd() → `any` | — |
-| cc.Layer.create() → `cc.Layer \| Null` | Creates a layer **已弃用**：since v3.0, please use the new construction instead |
+| cc.Layer.create() → `cc.Layer \| Null` | Creates a layer **Deprecated**:since v3.0, please use the new construction instead |
 | cc.Layer.WebGLRenderCmd() → `any` | — |
 | cc.LayerColor.CanvasRenderCmd() → `any` | — |
-| cc.LayerColor.create(color: `cc.Color`, width?: `number \| Null`, height?: `number \| Null`) → `cc.LayerColor` | Creates a cc.Layer with color, width and height in Points **已弃用**：since v3.0 please use the new construction instead |
+| cc.LayerColor.create(color: `cc.Color`, width?: `number \| Null`, height?: `number \| Null`) → `cc.LayerColor` | Creates a cc.Layer with color, width and height in Points **Deprecated**:since v3.0 please use the new construction instead |
 | cc.LayerColor.WebGLRenderCmd() → `any` | — |
 | cc.LayerGradient.CanvasRenderCmd() → `any` | — |
-| cc.LayerGradient.create(start: `cc.Color`, end: `cc.Color`, v: `cc.Point \| Null`, stops: `any[] \| NULL`) → `cc.LayerGradient` | Creates a gradient layer **已弃用**：since v3.0, please use the new construction instead |
+| cc.LayerGradient.create(start: `cc.Color`, end: `cc.Color`, v: `cc.Point \| Null`, stops: `any[] \| NULL`) → `cc.LayerGradient` | Creates a gradient layer **Deprecated**:since v3.0, please use the new construction instead |
 | cc.LayerGradient.WebGLRenderCmd() → `any` | — |
-| cc.LayerMultiplex.create() → `cc.LayerMultiplex \| Null` | Creates a cc.LayerMultiplex with one or more layers using a variable argument list. **已弃用**：since v3.0, please use new construction instead |
+| cc.LayerMultiplex.create() → `cc.LayerMultiplex \| Null` | Creates a cc.LayerMultiplex with one or more layers using a variable argument list. **Deprecated**:since v3.0, please use new construction instead |
 | cc.lerp(a: `number`, b: `number`, r: `number`) → `any` | — |
 | cc.loader._str2Uint8Array() → `any` | — |
 | cc.loader.loadBinary(url: `string`, cb?: `Function`) → `any` | Load binary data by url. |
@@ -2086,7 +2086,7 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | cc.LoaderScene.preload() → `cc.LoaderScene \| *` | cc.LoaderScene.preload can present a loaderScene with download progress. |
 | cc.Node.CanvasRenderCmd() → `any` | — |
 | cc.Node.CanvasRenderCmd._getCompositeOperationByBlendFunc() → `any` | — |
-| cc.Node.create() → `cc.Node` | Allocates and initializes a node. **已弃用**：since v3.0, please use new construction instead. |
+| cc.Node.create() → `cc.Node` | Allocates and initializes a node. **Deprecated**:since v3.0, please use new construction instead. |
 | cc.Node.RenderCmd() → `any` | — |
 | cc.Node.WebGLRenderCmd() → `any` | — |
 | cc.nodeDrawSetup(node: `cc.Node`) → `any` | Helpful macro that setups the GL server state, the correct GL program and sets the Model View Projection matrix |
@@ -2155,7 +2155,7 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | cc.rectPixelsToPoints(pixel: `cc.Rect`) → `cc.Rect` | Converts a rect in pixels to points |
 | cc.rectPointsToPixels(point: `cc.Rect`) → `cc.Rect` | Converts a rect in points to pixels |
 | cc.rectUnion(rectA: `cc.Rect`, rectB: `cc.Rect`) → `cc.Rect` | Returns the smallest rectangle that contains the two source rectangles. |
-| cc.Scene.create() → `cc.Scene` | creates a scene **已弃用**：since v3.0,please use new cc.Scene() instead. |
+| cc.Scene.create() → `cc.Scene` | creates a scene **Deprecated**:since v3.0,please use new cc.Scene() instead. |
 | cc.SimplePool() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | cc.size(w: `number \| cc.Size`, h: `number`) → `cc.Size` | Helper function that creates a cc.Size. |
 | cc.sizeApplyAffineTransform(size: `cc.Size`, t: `cc.AffineTransform`) → `cc.Size` | Apply the affine transformation on a size. |
@@ -2164,21 +2164,21 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | cc.sizePointsToPixels(sizeInPoints: `cc.Size`) → `cc.Size` | Converts a Size in points to pixels |
 | cc.Sprite.CanvasRenderCmd() → `any` | — |
 | cc.Sprite.CanvasRenderCmd._cutRotateImageToCanvas() → `any` | — |
-| cc.Sprite.create(fileName: `string \| cc.SpriteFrame \| HTMLImageElement \| cc.Texture2D`, rect: `cc.Rect`, rotated?: `boolean`) → `cc.Sprite` | Create a sprite with image path or frame name or texture or spriteFrame. **已弃用**：since v3.0, please use new construction instead |
-| cc.Sprite.createWithSpriteFrame() → `any` | **已弃用**：since v3.0, please use new construction instead |
-| cc.Sprite.createWithSpriteFrameName() → `any` | **已弃用**：since v3.0, please use new construction instead |
-| cc.Sprite.createWithTexture() → `any` | **已弃用**：since v3.0, please use new construction instead |
+| cc.Sprite.create(fileName: `string \| cc.SpriteFrame \| HTMLImageElement \| cc.Texture2D`, rect: `cc.Rect`, rotated?: `boolean`) → `cc.Sprite` | Create a sprite with image path or frame name or texture or spriteFrame. **Deprecated**:since v3.0, please use new construction instead |
+| cc.Sprite.createWithSpriteFrame() → `any` | **Deprecated**:since v3.0, please use new construction instead |
+| cc.Sprite.createWithSpriteFrameName() → `any` | **Deprecated**:since v3.0, please use new construction instead |
+| cc.Sprite.createWithTexture() → `any` | **Deprecated**:since v3.0, please use new construction instead |
 | cc.Sprite.WebGLRenderCmd() → `any` | — |
-| cc.SpriteBatchNode.create(fileImage: `string \| cc.Texture2D`) → `cc.SpriteBatchNode` | **已弃用**：since v3.0, please use new construction instead |
-| cc.SpriteBatchNode.createWithTexture() → `any` | **已弃用**：since v3.0, please use new construction instead |
+| cc.SpriteBatchNode.create(fileImage: `string \| cc.Texture2D`) → `cc.SpriteBatchNode` | **Deprecated**:since v3.0, please use new construction instead |
+| cc.SpriteBatchNode.createWithTexture() → `any` | **Deprecated**:since v3.0, please use new construction instead |
 | cc.SpriteFrame._frameWithTextureForCanvas() → `any` | — |
-| cc.SpriteFrame.create(filename: `string \| cc.Texture2D`, rect: `cc.Rect`, rotated: `boolean`, offset: `cc.Point`, originalSize: `cc.Size`) → `cc.SpriteFrame` | **已弃用**：since v3.0, please use new construction instead |
-| cc.SpriteFrame.createWithTexture() → `any` | **已弃用**：since v3.0, please use new construction instead |
-| cc.swap(x: `string`, y: `string`, ref: `any`) → `any` | **已弃用**：since v3.0 |
+| cc.SpriteFrame.create(filename: `string \| cc.Texture2D`, rect: `cc.Rect`, rotated: `boolean`, offset: `cc.Point`, originalSize: `cc.Size`) → `cc.SpriteFrame` | **Deprecated**:since v3.0, please use new construction instead |
+| cc.SpriteFrame.createWithTexture() → `any` | **Deprecated**:since v3.0, please use new construction instead |
+| cc.swap(x: `string`, y: `string`, ref: `any`) → `any` | **Deprecated**:since v3.0 |
 | cc.tex2(u: `number`, v: `number`) → `cc.Tex2F` | Helper macro that creates an Tex2F type: A texcoord composed of 2 floats: u, y |
 | cc.Texture2D._generateGrayTexture() → `any` | — |
-| cc.TextureAtlas.create(fileName: `string \| cc.Texture2D`, capacity: `number`) → `cc.TextureAtlas \| Null` | Creates a TextureAtlas with an filename and with an initial capacity for Quads. **已弃用**：since v3.0, please use new cc.TextureAtlas(fileName, capacity) instead |
-| cc.TextureAtlas.createWithTexture() → `any` | **已弃用**：since v3.0, please use new cc.TextureAtlas(texture) instead |
+| cc.TextureAtlas.create(fileName: `string \| cc.Texture2D`, capacity: `number`) → `cc.TextureAtlas \| Null` | Creates a TextureAtlas with an filename and with an initial capacity for Quads. **Deprecated**:since v3.0, please use new cc.TextureAtlas(fileName, capacity) instead |
+| cc.TextureAtlas.createWithTexture() → `any` | **Deprecated**:since v3.0, please use new cc.TextureAtlas(texture) instead |
 | cc.V3F_C4B_T2F_QuadCopy(sourceQuad: `cc.V3F_C4B_T2F_Quad`) → `cc.V3F_C4B_T2F_Quad` | — |
 | cc.V3F_C4B_T2F_QuadsCopy(sourceQuads: `any[]`) → `any[]` | — |
 | cc.V3F_C4B_T2F_QuadZero() → `cc.V3F_C4B_T2F_Quad` | — |
@@ -2188,9 +2188,9 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | cc.vertexLineToPolygon(points: `Float32Array`, stroke: `number`, vertices: `Float32Array`, offset: `number`, nuPoints: `number`) → `any` | converts a line to a polygon |
 | cc.vertexListIsClockwise(verts: `any[]`) → `boolean` | returns wheter or not polygon defined by vertex list is clockwise |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc._binaryLoader` | `any` | — |
 | `cc._csbLoader` | `any` | — |
@@ -2219,7 +2219,7 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | `cc.ALIGN_TOP` | `number` | Horizontal center and vertical top. |
 | `cc.ALIGN_TOP_LEFT` | `number` | Horizontal left and vertical top. |
 | `cc.ALIGN_TOP_RIGHT` | `number` | Horizontal right and vertical top. |
-| `cc.Animation.createWithAnimationFrames` | `Function` | **已弃用**：since v3.0, please use new construction instead |
+| `cc.Animation.createWithAnimationFrames` | `Function` | **Deprecated**:since v3.0, please use new construction instead |
 | `cc.ATTRIBUTE_NAME_COLOR` | `string` | — |
 | `cc.ATTRIBUTE_NAME_MVMAT` | `string` | — |
 | `cc.ATTRIBUTE_NAME_POSITION` | `string` | — |
@@ -2387,7 +2387,7 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | `cc.TEXT_ALIGNMENT_RIGHT` | `number` | text alignment : right |
 | `cc.TEXTURE_ATLAS_USE_TRIANGLE_STRIP` | `number` | — |
 | `cc.TEXTURE_ATLAS_USE_VAO` | `number` | — |
-| `cc.TEXTURE_NPOT_SUPPORT` | `number` | **已弃用**：This value will be removed in 1.1 and NPOT textures will be loaded by default if the device supports it. |
+| `cc.TEXTURE_NPOT_SUPPORT` | `number` | **Deprecated**:This value will be removed in 1.1 and NPOT textures will be loaded by default if the device supports it. |
 | `cc.Texture2D` | `any` | — |
 | `cc.Touches` | `any[]` | — |
 | `cc.TouchesIntergerDict` | `any` | — |

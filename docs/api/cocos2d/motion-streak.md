@@ -1,10 +1,10 @@
-# 运动拖尾 Motion Streak
+# Motion Streak
 
-源码目录：`src/cocos2d/motion-streak/` · 类 1 个 · 函数 2 个 · 常量/变量 0 个
+Source: `src/cocos2d/motion-streak/` · classes 1 · functions 2 · constants / vars 0
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.MotionStreak](#ccmotionstreak) | `cc.Node` | cc.MotionStreak manages a Ribbon based on it's motion in absolute space. |
 
@@ -12,21 +12,21 @@
 
 cc.MotionStreak manages a Ribbon based on it's motion in absolute space.
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/motion-streak/CCMotionStreak.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/motion-streak/CCMotionStreak.js`
 
-**构造函数**：new cc.MotionStreak()
+**Constructor**:new cc.MotionStreak()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | fastMode: `boolean` | Indicate whether use fast mode. |
 | startingPositionInitialized: `boolean` | Indicate whether starting position initialized. |
 | texture: `cc.Texture2D` | Texture used for the motion streak. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(fade?: `any`, minSeg?: `any`, stroke?: `any`, color?: `any`, texture?: `any`) → `any` | creates and initializes a motion streak with fade in seconds, minimum segments, stroke's width, color, texture filename or texture |
 | getBlendFunc() → `cc.BlendFunc` | Gets the blend func. |
@@ -53,9 +53,9 @@ cc.MotionStreak manages a Ribbon based on it's motion in absolute space.
 | tintWithColor(color: `cc.Color`) → `any` | color used for the tint |
 | update(delta: `number`) → `any` | schedules the "update" method. |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
-| cc.MotionStreak.create(fade: `number`, minSeg: `number`, stroke: `number`, color: `number`, texture: `string \| cc.Texture2D`) → `cc.MotionStreak` | Please use new cc.MotionStreak instead. **已弃用**：since v3.0 please use new cc.MotionStreak instead. |
+| cc.MotionStreak.create(fade: `number`, minSeg: `number`, stroke: `number`, color: `number`, texture: `string \| cc.Texture2D`) → `cc.MotionStreak` | Please use new cc.MotionStreak instead. **Deprecated**:since v3.0 please use new cc.MotionStreak instead. |
 | cc.MotionStreak.WebGLRenderCmd() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |

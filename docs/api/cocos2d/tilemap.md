@@ -1,10 +1,10 @@
-# 瓦片地图 Tilemap
+# Tilemap
 
-源码目录：`src/cocos2d/tilemap/` · 类 8 个 · 函数 13 个 · 常量/变量 24 个
+Source: `src/cocos2d/tilemap/` · classes 8 · functions 13 · constants / vars 24
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.BinaryStreamReader](#ccbinarystreamreader) | `—` | Binary Stream Reader |
 | [cc.ImageTGA](#ccimagetga) | `—` | TGA format |
@@ -19,13 +19,13 @@
 
 Binary Stream Reader
 
-> 定义于 `src/cocos2d/tilemap/CCTGAlib.js`
+> Defined in `src/cocos2d/tilemap/CCTGAlib.js`
 
-**构造函数**：new cc.BinaryStreamReader()
+**Constructor**:new cc.BinaryStreamReader()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(binaryData: `any`) → `any` | The cc.BinaryStreamReader's constructor. |
 | getBinaryData() → `any` | Gets the binaryData. |
@@ -44,13 +44,13 @@ Binary Stream Reader
 
 TGA format
 
-> 定义于 `src/cocos2d/tilemap/CCTGAlib.js`
+> Defined in `src/cocos2d/tilemap/CCTGAlib.js`
 
-**构造函数**：new cc.ImageTGA(status: `number`, type: `number`, pixelDepth: `number`, width: `number`, height: `number`, imageData: `any[]`, flipped: `number`)
+**Constructor**:new cc.ImageTGA(status: `number`, type: `number`, pixelDepth: `number`, width: `number`, height: `number`, imageData: `any[]`, flipped: `number`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | flipped: `any` | — |
 | height: `any` | — |
@@ -64,13 +64,13 @@ TGA format
 
 cc.TMXLayer represents the TMX layer.
 
-> 继承自 `cc.SpriteBatchNode` · 定义于 `src/cocos2d/tilemap/CCTMXLayer.js`
+> Inherits from `cc.SpriteBatchNode` · Defined in `src/cocos2d/tilemap/CCTMXLayer.js`
 
-**构造函数**：new cc.TMXLayer()
+**Constructor**:new cc.TMXLayer()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | layerHeight: `number` | Height of the layer |
 | layerName: `string` | Name of the layer |
@@ -82,9 +82,9 @@ cc.TMXLayer represents the TMX layer.
 | tileset: `cc.TMXTilesetInfo` | Tileset for layer |
 | tileWidth: `number` | Width of a tile |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | addChild(child: `any`, localZOrder: `any`, tag: `any`) → `any` | — |
 | ctor(tilesetInfo?: `any`, layerInfo?: `any`, mapInfo?: `any`) → `any` | Creates a cc.TMXLayer with an tile set info, a layer info and a map info |
@@ -117,19 +117,19 @@ cc.TMXLayer represents the TMX layer.
 
 cc.TMXLayerInfo contains the information about the layers like:
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/tilemap/CCTMXXMLParser.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/tilemap/CCTMXXMLParser.js`
 
-**构造函数**：new cc.TMXLayerInfo()
+**Constructor**:new cc.TMXLayerInfo()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | properties: `any[]` | Properties of the layer info. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | getProperties() → `any[]` | Gets the Properties. |
@@ -139,13 +139,13 @@ cc.TMXLayerInfo contains the information about the layers like:
 
 cc.TMXMapInfo contains the information about the map like:
 
-> 继承自 `cc.saxParser` · 定义于 `src/cocos2d/tilemap/CCTMXXMLParser.js`
+> Inherits from `cc.saxParser` · Defined in `src/cocos2d/tilemap/CCTMXXMLParser.js`
 
-**构造函数**：new cc.TMXMapInfo(tmxFile: `string`, resourcePath: `string`)
+**Constructor**:new cc.TMXMapInfo(tmxFile: `string`, resourcePath: `string`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | currentString: `string` | Current string stored from characters stream. |
 | layerAttrs: `any` | Layer attributes. |
@@ -160,9 +160,9 @@ cc.TMXMapInfo contains the information about the map like:
 | tileWidth: `number` | Width of a tile |
 | tmxFileName: `string` | TMX file name. |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(tmxFile?: `any`, resourcePath?: `any`) → `any` | Creates a TMX Format with a tmx file or content string |
 | getCurrentString() → `string` | Gets the currentString |
@@ -202,20 +202,20 @@ cc.TMXMapInfo contains the information about the map like:
 
 cc.TMXObjectGroup represents the TMX object group.
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/tilemap/CCTMXObjectGroup.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/tilemap/CCTMXObjectGroup.js`
 
-**构造函数**：new cc.TMXObjectGroup()
+**Constructor**:new cc.TMXObjectGroup()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | groupName: `string` | Name of the group |
 | properties: `any[]` | Properties from the group. They can be added using tilemap editors |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | The cc.TMXObjectGroup's constructor. |
 | getGroupName() → `string` | Gets the Group name. |
@@ -223,7 +223,7 @@ cc.TMXObjectGroup represents the TMX object group.
 | getObjects() → `any[]` | Gets the objects. |
 | getPositionOffset() → `cc.Point` | Offset position of child objects |
 | getProperties() → `any[]` | List of properties stored in a dictionary |
-| objectNamed(objectName: `string`) → `object \| Null` | Return the dictionary for the specific object name. **已弃用**：since v3.4 please use .getObject |
+| objectNamed(objectName: `string`) → `object \| Null` | Return the dictionary for the specific object name. **Deprecated**:since v3.4 please use .getObject |
 | propertyNamed(propertyName: `string`) → `object` | Return the value for the specific property name |
 | setGroupName(groupName: `string`) → `any` | Set the Group name |
 | setObjects(objects: `object`) → `any` | Set the objects. |
@@ -234,13 +234,13 @@ cc.TMXObjectGroup represents the TMX object group.
 
 cc.TMXTiledMap knows how to parse and render a TMX map.
 
-> 继承自 `cc.Node` · 定义于 `src/cocos2d/tilemap/CCTMXTiledMap.js`
+> Inherits from `cc.Node` · Defined in `src/cocos2d/tilemap/CCTMXTiledMap.js`
 
-**构造函数**：new cc.TMXTiledMap(tmxFile: `string`, resourcePath: `string`)
+**Constructor**:new cc.TMXTiledMap(tmxFile: `string`, resourcePath: `string`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | mapHeight: `number` | Height of the map |
 | mapOrientation: `number` | Map orientation |
@@ -250,9 +250,9 @@ cc.TMXTiledMap knows how to parse and render a TMX map.
 | tileHeight: `number` | Height of a tile |
 | tileWidth: `number` | Width of a tile |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | allLayers() → `any[]` | Return All layers array. |
 | ctor(tmxFile?: `any`, resourcePath?: `any`) → `any` | Creates a TMX Tiled Map with a TMX file or content string. |
@@ -278,13 +278,13 @@ cc.TMXTiledMap knows how to parse and render a TMX map.
 
 cc.TMXTilesetInfo contains the information about the tilesets like:
 
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/tilemap/CCTMXXMLParser.js`
+> Inherits from `cc.Class` · Defined in `src/cocos2d/tilemap/CCTMXXMLParser.js`
 
-**构造函数**：new cc.TMXTilesetInfo()
+**Constructor**:new cc.TMXTilesetInfo()
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | firstGid: `number` | First grid |
 | imageSize: `cc.Size \| null` | Size in pixels of the image |
@@ -293,16 +293,16 @@ cc.TMXTilesetInfo contains the information about the tilesets like:
 | sourceImage: `string` | Filename containing the tiles (should be sprite sheet / texture atlas) |
 | spacing: `number` | Spacing |
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor() → `any` | — |
 | rectForGID(gid: `number`, result: `any`) → `cc.Rect` | Return rect |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.__getSubArray() → `any` | — |
 | cc.__setDataToArray() → `any` | — |
@@ -313,14 +313,14 @@ cc.TMXTilesetInfo contains the information about the tilesets like:
 | cc.tgaLoadRLEImageData() → `boolean` | Load RLE image data |
 | cc.tgaRGBtogreyscale(psInfo: `cc.ImageTGA`) → `any` | converts RGB to grayscale |
 | cc.TMXLayer.CanvasRenderCmd() → `any` | — |
-| cc.TMXLayer.create(tilesetInfo: `cc.TMXTilesetInfo`, layerInfo: `cc.TMXLayerInfo`, mapInfo: `cc.TMXMapInfo`) → `cc.TMXLayer \| Null` | Creates a cc.TMXLayer with an tile set info, a layer info and a map info **已弃用**：since v3.0 please use new cc.TMXLayer(tilesetInfo, layerInfo, mapInfo) instead. |
+| cc.TMXLayer.create(tilesetInfo: `cc.TMXTilesetInfo`, layerInfo: `cc.TMXLayerInfo`, mapInfo: `cc.TMXMapInfo`) → `cc.TMXLayer \| Null` | Creates a cc.TMXLayer with an tile set info, a layer info and a map info **Deprecated**:since v3.0 please use new cc.TMXLayer(tilesetInfo, layerInfo, mapInfo) instead. |
 | cc.TMXLayer.WebGLRenderCmd() → `any` | — |
-| cc.TMXMapInfo.create(tmxFile: `string`, resourcePath: `string`) → `cc.TMXMapInfo` | Creates a TMX Format with a tmx file or content string **已弃用**：since v3.0 please use new cc.TMXMapInfo(tmxFile, resourcePath) instead. |
-| cc.TMXTiledMap.create(tmxFile: `string`, resourcePath: `string`) → `cc.TMXTiledMap \| undefined` | Creates a TMX Tiled Map with a TMX file or content string. **已弃用**：since v3.0 please use new cc.TMXTiledMap(tmxFile,resourcePath) instead. |
+| cc.TMXMapInfo.create(tmxFile: `string`, resourcePath: `string`) → `cc.TMXMapInfo` | Creates a TMX Format with a tmx file or content string **Deprecated**:since v3.0 please use new cc.TMXMapInfo(tmxFile, resourcePath) instead. |
+| cc.TMXTiledMap.create(tmxFile: `string`, resourcePath: `string`) → `cc.TMXTiledMap \| undefined` | Creates a TMX Tiled Map with a TMX file or content string. **Deprecated**:since v3.0 please use new cc.TMXTiledMap(tmxFile,resourcePath) instead. |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
 | `cc.TGA_ERROR_COMPRESSED_FILE` | `number` | — |
 | `cc.TGA_ERROR_FILE_OPEN` | `number` | — |

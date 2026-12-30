@@ -1,10 +1,10 @@
-# 3D 动作 Actions3D
+# Actions 3D
 
-源码目录：`src/cocos2d/actions3d/` · 类 28 个 · 函数 27 个 · 常量/变量 28 个
+Source: `src/cocos2d/actions3d/` · classes 28 · functions 27 · constants / vars 28
 
-## 类索引
+## Class Index
 
-| 类 | 继承自 | 说明 |
+| Class | Extends | Description |
 | --- | --- | --- |
 | [cc.FadeOutBLTiles](#ccfadeoutbltiles) | `cc.FadeOutTRTiles` | cc.FadeOutBLTiles action. Fades out the tiles in a Bottom-Left direction. |
 | [cc.FadeOutDownTiles](#ccfadeoutdowntiles) | `cc.FadeOutUpTiles` | cc.FadeOutDownTiles action. Fades out the tiles in downwards direction. |
@@ -39,13 +39,13 @@
 
 cc.FadeOutBLTiles action. Fades out the tiles in a Bottom-Left direction.
 
-> 继承自 `cc.FadeOutTRTiles` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.FadeOutTRTiles` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.FadeOutBLTiles()
+**Constructor**:new cc.FadeOutBLTiles()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | testFunc(pos: `cc.Point`, time: `number`) → `any` | Test function |
 
@@ -53,13 +53,13 @@ cc.FadeOutBLTiles action. Fades out the tiles in a Bottom-Left direction.
 
 cc.FadeOutDownTiles action. Fades out the tiles in downwards direction.
 
-> 继承自 `cc.FadeOutUpTiles` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.FadeOutUpTiles` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.FadeOutDownTiles()
+**Constructor**:new cc.FadeOutDownTiles()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | testFunc(pos: `cc.Point`, time: `number`) → `any` | Test function |
 
@@ -67,13 +67,13 @@ cc.FadeOutDownTiles action. Fades out the tiles in downwards direction.
 
 cc.FadeOutTRTiles action. Fades out the tiles in a Top-Right direction.
 
-> 继承自 `cc.TiledGrid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.TiledGrid3DAction` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.FadeOutTRTiles()
+**Constructor**:new cc.FadeOutTRTiles()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | testFunc(pos: `cc.Point`, time: `number`) → `any` | Test function |
 | transformTile(pos: `cc.Point`, distance: `number`) → `any` | Transform tile |
@@ -85,13 +85,13 @@ cc.FadeOutTRTiles action. Fades out the tiles in a Top-Right direction.
 
 cc.FadeOutUpTiles action. Fades out the tiles in upwards direction.
 
-> 继承自 `cc.FadeOutTRTiles` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.FadeOutTRTiles` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.FadeOutUpTiles()
+**Constructor**:new cc.FadeOutUpTiles()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | testFunc(pos: `cc.Point`, time: `number`) → `any` | Test function |
 | transformTile(pos?: `any`, distance?: `any`) → `any` | — |
@@ -100,13 +100,13 @@ cc.FadeOutUpTiles action. Fades out the tiles in upwards direction.
 
 cc.FlipX3D action.
 
-> 继承自 `cc.Grid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid3D.js`
+> Inherits from `cc.Grid3DAction` · Defined in `src/cocos2d/actions3d/CCActionGrid3D.js`
 
-**构造函数**：new cc.FlipX3D(duration: `number`)
+**Constructor**:new cc.FlipX3D(duration: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | initWithDuration(duration?: `any`) → `any` | initializes the action with duration |
@@ -117,13 +117,13 @@ cc.FlipX3D action.
 
 cc.FlipY3D action.
 
-> 继承自 `cc.FlipX3D` · 定义于 `src/cocos2d/actions3d/CCActionGrid3D.js`
+> Inherits from `cc.FlipX3D` · Defined in `src/cocos2d/actions3d/CCActionGrid3D.js`
 
-**构造函数**：new cc.FlipY3D(duration: `number`)
+**Constructor**:new cc.FlipY3D(duration: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
@@ -132,13 +132,13 @@ cc.FlipY3D action.
 
 Base class for cc.Grid3D actions.
 
-> 继承自 `cc.GridAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid.js`
+> Inherits from `cc.GridAction` · Defined in `src/cocos2d/actions3d/CCActionGrid.js`
 
-**构造函数**：new cc.Grid3DAction()
+**Constructor**:new cc.Grid3DAction()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | getGrid() → `any` | returns the grid |
 | getGridRect() → `cc.Rect` | get rect of the grid |
@@ -152,13 +152,13 @@ Base class for cc.Grid3D actions.
 
 Base class for Grid actions
 
-> 继承自 `cc.ActionInterval` · 定义于 `src/cocos2d/actions3d/CCActionGrid.js`
+> Inherits from `cc.ActionInterval` · Defined in `src/cocos2d/actions3d/CCActionGrid.js`
 
-**构造函数**：new cc.GridAction(duration: `number`, gridSize: `cc.Size`)
+**Constructor**:new cc.GridAction(duration: `number`, gridSize: `cc.Size`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | to copy object with deep copy. |
 | ctor(duration?: `any`, gridSize?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
@@ -171,13 +171,13 @@ Base class for Grid actions
 
 cc.JumpTiles3D action. A sin function is executed to move the tiles across the Z axis.
 
-> 继承自 `cc.TiledGrid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.TiledGrid3DAction` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.JumpTiles3D(duration: `number`, gridSize: `cc.Size`, numberOfJumps: `number`, amplitude: `number`)
+**Constructor**:new cc.JumpTiles3D(duration: `number`, gridSize: `cc.Size`, numberOfJumps: `number`, amplitude: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, numberOfJumps?: `any`, amplitude?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getAmplitude() → `number` | get amplitude of the sin |
@@ -191,13 +191,13 @@ cc.JumpTiles3D action. A sin function is executed to move the tiles across the Z
 
 cc.Lens3D action.
 
-> 继承自 `cc.Grid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid3D.js`
+> Inherits from `cc.Grid3DAction` · Defined in `src/cocos2d/actions3d/CCActionGrid3D.js`
 
-**构造函数**：new cc.Lens3D(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, radius: `number`)
+**Constructor**:new cc.Lens3D(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, radius: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, position?: `any`, radius?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getLensEffect() → `number` | Get lens center position |
@@ -212,13 +212,13 @@ cc.Lens3D action.
 
 cc.Liquid action.
 
-> 继承自 `cc.Grid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid3D.js`
+> Inherits from `cc.Grid3DAction` · Defined in `src/cocos2d/actions3d/CCActionGrid3D.js`
 
-**构造函数**：new cc.Liquid(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`)
+**Constructor**:new cc.Liquid(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, waves?: `any`, amplitude?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getAmplitude() → `number` | get amplitude |
@@ -230,13 +230,13 @@ cc.Liquid action.
 
 ## `cc.PageTurn3D`
 
-> 继承自 `cc.Grid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionPageTurn3D.js`
+> Inherits from `cc.Grid3DAction` · Defined in `src/cocos2d/actions3d/CCActionPageTurn3D.js`
 
-**构造函数**：new cc.PageTurn3D()
+**Constructor**:new cc.PageTurn3D()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | clone() → `any` | — |
 | getGrid() → `any` | — |
@@ -246,13 +246,13 @@ cc.Liquid action.
 
 cc.ReuseGrid action
 
-> 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions3d/CCActionGrid.js`
+> Inherits from `cc.ActionInstant` · Defined in `src/cocos2d/actions3d/CCActionGrid.js`
 
-**构造函数**：new cc.ReuseGrid(times: `number`)
+**Constructor**:new cc.ReuseGrid(times: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(times?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | initWithTimes(times: `number`) → `boolean` | initializes an action with the number of times that the current grid will be reused |
@@ -262,13 +262,13 @@ cc.ReuseGrid action
 
 cc.Ripple3D action.
 
-> 继承自 `cc.Grid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid3D.js`
+> Inherits from `cc.Grid3DAction` · Defined in `src/cocos2d/actions3d/CCActionGrid3D.js`
 
-**构造函数**：new cc.Ripple3D(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, radius: `number`, waves: `number`, amplitude: `number`)
+**Constructor**:new cc.Ripple3D(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, radius: `number`, waves: `number`, amplitude: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, position?: `any`, radius?: `any`, waves?: `any`, amplitude?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getAmplitude() → `number` | get Amplitude |
@@ -284,13 +284,13 @@ cc.Ripple3D action.
 
 cc.Shaky3D action.
 
-> 继承自 `cc.Grid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid3D.js`
+> Inherits from `cc.Grid3DAction` · Defined in `src/cocos2d/actions3d/CCActionGrid3D.js`
 
-**构造函数**：new cc.Shaky3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shakeZ: `boolean`)
+**Constructor**:new cc.Shaky3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shakeZ: `boolean`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, range?: `any`, shakeZ?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | initWithDuration(duration?: `any`, gridSize?: `any`, range?: `any`, shakeZ?: `any`) → `any` | initializes the action with a range, shake Z vertices, a grid and duration |
@@ -300,13 +300,13 @@ cc.Shaky3D action.
 
 cc.ShakyTiles3D action.
 
-> 继承自 `cc.TiledGrid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.TiledGrid3DAction` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.ShakyTiles3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shakeZ: `boolean`)
+**Constructor**:new cc.ShakyTiles3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shakeZ: `boolean`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, range?: `any`, shakeZ?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | initWithDuration(duration?: `any`, gridSize?: `any`, range?: `any`, shakeZ?: `any`) → `any` | Initializes the action with a range, whether or not to shake Z vertices, a grid size, and duration. |
@@ -316,13 +316,13 @@ cc.ShakyTiles3D action.
 
 cc.ShatteredTiles3D action.
 
-> 继承自 `cc.TiledGrid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.TiledGrid3DAction` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.ShatteredTiles3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shatterZ: `boolean`)
+**Constructor**:new cc.ShatteredTiles3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shatterZ: `boolean`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, range?: `any`, shatterZ?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | initWithDuration(duration?: `any`, gridSize?: `any`, range?: `any`, shatterZ?: `any`) → `any` | Initializes the action with a range, whether or not to shatter Z vertices, a grid size and duration. |
@@ -332,13 +332,13 @@ cc.ShatteredTiles3D action.
 
 cc.ShuffleTiles action, Shuffle the tiles in random order.
 
-> 继承自 `cc.TiledGrid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.TiledGrid3DAction` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.ShuffleTiles(duration: `number`, gridSize: `cc.Size`, seed: `number`)
+**Constructor**:new cc.ShuffleTiles(duration: `number`, gridSize: `cc.Size`, seed: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, seed?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getDelta(pos: `cc.Size`) → `any` | Get Delta |
@@ -352,13 +352,13 @@ cc.ShuffleTiles action, Shuffle the tiles in random order.
 
 cc.SplitCols action.
 
-> 继承自 `cc.TiledGrid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.TiledGrid3DAction` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.SplitCols(duration: `number`, cols: `number`)
+**Constructor**:new cc.SplitCols(duration: `number`, cols: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, cols?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | initWithDuration(duration?: `any`, cols?: `any`) → `any` | initializes the action with the number of columns to split and the duration |
@@ -369,13 +369,13 @@ cc.SplitCols action.
 
 cc.SplitRows action.
 
-> 继承自 `cc.TiledGrid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.TiledGrid3DAction` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.SplitRows(duration: `number`, rows: `number`)
+**Constructor**:new cc.SplitRows(duration: `number`, rows: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, rows?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | initWithDuration(duration?: `any`, rows?: `any`) → `any` | initializes the action with the number of rows to split and the duration |
@@ -384,13 +384,13 @@ cc.SplitRows action.
 
 ## `cc.StopGrid`
 
-> 继承自 `cc.ActionInstant` · 定义于 `src/cocos2d/actions3d/CCActionGrid.js`
+> Inherits from `cc.ActionInstant` · Defined in `src/cocos2d/actions3d/CCActionGrid.js`
 
-**构造函数**：new cc.StopGrid()
+**Constructor**:new cc.StopGrid()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | startWithTarget(target: `cc.Node`) → `any` | called before the action start. It will also set the target. |
 
@@ -398,13 +398,13 @@ cc.SplitRows action.
 
 A Tile composed of position, startPosition and delta.
 
-> 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.Tile(position?: `cc.Point`, startPosition?: `cc.Point`, delta?: `cc.Size`)
+**Constructor**:new cc.Tile(position?: `cc.Point`, startPosition?: `cc.Point`, delta?: `cc.Size`)
 
-**属性**
+**Properties**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | delta: `any` | — |
 | position: `any` | — |
@@ -414,13 +414,13 @@ A Tile composed of position, startPosition and delta.
 
 Base class for cc.TiledGrid3D actions.
 
-> 继承自 `cc.GridAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid.js`
+> Inherits from `cc.GridAction` · Defined in `src/cocos2d/actions3d/CCActionGrid.js`
 
-**构造函数**：new cc.TiledGrid3DAction()
+**Constructor**:new cc.TiledGrid3DAction()
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | getGrid() → `any` | returns the grid |
 | getOriginalTile(position: `cc.Point`) → `cc.Quad3` | returns the non-transformed tile that belongs to a certain position of the grid |
@@ -433,13 +433,13 @@ Base class for cc.TiledGrid3D actions.
 
 cc.TurnOffTiles action.
 
-> 继承自 `cc.TiledGrid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.TiledGrid3DAction` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.TurnOffTiles(duration: `number`, gridSize: `cc.Size`, seed?: `number \| Null`)
+**Constructor**:new cc.TurnOffTiles(duration: `number`, gridSize: `cc.Size`, seed?: `number \| Null`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, seed?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | initWithDuration(duration?: `any`, gridSize?: `any`, seed?: `any`) → `any` | Initializes the action with a random seed, the grid size and the duration. |
@@ -453,13 +453,13 @@ cc.TurnOffTiles action.
 
 cc.Twirl action.
 
-> 继承自 `cc.Grid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid3D.js`
+> Inherits from `cc.Grid3DAction` · Defined in `src/cocos2d/actions3d/CCActionGrid3D.js`
 
-**构造函数**：new cc.Twirl(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, twirls: `number`, amplitude: `number`)
+**Constructor**:new cc.Twirl(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, twirls: `number`, amplitude: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, position?: `any`, twirls?: `any`, amplitude?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getAmplitude() → `number` | get amplitude |
@@ -475,13 +475,13 @@ cc.Twirl action.
 
 cc.Waves action.
 
-> 继承自 `cc.Grid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid3D.js`
+> Inherits from `cc.Grid3DAction` · Defined in `src/cocos2d/actions3d/CCActionGrid3D.js`
 
-**构造函数**：new cc.Waves(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`, horizontal: `boolean`, vertical: `boolean`)
+**Constructor**:new cc.Waves(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`, horizontal: `boolean`, vertical: `boolean`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, waves?: `any`, amplitude?: `any`, horizontal?: `any`, vertical?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getAmplitude() → `number` | get amplitude |
@@ -495,13 +495,13 @@ cc.Waves action.
 
 cc.Waves3D action.
 
-> 继承自 `cc.Grid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionGrid3D.js`
+> Inherits from `cc.Grid3DAction` · Defined in `src/cocos2d/actions3d/CCActionGrid3D.js`
 
-**构造函数**：new cc.Waves3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`)
+**Constructor**:new cc.Waves3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, waves?: `any`, amplitude?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getAmplitude() → `number` | get Amplitude |
@@ -515,13 +515,13 @@ cc.Waves3D action.
 
 cc.WavesTiles3D action.
 
-> 继承自 `cc.TiledGrid3DAction` · 定义于 `src/cocos2d/actions3d/CCActionTiledGrid.js`
+> Inherits from `cc.TiledGrid3DAction` · Defined in `src/cocos2d/actions3d/CCActionTiledGrid.js`
 
-**构造函数**：new cc.WavesTiles3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`)
+**Constructor**:new cc.WavesTiles3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`)
 
-**方法**
+**Methods**
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | ctor(duration?: `any`, gridSize?: `any`, waves?: `any`, amplitude?: `any`) → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | getAmplitude() → `number` | get amplitude of waves |
@@ -531,9 +531,9 @@ cc.WavesTiles3D action.
 | setAmplitudeRate(amplitudeRate: `number`) → `any` | set amplitude rate of waves |
 | update(dt: `number`) → `any` | Called once per frame. Time is the number of seconds of a frame interval. |
 
-## 全局函数
+## Global Functions
 
-| 签名 | 说明 |
+| Signature | Description |
 | --- | --- |
 | cc.fadeOutBLTiles() → `cc.FadeOutBLTiles` | Creates the action with the grid size and the duration. |
 | cc.fadeOutDownTiles(duration: `number`, gridSize: `cc.Size`) → `cc.FadeOutDownTiles` | Creates the action with the grid size and the duration. |
@@ -563,35 +563,35 @@ cc.WavesTiles3D action.
 | cc.waves3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`) → `any` | Create a wave 3d action with duration, grid size, waves and amplitude. |
 | cc.wavesTiles3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`) → `cc.WavesTiles3D` | creates the action with a number of waves, the waves amplitude, the grid size and the duration. |
 
-## 常量与变量
+## Constants & Variables
 
-| 名称 | 类型 | 说明 |
+| Name | Type | Description |
 | --- | --- | --- |
-| `cc.FadeOutBLTiles.create` | `any` | Please use cc.fadeOutBLTiles instead. **已弃用**：since v3.0 Please use cc.fadeOutBLTiles instead. |
-| `cc.FadeOutDownTiles.create` | `any` | Please use cc.fadeOutDownTiles instead. **已弃用**：since v3.0 Please use cc.fadeOutDownTiles instead. |
-| `cc.FadeOutTRTiles.create` | `any` | Please use cc.fadeOutTRTiles instead. **已弃用**：since v3.0 Please use cc.fadeOutTRTiles instead. |
-| `cc.FadeOutUpTiles.create` | `any` | Please use cc.fadeOutUpTiles instead. **已弃用**：since v3.0 Please use cc.fadeOutUpTiles instead. |
-| `cc.FlipX3D.create` | `any` | Please use cc.flipX3D instead. **已弃用**：since v3.0 Please use cc.flipX3D instead. |
-| `cc.FlipY3D.create` | `any` | Please use cc.flipY3D instead. **已弃用**：since v3.0 Please use cc.flipY3D instead. |
-| `cc.Grid3DAction.create` | `any` | Please use cc.grid3DAction instead. **已弃用**：since v3.0 Please use cc.grid3DAction instead. |
-| `cc.GridAction.create` | `any` | Please use cc.gridAction instead. **已弃用**：since v3.0 Please use cc.gridAction instead. |
-| `cc.JumpTiles3D.create` | `any` | Please use cc.jumpTiles3D instead **已弃用**：since v3.0 Please use cc.jumpTiles3D instead. |
-| `cc.Lens3D.create` | `any` | Please use cc.lens3D instead **已弃用**：since v3.0 Please use cc.lens3D instead. |
-| `cc.Liquid.create` | `any` | Please use cc.liquid instead **已弃用**：since v3.0 Please use cc.liquid instead. |
-| `cc.PageTurn3D.create` | `any` | Please use cc.pageTurn3D instead **已弃用**：since v3.0 please use cc.pageTurn3D instead. |
+| `cc.FadeOutBLTiles.create` | `any` | Please use cc.fadeOutBLTiles instead. **Deprecated**:since v3.0 Please use cc.fadeOutBLTiles instead. |
+| `cc.FadeOutDownTiles.create` | `any` | Please use cc.fadeOutDownTiles instead. **Deprecated**:since v3.0 Please use cc.fadeOutDownTiles instead. |
+| `cc.FadeOutTRTiles.create` | `any` | Please use cc.fadeOutTRTiles instead. **Deprecated**:since v3.0 Please use cc.fadeOutTRTiles instead. |
+| `cc.FadeOutUpTiles.create` | `any` | Please use cc.fadeOutUpTiles instead. **Deprecated**:since v3.0 Please use cc.fadeOutUpTiles instead. |
+| `cc.FlipX3D.create` | `any` | Please use cc.flipX3D instead. **Deprecated**:since v3.0 Please use cc.flipX3D instead. |
+| `cc.FlipY3D.create` | `any` | Please use cc.flipY3D instead. **Deprecated**:since v3.0 Please use cc.flipY3D instead. |
+| `cc.Grid3DAction.create` | `any` | Please use cc.grid3DAction instead. **Deprecated**:since v3.0 Please use cc.grid3DAction instead. |
+| `cc.GridAction.create` | `any` | Please use cc.gridAction instead. **Deprecated**:since v3.0 Please use cc.gridAction instead. |
+| `cc.JumpTiles3D.create` | `any` | Please use cc.jumpTiles3D instead **Deprecated**:since v3.0 Please use cc.jumpTiles3D instead. |
+| `cc.Lens3D.create` | `any` | Please use cc.lens3D instead **Deprecated**:since v3.0 Please use cc.lens3D instead. |
+| `cc.Liquid.create` | `any` | Please use cc.liquid instead **Deprecated**:since v3.0 Please use cc.liquid instead. |
+| `cc.PageTurn3D.create` | `any` | Please use cc.pageTurn3D instead **Deprecated**:since v3.0 please use cc.pageTurn3D instead. |
 | `cc.renderer.childrenOrderDirty` | `boolean` | — |
-| `cc.ReuseGrid.create` | `any` | Please use cc.reuseGrid instead **已弃用**：since v3.0 Please use cc.reuseGrid instead. |
-| `cc.Ripple3D.create` | `any` | Please use cc.ripple3D instead **已弃用**：since v3.0 Please use cc.ripple3D instead. |
-| `cc.Shaky3D.create` | `any` | Please use cc.shaky3D instead **已弃用**：since v3.0 Please use cc.shaky3D instead. |
-| `cc.ShakyTiles3D.create` | `any` | Please use cc.shakyTiles3D instead. **已弃用**：since v3.0 Please use cc.shakyTiles3D instead. |
-| `cc.ShatteredTiles3D.create` | `any` | Please use cc.shatteredTiles3D instead. **已弃用**：since v3.0 Please use cc.shatteredTiles3D instead. |
-| `cc.ShuffleTiles.create` | `any` | Please use cc.shuffleTiles instead. **已弃用**：since v3.0 Please use cc.shuffleTiles instead. |
-| `cc.SplitCols.create` | `any` | Please use cc.splitCols instead. **已弃用**：since v3.0 Please use cc.splitCols instead. |
-| `cc.SplitRows.create` | `any` | Please use cc.splitRows instead **已弃用**：since v3.0 Please use cc.splitRows instead. |
-| `cc.StopGrid.create` | `any` | Please use cc.stopGrid instead **已弃用**：since v3.0 Please use cc.stopGrid instead. |
-| `cc.TiledGrid3DAction.create` | `any` | Please use cc.tiledGrid3DAction instead **已弃用**：since v3.0 Please use cc.tiledGrid3DAction instead. |
-| `cc.TurnOffTiles.create` | `any` | Please use cc.turnOffTiles instead. **已弃用**：since v3.0 Please use cc.turnOffTiles instead. |
-| `cc.Twirl.create` | `any` | Please use cc.twirl instead **已弃用**：since v3.0 Please use cc.twirl instead. |
-| `cc.Waves.create` | `any` | Please use cc.waves instead **已弃用**：since v3.0 Please use cc.waves instead. |
-| `cc.Waves3D.create` | `any` | Please use cc.waves3D instead. **已弃用**：since v3.0 Please use cc.waves3D instead. |
-| `cc.WavesTiles3D.create` | `any` | Please use cc.wavesTiles3D instead **已弃用**：since v3.0 Please use cc.wavesTiles3D instead. |
+| `cc.ReuseGrid.create` | `any` | Please use cc.reuseGrid instead **Deprecated**:since v3.0 Please use cc.reuseGrid instead. |
+| `cc.Ripple3D.create` | `any` | Please use cc.ripple3D instead **Deprecated**:since v3.0 Please use cc.ripple3D instead. |
+| `cc.Shaky3D.create` | `any` | Please use cc.shaky3D instead **Deprecated**:since v3.0 Please use cc.shaky3D instead. |
+| `cc.ShakyTiles3D.create` | `any` | Please use cc.shakyTiles3D instead. **Deprecated**:since v3.0 Please use cc.shakyTiles3D instead. |
+| `cc.ShatteredTiles3D.create` | `any` | Please use cc.shatteredTiles3D instead. **Deprecated**:since v3.0 Please use cc.shatteredTiles3D instead. |
+| `cc.ShuffleTiles.create` | `any` | Please use cc.shuffleTiles instead. **Deprecated**:since v3.0 Please use cc.shuffleTiles instead. |
+| `cc.SplitCols.create` | `any` | Please use cc.splitCols instead. **Deprecated**:since v3.0 Please use cc.splitCols instead. |
+| `cc.SplitRows.create` | `any` | Please use cc.splitRows instead **Deprecated**:since v3.0 Please use cc.splitRows instead. |
+| `cc.StopGrid.create` | `any` | Please use cc.stopGrid instead **Deprecated**:since v3.0 Please use cc.stopGrid instead. |
+| `cc.TiledGrid3DAction.create` | `any` | Please use cc.tiledGrid3DAction instead **Deprecated**:since v3.0 Please use cc.tiledGrid3DAction instead. |
+| `cc.TurnOffTiles.create` | `any` | Please use cc.turnOffTiles instead. **Deprecated**:since v3.0 Please use cc.turnOffTiles instead. |
+| `cc.Twirl.create` | `any` | Please use cc.twirl instead **Deprecated**:since v3.0 Please use cc.twirl instead. |
+| `cc.Waves.create` | `any` | Please use cc.waves instead **Deprecated**:since v3.0 Please use cc.waves instead. |
+| `cc.Waves3D.create` | `any` | Please use cc.waves3D instead. **Deprecated**:since v3.0 Please use cc.waves3D instead. |
+| `cc.WavesTiles3D.create` | `any` | Please use cc.wavesTiles3D instead **Deprecated**:since v3.0 Please use cc.wavesTiles3D instead. |
