@@ -1,10 +1,6 @@
-lib
-/web.config
+.DS_Store
 .idea
-build
-aspnet_client
+.project
 node_modules
-/tools/jsdoc_toolkit-2.4.0
-/package
-/tools/jsdoc_toolkit/jsdoc_toolkit-2.4.0
-/.project
+build
+package

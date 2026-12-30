@@ -1,0 +1,35 @@
+# Cocos2d-JS (Web)
+
+基于 Cocos2d-html5 的 Web 专用 2D 游戏引擎项目，仅面向浏览器平台，不包含 JSB / 原生平台绑定与相关兼容代码。支持 Canvas 与 WebGL 渲染。
+
+[English](README.md)
+
+## 目录结构
+
+    index.html           Web 入口页面
+    project.json         引擎与游戏脚本配置（engineDir: "src/"）
+    main.js              游戏启动脚本
+    resource.js          资源清单（示例）
+    myApp.js             游戏场景（示例）
+    res/                 示例资源
+    src/                 引擎源码
+        CCBoot.js        引导与加载器
+        CCDebugger.js    调试与日志
+        Base64Images.js  内置图片数据
+        moduleConfig.json 模块与脚本加载清单
+        cocos2d/         引擎核心模块
+        extensions/      扩展模块
+        external/        第三方库
+    licenses/            许可证
+
+## 运行
+
+在项目根目录启动任意静态 HTTP 服务器，例如：
+
+    python3 -m http.server 8080
+
+然后访问 `http://localhost:8080/`。引擎脚本由 `index.html` 加载 `src/CCBoot.js`，再依据 `project.json` 与 `src/moduleConfig.json` 按模块顺序加载 `src/` 下的源码。
+
+## 许可证
+
+MIT，详见 `licenses/`。
