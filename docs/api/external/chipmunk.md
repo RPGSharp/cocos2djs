@@ -6,20 +6,20 @@
 
 | 签名 | 说明 |
 | --- | --- |
-| `cp.areaForCircle() → `any`` | — |
-| `cp.areaForPoly() → `any`` | — |
-| `cp.areaForSegment() → `any`` | — |
-| `cp.bb() → `any`` | — |
-| `cp.centroidForPoly() → `any`` | — |
-| `cp.convexHull() → `any`` | — |
-| `cp.momentForBox() → `any`` | — |
-| `cp.momentForBox2() → `any`` | — |
-| `cp.momentForCircle() → `any`` | — |
-| `cp.momentForPoly() → `any`` | — |
-| `cp.momentForSegment() → `any`` | — |
-| `cp.recenterPoly() → `any`` | — |
-| `cp.resetShapeIdCounter() → `any`` | — |
-| `cp.v() → `any`` | — |
+| cp.areaForCircle() → `any` | — |
+| cp.areaForPoly() → `any` | — |
+| cp.areaForSegment() → `any` | — |
+| cp.bb() → `any` | — |
+| cp.centroidForPoly() → `any` | — |
+| cp.convexHull() → `any` | — |
+| cp.momentForBox() → `any` | — |
+| cp.momentForBox2() → `any` | — |
+| cp.momentForCircle() → `any` | — |
+| cp.momentForPoly() → `any` | — |
+| cp.momentForSegment() → `any` | — |
+| cp.recenterPoly() → `any` | — |
+| cp.resetShapeIdCounter() → `any` | — |
+| cp.v() → `any` | — |
 
 ## 常量与变量
 

@@ -57,5 +57,5 @@ cc.MotionStreak manages a Ribbon based on it's motion in absolute space.
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.MotionStreak.WebGLRenderCmd() → `any`` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc.MotionStreak.create(fade: `number`, minSeg: `number`, stroke: `number`, color: `number`, texture: `string \| cc.Texture2D`) → `cc.MotionStreak`` | Please use new cc.MotionStreak instead. **已弃用**：since v3.0 please use new cc.MotionStreak instead. |
+| cc.MotionStreak.create(fade: `number`, minSeg: `number`, stroke: `number`, color: `number`, texture: `string \| cc.Texture2D`) → `cc.MotionStreak` | Please use new cc.MotionStreak instead. **已弃用**：since v3.0 please use new cc.MotionStreak instead. |
+| cc.MotionStreak.WebGLRenderCmd() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |

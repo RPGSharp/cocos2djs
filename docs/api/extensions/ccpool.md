@@ -12,7 +12,6 @@
 
 > 定义于 `src/extensions/ccpool/CCPool.js`
 
-
 **方法**
 
 | 签名 | 说明 |

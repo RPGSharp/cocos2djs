@@ -45,10 +45,10 @@ CCDrawNode
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.DrawNode.CanvasRenderCmd() → `any`` | — |
-| `cc.DrawNode.WebGLRenderCmd() → `any`` | — |
-| `cc.DrawNode.create() → `cc.DrawNode`` | Creates a DrawNode **已弃用**：since v3.0 please use `new cc.DrawNode()` instead. |
-| `cc._DrawNodeElement() → `any`` | — |
+| cc._DrawNodeElement() → `any` | — |
+| cc.DrawNode.CanvasRenderCmd() → `any` | — |
+| cc.DrawNode.create() → `cc.DrawNode` | Creates a DrawNode **已弃用**：since v3.0 please use `new cc.DrawNode()` instead. |
+| cc.DrawNode.WebGLRenderCmd() → `any` | — |
 
 ## 常量与变量
 

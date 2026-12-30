@@ -49,16 +49,16 @@ A Node that draws the components of a physics engine.
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.ColorForBody(body: `cp.Body`) → `cc.color`` | color for body |
-| `cc.DrawConstraint(constraint: `cp.Constraint`) → `any`` | draw constraint |
-| `cc.DrawShape(shape: `cp.Shape`) → `any`` | draw shape |
-| `cc.PhysicsDebugNode.CanvasRenderCmd() → `any`` | — |
-| `cc.PhysicsDebugNode.WebGLRenderCmd() → `any`` | — |
-| `cc.PhysicsDebugNode.create(space: `cp.Space`) → `cc.PhysicsDebugNode`` | Create a debug node for a regular Chipmunk space. **已弃用**：since v3.0, please use new cc.PhysicsDebugNode(space) |
-| `cc.PhysicsSprite.CanvasRenderCmd() → `any`` | — |
-| `cc.PhysicsSprite.WebGLRenderCmd() → `any`` | — |
-| `cc.PhysicsSprite.create(fileName: `string \| cc.Texture2D \| cc.SpriteFrame`, rect: `cc.Rect`) → `cc.PhysicsSprite`` | Create a PhysicsSprite with filename and rect **已弃用**：since v3.0, please use new cc.PhysicsSprite(fileName, rect) instead |
-| `cc.__convertVerts() → `any`` | Converts an array of numbers into an array of vectors(x,y) |
+| cc.__convertVerts() → `any` | Converts an array of numbers into an array of vectors(x,y) |
+| cc.ColorForBody(body: `cp.Body`) → `cc.color` | color for body |
+| cc.DrawConstraint(constraint: `cp.Constraint`) → `any` | draw constraint |
+| cc.DrawShape(shape: `cp.Shape`) → `any` | draw shape |
+| cc.PhysicsDebugNode.CanvasRenderCmd() → `any` | — |
+| cc.PhysicsDebugNode.create(space: `cp.Space`) → `cc.PhysicsDebugNode` | Create a debug node for a regular Chipmunk space. **已弃用**：since v3.0, please use new cc.PhysicsDebugNode(space) |
+| cc.PhysicsDebugNode.WebGLRenderCmd() → `any` | — |
+| cc.PhysicsSprite.CanvasRenderCmd() → `any` | — |
+| cc.PhysicsSprite.create(fileName: `string \| cc.Texture2D \| cc.SpriteFrame`, rect: `cc.Rect`) → `cc.PhysicsSprite` | Create a PhysicsSprite with filename and rect **已弃用**：since v3.0, please use new cc.PhysicsSprite(fileName, rect) instead |
+| cc.PhysicsSprite.WebGLRenderCmd() → `any` | — |
 
 ## 常量与变量
 

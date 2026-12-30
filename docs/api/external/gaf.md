@@ -95,59 +95,63 @@
 
 | 签名 | 说明 |
 | --- | --- |
-| `gaf.Asset.create(gafFilePath: `string`, delegate: `function({path:String})`) → `gaf.Asset`` | — |
-| `gaf.Asset.createWithBundle(zipFilePath: `string`, entryFile: `string`, delegate: `function({path:String})`) → `gaf.Asset`` | — |
-| `gaf.CCGAFLoader() → `any`` | — |
-| `gaf.CGAffineTransformCocosFormatFromFlashFormat() → `any`` | — |
-| `gaf.DataReader() → `any`` | — |
-| `gaf.Loader() → `any`` | — |
-| `gaf.Object._createNullObject() → `any`` | — |
-| `gaf.ReadSingleTag() → `any`` | — |
-| `gaf.ReadTags() → `any`` | — |
-| `gaf.Sprite.CanvasRenderCmd() → `any`` | — |
-| `gaf.Sprite.WebGLRenderCmd() → `any`` | — |
-| `gaf.Tag() → `any`` | — |
-| `gaf.Tag.DefineAnimationFrames.doParse() → `any`` | — |
-| `gaf.Tag.DefineAnimationFrames2.doParse() → `any`` | — |
-| `gaf.Tag.DefineAnimationMasks.doParse() → `any`` | — |
-| `gaf.Tag.DefineAnimationMasks2.doParse() → `any`` | — |
-| `gaf.Tag.DefineAnimationObjects.doParse() → `any`` | — |
-| `gaf.Tag.DefineAnimationObjects2.doParse() → `any`` | — |
-| `gaf.Tag.DefineAtlas.doParse() → `any`` | — |
-| `gaf.Tag.DefineAtlas2.doParse() → `any`` | — |
-| `gaf.Tag.DefineNamedParts.doParse() → `any`` | — |
-| `gaf.Tag.DefineSequences.doParse() → `any`` | — |
-| `gaf.Tag.DefineStage.doParse() → `any`` | — |
-| `gaf.Tag.DefineTextFields.doParse() → `any`` | — |
-| `gaf.Tag.DefineTimeline.doParse() → `any`` | — |
-| `gaf.Tag._readActionArguments() → `any`` | — |
-| `gaf.Tag._readFilter() → `any`` | — |
-| `gaf.Tag.base() → `any`` | — |
-| `gaf.Tag.base.doParse() → `any`` | — |
-| `gaf.Tag.base.parse() → `any`` | — |
-| `gaf.TimeLine.rearrangeSubobject() → `any`` | — |
-| `gaf._AssetPreload() → `any`` | — |
-| `gaf._AtlasLoader.checkAtlas() → `any`` | — |
-| `gaf._AtlasLoader.execute() → `any`` | — |
-| `gaf._AtlasLoader.load() → `any`` | — |
-| `gaf._AtlasLoader.loadArray() → `any`` | — |
-| `gaf._AtlasLoader.loadFront() → `any`` | — |
-| `gaf._MaskProto() → `any`` | — |
-| `gaf._SpriteProto() → `any`` | — |
-| `gaf._TimeLineProto() → `any`` | — |
-| `gaf._glShaderInit() → `any`` | — |
-| `gaf._setup() → `any`` | — |
-| `gaf._setupShaders() → `any`` | — |
-| `gaf._shaderCreate() → `any`` | — |
-| `gaf._shaderCreateAlpha() → `any`` | — |
-| `gaf._shaderCreateBlur() → `any`` | — |
-| `gaf._shaderCreateGlow() → `any`` | — |
-| `gaf._stateHasCtx() → `any`` | — |
+| gaf._AssetPreload() → `any` | — |
+| gaf._AtlasLoader.checkAtlas() → `any` | — |
+| gaf._AtlasLoader.execute() → `any` | — |
+| gaf._AtlasLoader.load() → `any` | — |
+| gaf._AtlasLoader.loadArray() → `any` | — |
+| gaf._AtlasLoader.loadFront() → `any` | — |
+| gaf._glShaderInit() → `any` | — |
+| gaf._MaskProto() → `any` | — |
+| gaf._setup() → `any` | — |
+| gaf._setupShaders() → `any` | — |
+| gaf._shaderCreate() → `any` | — |
+| gaf._shaderCreateAlpha() → `any` | — |
+| gaf._shaderCreateBlur() → `any` | — |
+| gaf._shaderCreateGlow() → `any` | — |
+| gaf._SpriteProto() → `any` | — |
+| gaf._stateHasCtx() → `any` | — |
+| gaf._TimeLineProto() → `any` | — |
+| gaf.Asset.create(gafFilePath: `string`, delegate: `function({path:String})`) → `gaf.Asset` | — |
+| gaf.Asset.createWithBundle(zipFilePath: `string`, entryFile: `string`, delegate: `function({path:String})`) → `gaf.Asset` | — |
+| gaf.CCGAFLoader() → `any` | — |
+| gaf.CGAffineTransformCocosFormatFromFlashFormat() → `any` | — |
+| gaf.DataReader() → `any` | — |
+| gaf.Loader() → `any` | — |
+| gaf.Object._createNullObject() → `any` | — |
+| gaf.ReadSingleTag() → `any` | — |
+| gaf.ReadTags() → `any` | — |
+| gaf.Sprite.CanvasRenderCmd() → `any` | — |
+| gaf.Sprite.WebGLRenderCmd() → `any` | — |
+| gaf.Tag() → `any` | — |
+| gaf.Tag._readActionArguments() → `any` | — |
+| gaf.Tag._readFilter() → `any` | — |
+| gaf.Tag.base() → `any` | — |
+| gaf.Tag.base.doParse() → `any` | — |
+| gaf.Tag.base.parse() → `any` | — |
+| gaf.Tag.DefineAnimationFrames.doParse() → `any` | — |
+| gaf.Tag.DefineAnimationFrames2.doParse() → `any` | — |
+| gaf.Tag.DefineAnimationMasks.doParse() → `any` | — |
+| gaf.Tag.DefineAnimationMasks2.doParse() → `any` | — |
+| gaf.Tag.DefineAnimationObjects.doParse() → `any` | — |
+| gaf.Tag.DefineAnimationObjects2.doParse() → `any` | — |
+| gaf.Tag.DefineAtlas.doParse() → `any` | — |
+| gaf.Tag.DefineAtlas2.doParse() → `any` | — |
+| gaf.Tag.DefineNamedParts.doParse() → `any` | — |
+| gaf.Tag.DefineSequences.doParse() → `any` | — |
+| gaf.Tag.DefineStage.doParse() → `any` | — |
+| gaf.Tag.DefineTextFields.doParse() → `any` | — |
+| gaf.Tag.DefineTimeline.doParse() → `any` | — |
+| gaf.TimeLine.rearrangeSubobject() → `any` | — |
 
 ## 常量与变量
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
+| `gaf._AtlasLoader` | `any` | Created by admiral on 19.02.2015. |
+| `gaf._initialized` | `boolean` | — |
+| `gaf._Shaders` | `any` | — |
+| `gaf._Uniforms` | `any` | — |
 | `gaf.ACTION_DISPATCH_EVENT` | `number` | — |
 | `gaf.ACTION_GO_TO_AND_PLAY` | `number` | — |
 | `gaf.ACTION_GO_TO_AND_STOP` | `number` | — |
@@ -163,9 +167,6 @@
 | `gaf.SHADER_COLOR_MATRIX_FRAG` | `string` | — |
 | `gaf.SHADER_GAUSSIAN_BLUR_FRAG` | `string` | — |
 | `gaf.SHADER_GLOW_FRAG` | `string` | — |
-| `gaf.TYPE_TEXTURE` | `number` | — |
-| `gaf.TYPE_TEXT_FIELD` | `number` | — |
-| `gaf.TYPE_TIME_LINE` | `number` | — |
 | `gaf.Tag.DefineAnimationFrames.tagName` | `string` | — |
 | `gaf.Tag.DefineAnimationFrames2.tagName` | `string` | — |
 | `gaf.Tag.DefineAnimationMasks.tagName` | `string` | — |
@@ -181,6 +182,9 @@
 | `gaf.Tag.DefineTimeline.tagName` | `string` | — |
 | `gaf.Tag.End.tagName` | `string` | — |
 | `gaf.Tags` | `gaf.Tag` | — |
+| `gaf.TYPE_TEXT_FIELD` | `number` | — |
+| `gaf.TYPE_TEXTURE` | `number` | — |
+| `gaf.TYPE_TIME_LINE` | `number` | — |
 | `gaf.UNIFORM_ALPHA_COLOR_MATRIX_APPENDIX` | `string` | — |
 | `gaf.UNIFORM_ALPHA_COLOR_MATRIX_BODY` | `string` | — |
 | `gaf.UNIFORM_ALPHA_TINT_MULT` | `string` | — |
@@ -188,7 +192,3 @@
 | `gaf.UNIFORM_BLUR_TEXEL_OFFSET` | `string` | — |
 | `gaf.UNIFORM_GLOW_COLOR` | `string` | — |
 | `gaf.UNIFORM_GLOW_TEXEL_OFFSET` | `string` | — |
-| `gaf._AtlasLoader` | `any` | Created by admiral on 19.02.2015. |
-| `gaf._Shaders` | `any` | — |
-| `gaf._Uniforms` | `any` | — |
-| `gaf._initialized` | `boolean` | — |

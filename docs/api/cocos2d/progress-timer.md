@@ -42,7 +42,7 @@ cc.Progresstimer is a subclass of cc.Node.
 | 签名 | 说明 |
 | --- | --- |
 | barChangeRate: `cc.Point` | This allows the bar type to move the component at a specific rate. |
-| midPoint: `cc.Point` | - Midpoint is used to modify the progress start position. If you're using radials type then the midpoint changes the center point If you're using bar type the the midpoint changes the bar growth it expands from the center but clamps to the sprites edge so: you… |
+| midPoint: `cc.Point` | - Midpoint is used to modify the progress start position. If you're using radials type then the midpoint changes the center point If you're using bar type the the midpoint changes the bar growth it expands from the center but clamps to the sprites edge so:… |
 | percentage: `number` | Percentage to change progress, from 0 to 100. |
 | reverseDir: `boolean` | Indicate whether the direction is reversed. |
 | sprite: `cc.Sprite` | The sprite to show the progress percentage. |
@@ -97,11 +97,11 @@ Progress to percentage
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.ProgressTimer.CanvasRenderCmd() → `any`` | — |
-| `cc.ProgressTimer.WebGLRenderCmd() → `any`` | — |
-| `cc.ProgressTimer.create(sprite: `cc.Sprite`) → `cc.ProgressTimer`` | create a progress timer object with image file name that renders the inner sprite according to the percentage **已弃用**：since v3.0,please use new cc.ProgressTimer(sprite) instead. |
-| `cc.progressFromTo(duration: `number`, fromPercentage: `number`, toPercentage: `number`) → `cc.ProgressFromTo`` | Creates and initializes the action with a duration, a "from" percentage and a "to" percentage |
-| `cc.progressTo(duration: `number`, percent: `number`) → `cc.ProgressTo`` | Creates and initializes with a duration and a percent |
+| cc.progressFromTo(duration: `number`, fromPercentage: `number`, toPercentage: `number`) → `cc.ProgressFromTo` | Creates and initializes the action with a duration, a "from" percentage and a "to" percentage |
+| cc.ProgressTimer.CanvasRenderCmd() → `any` | — |
+| cc.ProgressTimer.create(sprite: `cc.Sprite`) → `cc.ProgressTimer` | create a progress timer object with image file name that renders the inner sprite according to the percentage **已弃用**：since v3.0,please use new cc.ProgressTimer(sprite) instead. |
+| cc.ProgressTimer.WebGLRenderCmd() → `any` | — |
+| cc.progressTo(duration: `number`, percent: `number`) → `cc.ProgressTo` | Creates and initializes with a duration and a percent |
 
 ## 常量与变量
 

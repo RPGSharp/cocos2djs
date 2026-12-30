@@ -535,33 +535,33 @@ cc.WavesTiles3D action.
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.fadeOutBLTiles() → `cc.FadeOutBLTiles`` | Creates the action with the grid size and the duration. |
-| `cc.fadeOutDownTiles(duration: `number`, gridSize: `cc.Size`) → `cc.FadeOutDownTiles`` | Creates the action with the grid size and the duration. |
-| `cc.fadeOutTRTiles() → `cc.FadeOutTRTiles`` | Creates the action with the grid size and the duration. |
-| `cc.fadeOutUpTiles(duration: `number`, gridSize: `cc.Size`) → `cc.FadeOutUpTiles`` | Creates the action with the grid size and the duration. |
-| `cc.flipX3D(duration: `number`) → `cc.FlipX3D`` | Create a Flip X 3D action with duration. |
-| `cc.flipY3D(duration: `number`) → `cc.FlipY3D`` | Create a flip Y 3d action with duration. |
-| `cc.grid3DAction(duration: `number`, gridSize: `cc.Size`) → `cc.Grid3DAction`` | creates the action with size and duration |
-| `cc.gridAction(duration: `number`, gridSize: `cc.Size`) → `cc.GridAction`` | creates the action with size and duration |
-| `cc.jumpTiles3D(duration: `number`, gridSize: `cc.Size`, numberOfJumps: `number`, amplitude: `number`) → `cc.JumpTiles3D`` | creates the action with the number of jumps, the sin amplitude, the grid size and the duration. |
-| `cc.lens3D(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, radius: `number`) → `cc.Lens3D`` | creates a lens 3d action with center position, radius |
-| `cc.liquid(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`) → `cc.Liquid`` | creates the action with amplitude, a grid and duration |
-| `cc.pageTurn3D(duration: `number`, gridSize: `cc.Size`) → `cc.PageTurn3D`` | create PageTurn3D action |
-| `cc.reuseGrid(times: `number`) → `cc.ReuseGrid`` | creates an action with the number of times that the current grid will be reused |
-| `cc.ripple3D(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, radius: `number`, waves: `number`, amplitude: `number`) → `cc.Ripple3D`` | creates a ripple 3d action with radius, number of waves, amplitude |
-| `cc.shaky3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shakeZ: `boolean`) → `cc.Shaky3D`` | creates the action with a range, shake Z vertices, a grid and duration |
-| `cc.shakyTiles3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shakeZ: `boolean`) → `cc.ShakyTiles3D`` | Creates the action with a range, whether or not to shake Z vertices, a grid size, and duration. |
-| `cc.shatteredTiles3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shatterZ: `boolean`) → `cc.ShatteredTiles3D`` | Creates the action with a range, whether of not to shatter Z vertices, a grid size and duration. |
-| `cc.shuffleTiles(duration: `number`, gridSize: `cc.Size`, seed: `number`) → `cc.ShuffleTiles`` | Creates the action with a random seed, the grid size and the duration. |
-| `cc.splitCols(duration: `number`, cols: `number`) → `cc.SplitCols`` | creates the action with the number of columns to split and the duration. |
-| `cc.splitRows(duration: `number`, rows: `number`) → `cc.SplitRows`` | creates the action with the number of rows to split and the duration. |
-| `cc.stopGrid() → `cc.StopGrid`` | Allocates and initializes the action |
-| `cc.tiledGrid3DAction(duration: `number`, gridSize: `cc.Size`) → `cc.TiledGrid3DAction`` | Creates the action with duration and grid size |
-| `cc.turnOffTiles(duration: `number`, gridSize: `cc.Size`, seed?: `number \| Null`) → `cc.TurnOffTiles`` | Creates the action with a random seed, the grid size and the duration. |
-| `cc.twirl(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, twirls: `number`, amplitude: `number`) → `cc.Twirl`` | creates the action with center position, number of twirls, amplitude, a grid size and duration |
-| `cc.waves(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`, horizontal: `boolean`, vertical: `boolean`) → `cc.Waves`` | initializes the action with amplitude, horizontal sin, vertical sin, a grid and duration |
-| `cc.waves3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`) → `any`` | Create a wave 3d action with duration, grid size, waves and amplitude. |
-| `cc.wavesTiles3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`) → `cc.WavesTiles3D`` | creates the action with a number of waves, the waves amplitude, the grid size and the duration. |
+| cc.fadeOutBLTiles() → `cc.FadeOutBLTiles` | Creates the action with the grid size and the duration. |
+| cc.fadeOutDownTiles(duration: `number`, gridSize: `cc.Size`) → `cc.FadeOutDownTiles` | Creates the action with the grid size and the duration. |
+| cc.fadeOutTRTiles() → `cc.FadeOutTRTiles` | Creates the action with the grid size and the duration. |
+| cc.fadeOutUpTiles(duration: `number`, gridSize: `cc.Size`) → `cc.FadeOutUpTiles` | Creates the action with the grid size and the duration. |
+| cc.flipX3D(duration: `number`) → `cc.FlipX3D` | Create a Flip X 3D action with duration. |
+| cc.flipY3D(duration: `number`) → `cc.FlipY3D` | Create a flip Y 3d action with duration. |
+| cc.grid3DAction(duration: `number`, gridSize: `cc.Size`) → `cc.Grid3DAction` | creates the action with size and duration |
+| cc.gridAction(duration: `number`, gridSize: `cc.Size`) → `cc.GridAction` | creates the action with size and duration |
+| cc.jumpTiles3D(duration: `number`, gridSize: `cc.Size`, numberOfJumps: `number`, amplitude: `number`) → `cc.JumpTiles3D` | creates the action with the number of jumps, the sin amplitude, the grid size and the duration. |
+| cc.lens3D(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, radius: `number`) → `cc.Lens3D` | creates a lens 3d action with center position, radius |
+| cc.liquid(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`) → `cc.Liquid` | creates the action with amplitude, a grid and duration |
+| cc.pageTurn3D(duration: `number`, gridSize: `cc.Size`) → `cc.PageTurn3D` | create PageTurn3D action |
+| cc.reuseGrid(times: `number`) → `cc.ReuseGrid` | creates an action with the number of times that the current grid will be reused |
+| cc.ripple3D(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, radius: `number`, waves: `number`, amplitude: `number`) → `cc.Ripple3D` | creates a ripple 3d action with radius, number of waves, amplitude |
+| cc.shaky3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shakeZ: `boolean`) → `cc.Shaky3D` | creates the action with a range, shake Z vertices, a grid and duration |
+| cc.shakyTiles3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shakeZ: `boolean`) → `cc.ShakyTiles3D` | Creates the action with a range, whether or not to shake Z vertices, a grid size, and duration. |
+| cc.shatteredTiles3D(duration: `number`, gridSize: `cc.Size`, range: `number`, shatterZ: `boolean`) → `cc.ShatteredTiles3D` | Creates the action with a range, whether of not to shatter Z vertices, a grid size and duration. |
+| cc.shuffleTiles(duration: `number`, gridSize: `cc.Size`, seed: `number`) → `cc.ShuffleTiles` | Creates the action with a random seed, the grid size and the duration. |
+| cc.splitCols(duration: `number`, cols: `number`) → `cc.SplitCols` | creates the action with the number of columns to split and the duration. |
+| cc.splitRows(duration: `number`, rows: `number`) → `cc.SplitRows` | creates the action with the number of rows to split and the duration. |
+| cc.stopGrid() → `cc.StopGrid` | Allocates and initializes the action |
+| cc.tiledGrid3DAction(duration: `number`, gridSize: `cc.Size`) → `cc.TiledGrid3DAction` | Creates the action with duration and grid size |
+| cc.turnOffTiles(duration: `number`, gridSize: `cc.Size`, seed?: `number \| Null`) → `cc.TurnOffTiles` | Creates the action with a random seed, the grid size and the duration. |
+| cc.twirl(duration: `number`, gridSize: `cc.Size`, position: `cc.Point`, twirls: `number`, amplitude: `number`) → `cc.Twirl` | creates the action with center position, number of twirls, amplitude, a grid size and duration |
+| cc.waves(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`, horizontal: `boolean`, vertical: `boolean`) → `cc.Waves` | initializes the action with amplitude, horizontal sin, vertical sin, a grid and duration |
+| cc.waves3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`) → `any` | Create a wave 3d action with duration, grid size, waves and amplitude. |
+| cc.wavesTiles3D(duration: `number`, gridSize: `cc.Size`, waves: `number`, amplitude: `number`) → `cc.WavesTiles3D` | creates the action with a number of waves, the waves amplitude, the grid size and the duration. |
 
 ## 常量与变量
 
@@ -579,6 +579,7 @@ cc.WavesTiles3D action.
 | `cc.Lens3D.create` | `any` | Please use cc.lens3D instead **已弃用**：since v3.0 Please use cc.lens3D instead. |
 | `cc.Liquid.create` | `any` | Please use cc.liquid instead **已弃用**：since v3.0 Please use cc.liquid instead. |
 | `cc.PageTurn3D.create` | `any` | Please use cc.pageTurn3D instead **已弃用**：since v3.0 please use cc.pageTurn3D instead. |
+| `cc.renderer.childrenOrderDirty` | `boolean` | — |
 | `cc.ReuseGrid.create` | `any` | Please use cc.reuseGrid instead **已弃用**：since v3.0 Please use cc.reuseGrid instead. |
 | `cc.Ripple3D.create` | `any` | Please use cc.ripple3D instead **已弃用**：since v3.0 Please use cc.ripple3D instead. |
 | `cc.Shaky3D.create` | `any` | Please use cc.shaky3D instead **已弃用**：since v3.0 Please use cc.shaky3D instead. |
@@ -594,4 +595,3 @@ cc.WavesTiles3D action.
 | `cc.Waves.create` | `any` | Please use cc.waves instead **已弃用**：since v3.0 Please use cc.waves instead. |
 | `cc.Waves3D.create` | `any` | Please use cc.waves3D instead. **已弃用**：since v3.0 Please use cc.waves3D instead. |
 | `cc.WavesTiles3D.create` | `any` | Please use cc.wavesTiles3D instead **已弃用**：since v3.0 Please use cc.wavesTiles3D instead. |
-| `cc.renderer.childrenOrderDirty` | `boolean` | — |

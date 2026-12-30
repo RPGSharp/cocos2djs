@@ -116,6 +116,6 @@ cc.TiledGrid3D is a 3D grid implementation. It differs from Grid3D in that
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.Grid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.Grid3D`` | create one Grid3D object |
-| `cc.GridBase.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect?: `cc.Rect`) → `cc.GridBase`` | create one cc.GridBase Object |
-| `cc.TiledGrid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.TiledGrid3D`` | create one TiledGrid3D object **已弃用**：since v3.0, please use new cc.TiledGrid3D(gridSize, texture, flipped) instead |
+| cc.Grid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.Grid3D` | create one Grid3D object |
+| cc.GridBase.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`, rect?: `cc.Rect`) → `cc.GridBase` | create one cc.GridBase Object |
+| cc.TiledGrid3D.create(gridSize: `cc.Size`, texture?: `cc.Texture2D`, flipped?: `boolean`) → `cc.TiledGrid3D` | create one TiledGrid3D object **已弃用**：since v3.0, please use new cc.TiledGrid3D(gridSize, texture, flipped) instead |

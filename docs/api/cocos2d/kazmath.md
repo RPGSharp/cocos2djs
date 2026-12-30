@@ -149,77 +149,77 @@ A 3d vector.
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.getMat4MultiplyValue() → `any`` | — |
-| `cc.getMat4MultiplyValueSIMD() → `any`` | — |
-| `cc.kmGLFreeAll() → `any`` | — |
-| `cc.kmGLGetMatrix() → `any`` | — |
-| `cc.kmGLLoadIdentity() → `any`` | — |
-| `cc.kmGLLoadMatrix() → `any`` | — |
-| `cc.kmGLMatrixMode() → `any`` | — |
-| `cc.kmGLMultMatrix() → `any`` | — |
-| `cc.kmGLPopMatrix() → `any`` | — |
-| `cc.kmGLPushMatrix() → `any`` | — |
-| `cc.kmGLPushMatrixWitMat4() → `any`` | — |
-| `cc.kmGLRotatef() → `any`` | — |
-| `cc.kmGLScalef() → `any`` | — |
-| `cc.kmGLTranslatef() → `any`` | — |
-| `cc.kmMat4Assign() → `any`` | Assigns the value of pIn to pOut |
-| `cc.kmMat4AssignSIMD() → `any`` | — |
-| `cc.kmMat4Identity() → `Returns`` | Sets pOut to an identity matrix returns pOut |
-| `cc.kmMat4Inverse() → `Returns`` | Calculates the inverse of pM and stores the result in pOut. |
-| `cc.kmMat4InverseSIMD() → `any`` | — |
-| `cc.kmMat4LookAt() → `any`` | Builds a translation matrix in the same way as gluLookAt() |
-| `cc.kmMat4LookAtSIMD() → `any`` | — |
-| `cc.kmMat4Multiply() → `any`` | Multiplies pM1 with pM2, stores the result in pOut, returns pOut |
-| `cc.kmMat4MultiplySIMD() → `any`` | — |
-| `cc.kmMat4OrthographicProjection() → `any`` | Creates an orthographic projection matrix like glOrtho |
-| `cc.kmMat4PerspectiveProjection() → `any`` | Creates a perspective projection matrix in the |
-| `cc.kmMat4RotationAxisAngle() → `any`` | Build a rotation matrix from an axis and an angle. Result is stored in pOut. |
-| `cc.kmMat4Translation() → `any`` | Builds a translation matrix. All other elements in the matrix |
-| `cc.km_mat4_stack_pop() → `any`` | — |
-| `cc.km_mat4_stack_push() → `any`` | — |
-| `cc.km_mat4_stack_release() → `any`` | — |
-| `cc.lazyInitialize() → `any`` | — |
-| `cc.math.AABB() → `any`` | A structure that represents an axis-aligned bounding box. |
-| `cc.math.AABB.assign() → `any`` | Assigns pIn to pOut, returns pOut. |
-| `cc.math.AABB.containsPoint() → `any`` | Returns true if point is in the specified AABB, returns |
-| `cc.math.Matrix3.createByQuaternion() → `any`` | — |
-| `cc.math.Matrix3.createByRotation() → `any`` | — |
-| `cc.math.Matrix3.createByRotationX() → `any`` | — |
-| `cc.math.Matrix3.createByRotationY() → `any`` | — |
-| `cc.math.Matrix3.createByRotationZ() → `any`` | — |
-| `cc.math.Matrix3.createByScale() → `any`` | — |
-| `cc.math.Matrix3.createByTranslation() → `any`` | — |
-| `cc.math.Matrix3.rotationAxisAngle() → `any`` | — |
-| `cc.math.Matrix4._gaussj() → `any`` | — |
-| `cc.math.Matrix4.createByAxisAndAngle(axis: `cc.math.Vec3`, radians: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4`` | Build a rotation matrix from an axis and an angle. |
-| `cc.math.Matrix4.createByPitchYawRoll(pitch: `number`, yaw: `number`, roll: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4`` | Builds a rotation matrix from pitch, yaw and roll. The resulting matrix is stored in parameter matrix and returns. |
-| `cc.math.Matrix4.createByQuaternion(quaternion: `cc.math.Quaternion`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4`` | Builds a matrix by a quaternion. |
-| `cc.math.Matrix4.createByRotationTranslation(rotation: `cc.math.Matrix3`, translation: `cc.math.Vec3`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4`` | Build a 4x4 OpenGL transformation matrix using a 3x3 rotation matrix, and a 3d vector representing a translation. |
-| `cc.math.Matrix4.createByRotationX(radians: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4`` | Builds an X-axis rotation matrix and stores it in matrix, returns matrix, if matrix is null, create a new matrix |
-| `cc.math.Matrix4.createByRotationY(radians: `number`, matrix?: `cc.math.Matrix4`) → `*`` | Builds a rotation matrix using the rotation around the Y-axis, The result is stored in matrix, matrix is returned. |
-| `cc.math.Matrix4.createByRotationZ(radians: `number`, matrix: `cc.math.Matrix4`) → `cc.math.Matrix4`` | Builds a rotation matrix around the Z-axis. The resulting matrix is stored in matrix. matrix is returned. |
-| `cc.math.Matrix4.createByScale(x: `number`, y: `number`, z: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4`` | Builds a scaling matrix |
-| `cc.math.Matrix4.createByTranslation(x: `number`, y: `number`, z: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4`` | Builds a translation matrix. |
-| `cc.math.Matrix4.createOrthographicProjection(left: `number`, right: `number`, bottom: `number`, top: `number`, nearVal: `number`, farVal: `number`) → `cc.math.Matrix4`` | Creates an orthographic projection matrix like glOrtho |
-| `cc.math.Matrix4.createPerspectiveProjection(fovY: `number`, aspect: `number`, zNear: `number`, zFar: `number`) → `cc.math.Matrix4 \| Null`` | Creates a perspective projection matrix in the same way as gluPerspective |
-| `cc.math.Plane() → `any`` | — |
-| `cc.math.Plane.fromPointNormal() → `any`` | — |
-| `cc.math.Plane.fromPoints() → `any`` | — |
-| `cc.math.Quaternion.rotationBetweenVec3(vec1: `cc.math.Vec3`, vec2: `cc.math.Vec3`, fallback: `cc.math.Vec3`) → `cc.math.Quaternion`` | — |
-| `cc.math.Quaternion.rotationMatrix() → `*`` | Creates a quaternion from a rotation matrix |
-| `cc.math.Quaternion.rotationYawPitchRoll() → `cc.math.Quaternion`` | Create a quaternion from yaw, pitch and roll |
-| `cc.math.Ray2() → `any`` | — |
-| `cc.math.Vec2() → `any`` | — |
-| `cc.math.Vec2.add() → `any`` | — |
-| `cc.math.Vec2.scale() → `any`` | — |
-| `cc.math.Vec2.subtract() → `any`` | — |
-| `cc.math.Vec3.zero() → `any`` | — |
-| `cc.math.Vec4() → `any`` | — |
-| `cc.math.Vec4.transformArray() → `any`` | — |
-| `cc.math.almostEqual() → `any`` | — |
-| `cc.math.square(s: `number`) → `any`` | Returns the square of s (e.g. s\*s) |
-| `cc.math.vec3() → `any`` | — |
+| cc.getMat4MultiplyValue() → `any` | — |
+| cc.getMat4MultiplyValueSIMD() → `any` | — |
+| cc.km_mat4_stack_pop() → `any` | — |
+| cc.km_mat4_stack_push() → `any` | — |
+| cc.km_mat4_stack_release() → `any` | — |
+| cc.kmGLFreeAll() → `any` | — |
+| cc.kmGLGetMatrix() → `any` | — |
+| cc.kmGLLoadIdentity() → `any` | — |
+| cc.kmGLLoadMatrix() → `any` | — |
+| cc.kmGLMatrixMode() → `any` | — |
+| cc.kmGLMultMatrix() → `any` | — |
+| cc.kmGLPopMatrix() → `any` | — |
+| cc.kmGLPushMatrix() → `any` | — |
+| cc.kmGLPushMatrixWitMat4() → `any` | — |
+| cc.kmGLRotatef() → `any` | — |
+| cc.kmGLScalef() → `any` | — |
+| cc.kmGLTranslatef() → `any` | — |
+| cc.kmMat4Assign() → `any` | Assigns the value of pIn to pOut |
+| cc.kmMat4AssignSIMD() → `any` | — |
+| cc.kmMat4Identity() → `Returns` | Sets pOut to an identity matrix returns pOut |
+| cc.kmMat4Inverse() → `Returns` | Calculates the inverse of pM and stores the result in pOut. |
+| cc.kmMat4InverseSIMD() → `any` | — |
+| cc.kmMat4LookAt() → `any` | Builds a translation matrix in the same way as gluLookAt() |
+| cc.kmMat4LookAtSIMD() → `any` | — |
+| cc.kmMat4Multiply() → `any` | Multiplies pM1 with pM2, stores the result in pOut, returns pOut |
+| cc.kmMat4MultiplySIMD() → `any` | — |
+| cc.kmMat4OrthographicProjection() → `any` | Creates an orthographic projection matrix like glOrtho |
+| cc.kmMat4PerspectiveProjection() → `any` | Creates a perspective projection matrix in the |
+| cc.kmMat4RotationAxisAngle() → `any` | Build a rotation matrix from an axis and an angle. Result is stored in pOut. |
+| cc.kmMat4Translation() → `any` | Builds a translation matrix. All other elements in the matrix |
+| cc.lazyInitialize() → `any` | — |
+| cc.math.AABB() → `any` | A structure that represents an axis-aligned bounding box. |
+| cc.math.AABB.assign() → `any` | Assigns pIn to pOut, returns pOut. |
+| cc.math.AABB.containsPoint() → `any` | Returns true if point is in the specified AABB, returns |
+| cc.math.almostEqual() → `any` | — |
+| cc.math.Matrix3.createByQuaternion() → `any` | — |
+| cc.math.Matrix3.createByRotation() → `any` | — |
+| cc.math.Matrix3.createByRotationX() → `any` | — |
+| cc.math.Matrix3.createByRotationY() → `any` | — |
+| cc.math.Matrix3.createByRotationZ() → `any` | — |
+| cc.math.Matrix3.createByScale() → `any` | — |
+| cc.math.Matrix3.createByTranslation() → `any` | — |
+| cc.math.Matrix3.rotationAxisAngle() → `any` | — |
+| cc.math.Matrix4._gaussj() → `any` | — |
+| cc.math.Matrix4.createByAxisAndAngle(axis: `cc.math.Vec3`, radians: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4` | Build a rotation matrix from an axis and an angle. |
+| cc.math.Matrix4.createByPitchYawRoll(pitch: `number`, yaw: `number`, roll: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4` | Builds a rotation matrix from pitch, yaw and roll. The resulting matrix is stored in parameter matrix and returns. |
+| cc.math.Matrix4.createByQuaternion(quaternion: `cc.math.Quaternion`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4` | Builds a matrix by a quaternion. |
+| cc.math.Matrix4.createByRotationTranslation(rotation: `cc.math.Matrix3`, translation: `cc.math.Vec3`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4` | Build a 4x4 OpenGL transformation matrix using a 3x3 rotation matrix, and a 3d vector representing a translation. |
+| cc.math.Matrix4.createByRotationX(radians: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4` | Builds an X-axis rotation matrix and stores it in matrix, returns matrix, if matrix is null, create a new matrix |
+| cc.math.Matrix4.createByRotationY(radians: `number`, matrix?: `cc.math.Matrix4`) → `*` | Builds a rotation matrix using the rotation around the Y-axis, The result is stored in matrix, matrix is returned. |
+| cc.math.Matrix4.createByRotationZ(radians: `number`, matrix: `cc.math.Matrix4`) → `cc.math.Matrix4` | Builds a rotation matrix around the Z-axis. The resulting matrix is stored in matrix. matrix is returned. |
+| cc.math.Matrix4.createByScale(x: `number`, y: `number`, z: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4` | Builds a scaling matrix |
+| cc.math.Matrix4.createByTranslation(x: `number`, y: `number`, z: `number`, matrix?: `cc.math.Matrix4`) → `cc.math.Matrix4` | Builds a translation matrix. |
+| cc.math.Matrix4.createOrthographicProjection(left: `number`, right: `number`, bottom: `number`, top: `number`, nearVal: `number`, farVal: `number`) → `cc.math.Matrix4` | Creates an orthographic projection matrix like glOrtho |
+| cc.math.Matrix4.createPerspectiveProjection(fovY: `number`, aspect: `number`, zNear: `number`, zFar: `number`) → `cc.math.Matrix4 \| Null` | Creates a perspective projection matrix in the same way as gluPerspective |
+| cc.math.Plane() → `any` | — |
+| cc.math.Plane.fromPointNormal() → `any` | — |
+| cc.math.Plane.fromPoints() → `any` | — |
+| cc.math.Quaternion.rotationBetweenVec3(vec1: `cc.math.Vec3`, vec2: `cc.math.Vec3`, fallback: `cc.math.Vec3`) → `cc.math.Quaternion` | — |
+| cc.math.Quaternion.rotationMatrix() → `*` | Creates a quaternion from a rotation matrix |
+| cc.math.Quaternion.rotationYawPitchRoll() → `cc.math.Quaternion` | Create a quaternion from yaw, pitch and roll |
+| cc.math.Ray2() → `any` | — |
+| cc.math.square(s: `number`) → `any` | Returns the square of s (e.g. s\*s) |
+| cc.math.Vec2() → `any` | — |
+| cc.math.Vec2.add() → `any` | — |
+| cc.math.Vec2.scale() → `any` | — |
+| cc.math.Vec2.subtract() → `any` | — |
+| cc.math.vec3() → `any` | — |
+| cc.math.Vec3.zero() → `any` | — |
+| cc.math.Vec4() → `any` | — |
+| cc.math.Vec4.transformArray() → `any` | — |
 
 ## 常量与变量
 

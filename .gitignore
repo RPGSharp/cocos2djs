@@ -6,3 +6,5 @@ build
 package
 docs/.vitepress/cache
 docs/.vitepress/dist
+scripts/.model-stats.json
+/cocos2d.js

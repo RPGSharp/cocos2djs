@@ -50,24 +50,25 @@
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.Dialog._clearDialog() → `any`` | — |
-| `cc.Dialog._initData() → `any`` | — |
-| `cc.Dialog.setConfig() → `any`` | — |
-| `cc.Dialog.setUseDefaultSource() → `any`` | — |
-| `cc.Dialog.show() → `any`` | — |
-| `cc.LoaderLayer._initData() → `any`` | — |
-| `cc.LoaderLayer.preload() → `any`` | — |
-| `cc.LoaderLayer.setConfig() → `any`` | — |
-| `cc.LoaderLayer.setUseDefaultSource() → `any`` | — |
-| `cc._NetworkErrorDialog() → `any`` | — |
-| `cc._NetworkErrorDialog._setConfig() → `any`` | — |
-| `cc._NetworkErrorDialog._show() → `any`` | — |
-| `cc.runtime.setOption() → `any`` | — |
+| cc._NetworkErrorDialog() → `any` | — |
+| cc._NetworkErrorDialog._setConfig() → `any` | — |
+| cc._NetworkErrorDialog._show() → `any` | — |
+| cc.Dialog._clearDialog() → `any` | — |
+| cc.Dialog._initData() → `any` | — |
+| cc.Dialog.setConfig() → `any` | — |
+| cc.Dialog.setUseDefaultSource() → `any` | — |
+| cc.Dialog.show() → `any` | — |
+| cc.LoaderLayer._initData() → `any` | — |
+| cc.LoaderLayer.preload() → `any` | — |
+| cc.LoaderLayer.setConfig() → `any` | — |
+| cc.LoaderLayer.setUseDefaultSource() → `any` | — |
+| cc.runtime.setOption() → `any` | — |
 
 ## 常量与变量
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
+| `cc._NetworkErrorDialog._config` | `any` | — |
 | `cc.Dialog._defaultConfig` | `any` | — |
 | `cc.Dialog._dialog` | `cc.Dialog` | — |
 | `cc.Dialog._useDefaultSource` | `boolean` | — |
@@ -75,7 +76,6 @@
 | `cc.LoaderLayer._isDefaultProgress` | `boolean` | — |
 | `cc.LoaderLayer._useDefaultSource` | `boolean` | — |
 | `cc.LoaderLayer.groups` | `any` | — |
-| `cc._NetworkErrorDialog._config` | `any` | — |
 | `cc.network` | `{} \| * \| cc.network` | network status constants used by the loader layer |
 | `cc.network.preloadstatus` | `any` | — |
 | `cc.network.type` | `any` | — |

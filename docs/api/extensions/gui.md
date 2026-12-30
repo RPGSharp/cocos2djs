@@ -378,9 +378,9 @@ ControlStepper: Stepper ui component.
 | --- | --- |
 | continuous: `boolean` | Indicate whether the stepper value is continuous |
 | maxValue: `number` | The maximum value of the stepper control |
-| minValue: `number` | The minimum value of the stepper control |
 | minusLabel: `cc.LabelTTF` | The label for minus button of the stepper control |
 | minusSprite: `cc.Sprite` | The sprite for minus button of the stepper control |
+| minValue: `number` | The minimum value of the stepper control |
 | plusLabel: `any` | — |
 | plusSLabel: `cc.LabelTTF` | The label for plus button of the stepper control |
 | plusSprite: `cc.Sprite` | The sprite for plus button of the stepper control |
@@ -786,29 +786,29 @@ Sole purpose of this delegate is to single touch event in this version.
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.Control.create() → `any`` | — |
-| `cc.ControlButton.create() → `ControlButton`` | — |
-| `cc.ControlColourPicker.create() → `ControlColourPicker`` | — |
-| `cc.ControlHuePicker.create() → `ControlHuePicker`` | — |
-| `cc.ControlPotentiometer.create() → `ControlPotentiometer`` | — |
-| `cc.ControlSaturationBrightnessPicker.create(target: `cc.Node`, pos: `cc.Point`) → `ControlSaturationBrightnessPicker`` | Creates a cc.ControlSaturationBrightnessPicker |
-| `cc.ControlSlider.create() → `any`` | Creates a slider with a given background sprite and a progress bar and a |
-| `cc.ControlStepper.create(minusSprite: `cc.Sprite`, plusSprite: `cc.Sprite`) → `ControlStepper`` | Creates a cc.ControlStepper |
-| `cc.ControlSwitch.create() → `any`` | Creates a switch with a mask sprite, on/off sprites for on/off states and a thumb sprite. |
-| `cc.ControlUtils.CCRectUnion() → `any`` | — |
-| `cc.ControlUtils.HSVfromRGB() → `any`` | — |
-| `cc.ControlUtils.RGBfromHSV() → `any`` | — |
-| `cc.ControlUtils.addSpriteToTargetWithPosAndAnchor() → `any`` | — |
-| `cc.HSV() → `any`` | — |
-| `cc.MenuPassive.create() → `any`` | creates an empty CCMenu |
-| `cc.MenuPassive.createWithItem() → `any`` | creates a CCMenu with it's item, then use addChild() to add |
-| `cc.ScrollView.CanvasRenderCmd() → `any`` | — |
-| `cc.ScrollView.WebGLRenderCmd() → `any`` | — |
-| `cc.ScrollView.create(size: `cc.Size`, container: `cc.Node`) → `cc.ScrollView`` | Returns an autoreleased scroll view object. |
-| `cc.Spacer.horizontalSpacer() → `any`` | — |
-| `cc.Spacer.verticalSpacer() → `any`` | — |
-| `cc.TableView.create(dataSource: `cc.TableViewDataSource`, size: `cc.Size`, container?: `cc.Node`) → `cc.TableView`` | An initialized table view object |
-| `cc.convertDistanceFromPointToInch() → `any`` | — |
+| cc.Control.create() → `any` | — |
+| cc.ControlButton.create() → `ControlButton` | — |
+| cc.ControlColourPicker.create() → `ControlColourPicker` | — |
+| cc.ControlHuePicker.create() → `ControlHuePicker` | — |
+| cc.ControlPotentiometer.create() → `ControlPotentiometer` | — |
+| cc.ControlSaturationBrightnessPicker.create(target: `cc.Node`, pos: `cc.Point`) → `ControlSaturationBrightnessPicker` | Creates a cc.ControlSaturationBrightnessPicker |
+| cc.ControlSlider.create() → `any` | Creates a slider with a given background sprite and a progress bar and a |
+| cc.ControlStepper.create(minusSprite: `cc.Sprite`, plusSprite: `cc.Sprite`) → `ControlStepper` | Creates a cc.ControlStepper |
+| cc.ControlSwitch.create() → `any` | Creates a switch with a mask sprite, on/off sprites for on/off states and a thumb sprite. |
+| cc.ControlUtils.addSpriteToTargetWithPosAndAnchor() → `any` | — |
+| cc.ControlUtils.CCRectUnion() → `any` | — |
+| cc.ControlUtils.HSVfromRGB() → `any` | — |
+| cc.ControlUtils.RGBfromHSV() → `any` | — |
+| cc.convertDistanceFromPointToInch() → `any` | — |
+| cc.HSV() → `any` | — |
+| cc.MenuPassive.create() → `any` | creates an empty CCMenu |
+| cc.MenuPassive.createWithItem() → `any` | creates a CCMenu with it's item, then use addChild() to add |
+| cc.ScrollView.CanvasRenderCmd() → `any` | — |
+| cc.ScrollView.create(size: `cc.Size`, container: `cc.Node`) → `cc.ScrollView` | Returns an autoreleased scroll view object. |
+| cc.ScrollView.WebGLRenderCmd() → `any` | — |
+| cc.Spacer.horizontalSpacer() → `any` | — |
+| cc.Spacer.verticalSpacer() → `any` | — |
+| cc.TableView.create(dataSource: `cc.TableViewDataSource`, size: `cc.Size`, container?: `cc.Node`) → `cc.TableView` | An initialized table view object |
 
 ## 常量与变量
 

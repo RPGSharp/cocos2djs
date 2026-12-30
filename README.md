@@ -24,6 +24,7 @@ A Web-only 2D game engine project based on Cocos2d-html5. It targets browsers ex
         external/        Third-party libraries
     @types/              TypeScript declarations (1:1 with src/)
     docs/                VitePress documentation (API in docs/api/)
+    scripts/             Build, generation and integrity-check scripts
     licenses/            Third-party license files
     LICENSE              MIT license for cocos2djs
 
@@ -37,6 +38,15 @@ Documentation is built with VitePress and deployed by GitHub Actions on pushes t
     npm run docs:dev      # local dev server
     npm run docs:build    # static site in docs/.vitepress/dist
     npm run docs:preview  # preview built site
+
+## Build and Generation Scripts
+
+    npm run build         # bundle engine into cocos2d.js (optional modules: node scripts/build-cocos2d.mjs cocos2d ccui)
+    npm run check         # verify src/@types 1:1 mapping, module references and JS syntax
+    npm run types:gen     # regenerate @types/ from src/ JSDoc
+    npm run docs:api      # regenerate docs/api/ from the source model
+
+`cocos2d.js` and `scripts/.model-stats.json` are generated artifacts and ignored by Git.
 
 ## Running
 

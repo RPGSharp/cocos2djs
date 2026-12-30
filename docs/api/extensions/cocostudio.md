@@ -8,8 +8,10 @@
 | --- | --- | --- |
 | [cc.Component](#cccomponent) | `cc.Class` | The base class of component in CocoStudio |
 | [cc.ComponentContainer](#cccomponentcontainer) | `cc.Class` | The component container for Cocostudio, it has some components. |
+| [ccs._parser](#ccs_parser) | `cc.Class` | — |
 | [ccs.ActionFadeFrame](#ccsactionfadeframe) | `ccs.ActionFrame` | The Cocostudio's fade action frame. |
 | [ccs.ActionFrame](#ccsactionframe) | `ccs.Class` | The action frame of Cocostudio. It's the base class of ccs.ActionMoveFrame, ccs.ActionScaleFrame etc. |
+| [ccs.actionManager](#ccsactionmanager) | `—` | Base singleton object for ccs.ActionManager. |
 | [ccs.ActionMoveFrame](#ccsactionmoveframe) | `ccs.ActionFrame` | The Cocostudio's move action frame. |
 | [ccs.ActionNode](#ccsactionnode) | `ccs.Class` | The Cocostudio's action node, it contains action target, action frame list and current frame index. it can be play action by calling playAciton. |
 | [ccs.ActionObject](#ccsactionobject) | `ccs.Class` | The Cocostudio's action object. |
@@ -25,6 +27,7 @@
 | [ccs.Armature](#ccsarmature) | `ccs.Node` | The main class of Armature, it plays armature animation, manages and updates bones' state. |
 | [ccs.ArmatureAnimation](#ccsarmatureanimation) | `ccs.ProcessBase` | The Animation class for Armature, it plays armature animation, and controls speed scale and manages animation frame. |
 | [ccs.ArmatureData](#ccsarmaturedata) | `ccs.Class` | — |
+| [ccs.armatureDataManager](#ccsarmaturedatamanager) | `—` | ccs.armatureDataManager is a singleton object which format and manage armature configuration and armature animation |
 | [ccs.ArmatureDisplayData](#ccsarmaturedisplaydata) | `ccs.DisplayData` | The armature display data class |
 | [ccs.ArmatureMovementDispatcher](#ccsarmaturemovementdispatcher) | `ccs.Class` | The armature movement dispatcher for trigger manager. |
 | [ccs.BaseData](#ccsbasedata) | `ccs.Class` | — |
@@ -46,6 +49,7 @@
 | [ccs.ComRender](#ccscomrender) | `ccs.Component` | The render component for Cocostudio. |
 | [ccs.ContourData](#ccscontourdata) | `—` | The Contour data information of Cocos Armature. |
 | [ccs.ContourVertex2](#ccscontourvertex2) | `—` | contour vertex |
+| [ccs.dataReaderHelper](#ccsdatareaderhelper) | `—` | ccs.dataReaderHelper is a singleton object for reading CocoStudio data |
 | [ccs.DecorativeDisplay](#ccsdecorativedisplay) | `ccs.Class` | Decorative a display node for Cocos Armature |
 | [ccs.DisplayData](#ccsdisplaydata) | `ccs.Class` | The class use for save display data. |
 | [ccs.DisplayManager](#ccsdisplaymanager) | `cc.Class` | The display manager for CocoStudio Armature bone. |
@@ -57,6 +61,7 @@
 | [ccs.MovementBoneData](#ccsmovementbonedata) | `ccs.Class` | MovementBoneData saved the name, delay, frame list of Bone's movement. |
 | [ccs.MovementData](#ccsmovementdata) | `—` | The movement data information of Cocos Armature. |
 | [ccs.MovementEvent](#ccsmovementevent) | `—` | The movement event class for Armature. |
+| [ccs.objectFactory](#ccsobjectfactory) | `—` | The singleton object that creating object factory, it creates object with class name, and manager the type mapping. |
 | [ccs.ParticleDisplayData](#ccsparticledisplaydata) | `ccs.DisplayData` | The particle display data class. |
 | [ccs.PositionFrame](#ccspositionframe) | `ccs.Frame` | Position frame |
 | [ccs.ProcessBase](#ccsprocessbase) | `ccs.Class` | The Base Process class for Cocostudio. |
@@ -68,23 +73,18 @@
 | [ccs.SkewFrame](#ccsskewframe) | `ccs.Frame` | Skew frame |
 | [ccs.Skin](#ccsskin) | `ccs.Sprite` | ccs.Bone uses ccs.Skin to displays on screen. |
 | [ccs.SpriteDisplayData](#ccsspritedisplaydata) | `ccs.DisplayData` | The sprite display data class. |
-| [ccs.TInfo](#ccstinfo) | `ccs.Class` | — |
+| [ccs.spriteFrameCacheHelper](#ccsspriteframecachehelper) | `—` | ccs.spriteFrameCacheHelper is a singleton object, it's a sprite frame cache helper |
 | [ccs.TextureData](#ccstexturedata) | `—` | The texture data information of Cocos Armature |
 | [ccs.TextureFrame](#ccstextureframe) | `ccs.Frame` | Texture frame |
 | [ccs.Timeline](#ccstimeline) | `ccs.Class` | timeline object |
+| [ccs.TInfo](#ccstinfo) | `ccs.Class` | — |
 | [ccs.TransformHelp](#ccstransformhelp) | `ccs.Class` | — |
+| [ccs.triggerManager](#ccstriggermanager) | `—` | The trigger manager of Cocostudio |
 | [ccs.TriggerObj](#ccstriggerobj) | `ccs.Class` | The trigger object of Cocostudio. |
 | [ccs.Tween](#ccstween) | `ccs.ProcessBase` | The tween class for Armature. |
 | [ccs.TweenFunction](#ccstweenfunction) | `ccs.Class` | — |
 | [ccs.VisibleFrame](#ccsvisibleframe) | `ccs.Frame` | Visible frame |
 | [ccs.ZOrderFrame](#ccszorderframe) | `ccs.Frame` | zOrder frame |
-| [ccs._parser](#ccs_parser) | `cc.Class` | — |
-| [ccs.actionManager](#ccsactionmanager) | `—` | Base singleton object for ccs.ActionManager. |
-| [ccs.armatureDataManager](#ccsarmaturedatamanager) | `—` | ccs.armatureDataManager is a singleton object which format and manage armature configuration and armature animation |
-| [ccs.dataReaderHelper](#ccsdatareaderhelper) | `—` | ccs.dataReaderHelper is a singleton object for reading CocoStudio data |
-| [ccs.objectFactory](#ccsobjectfactory) | `—` | The singleton object that creating object factory, it creates object with class name, and manager the type mapping. |
-| [ccs.spriteFrameCacheHelper](#ccsspriteframecachehelper) | `—` | ccs.spriteFrameCacheHelper is a singleton object, it's a sprite frame cache helper |
-| [ccs.triggerManager](#ccstriggermanager) | `—` | The trigger manager of Cocostudio |
 
 ## `cc.Component`
 
@@ -131,6 +131,25 @@ The component container for Cocostudio, it has some components.
 | removeAll() → `any` | Removes all components of container. |
 | visit(delta: `number`) → `any` | Visit callback by director. it calls every frame. |
 
+## `ccs._parser`
+
+> 继承自 `cc.Class` · 定义于 `src/extensions/cocostudio/loader/load.js`
+
+**构造函数**：new ccs._parser()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| ctor() → `any` | — |
+| deferred(json: `any`, resourcePath: `any`, node: `any`, file: `any`) → `any` | — |
+| getClass(json: `any`) → `any` | — |
+| getNodeJson(json: `any`) → `any` | — |
+| parse(file: `any`, json: `any`, resourcePath: `any`) → `any` | — |
+| parseNode(json: `any`, resourcePath: `any`) → `any` | — |
+| pretreatment(json: `any`, resourcePath: `any`, file: `any`) → `any` | — |
+| registerParser(widget: `any`, parse: `any`) → `any` | — |
+
 ## `ccs.ActionFadeFrame`
 
 The Cocostudio's fade action frame.
@@ -173,6 +192,23 @@ The action frame of Cocostudio. It's the base class of ccs.ActionMoveFrame, ccs.
 | getAction(duration: `number`, srcFrame: `ccs.ActionFrame`) → `null` | Returns the action of ActionFrame. its subClass need override it. |
 | setEasingParameter(parameter: `any[]`) → `any` | Sets the easing parameter to action frame. |
 | setEasingType(easingType: `number`) → `any` | Sets the easing type to ccs.ActionFrame |
+
+## `ccs.actionManager`
+
+Base singleton object for ccs.ActionManager.
+
+> 定义于 `src/extensions/cocostudio/action/CCActionManager.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| clear() → `any` | Clear data: Release all actions. |
+| getActionByName(jsonName: `string`, actionName: `string`) → `ccs.ActionObject` | Gets an actionObject with a name. |
+| initWithDictionary(jsonName: `string`, dic: `any`, root: `any`) → `any` | Init properties with json dictionary |
+| playActionByName(jsonName: `string`, actionName: `string`, fun: `cc.CallFunc`) → `any` | Play an Action with a name. |
+| releaseActions() → `any` | Release all actions. |
+| stopActionByName(jsonName: `string`, actionName: `string`) → `any` | Stop an Action with a name. |
 
 ## `ccs.ActionMoveFrame`
 
@@ -314,8 +350,8 @@ ActionTimeline
 | getDuration() → `number` | Get current animation duration. |
 | getEndFrame() → `number` | End frame of this action. |
 | getStartFrame() → `number` | Start frame index of this action |
-| getTimeSpeed() → `number` | Get current animation speed. |
 | getTimelines() → `array \| null` | Gets the timeline list |
+| getTimeSpeed() → `number` | Get current animation speed. |
 | gotoFrameAndPause(startIndex: `startIndex`) → `any` | Goto the specified frame index, and pause at this index. |
 | gotoFrameAndPlay(startIndex: `startIndex`, endIndex: `[endIndex=]`, currentFrameIndex: `[currentFrameIndex=]`, loop: `[loop=]`) → `any` | Goto the specified frame index, and start playing from this index. |
 | init() → `any` | — |
@@ -580,6 +616,37 @@ The Animation class for Armature, it plays armature animation, and controls spee
 | getBoneData(boneName: `string`) → `ccs.BoneData` | Gets bone data by bone name |
 | getBoneDataDic() → `any` | Gets bone data dictionary |
 | init() → `boolean` | Initializes a ccs.ArmatureData |
+
+## `ccs.armatureDataManager`
+
+ccs.armatureDataManager is a singleton object which format and manage armature configuration and armature animation
+
+> 定义于 `src/extensions/cocostudio/armature/utils/CCArmatureDataManager.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| addAnimationData(id: `string`, animationData: `ccs.AnimationData`, configFilePath: `any`) → `any` | Adds animation data to armature data manager. |
+| addArmatureData(id: `string`, armatureData: `ccs.ArmatureData`, configFilePath: `any`) → `any` | Adds armature data |
+| addArmatureFileInfo(/*imagePath: `string`, plistPath: `string`, configFilePath*/: `string`) → `any` | Adds ArmatureFileInfo, it is managed by CCArmatureDataManager. |
+| addArmatureFileInfoAsync(/*imagePath: `string`, plistPath: `string`, configFilePath: `string`, selector: `Function`, target*/: `any`) → `any` | Adds ArmatureFileInfo, it is managed by CCArmatureDataManager. |
+| addRelativeData(configFilePath: `string`) → `any` | Adds RelativeData of Armature data manager. |
+| addSpriteFrameFromFile(plistPath: `string`, imagePath: `string`, configFilePath: `string`) → `any` | Add sprite frame to CCSpriteFrameCache, it will save display name and it's relative image name |
+| addTextureData(id: `string`, textureData: `ccs.TextureData`, configFilePath: `any`) → `any` | Adds texture data to Armature data manager. |
+| clear() → `any` | Clear data |
+| getAnimationData(id: `string`) → `ccs.AnimationData` | Gets animationData by id |
+| getAnimationDatas() → `any` | Returns animation data of Armature data manager. |
+| getArmatureData(id: `string`) → `ccs.ArmatureData` | Gets armatureData by id |
+| getArmatureDatas() → `any` | Returns armature Data of Armature data manager. |
+| getRelativeData(configFilePath: `string`) → `ccs.RelativeData` | Gets RelativeData of Armature data manager. |
+| getTextureData(id: `string`) → `ccs.TextureData` | Gets textureData by id |
+| getTextureDatas() → `any` | Returns texture data of Armature data manager. |
+| isAutoLoadSpriteFile() → `boolean` | Returns whether or not need auto load sprite file |
+| removeAnimationData(id: `string`) → `any` | Removes animation data |
+| removeArmatureData(id: `string`) → `any` | Removes armature data from armature data manager. |
+| removeArmatureFileInfo(configFilePath: `string`) → `any` | Removes armature cache data by configFilePath |
+| removeTextureData(id: `string`) → `any` | Removes texture data by id |
 
 ## `ccs.ArmatureDisplayData`
 
@@ -1118,6 +1185,46 @@ contour vertex
 | x: `any` | — |
 | y: `any` | — |
 
+## `ccs.dataReaderHelper`
+
+ccs.dataReaderHelper is a singleton object for reading CocoStudio data
+
+> 定义于 `src/extensions/cocostudio/armature/utils/CCDataReaderHelper.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| addDataFromCache(skeleton: `any`, dataInfo: `ccs.DataInfo`) → `any` | Translate XML export from Dragon Bone flash tool to data, and save them. When you add a new xml, the data already saved will be keeped. |
+| addDataFromFile(filePath: `string`) → `any` | Add armature data from file. |
+| addDataFromFileAsync(imagePath: `string`, plistPath: `string`, filePath: `string`, selector: `function`, target?: `any`) → `any` | Adds data from file with Async. |
+| addDataFromJson(filePath: `string`, dataInfo: `ccs.DataInfo`) → `any` | Adds json armature data to armature data manager. |
+| addDataFromJsonCache(dic: `any`, dataInfo: `ccs.DataInfo`) → `any` | Adds json armature data to armature data manager. |
+| addDataFromXML(xml: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `any` | Adds xml armature data to armature data manager. |
+| clear() → `any` | — |
+| decodeAnimation(animationXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.AnimationData` | Decodes xml animation data. |
+| decodeAnimationFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.AnimationData` | Decodes animation json data. |
+| decodeArmature(armatureXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.ArmatureData` | decode xml armature data. |
+| decodeArmatureFromJSON(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.ArmatureData` | decode json armature data. |
+| decodeBone(boneXML: `XMLDocument`, parentXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.BoneData` | decode xml bone data. |
+| decodeBoneDisplay(displayXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.DisplayData` | decode xml display data of bone |
+| decodeBoneDisplayFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.DisplayData` | Decodes json display data of bone. |
+| decodeBoneFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.BoneData` | decode json bone data. |
+| decodeContour(contourXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.ContourData` | Decodes xml data of contour. |
+| decodeContourFromJson(json: `any`) → `ccs.ContourData` | Decodes json data of contour. |
+| decodeFrame(frameXML: `XMLDocument`, parentFrameXml: `XMLDocument`, boneData: `ccs.BoneData`, dataInfo: `ccs.DataInfo`) → `ccs.FrameData` | Decodes xml data of frame. |
+| decodeFrameFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.FrameData` | Decodes json data of frame. |
+| decodeMovement(movementXML: `XMLDocument`, armatureData: `ccs.ArmatureData`, dataInfo: `ccs.DataInfo`) → `ccs.MovementData` | Decodes xml movement data. |
+| decodeMovementBone(movBoneXml: `XMLDocument`, parentXml: `XMLDocument`, boneData: `ccs.BoneData`, dataInfo: `ccs.DataInfo`) → `ccs.MovementBoneData` | Decodes xml data of bone's movement. |
+| decodeMovementBoneFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.MovementBoneData` | Decodes json data of bone's movement. |
+| decodeMovementFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.MovementData` | Decodes json movement data. |
+| decodeNodeFromJson(node: `any`, json: `any`, dataInfo: `any`) → `any` | Decodes json data of node. |
+| decodeTexture(textureXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.TextureData` | Decodes xml data of texture |
+| decodeTextureFromJson(json: `any`) → `ccs.TextureData` | Decodes json data of Texture. |
+| getPositionReadScale() → `any` | — |
+| removeConfigFile(configFile: `string`) → `any` | Removes config file from config file list. |
+| setPositionReadScale(scale: `any`) → `any` | — |
+
 ## `ccs.DecorativeDisplay`
 
 Decorative a display node for Cocos Armature
@@ -1393,6 +1500,21 @@ The movement event class for Armature.
 | movementID: `string` | The ID of movement. |
 | movementType: `number` | The type of movement. |
 
+## `ccs.objectFactory`
+
+The singleton object that creating object factory, it creates object with class name, and manager the type mapping.
+
+> 定义于 `src/extensions/cocostudio/trigger/ObjectFactory.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| createGUI(name: `string`) → `ccui.Widget \| null` | Creates ccui widget object. |
+| createObject(className: `string`) → `*` | Creates object with class name. if the the class name without register in type map, it returns null. |
+| registerType(t: `ccs.TInfo`) → `any` | Registers class type in type map. |
+| removeAll() → `any` | — |
+
 ## `ccs.ParticleDisplayData`
 
 The particle display data class.
@@ -1640,17 +1762,19 @@ The sprite display data class.
 | copy(displayData?: `any`) → `any` | copy data |
 | ctor() → `any` | Construction of ccs.SpriteDisplayData |
 
-## `ccs.TInfo`
+## `ccs.spriteFrameCacheHelper`
 
-> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/trigger/ObjectFactory.js`
+ccs.spriteFrameCacheHelper is a singleton object, it's a sprite frame cache helper
 
-**构造函数**：new ccs.TInfo()
+> 定义于 `src/extensions/cocostudio/armature/utils/CCSpriteFrameCacheHelper.js`
 
 **方法**
 
 | 签名 | 说明 |
 | --- | --- |
-| ctor(c: `any`, f: `any`) → `any` | — |
+| addSpriteFrameFromFile(plistPath: `any`, imagePath: `any`) → `any` | Adds sprite frame from file |
+| clear() → `any` | Clear the sprite frame cache's data. |
+| getTextureAtlasWithTexture(texture: `any`) → `*` | Returns texture atlas with texture. |
 
 ## `ccs.TextureData`
 
@@ -1723,11 +1847,47 @@ timeline object
 | setActionTimeline(action: `ccs.ActionTimeline`) → `any` | Set the action timeline |
 | setNode(node: `cc.Node`) → `any` | Set the node |
 
+## `ccs.TInfo`
+
+> 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/trigger/ObjectFactory.js`
+
+**构造函数**：new ccs.TInfo()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| ctor(c: `any`, f: `any`) → `any` | — |
+
 ## `ccs.TransformHelp`
 
 > 继承自 `ccs.Class` · 定义于 `src/extensions/cocostudio/armature/utils/CCTransformHelp.js`
 
 **构造函数**：new ccs.TransformHelp()
+
+## `ccs.triggerManager`
+
+The trigger manager of Cocostudio
+
+> 定义于 `src/extensions/cocostudio/trigger/TriggerMng.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| add(event: `any`, triggerObj: `any`) → `any` | Adds event and trigger object to trigger manager. |
+| addArmatureMovementCallBack(armature: `ccs.Armature`, callFunc: `function`, target: `any`) → `any` | Adds an armature movement callback to manager. |
+| get(event: `number`) → `any[]` | Returns the event triggers by event id. |
+| getTriggerObj(id: `number`) → `ccs.TriggerObj` | Returns the trigger object by id |
+| isEmpty() → `boolean` | Returns the event triggers whether is empty. |
+| parse(triggers: `any[]`) → `any` | Parses the triggers. |
+| remove(event: `*`, Obj: `*`) → `boolean` | Removes event object from trigger manager. |
+| removeAll() → `any` | Removes all event triggers from manager. |
+| removeAllArmatureMovementCallBack() → `any` | Removes all armature movement callbacks from ccs.triggerManager. |
+| removeArmatureAllMovementCallBack(armature: `ccs.Armature`) → `any` | Removes an armature's all movement callbacks. |
+| removeArmatureMovementCallBack(armature: `ccs.Armature`, target: `any`, callFunc: `function`) → `any` | Removes armature movement callback from manager. |
+| removeTriggerObj(id: `number`) → `boolean` | Removes trigger object from manager |
+| version() → `string` | Returns the version of ccs.triggerManager |
 
 ## `ccs.TriggerObj`
 
@@ -1825,280 +1985,116 @@ zOrder frame
 | onEnter(nextFrame: `ccs.Frame`) → `any` | the execution of the callback |
 | setZOrder(zorder: `number`) → `any` | Set the zOrder |
 
-## `ccs._parser`
-
-> 继承自 `cc.Class` · 定义于 `src/extensions/cocostudio/loader/load.js`
-
-**构造函数**：new ccs._parser()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| ctor() → `any` | — |
-| deferred(json: `any`, resourcePath: `any`, node: `any`, file: `any`) → `any` | — |
-| getClass(json: `any`) → `any` | — |
-| getNodeJson(json: `any`) → `any` | — |
-| parse(file: `any`, json: `any`, resourcePath: `any`) → `any` | — |
-| parseNode(json: `any`, resourcePath: `any`) → `any` | — |
-| pretreatment(json: `any`, resourcePath: `any`, file: `any`) → `any` | — |
-| registerParser(widget: `any`, parse: `any`) → `any` | — |
-
-## `ccs.actionManager`
-
-Base singleton object for ccs.ActionManager.
-
-> 定义于 `src/extensions/cocostudio/action/CCActionManager.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| clear() → `any` | Clear data: Release all actions. |
-| getActionByName(jsonName: `string`, actionName: `string`) → `ccs.ActionObject` | Gets an actionObject with a name. |
-| initWithDictionary(jsonName: `string`, dic: `any`, root: `any`) → `any` | Init properties with json dictionary |
-| playActionByName(jsonName: `string`, actionName: `string`, fun: `cc.CallFunc`) → `any` | Play an Action with a name. |
-| releaseActions() → `any` | Release all actions. |
-| stopActionByName(jsonName: `string`, actionName: `string`) → `any` | Stop an Action with a name. |
-
-## `ccs.armatureDataManager`
-
-ccs.armatureDataManager is a singleton object which format and manage armature configuration and armature animation
-
-> 定义于 `src/extensions/cocostudio/armature/utils/CCArmatureDataManager.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| addAnimationData(id: `string`, animationData: `ccs.AnimationData`, configFilePath: `any`) → `any` | Adds animation data to armature data manager. |
-| addArmatureData(id: `string`, armatureData: `ccs.ArmatureData`, configFilePath: `any`) → `any` | Adds armature data |
-| addArmatureFileInfo(/*imagePath: `string`, plistPath: `string`, configFilePath*/: `string`) → `any` | Adds ArmatureFileInfo, it is managed by CCArmatureDataManager. |
-| addArmatureFileInfoAsync(/*imagePath: `string`, plistPath: `string`, configFilePath: `string`, selector: `Function`, target*/: `any`) → `any` | Adds ArmatureFileInfo, it is managed by CCArmatureDataManager. |
-| addRelativeData(configFilePath: `string`) → `any` | Adds RelativeData of Armature data manager. |
-| addSpriteFrameFromFile(plistPath: `string`, imagePath: `string`, configFilePath: `string`) → `any` | Add sprite frame to CCSpriteFrameCache, it will save display name and it's relative image name |
-| addTextureData(id: `string`, textureData: `ccs.TextureData`, configFilePath: `any`) → `any` | Adds texture data to Armature data manager. |
-| clear() → `any` | Clear data |
-| getAnimationData(id: `string`) → `ccs.AnimationData` | Gets animationData by id |
-| getAnimationDatas() → `any` | Returns animation data of Armature data manager. |
-| getArmatureData(id: `string`) → `ccs.ArmatureData` | Gets armatureData by id |
-| getArmatureDatas() → `any` | Returns armature Data of Armature data manager. |
-| getRelativeData(configFilePath: `string`) → `ccs.RelativeData` | Gets RelativeData of Armature data manager. |
-| getTextureData(id: `string`) → `ccs.TextureData` | Gets textureData by id |
-| getTextureDatas() → `any` | Returns texture data of Armature data manager. |
-| isAutoLoadSpriteFile() → `boolean` | Returns whether or not need auto load sprite file |
-| removeAnimationData(id: `string`) → `any` | Removes animation data |
-| removeArmatureData(id: `string`) → `any` | Removes armature data from armature data manager. |
-| removeArmatureFileInfo(configFilePath: `string`) → `any` | Removes armature cache data by configFilePath |
-| removeTextureData(id: `string`) → `any` | Removes texture data by id |
-
-## `ccs.dataReaderHelper`
-
-ccs.dataReaderHelper is a singleton object for reading CocoStudio data
-
-> 定义于 `src/extensions/cocostudio/armature/utils/CCDataReaderHelper.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| addDataFromCache(skeleton: `any`, dataInfo: `ccs.DataInfo`) → `any` | Translate XML export from Dragon Bone flash tool to data, and save them. When you add a new xml, the data already saved will be keeped. |
-| addDataFromFile(filePath: `string`) → `any` | Add armature data from file. |
-| addDataFromFileAsync(imagePath: `string`, plistPath: `string`, filePath: `string`, selector: `function`, target?: `any`) → `any` | Adds data from file with Async. |
-| addDataFromJson(filePath: `string`, dataInfo: `ccs.DataInfo`) → `any` | Adds json armature data to armature data manager. |
-| addDataFromJsonCache(dic: `any`, dataInfo: `ccs.DataInfo`) → `any` | Adds json armature data to armature data manager. |
-| addDataFromXML(xml: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `any` | Adds xml armature data to armature data manager. |
-| clear() → `any` | — |
-| decodeAnimation(animationXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.AnimationData` | Decodes xml animation data. |
-| decodeAnimationFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.AnimationData` | Decodes animation json data. |
-| decodeArmature(armatureXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.ArmatureData` | decode xml armature data. |
-| decodeArmatureFromJSON(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.ArmatureData` | decode json armature data. |
-| decodeBone(boneXML: `XMLDocument`, parentXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.BoneData` | decode xml bone data. |
-| decodeBoneDisplay(displayXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.DisplayData` | decode xml display data of bone |
-| decodeBoneDisplayFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.DisplayData` | Decodes json display data of bone. |
-| decodeBoneFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.BoneData` | decode json bone data. |
-| decodeContour(contourXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.ContourData` | Decodes xml data of contour. |
-| decodeContourFromJson(json: `any`) → `ccs.ContourData` | Decodes json data of contour. |
-| decodeFrame(frameXML: `XMLDocument`, parentFrameXml: `XMLDocument`, boneData: `ccs.BoneData`, dataInfo: `ccs.DataInfo`) → `ccs.FrameData` | Decodes xml data of frame. |
-| decodeFrameFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.FrameData` | Decodes json data of frame. |
-| decodeMovement(movementXML: `XMLDocument`, armatureData: `ccs.ArmatureData`, dataInfo: `ccs.DataInfo`) → `ccs.MovementData` | Decodes xml movement data. |
-| decodeMovementBone(movBoneXml: `XMLDocument`, parentXml: `XMLDocument`, boneData: `ccs.BoneData`, dataInfo: `ccs.DataInfo`) → `ccs.MovementBoneData` | Decodes xml data of bone's movement. |
-| decodeMovementBoneFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.MovementBoneData` | Decodes json data of bone's movement. |
-| decodeMovementFromJson(json: `any`, dataInfo: `ccs.DataInfo`) → `ccs.MovementData` | Decodes json movement data. |
-| decodeNodeFromJson(node: `any`, json: `any`, dataInfo: `any`) → `any` | Decodes json data of node. |
-| decodeTexture(textureXML: `XMLDocument`, dataInfo: `ccs.DataInfo`) → `ccs.TextureData` | Decodes xml data of texture |
-| decodeTextureFromJson(json: `any`) → `ccs.TextureData` | Decodes json data of Texture. |
-| getPositionReadScale() → `any` | — |
-| removeConfigFile(configFile: `string`) → `any` | Removes config file from config file list. |
-| setPositionReadScale(scale: `any`) → `any` | — |
-
-## `ccs.objectFactory`
-
-The singleton object that creating object factory, it creates object with class name, and manager the type mapping.
-
-> 定义于 `src/extensions/cocostudio/trigger/ObjectFactory.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| createGUI(name: `string`) → `ccui.Widget \| null` | Creates ccui widget object. |
-| createObject(className: `string`) → `*` | Creates object with class name. if the the class name without register in type map, it returns null. |
-| registerType(t: `ccs.TInfo`) → `any` | Registers class type in type map. |
-| removeAll() → `any` | — |
-
-## `ccs.spriteFrameCacheHelper`
-
-ccs.spriteFrameCacheHelper is a singleton object, it's a sprite frame cache helper
-
-> 定义于 `src/extensions/cocostudio/armature/utils/CCSpriteFrameCacheHelper.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| addSpriteFrameFromFile(plistPath: `any`, imagePath: `any`) → `any` | Adds sprite frame from file |
-| clear() → `any` | Clear the sprite frame cache's data. |
-| getTextureAtlasWithTexture(texture: `any`) → `*` | Returns texture atlas with texture. |
-
-## `ccs.triggerManager`
-
-The trigger manager of Cocostudio
-
-> 定义于 `src/extensions/cocostudio/trigger/TriggerMng.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| add(event: `any`, triggerObj: `any`) → `any` | Adds event and trigger object to trigger manager. |
-| addArmatureMovementCallBack(armature: `ccs.Armature`, callFunc: `function`, target: `any`) → `any` | Adds an armature movement callback to manager. |
-| get(event: `number`) → `any[]` | Returns the event triggers by event id. |
-| getTriggerObj(id: `number`) → `ccs.TriggerObj` | Returns the trigger object by id |
-| isEmpty() → `boolean` | Returns the event triggers whether is empty. |
-| parse(triggers: `any[]`) → `any` | Parses the triggers. |
-| remove(event: `*`, Obj: `*`) → `boolean` | Removes event object from trigger manager. |
-| removeAll() → `any` | Removes all event triggers from manager. |
-| removeAllArmatureMovementCallBack() → `any` | Removes all armature movement callbacks from ccs.triggerManager. |
-| removeArmatureAllMovementCallBack(armature: `ccs.Armature`) → `any` | Removes an armature's all movement callbacks. |
-| removeArmatureMovementCallBack(armature: `ccs.Armature`, target: `any`, callFunc: `function`) → `any` | Removes armature movement callback from manager. |
-| removeTriggerObj(id: `number`) → `boolean` | Removes trigger object from manager |
-| version() → `string` | Returns the version of ccs.triggerManager |
-
 ## 全局函数
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.Component.create() → `cc.Component`` | Allocates and initializes a component. **已弃用**：since v3.0, please use new construction instead. |
-| `ccs.ActionTimeline.create() → `ccs.ActionTimeline`` | create new ActionTimeline **已弃用**：v3.0, please use new ccs.ActionTimeline() instead. |
-| `ccs.ActionTimelineData.create() → `ccs.ActionTimelineData`` | Create new ActionTimelineData. **已弃用**：v3.0, please use new ccs.ActionTimelineData() instead. |
-| `ccs.AnchorPointFrame.create() → `ccs.AnchorPointFrame`` | Create the AnchorPoint frame **已弃用**：v3.0, please use new ccs.AnchorPointFrame() instead. |
-| `ccs.AnimationInfo() → `any`` | — |
-| `ccs.Armature.CanvasRenderCmd() → `any`` | — |
-| `ccs.Armature.WebGLRenderCmd() → `any`` | — |
-| `ccs.Armature.create(name?: `string`, parentBone?: `ccs.Bone`) → `ccs.Armature`` | Allocates an armature, and use the ArmatureData named name in ArmatureDataManager to initializes the armature. **已弃用**：since v3.1, please use new construction instead |
-| `ccs.ArmatureAnimation.create() → `ccs.ArmatureAnimation`` | Allocates and initializes a ArmatureAnimation. **已弃用**：since v3.1, please use new construction instead |
-| `ccs.BatchNode.create() → `ccs.BatchNode`` | **已弃用**：since v3.1, please use new construction instead |
-| `ccs.BlendFuncFrame.create() → `any`` | — |
-| `ccs.Bone.CanvasRenderCmd() → `any`` | — |
-| `ccs.Bone.WebGLRenderCmd() → `any`` | — |
-| `ccs.Bone.create() → `ccs.Bone`` | Allocates and initializes a bone. **已弃用**：since v3.1, please use new construction instead |
-| `ccs.ColliderDetector.create() → `any`` | — |
-| `ccs.ColorFrame.create() → `ccs.ColorFrame`` | Create the Color frame **已弃用**：v3.0, please use new ccs.ColorFrame() instead. |
-| `ccs.ComAttribute.create() → `ccs.ComAttribute`` | allocates and initializes a ComAttribute. **已弃用**：since v3.0, please use new construction instead. |
-| `ccs.ComAudio.create() → `ccs.ComAudio`` | allocates and initializes a ComAudio. **已弃用**：since v3.0, please use new construction instead. |
-| `ccs.ComController.create() → `ccs.ComController`` | Allocates and initializes a ComController. **已弃用**：since v3.0, please use new construction instead. |
-| `ccs.ComExtensionData.create() → `any`` | — |
-| `ccs.ComRender.create() → `ccs.ComRender`` | allocates and initializes a ComRender. **已弃用**：since v3.0, please use new construction instead. |
-| `ccs.DataInfo() → `any`` | — |
-| `ccs.DecorativeDisplay.create() → `ccs.DecorativeDisplay`` | Allocates and initializes a decorative display. **已弃用**：since v3.1, please use new construction instead |
-| `ccs.DisplayManager.create(bone: `ccs.Bone`) → `ccs.DisplayManager`` | Allocates and initializes a display manager with ccs.Bone. **已弃用**：since v3.1, please use new construction instead |
-| `ccs.EventFrame.create() → `ccs.EventFrame`` | Create the Event frame **已弃用**：v3.0, please use new ccs.EventFrame() instead. |
-| `ccs.InnerActionFrame.create() → `ccs.InnerActionFrame`` | Create the InnerAction frame **已弃用**：v3.0, please use new ccs.InnerActionFrame() instead. |
-| `ccs.PositionFrame.create() → `ccs.PositionFrame`` | Create the Position frame **已弃用**：v3.0, please use new ccs.PositionFrame() instead. |
-| `ccs.RotationFrame.create() → `ccs.RotationFrame`` | Create the Rotation frame **已弃用**：v3.0, please use new ccs.RotationFrame() instead. |
-| `ccs.RotationSkewFrame.create() → `ccs.RotationSkewFrame`` | Create the RotationSkew frame **已弃用**：v3.0, please use new ccs.RotationSkewFrame() instead. |
-| `ccs.ScaleFrame.create() → `ccs.ScaleFrame`` | Create the Scale frame **已弃用**：v3.0, please use new ccs.ScaleFrame() instead. |
-| `ccs.SkewFrame.create() → `ccs.SkewFrame`` | Create the Skew frame **已弃用**：v3.0, please use new ccs.SkewFrame() instead. |
-| `ccs.Skin.CanvasRenderCmd() → `any`` | — |
-| `ccs.Skin.WebGLRenderCmd() → `any`` | — |
-| `ccs.Skin.create(fileName?: `string`, rect?: `cc.Rect`) → `ccs.Skin`` | allocates and initializes a skin. **已弃用**：since v3.1, please use new construction instead |
-| `ccs.Skin.createWithSpriteFrameName(spriteFrameName: `string`) → `ccs.Skin`` | allocates and initializes a skin. **已弃用**：since v3.1, please use new construction instead |
-| `ccs.TextureFrame.create() → `ccs.TextureFrame`` | Create the Texture frame **已弃用**：v3.0, please use new ccs.TextureFrame() instead. |
-| `ccs.Timeline.create() → `ccs.Timeline`` | Create the Timeline **已弃用**：v3.0, please use new ccs.Timeline() instead. |
-| `ccs.TransformHelp.matrixToNode(matrix: `cc.AffineTransform`, node: `ccs.BaseData`) → `any`` | — |
-| `ccs.TransformHelp.nodeConcat(target: `ccs.BaseData`, source: `ccs.BaseData`) → `any`` | — |
-| `ccs.TransformHelp.nodeSub(target: `ccs.BaseData`, source: `ccs.BaseData`) → `any`` | — |
-| `ccs.TransformHelp.nodeToMatrix(node: `ccs.BaseData`, matrix: `cc.AffineTransform`) → `any`` | — |
-| `ccs.TransformHelp.transformFromParent(bone: `ccs.BaseData`) → `any`` | Calculate a BaseData's transform matrix from parent node. |
-| `ccs.TransformHelp.transformFromParentWithoutScale() → `any`` | — |
-| `ccs.TransformHelp.transformToParent() → `any`` | — |
-| `ccs.TransformHelp.transformToParentWithoutScale() → `any`` | — |
-| `ccs.TriggerObj.create() → `any`` | — |
-| `ccs.Tween.create(bone: `ccs.Bone`) → `ccs.Tween`` | Allocates and initializes a ArmatureAnimation. **已弃用**：since v3.1, please use new construction instead |
-| `ccs.TweenFunction.backEaseIn() → `any`` | — |
-| `ccs.TweenFunction.backEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.backEaseOut() → `any`` | — |
-| `ccs.TweenFunction.bezieratFunction() → `any`` | — |
-| `ccs.TweenFunction.bounceEaseIn() → `any`` | — |
-| `ccs.TweenFunction.bounceEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.bounceEaseOut() → `any`` | — |
-| `ccs.TweenFunction.circEaseIn() → `any`` | — |
-| `ccs.TweenFunction.circEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.circEaseOut() → `any`` | — |
-| `ccs.TweenFunction.cubicEaseIn() → `any`` | — |
-| `ccs.TweenFunction.cubicEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.cubicEaseOut() → `any`` | — |
-| `ccs.TweenFunction.customEase() → `any`` | — |
-| `ccs.TweenFunction.easeIn() → `any`` | — |
-| `ccs.TweenFunction.easeInOut() → `any`` | — |
-| `ccs.TweenFunction.easeOut() → `any`` | — |
-| `ccs.TweenFunction.elasticEaseIn() → `any`` | — |
-| `ccs.TweenFunction.elasticEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.elasticEaseOut() → `any`` | — |
-| `ccs.TweenFunction.expoEaseIn() → `any`` | — |
-| `ccs.TweenFunction.expoEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.expoEaseOut() → `any`` | — |
-| `ccs.TweenFunction.linear() → `any`` | — |
-| `ccs.TweenFunction.quadEaseIn() → `any`` | — |
-| `ccs.TweenFunction.quadEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.quadEaseOut() → `any`` | — |
-| `ccs.TweenFunction.quadraticIn() → `any`` | — |
-| `ccs.TweenFunction.quadraticOut() → `any`` | — |
-| `ccs.TweenFunction.quartEaseIn() → `any`` | — |
-| `ccs.TweenFunction.quartEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.quartEaseOut() → `any`` | — |
-| `ccs.TweenFunction.quintEaseIn() → `any`` | — |
-| `ccs.TweenFunction.quintEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.quintEaseOut() → `any`` | — |
-| `ccs.TweenFunction.sineEaseIn() → `any`` | — |
-| `ccs.TweenFunction.sineEaseInOut() → `any`` | — |
-| `ccs.TweenFunction.sineEaseOut() → `any`` | — |
-| `ccs.TweenFunction.tweenTo() → `any`` | — |
-| `ccs.VisibleFrame.create() → `ccs.VisibleFrame`` | Create the visible frame **已弃用**：v3.0, please use new ccs.VisibleFrame() instead. |
-| `ccs.ZOrderFrame.create() → `ccs.ZOrderFrame`` | Create the ZOrder frame **已弃用**：v3.0, please use new ccs.ZOrderFrame() instead. |
-| `ccs.armatureVersion() → `string`` | Returns the version of Armature. |
-| `ccs.bounceTime() → `any`` | — |
-| `ccs.extBezierTo() → `any`` | — |
-| `ccs.extCircleTo() → `any`` | — |
-| `ccs.fmodf() → `any`` | — |
-| `ccs.isSpriteContainPoint() → `any`` | — |
-| `ccs.load(file: `string`, path?: `string`) → `{node: cc.Node, action: cc.Action}`` | Analysis of studio JSON file |
-| `ccs.loadWithVisibleSize(file: `string`, path?: `string`) → `{node: cc.Node, action: cc.Action}`` | Analysis of studio JSON file and layout ui widgets by visible size. |
-| `ccs.registerTriggerClass(className: `string`, func: `function`) → `any`` | Registers a trigger class to objectFactory type map. |
-| `ccs.sendEvent(event: `number`) → `any`` | Sends event by trigger manager. |
+| cc.Component.create() → `cc.Component` | Allocates and initializes a component. **已弃用**：since v3.0, please use new construction instead. |
+| ccs.ActionTimeline.create() → `ccs.ActionTimeline` | create new ActionTimeline **已弃用**：v3.0, please use new ccs.ActionTimeline() instead. |
+| ccs.ActionTimelineData.create() → `ccs.ActionTimelineData` | Create new ActionTimelineData. **已弃用**：v3.0, please use new ccs.ActionTimelineData() instead. |
+| ccs.AnchorPointFrame.create() → `ccs.AnchorPointFrame` | Create the AnchorPoint frame **已弃用**：v3.0, please use new ccs.AnchorPointFrame() instead. |
+| ccs.AnimationInfo() → `any` | — |
+| ccs.Armature.CanvasRenderCmd() → `any` | — |
+| ccs.Armature.create(name?: `string`, parentBone?: `ccs.Bone`) → `ccs.Armature` | Allocates an armature, and use the ArmatureData named name in ArmatureDataManager to initializes the armature. **已弃用**：since v3.1, please use new construction instead |
+| ccs.Armature.WebGLRenderCmd() → `any` | — |
+| ccs.ArmatureAnimation.create() → `ccs.ArmatureAnimation` | Allocates and initializes a ArmatureAnimation. **已弃用**：since v3.1, please use new construction instead |
+| ccs.armatureVersion() → `string` | Returns the version of Armature. |
+| ccs.BatchNode.create() → `ccs.BatchNode` | **已弃用**：since v3.1, please use new construction instead |
+| ccs.BlendFuncFrame.create() → `any` | — |
+| ccs.Bone.CanvasRenderCmd() → `any` | — |
+| ccs.Bone.create() → `ccs.Bone` | Allocates and initializes a bone. **已弃用**：since v3.1, please use new construction instead |
+| ccs.Bone.WebGLRenderCmd() → `any` | — |
+| ccs.bounceTime() → `any` | — |
+| ccs.ColliderDetector.create() → `any` | — |
+| ccs.ColorFrame.create() → `ccs.ColorFrame` | Create the Color frame **已弃用**：v3.0, please use new ccs.ColorFrame() instead. |
+| ccs.ComAttribute.create() → `ccs.ComAttribute` | allocates and initializes a ComAttribute. **已弃用**：since v3.0, please use new construction instead. |
+| ccs.ComAudio.create() → `ccs.ComAudio` | allocates and initializes a ComAudio. **已弃用**：since v3.0, please use new construction instead. |
+| ccs.ComController.create() → `ccs.ComController` | Allocates and initializes a ComController. **已弃用**：since v3.0, please use new construction instead. |
+| ccs.ComExtensionData.create() → `any` | — |
+| ccs.ComRender.create() → `ccs.ComRender` | allocates and initializes a ComRender. **已弃用**：since v3.0, please use new construction instead. |
+| ccs.DataInfo() → `any` | — |
+| ccs.DecorativeDisplay.create() → `ccs.DecorativeDisplay` | Allocates and initializes a decorative display. **已弃用**：since v3.1, please use new construction instead |
+| ccs.DisplayManager.create(bone: `ccs.Bone`) → `ccs.DisplayManager` | Allocates and initializes a display manager with ccs.Bone. **已弃用**：since v3.1, please use new construction instead |
+| ccs.EventFrame.create() → `ccs.EventFrame` | Create the Event frame **已弃用**：v3.0, please use new ccs.EventFrame() instead. |
+| ccs.extBezierTo() → `any` | — |
+| ccs.extCircleTo() → `any` | — |
+| ccs.fmodf() → `any` | — |
+| ccs.InnerActionFrame.create() → `ccs.InnerActionFrame` | Create the InnerAction frame **已弃用**：v3.0, please use new ccs.InnerActionFrame() instead. |
+| ccs.isSpriteContainPoint() → `any` | — |
+| ccs.load(file: `string`, path?: `string`) → `{node: cc.Node, action: cc.Action}` | Analysis of studio JSON file |
+| ccs.loadWithVisibleSize(file: `string`, path?: `string`) → `{node: cc.Node, action: cc.Action}` | Analysis of studio JSON file and layout ui widgets by visible size. |
+| ccs.PositionFrame.create() → `ccs.PositionFrame` | Create the Position frame **已弃用**：v3.0, please use new ccs.PositionFrame() instead. |
+| ccs.registerTriggerClass(className: `string`, func: `function`) → `any` | Registers a trigger class to objectFactory type map. |
+| ccs.RotationFrame.create() → `ccs.RotationFrame` | Create the Rotation frame **已弃用**：v3.0, please use new ccs.RotationFrame() instead. |
+| ccs.RotationSkewFrame.create() → `ccs.RotationSkewFrame` | Create the RotationSkew frame **已弃用**：v3.0, please use new ccs.RotationSkewFrame() instead. |
+| ccs.ScaleFrame.create() → `ccs.ScaleFrame` | Create the Scale frame **已弃用**：v3.0, please use new ccs.ScaleFrame() instead. |
+| ccs.sendEvent(event: `number`) → `any` | Sends event by trigger manager. |
+| ccs.SkewFrame.create() → `ccs.SkewFrame` | Create the Skew frame **已弃用**：v3.0, please use new ccs.SkewFrame() instead. |
+| ccs.Skin.CanvasRenderCmd() → `any` | — |
+| ccs.Skin.create(fileName?: `string`, rect?: `cc.Rect`) → `ccs.Skin` | allocates and initializes a skin. **已弃用**：since v3.1, please use new construction instead |
+| ccs.Skin.createWithSpriteFrameName(spriteFrameName: `string`) → `ccs.Skin` | allocates and initializes a skin. **已弃用**：since v3.1, please use new construction instead |
+| ccs.Skin.WebGLRenderCmd() → `any` | — |
+| ccs.TextureFrame.create() → `ccs.TextureFrame` | Create the Texture frame **已弃用**：v3.0, please use new ccs.TextureFrame() instead. |
+| ccs.Timeline.create() → `ccs.Timeline` | Create the Timeline **已弃用**：v3.0, please use new ccs.Timeline() instead. |
+| ccs.TransformHelp.matrixToNode(matrix: `cc.AffineTransform`, node: `ccs.BaseData`) → `any` | — |
+| ccs.TransformHelp.nodeConcat(target: `ccs.BaseData`, source: `ccs.BaseData`) → `any` | — |
+| ccs.TransformHelp.nodeSub(target: `ccs.BaseData`, source: `ccs.BaseData`) → `any` | — |
+| ccs.TransformHelp.nodeToMatrix(node: `ccs.BaseData`, matrix: `cc.AffineTransform`) → `any` | — |
+| ccs.TransformHelp.transformFromParent(bone: `ccs.BaseData`) → `any` | Calculate a BaseData's transform matrix from parent node. |
+| ccs.TransformHelp.transformFromParentWithoutScale() → `any` | — |
+| ccs.TransformHelp.transformToParent() → `any` | — |
+| ccs.TransformHelp.transformToParentWithoutScale() → `any` | — |
+| ccs.TriggerObj.create() → `any` | — |
+| ccs.Tween.create(bone: `ccs.Bone`) → `ccs.Tween` | Allocates and initializes a ArmatureAnimation. **已弃用**：since v3.1, please use new construction instead |
+| ccs.TweenFunction.backEaseIn() → `any` | — |
+| ccs.TweenFunction.backEaseInOut() → `any` | — |
+| ccs.TweenFunction.backEaseOut() → `any` | — |
+| ccs.TweenFunction.bezieratFunction() → `any` | — |
+| ccs.TweenFunction.bounceEaseIn() → `any` | — |
+| ccs.TweenFunction.bounceEaseInOut() → `any` | — |
+| ccs.TweenFunction.bounceEaseOut() → `any` | — |
+| ccs.TweenFunction.circEaseIn() → `any` | — |
+| ccs.TweenFunction.circEaseInOut() → `any` | — |
+| ccs.TweenFunction.circEaseOut() → `any` | — |
+| ccs.TweenFunction.cubicEaseIn() → `any` | — |
+| ccs.TweenFunction.cubicEaseInOut() → `any` | — |
+| ccs.TweenFunction.cubicEaseOut() → `any` | — |
+| ccs.TweenFunction.customEase() → `any` | — |
+| ccs.TweenFunction.easeIn() → `any` | — |
+| ccs.TweenFunction.easeInOut() → `any` | — |
+| ccs.TweenFunction.easeOut() → `any` | — |
+| ccs.TweenFunction.elasticEaseIn() → `any` | — |
+| ccs.TweenFunction.elasticEaseInOut() → `any` | — |
+| ccs.TweenFunction.elasticEaseOut() → `any` | — |
+| ccs.TweenFunction.expoEaseIn() → `any` | — |
+| ccs.TweenFunction.expoEaseInOut() → `any` | — |
+| ccs.TweenFunction.expoEaseOut() → `any` | — |
+| ccs.TweenFunction.linear() → `any` | — |
+| ccs.TweenFunction.quadEaseIn() → `any` | — |
+| ccs.TweenFunction.quadEaseInOut() → `any` | — |
+| ccs.TweenFunction.quadEaseOut() → `any` | — |
+| ccs.TweenFunction.quadraticIn() → `any` | — |
+| ccs.TweenFunction.quadraticOut() → `any` | — |
+| ccs.TweenFunction.quartEaseIn() → `any` | — |
+| ccs.TweenFunction.quartEaseInOut() → `any` | — |
+| ccs.TweenFunction.quartEaseOut() → `any` | — |
+| ccs.TweenFunction.quintEaseIn() → `any` | — |
+| ccs.TweenFunction.quintEaseInOut() → `any` | — |
+| ccs.TweenFunction.quintEaseOut() → `any` | — |
+| ccs.TweenFunction.sineEaseIn() → `any` | — |
+| ccs.TweenFunction.sineEaseInOut() → `any` | — |
+| ccs.TweenFunction.sineEaseOut() → `any` | — |
+| ccs.TweenFunction.tweenTo() → `any` | — |
+| ccs.VisibleFrame.create() → `ccs.VisibleFrame` | Create the visible frame **已弃用**：v3.0, please use new ccs.VisibleFrame() instead. |
+| ccs.ZOrderFrame.create() → `ccs.ZOrderFrame` | Create the ZOrder frame **已弃用**：v3.0, please use new ccs.ZOrderFrame() instead. |
 
 ## 常量与变量
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
 | `ccs` | `any` | The main namespace of Cocostudio, all classes, functions, properties and constants of Spine are defined in this namespace |
+| `ccs._load` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| `ccs.actionTimelineCache` | `any` | — |
 | `ccs.ANIMATION_TYPE_LOOP_BACK` | `number` | The animation loop from back |
 | `ccs.ANIMATION_TYPE_LOOP_FRONT` | `number` | The animation loop from front |
 | `ccs.ANIMATION_TYPE_MAX` | `number` | The animation max |
@@ -2108,8 +2104,8 @@ The trigger manager of Cocostudio
 | `ccs.ANIMATION_TYPE_TO_LOOP_FRONT` | `number` | The animation to loop from front |
 | `ccs.ARMATURE_MAX_CHILD` | `number` | — |
 | `ccs.ARMATURE_MAX_ZORDER` | `number` | — |
-| `ccs.AUTO_ADD_SPRITE_FRAME_NAME_PREFIX` | `boolean` | — |
 | `ccs.Armature.RenderCmd` | `any` | — |
+| `ccs.AUTO_ADD_SPRITE_FRAME_NAME_PREFIX` | `boolean` | — |
 | `ccs.BLEND_TYPE_ADD` | `number` | The value of the blend type of add |
 | `ccs.BLEND_TYPE_ALPHA` | `number` | The value of the blend type of alpha |
 | `ccs.BLEND_TYPE_DARKEN` | `number` | The value of the blend type of darken |
@@ -2125,12 +2121,9 @@ The trigger manager of Cocostudio
 | `ccs.BLEND_TYPE_SCREEN` | `number` | The value of the blend type of screen |
 | `ccs.BLEND_TYPE_SUBTRACT` | `number` | The value of the blend type of subtract |
 | `ccs.Bone.RenderCmd` | `any` | — |
-| `ccs.CONST_ANIMATION` | `string` | — |
-| `ccs.CONST_ANIMATIONS` | `string` | — |
-| `ccs.CONST_ANIMATION_DATA` | `string` | — |
-| `ccs.CONST_ARMATURE` | `string` | — |
-| `ccs.CONST_ARMATURES` | `string` | — |
-| `ccs.CONST_ARMATURE_DATA` | `string` | — |
+| `ccs.buttonReader` | `any` | — |
+| `ccs.checkBoxReader` | `any` | — |
+| `ccs.cocostudioVersion` | `string` | CocoStudio version |
 | `ccs.CONST_A_ALPHA` | `string` | — |
 | `ccs.CONST_A_ALPHA_OFFSET` | `string` | — |
 | `ccs.CONST_A_BLEND_DST` | `string` | — |
@@ -2138,10 +2131,10 @@ The trigger manager of Cocostudio
 | `ccs.CONST_A_BLEND_TYPE` | `string` | — |
 | `ccs.CONST_A_BLUE` | `string` | — |
 | `ccs.CONST_A_BLUE_OFFSET` | `string` | — |
-| `ccs.CONST_A_COCOS2DX_X` | `string` | — |
-| `ccs.CONST_A_COCOS2DX_Y` | `string` | — |
 | `ccs.CONST_A_COCOS2D_PIVOT_X` | `string` | — |
 | `ccs.CONST_A_COCOS2D_PIVOT_Y` | `string` | — |
+| `ccs.CONST_A_COCOS2DX_X` | `string` | — |
+| `ccs.CONST_A_COCOS2DX_Y` | `string` | — |
 | `ccs.CONST_A_COLOR_TRANSFORM` | `string` | — |
 | `ccs.CONST_A_DISPLAY_INDEX` | `string` | — |
 | `ccs.CONST_A_DISPLAY_TYPE` | `string` | — |
@@ -2179,6 +2172,12 @@ The trigger manager of Cocostudio
 | `ccs.CONST_A_X` | `string` | — |
 | `ccs.CONST_A_Y` | `string` | — |
 | `ccs.CONST_A_Z` | `string` | — |
+| `ccs.CONST_ANIMATION` | `string` | — |
+| `ccs.CONST_ANIMATION_DATA` | `string` | — |
+| `ccs.CONST_ANIMATIONS` | `string` | — |
+| `ccs.CONST_ARMATURE` | `string` | — |
+| `ccs.CONST_ARMATURE_DATA` | `string` | — |
+| `ccs.CONST_ARMATURES` | `string` | — |
 | `ccs.CONST_BONE` | `string` | — |
 | `ccs.CONST_BONE_DATA` | `string` | — |
 | `ccs.CONST_COLOR_INFO` | `string` | — |
@@ -2204,10 +2203,12 @@ The trigger manager of Cocostudio
 | `ccs.CONST_VERSION_2_0` | `number` | — |
 | `ccs.CONST_VERSION_COMBINED` | `number` | — |
 | `ccs.CONST_VERTEX_POINT` | `string` | — |
+| `ccs.csLoader` | `any` | — |
 | `ccs.DISPLAY_TYPE_ARMATURE` | `number` | The Armature flag of display render type. |
 | `ccs.DISPLAY_TYPE_MAX` | `number` | — |
 | `ccs.DISPLAY_TYPE_PARTICLE` | `number` | The Particle flag of display render type. |
 | `ccs.DISPLAY_TYPE_SPRITE` | `number` | The Sprite flag of display render type. |
+| `ccs.displayFactory` | `any` | — |
 | `ccs.ENABLE_PHYSICS_CHIPMUNK_DETECT` | `boolean` | — |
 | `ccs.ENABLE_PHYSICS_SAVE_CALCULATED_VERTEX` | `boolean` | — |
 | `ccs.FRAME_TYPE_FADE` | `number` | The flag fade action type of Cocostudio frame. |
@@ -2218,24 +2219,8 @@ The trigger manager of Cocostudio
 | `ccs.FRAME_TYPE_TINT` | `number` | The flag tint action type of Cocostudio frame. |
 | `ccs.Frame.tweenToMap` | `any` | — |
 | `ccs.FrameEaseType` | `any` | The ease type of Cocostudio frame. |
-| `ccs.InnerActionType` | `any` | — |
-| `ccs.MAX_VERTEXZ_VALUE` | `number` | — |
-| `ccs.MovementEventType` | `any` | movement event type enum |
-| `ccs.PT_RATIO` | `number` | — |
-| `ccs.Skin.RenderCmd` | `any` | — |
-| `ccs.TransformHelp.helpParentNode` | `any` | — |
-| `ccs.TweenType` | `any` | TweenType |
-| `ccs.VERSION_CHANGE_ROTATION_RANGE` | `number` | — |
-| `ccs.VERSION_COLOR_READING` | `number` | — |
-| `ccs.VERSION_COMBINED` | `number` | — |
-| `ccs._load` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `ccs.actionTimelineCache` | `any` | — |
-| `ccs.buttonReader` | `any` | — |
-| `ccs.checkBoxReader` | `any` | — |
-| `ccs.cocostudioVersion` | `string` | CocoStudio version |
-| `ccs.csLoader` | `any` | — |
-| `ccs.displayFactory` | `any` | — |
 | `ccs.imageViewReader` | `any` | — |
+| `ccs.InnerActionType` | `any` | — |
 | `ccs.labelAtlasReader` | `any` | — |
 | `ccs.labelBMFontReader` | `any` | — |
 | `ccs.labelReader` | `any` | — |
@@ -2244,9 +2229,18 @@ The trigger manager of Cocostudio
 | `ccs.load.preload` | `boolean` | — |
 | `ccs.load.validate` | `any` | — |
 | `ccs.loadingBarReader` | `any` | — |
+| `ccs.MAX_VERTEXZ_VALUE` | `number` | — |
+| `ccs.MovementEventType` | `any` | movement event type enum |
 | `ccs.pageViewReader` | `any` | — |
+| `ccs.PT_RATIO` | `number` | — |
 | `ccs.sceneReader` | `any` | — |
 | `ccs.scrollViewReader` | `any` | — |
+| `ccs.Skin.RenderCmd` | `any` | — |
 | `ccs.sliderReader` | `any` | — |
 | `ccs.textFieldReader` | `any` | — |
+| `ccs.TransformHelp.helpParentNode` | `any` | — |
+| `ccs.TweenType` | `any` | TweenType |
 | `ccs.uiReader` | `any` | — |
+| `ccs.VERSION_CHANGE_ROTATION_RANGE` | `number` | — |
+| `ccs.VERSION_COLOR_READING` | `number` | — |
+| `ccs.VERSION_COMBINED` | `number` | — |

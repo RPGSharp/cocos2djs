@@ -80,12 +80,12 @@ cc.LabelBMFont is a subclass of cc.SpriteBatchNode.
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.LabelAtlas.CanvasRenderCmd() → `any`` | — |
-| `cc.LabelAtlas.WebGLRenderCmd() → `any`` | — |
-| `cc.LabelAtlas.create(strText: `string`, charMapFile: `string`, itemWidth?: `number`, itemHeight?: `number`, startCharMap?: `string`) → `cc.LabelAtlas`` | **已弃用**：since v3.0 please use new cc.LabelAtlas |
-| `cc.LabelBMFont.CanvasRenderCmd() → `any`` | — |
-| `cc.LabelBMFont.WebGLRenderCmd() → `any`` | — |
-| `cc.LabelBMFont.create(str: `string`, fntFile: `string`, width?: `number`, alignment?: `number`, imageOffset?: `cc.Point`) → `cc.LabelBMFont \| Null`` | creates a bitmap font atlas with an initial string and the FNT file **已弃用**：since v3.0 please use new cc.LabelBMFont |
+| cc.LabelAtlas.CanvasRenderCmd() → `any` | — |
+| cc.LabelAtlas.create(strText: `string`, charMapFile: `string`, itemWidth?: `number`, itemHeight?: `number`, startCharMap?: `string`) → `cc.LabelAtlas` | **已弃用**：since v3.0 please use new cc.LabelAtlas |
+| cc.LabelAtlas.WebGLRenderCmd() → `any` | — |
+| cc.LabelBMFont.CanvasRenderCmd() → `any` | — |
+| cc.LabelBMFont.create(str: `string`, fntFile: `string`, width?: `number`, alignment?: `number`, imageOffset?: `cc.Point`) → `cc.LabelBMFont \| Null` | creates a bitmap font atlas with an initial string and the FNT file **已弃用**：since v3.0 please use new cc.LabelBMFont |
+| cc.LabelBMFont.WebGLRenderCmd() → `any` | — |
 
 ## 常量与变量
 

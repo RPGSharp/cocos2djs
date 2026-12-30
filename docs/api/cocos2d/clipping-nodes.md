@@ -43,10 +43,10 @@
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.ClippingNode.CanvasRenderCmd() → `any`` | — |
-| `cc.ClippingNode.CanvasRenderCmd._getSharedCache() → `any`` | — |
-| `cc.ClippingNode.WebGLRenderCmd() → `any`` | — |
-| `cc.ClippingNode.create(stencil?: `cc.Node`) → `cc.ClippingNode`` | Creates and initializes a clipping node with an other node as its stencil. **已弃用**：since v3.0, please use "new cc.ClippingNode(stencil)" instead |
+| cc.ClippingNode.CanvasRenderCmd() → `any` | — |
+| cc.ClippingNode.CanvasRenderCmd._getSharedCache() → `any` | — |
+| cc.ClippingNode.create(stencil?: `cc.Node`) → `cc.ClippingNode` | Creates and initializes a clipping node with an other node as its stencil. **已弃用**：since v3.0, please use "new cc.ClippingNode(stencil)" instead |
+| cc.ClippingNode.WebGLRenderCmd() → `any` | — |
 
 ## 常量与变量
 

@@ -91,18 +91,18 @@ The skeleton animation of spine. It updates animation's state and skeleton's wor
 
 | 签名 | 说明 |
 | --- | --- |
-| `sp.Skeleton.CanvasRenderCmd() → `any`` | — |
-| `sp.Skeleton.WebGLRenderCmd() → `any`` | — |
-| `sp.Skeleton.create(skeletonDataFile: `spine.SkeletonData \| string`, atlasFile: `string \| spine.Atlas \| spine.SkeletonData`, scale?: `number`) → `sp.Skeleton`` | Creates a skeleton object. **已弃用**：since v3.0, please use new sp.Skeleton(skeletonDataFile, atlasFile, scale) instead. |
-| `sp.SkeletonTexture() → `any`` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `sp.TrackEntryListeners() → `any`` | — |
-| `sp.TrackEntryListeners.getListeners() → `any`` | — |
+| sp.Skeleton.CanvasRenderCmd() → `any` | — |
+| sp.Skeleton.create(skeletonDataFile: `spine.SkeletonData \| string`, atlasFile: `string \| spine.Atlas \| spine.SkeletonData`, scale?: `number`) → `sp.Skeleton` | Creates a skeleton object. **已弃用**：since v3.0, please use new sp.Skeleton(skeletonDataFile, atlasFile, scale) instead. |
+| sp.Skeleton.WebGLRenderCmd() → `any` | — |
+| sp.SkeletonTexture() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| sp.TrackEntryListeners() → `any` | — |
+| sp.TrackEntryListeners.getListeners() → `any` | — |
 
 ## 常量与变量
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
 | `sp` | `any` | The main namespace of Spine, all classes, functions, properties and constants of Spine are defined in this namespace |
+| `sp._atlasLoader` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | `sp.ANIMATION_EVENT_TYPE` | `{START: number, END: number, COMPLETE: number, EVENT: number}` | The event type of spine skeleton animation. It contains event types: START(0), END(1), COMPLETE(2), EVENT(3). |
 | `sp.SkeletonAnimation.createWithJsonFile` | `any` | Creates a skeleton animation object. **已弃用**：since v3.0, please use new sp.SkeletonAnimation(skeletonDataFile, atlasFile, scale) instead. |
-| `sp._atlasLoader` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |

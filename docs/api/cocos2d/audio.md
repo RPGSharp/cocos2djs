@@ -36,8 +36,8 @@ Encapsulate DOM and webAudio
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.Audio.WebAudio() → `any`` | — |
-| `cc.Audio.touchStart() → `any`` | — |
+| cc.Audio.touchStart() → `any` | — |
+| cc.Audio.WebAudio() → `any` | — |
 
 ## 常量与变量
 

@@ -6,7 +6,6 @@
 
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
-| [cc.PNGReader](#ccpngreader) | `—` | A png file reader |
 | [cc.Particle](#ccparticle) | `—` | Structure that contains the values of each particle |
 | [cc.Particle.ModeA](#ccparticlemodea) | `—` | Mode A: gravity, direction, radial accel, tangential accel |
 | [cc.Particle.ModeB](#ccparticlemodeb) | `—` | Mode B: radius mode |
@@ -25,28 +24,8 @@
 | [cc.ParticleSystem](#ccparticlesystem) | `cc.Node` | — |
 | [cc.ParticleSystem.ModeA](#ccparticlesystemmodea) | `—` | Mode A: gravity, direction, radial accel, tangential accel |
 | [cc.ParticleSystem.ModeB](#ccparticlesystemmodeb) | `—` | Mode B: radius mode |
+| [cc.PNGReader](#ccpngreader) | `—` | A png file reader |
 | [cc.tiffReader](#cctiffreader) | `—` | cc.tiffReader is a singleton object, it's a tiff file reader, it can parse byte array to draw into a canvas |
-
-## `cc.PNGReader`
-
-A png file reader
-
-> 定义于 `src/cocos2d/particle/CCPNGReader.js`
-
-**构造函数**：new cc.PNGReader()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| copyToImageData(imageData: `any`, pixels: `any`) → `any` | — |
-| ctor(data: `any`) → `any` | — |
-| decodePalette() → `any` | — |
-| decodePixels(data: `any`) → `any` | — |
-| read(bytes: `any`) → `any` | — |
-| readUInt16() → `any` | — |
-| readUInt32() → `any` | — |
-| render(canvas: `any`) → `any` | — |
 
 ## `cc.Particle`
 
@@ -342,8 +321,8 @@ A sun particle system
 | lifeVar: `number` | Variation of life. |
 | opacityModifyRGB: `boolean` | Indicate whether the alpha value modify color. |
 | particleCount: `number` | Current quantity of particles that are being simulated. |
-| posVar: `cc.Point` | Variation of source position. |
 | positionType: `number` | Particles movement type: cc.ParticleSystem.TYPE_FREE \| cc.ParticleSystem.TYPE_GROUPED. |
+| posVar: `cc.Point` | Variation of source position. |
 | radialAccel: `number` | — |
 | radialAccelVar: `number` | — |
 | rotatePerS: `number` | Number of degress to rotate a particle around the source pos per second. Only available in 'Radius' mode. |
@@ -396,8 +375,8 @@ A sun particle system
 | getLife() → `number` | Return life of each particle |
 | getLifeVar() → `number` | Return life variance of each particle |
 | getParticleCount() → `number` | Quantity of particles that are being simulated at the moment |
-| getPosVar() → `cc.Point \| any` | Return Position variance of the emitter |
 | getPositionType() → `number` | get particles movement type: Free or Grouped |
+| getPosVar() → `cc.Point \| any` | Return Position variance of the emitter |
 | getRadialAccel() → `number` | Return radial acceleration of each particle. Only available in 'Gravity' mode. |
 | getRadialAccelVar() → `number` | Return radial acceleration variance of each particle. Only available in 'Gravity' mode. |
 | getRotatePerSecond() → `number` | get Number of degress to rotate a particle around the source pos per second. Only available in 'Radius' mode. |
@@ -459,8 +438,8 @@ A sun particle system
 | setLifeVar(lifeVar: `number`) → `any` | life variance of each particle setter |
 | setOpacityModifyRGB(newValue?: `any`) → `any` | does the alpha value modify color setter |
 | setParticleCount(particleCount: `number`) → `any` | Quantity of particles setter |
-| setPosVar(posVar: `cc.Point`) → `any` | Position variance of the emitter setter |
 | setPositionType(positionType: `number`) → `any` | set particles movement type: Free or Grouped |
+| setPosVar(posVar: `cc.Point`) → `any` | Position variance of the emitter setter |
 | setRadialAccel(radialAccel: `number`) → `any` | radial acceleration of each particle setter. Only available in 'Gravity' mode. |
 | setRadialAccelVar(radialAccelVar: `number`) → `any` | radial acceleration variance of each particle setter. Only available in 'Gravity' mode. |
 | setRotatePerSecond(degrees: `number`) → `any` | set Number of degress to rotate a particle around the source pos per second. Only available in 'Radius' mode. |
@@ -532,12 +511,32 @@ Mode B: radius mode
 | startRadius: `any` | The starting radius of the particles. Only available in 'Radius' mode. |
 | startRadiusVar: `any` | The starting radius variance of the particles. Only available in 'Radius' mode. |
 
+## `cc.PNGReader`
+
+A png file reader
+
+> 定义于 `src/cocos2d/particle/CCPNGReader.js`
+
+**构造函数**：new cc.PNGReader()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| copyToImageData(imageData: `any`, pixels: `any`) → `any` | — |
+| ctor(data: `any`) → `any` | — |
+| decodePalette() → `any` | — |
+| decodePixels(data: `any`) → `any` | — |
+| read(bytes: `any`) → `any` | — |
+| readUInt16() → `any` | — |
+| readUInt32() → `any` | — |
+| render(canvas: `any`) → `any` | — |
+
 ## `cc.tiffReader`
 
 cc.tiffReader is a singleton object, it's a tiff file reader, it can parse byte array to draw into a canvas
 
 > 定义于 `src/cocos2d/particle/CCTIFFReader.js`
-
 
 **方法**
 
@@ -562,24 +561,24 @@ cc.tiffReader is a singleton object, it's a tiff file reader, it can parse byte 
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.ParticleBatchNode.CanvasRenderCmd() → `any`` | cc.ParticleBatchNode's rendering objects of Canvas |
-| `cc.ParticleBatchNode.WebGLRenderCmd() → `any`` | cc.ParticleBatchNode's rendering objects of WebGL |
-| `cc.ParticleBatchNode.create(fileImage: `string \| cc.Texture2D`, capacity: `number`) → `cc.ParticleBatchNode`` | initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles **已弃用**：since v3.0 please use new cc.ParticleBatchNode(filename, capacity) instead. |
-| `cc.ParticleExplosion.create() → `cc.ParticleExplosion`` | Create an explosion particle system **已弃用**：since v3.0 please use new cc.ParticleExplosion() instead. |
-| `cc.ParticleFire.create() → `cc.ParticleFire`` | Create a fire particle system **已弃用**：since v3.0 please use new cc.ParticleFire() instead |
-| `cc.ParticleFireworks.create() → `cc.ParticleFireworks`` | Create a fireworks particle system **已弃用**：since v3.0 please use new cc.ParticleFireworks() instead. |
-| `cc.ParticleFlower.create() → `cc.ParticleFlower`` | Create a flower particle system **已弃用**：since v3.0 please use new cc.ParticleFlower() instead. |
-| `cc.ParticleGalaxy.create() → `cc.ParticleGalaxy`` | Create a galaxy particle system **已弃用**：since v3.0 please use new cc.OarticleGalaxy() instead. |
-| `cc.ParticleMeteor.create() → `cc.ParticleMeteor`` | Create a meteor particle system **已弃用**：since v3.0 please use new cc.ParticleMeteor() instead. |
-| `cc.ParticleRain.create() → `cc.ParticleRain`` | Create a rain particle system **已弃用**：since v3.0 please use cc.ParticleRain() instead. |
-| `cc.ParticleSmoke.create() → `cc.ParticleSmoke`` | Create a smoke particle system **已弃用**：since v3.0 please use new cc.ParticleSmoke() instead. |
-| `cc.ParticleSnow.create() → `cc.ParticleSnow`` | Create a snow particle system **已弃用**：since v3.0 please use new cc.ParticleSnow() instead. |
-| `cc.ParticleSpiral.create() → `cc.ParticleSpiral`` | Create a spiral particle system **已弃用**：since v3.0 please use new cc.ParticleSpiral() instead. |
-| `cc.ParticleSun.create() → `cc.ParticleSun`` | Create a sun particle system **已弃用**：since v3.0 please use new cc.ParticleSun() instead. |
-| `cc.ParticleSystem.CanvasRenderCmd() → `any`` | — |
-| `cc.ParticleSystem.WebGLRenderCmd() → `any`` | ParticleSystem's WebGL render command |
-| `cc.ParticleSystem.create(plistFile: `string \| number`) → `cc.ParticleSystem`` | return the string found by key in dict. **已弃用**：since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
-| `cc.ParticleSystem.createWithTotalParticles(plistFile: `string \| number`) → `cc.ParticleSystem`` | return the string found by key in dict. **已弃用**：since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
+| cc.ParticleBatchNode.CanvasRenderCmd() → `any` | cc.ParticleBatchNode's rendering objects of Canvas |
+| cc.ParticleBatchNode.create(fileImage: `string \| cc.Texture2D`, capacity: `number`) → `cc.ParticleBatchNode` | initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles **已弃用**：since v3.0 please use new cc.ParticleBatchNode(filename, capacity) instead. |
+| cc.ParticleBatchNode.WebGLRenderCmd() → `any` | cc.ParticleBatchNode's rendering objects of WebGL |
+| cc.ParticleExplosion.create() → `cc.ParticleExplosion` | Create an explosion particle system **已弃用**：since v3.0 please use new cc.ParticleExplosion() instead. |
+| cc.ParticleFire.create() → `cc.ParticleFire` | Create a fire particle system **已弃用**：since v3.0 please use new cc.ParticleFire() instead |
+| cc.ParticleFireworks.create() → `cc.ParticleFireworks` | Create a fireworks particle system **已弃用**：since v3.0 please use new cc.ParticleFireworks() instead. |
+| cc.ParticleFlower.create() → `cc.ParticleFlower` | Create a flower particle system **已弃用**：since v3.0 please use new cc.ParticleFlower() instead. |
+| cc.ParticleGalaxy.create() → `cc.ParticleGalaxy` | Create a galaxy particle system **已弃用**：since v3.0 please use new cc.OarticleGalaxy() instead. |
+| cc.ParticleMeteor.create() → `cc.ParticleMeteor` | Create a meteor particle system **已弃用**：since v3.0 please use new cc.ParticleMeteor() instead. |
+| cc.ParticleRain.create() → `cc.ParticleRain` | Create a rain particle system **已弃用**：since v3.0 please use cc.ParticleRain() instead. |
+| cc.ParticleSmoke.create() → `cc.ParticleSmoke` | Create a smoke particle system **已弃用**：since v3.0 please use new cc.ParticleSmoke() instead. |
+| cc.ParticleSnow.create() → `cc.ParticleSnow` | Create a snow particle system **已弃用**：since v3.0 please use new cc.ParticleSnow() instead. |
+| cc.ParticleSpiral.create() → `cc.ParticleSpiral` | Create a spiral particle system **已弃用**：since v3.0 please use new cc.ParticleSpiral() instead. |
+| cc.ParticleSun.create() → `cc.ParticleSun` | Create a sun particle system **已弃用**：since v3.0 please use new cc.ParticleSun() instead. |
+| cc.ParticleSystem.CanvasRenderCmd() → `any` | — |
+| cc.ParticleSystem.create(plistFile: `string \| number`) → `cc.ParticleSystem` | return the string found by key in dict. **已弃用**：since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
+| cc.ParticleSystem.createWithTotalParticles(plistFile: `string \| number`) → `cc.ParticleSystem` | return the string found by key in dict. **已弃用**：since v3.0 please use new cc.ParticleSysytem(plistFile) instead. |
+| cc.ParticleSystem.WebGLRenderCmd() → `any` | ParticleSystem's WebGL render command |
 
 ## 常量与变量
 
@@ -592,9 +591,9 @@ cc.tiffReader is a singleton object, it's a tiff file reader, it can parse byte 
 | `cc.ParticleSystem.MODE_GRAVITY` | `number` | Gravity mode (A mode) |
 | `cc.ParticleSystem.MODE_RADIUS` | `number` | Radius mode (B mode) |
 | `cc.ParticleSystem.SHAPE_MODE` | `number` | Shape Mode of Particle Draw |
+| `cc.ParticleSystem.STAR_SHAPE` | `number` | Star Shape for ShapeMode of Particle |
 | `cc.ParticleSystem.START_RADIUS_EQUAL_TO_END_RADIUS` | `number` | The starting radius of the particle is equal to the ending radius |
 | `cc.ParticleSystem.START_SIZE_EQUAL_TO_END_SIZE` | `number` | The starting size of the particle is equal to the ending size |
-| `cc.ParticleSystem.STAR_SHAPE` | `number` | Star Shape for ShapeMode of Particle |
 | `cc.ParticleSystem.TEXTURE_MODE` | `number` | Texture Mode of Particle Draw |
 | `cc.ParticleSystem.TYPE_FREE` | `number` | Living particles are attached to the world and are unaffected by emitter repositioning. |
 | `cc.ParticleSystem.TYPE_GROUPED` | `number` | Living particles are attached to the emitter and are translated along with it. |

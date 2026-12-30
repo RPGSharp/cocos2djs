@@ -6,66 +6,6 @@
 
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
-| [cc.$](#cc$) | `—` | — |
-| [cc.Acceleration](#ccacceleration) | `—` | the device accelerometer reports values for each axis in units of g-force |
-| [cc.ActionManager](#ccactionmanager) | `cc.Class` | cc.ActionManager is a class that can manage actions. |
-| [cc.AffineTransform](#ccaffinetransform) | `—` | cc.AffineTransform class represent an affine transform matrix. It's composed basically by translation, rotation, scale transformations. |
-| [cc.Animation](#ccanimation) | `cc.Class` | — |
-| [cc.AnimationFrame](#ccanimationframe) | `cc.Class` | — |
-| [cc.AtlasNode](#ccatlasnode) | `cc.Node` | cc.AtlasNode is a subclass of cc.Node, it knows how to render a TextureAtlas object. |
-| [cc.BakeSprite](#ccbakesprite) | `cc.Sprite` | cc.BakeSprite is a type of sprite that will be cached. |
-| [cc.BlendFunc](#ccblendfunc) | `—` | Blend Function used for textures |
-| [cc.Class](#ccclass) | `—` | The base Class implementation (does nothing) |
-| [cc.Color](#cccolor) | `—` | Color class, please use cc.color() to construct a color |
-| [cc.ContainerStrategy](#cccontainerstrategy) | `cc.Class` | cc.ContainerStrategy class is the root strategy class of container's scale strategy, |
-| [cc.ContentStrategy](#cccontentstrategy) | `cc.Class` | cc.ContentStrategy class is the root strategy class of content's scale strategy, |
-| [cc.Director](#ccdirector) | `—` | — |
-| [cc.DirectorDelegate](#ccdirectordelegate) | `cc.Class` | OpenGL projection protocol |
-| [cc.DisplayLinkDirector](#ccdisplaylinkdirector) | `—` | — |
-| [cc.DrawingPrimitiveCanvas](#ccdrawingprimitivecanvas) | `cc.Class` | Canvas of DrawingPrimitive implement version use for canvasMode |
-| [cc.DrawingPrimitiveWebGL](#ccdrawingprimitivewebgl) | `cc.Class` | Canvas of DrawingPrimitive implement version use for WebGlMode |
-| [cc.EGLView](#cceglview) | `cc.Class` | cc.view is the singleton object which represents the game window. |
-| [cc.Event](#ccevent) | `cc.Class` | Base class of all kinds of events. |
-| [cc.EventAcceleration](#cceventacceleration) | `cc.Event` | The acceleration event |
-| [cc.EventCustom](#cceventcustom) | `cc.Event` | The Custom event |
-| [cc.EventFocus](#cceventfocus) | `cc.Event` | Focus change event for UI widget |
-| [cc.EventKeyboard](#cceventkeyboard) | `cc.Event` | The keyboard event |
-| [cc.EventListener](#cceventlistener) | `cc.Class` | — |
-| [cc.EventMouse](#cceventmouse) | `cc.Event` | The mouse event |
-| [cc.EventTouch](#cceventtouch) | `cc.Event` | The touch event |
-| [cc.FontDefinition](#ccfontdefinition) | `—` | Common usage: |
-| [cc.HashElement](#cchashelement) | `cc.Class` | — |
-| [cc.LabelTTF](#cclabelttf) | `cc.Sprite` | cc.LabelTTF is a subclass of cc.TextureNode that knows how to render text labels with system font or a ttf font file |
-| [cc.Layer](#cclayer) | `cc.Node` | cc.Layer is a subclass of cc.Node that implements the TouchEventsDelegate protocol. |
-| [cc.LayerColor](#cclayercolor) | `cc.Layer` | — |
-| [cc.LayerGradient](#cclayergradient) | `cc.LayerColor` | — |
-| [cc.LayerMultiplex](#cclayermultiplex) | `cc.Layer` | CCMultipleLayer is a CCLayer with the ability to multiplex it's children. |
-| [cc.LoaderScene](#ccloaderscene) | `cc.Scene` | cc.LoaderScene is a scene that you can load it when you loading files |
-| [cc.Node](#ccnode) | `cc.Class` | cc.Node is the root class of all node. Anything that gets drawn or contains things that get drawn is a cc.Node. |
-| [cc.PlistParser](#ccplistparser) | `cc.SAXParser` | cc.plistParser is a singleton object for parsing plist files |
-| [cc.Point](#ccpoint) | `—` | cc.Point is the class for point object, please do not use its constructor to create points, use cc.p() alias function instead. |
-| [cc.Quad2](#ccquad2) | `—` | — |
-| [cc.Quad3](#ccquad3) | `—` | A 3D Quad. 4 \* 3 floats |
-| [cc.Rect](#ccrect) | `—` | cc.Rect is the class for rect object, please do not use its constructor to create rects, use cc.rect() alias function instead. |
-| [cc.ResolutionPolicy](#ccresolutionpolicy) | `cc.Class` | cc.ResolutionPolicy class is the root strategy class of scale strategy, |
-| [cc.SAXParser](#ccsaxparser) | `cc.Class` | A SAX Parser |
-| [cc.Scene](#ccscene) | `cc.Node` | cc.Scene is a subclass of cc.Node that is used only as an abstract concept. |
-| [cc.Scheduler](#ccscheduler) | `cc.Class` | — |
-| [cc.Size](#ccsize) | `—` | cc.Size is the class for size object, please do not use its constructor to create sizes, use cc.size() alias function instead. |
-| [cc.Sprite](#ccsprite) | `cc.Node` | cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics) ) |
-| [cc.SpriteBatchNode](#ccspritebatchnode) | `cc.Node` | — |
-| [cc.SpriteFrame](#ccspriteframe) | `cc.Class` | — |
-| [cc.Tex2F](#cctex2f) | `—` | — |
-| [cc.Texture2D](#cctexture2d) | `cc.Class` | — |
-| [cc.TextureAtlas](#cctextureatlas) | `cc.Class` | A class that implements a Texture Atlas. |
-| [cc.Timer](#cctimer) | `cc.Class` | Light weight timer used by cc.Scheduler. |
-| [cc.Touch](#cctouch) | `cc.Class` | The touch event class |
-| [cc.V2F_C4B_T2F](#ccv2f_c4b_t2f) | `—` | — |
-| [cc.V2F_C4B_T2F_Triangle](#ccv2f_c4b_t2f_triangle) | `—` | — |
-| [cc.V3F_C4B_T2F](#ccv3f_c4b_t2f) | `—` | — |
-| [cc.V3F_C4B_T2F_Quad](#ccv3f_c4b_t2f_quad) | `—` | — |
-| [cc.Vertex2F](#ccvertex2f) | `—` | — |
-| [cc.Vertex3F](#ccvertex3f) | `—` | — |
 | [cc._Dictionary](#cc_dictionary) | `cc.Class` | — |
 | [cc._EventListenerAcceleration](#cc_eventlisteneracceleration) | `cc.EventListener` | — |
 | [cc._EventListenerCustom](#cc_eventlistenercustom) | `cc.EventListener` | — |
@@ -75,21 +15,220 @@
 | [cc._EventListenerTouchAllAtOnce](#cc_eventlistenertouchallatonce) | `cc.EventListener` | — |
 | [cc._EventListenerTouchOneByOne](#cc_eventlistenertouchonebyone) | `cc.EventListener` | — |
 | [cc._EventListenerVector](#cc_eventlistenervector) | `cc.Class` | — |
+| [cc.$](#cc$) | `—` | — |
+| [cc.Acceleration](#ccacceleration) | `—` | the device accelerometer reports values for each axis in units of g-force |
+| [cc.ActionManager](#ccactionmanager) | `cc.Class` | cc.ActionManager is a class that can manage actions. |
+| [cc.AffineTransform](#ccaffinetransform) | `—` | cc.AffineTransform class represent an affine transform matrix. It's composed basically by translation, rotation, scale transformations. |
+| [cc.Animation](#ccanimation) | `cc.Class` | — |
 | [cc.animationCache](#ccanimationcache) | `—` | — |
+| [cc.AnimationFrame](#ccanimationframe) | `cc.Class` | — |
+| [cc.AtlasNode](#ccatlasnode) | `cc.Node` | cc.AtlasNode is a subclass of cc.Node, it knows how to render a TextureAtlas object. |
+| [cc.BakeSprite](#ccbakesprite) | `cc.Sprite` | cc.BakeSprite is a type of sprite that will be cached. |
+| [cc.BlendFunc](#ccblendfunc) | `—` | Blend Function used for textures |
+| [cc.Class](#ccclass) | `—` | The base Class implementation (does nothing) |
+| [cc.Color](#cccolor) | `—` | Color class, please use cc.color() to construct a color |
 | [cc.configuration](#ccconfiguration) | `—` | cc.configuration is a singleton object which contains some openGL variables |
+| [cc.ContainerStrategy](#cccontainerstrategy) | `cc.Class` | cc.ContainerStrategy class is the root strategy class of container's scale strategy, |
+| [cc.ContentStrategy](#cccontentstrategy) | `cc.Class` | cc.ContentStrategy class is the root strategy class of content's scale strategy, |
+| [cc.Director](#ccdirector) | `—` | — |
+| [cc.DirectorDelegate](#ccdirectordelegate) | `cc.Class` | OpenGL projection protocol |
+| [cc.DisplayLinkDirector](#ccdisplaylinkdirector) | `—` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| [cc.DrawingPrimitiveCanvas](#ccdrawingprimitivecanvas) | `cc.Class` | Canvas of DrawingPrimitive implement version use for canvasMode |
+| [cc.DrawingPrimitiveWebGL](#ccdrawingprimitivewebgl) | `cc.Class` | Canvas of DrawingPrimitive implement version use for WebGlMode |
+| [cc.EGLView](#cceglview) | `cc.Class` | cc.view is the singleton object which represents the game window. |
+| [cc.Event](#ccevent) | `cc.Class` | Base class of all kinds of events. |
+| [cc.EventAcceleration](#cceventacceleration) | `cc.Event` | The acceleration event |
+| [cc.EventCustom](#cceventcustom) | `cc.Event` | The Custom event |
+| [cc.EventFocus](#cceventfocus) | `cc.Event` | Focus change event for UI widget |
+| [cc.EventKeyboard](#cceventkeyboard) | `cc.Event` | The keyboard event |
+| [cc.EventListener](#cceventlistener) | `cc.Class` | — |
 | [cc.eventManager](#cceventmanager) | `—` | — |
+| [cc.EventMouse](#cceventmouse) | `cc.Event` | The mouse event |
+| [cc.EventTouch](#cceventtouch) | `cc.Event` | The touch event |
+| [cc.FontDefinition](#ccfontdefinition) | `—` | Common usage: |
+| [cc.HashElement](#cchashelement) | `cc.Class` | — |
 | [cc.inputManager](#ccinputmanager) | `—` | — |
+| [cc.LabelTTF](#cclabelttf) | `cc.Sprite` | cc.LabelTTF is a subclass of cc.TextureNode that knows how to render text labels with system font or a ttf font file |
+| [cc.Layer](#cclayer) | `cc.Node` | cc.Layer is a subclass of cc.Node that implements the TouchEventsDelegate protocol. |
+| [cc.LayerColor](#cclayercolor) | `cc.Layer` | — |
+| [cc.LayerGradient](#cclayergradient) | `cc.LayerColor` | — |
+| [cc.LayerMultiplex](#cclayermultiplex) | `cc.Layer` | CCMultipleLayer is a CCLayer with the ability to multiplex it's children. |
+| [cc.LoaderScene](#ccloaderscene) | `cc.Scene` | cc.LoaderScene is a scene that you can load it when you loading files |
+| [cc.Node](#ccnode) | `cc.Class` | cc.Node is the root class of all node. Anything that gets drawn or contains things that get drawn is a cc.Node. |
 | [cc.plistParser](#ccplistparser) | `—` | — |
+| [cc.PlistParser](#ccplistparser) | `cc.SAXParser` | cc.plistParser is a singleton object for parsing plist files |
+| [cc.Point](#ccpoint) | `—` | cc.Point is the class for point object, please do not use its constructor to create points, use cc.p() alias function instead. |
+| [cc.Quad2](#ccquad2) | `—` | — |
+| [cc.Quad3](#ccquad3) | `—` | A 3D Quad. 4 \* 3 floats |
+| [cc.Rect](#ccrect) | `—` | cc.Rect is the class for rect object, please do not use its constructor to create rects, use cc.rect() alias function instead. |
+| [cc.ResolutionPolicy](#ccresolutionpolicy) | `cc.Class` | cc.ResolutionPolicy class is the root strategy class of scale strategy, |
 | [cc.saxParser](#ccsaxparser) | `—` | — |
+| [cc.SAXParser](#ccsaxparser) | `cc.Class` | A SAX Parser |
+| [cc.Scene](#ccscene) | `cc.Node` | cc.Scene is a subclass of cc.Node that is used only as an abstract concept. |
+| [cc.Scheduler](#ccscheduler) | `cc.Class` | — |
 | [cc.screen](#ccscreen) | `—` | The fullscreen API provides an easy way for web content to be presented using the user's entire screen. |
+| [cc.Size](#ccsize) | `—` | cc.Size is the class for size object, please do not use its constructor to create sizes, use cc.size() alias function instead. |
+| [cc.Sprite](#ccsprite) | `cc.Node` | cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics) ) |
+| [cc.SpriteBatchNode](#ccspritebatchnode) | `cc.Node` | — |
+| [cc.SpriteFrame](#ccspriteframe) | `cc.Class` | — |
 | [cc.spriteFrameCache](#ccspriteframecache) | `—` | — |
+| [cc.Tex2F](#cctex2f) | `—` | — |
+| [cc.Texture2D](#cctexture2d) | `cc.Class` | — |
+| [cc.TextureAtlas](#cctextureatlas) | `cc.Class` | A class that implements a Texture Atlas. |
 | [cc.textureCache](#cctexturecache) | `—` | cc.textureCache is a singleton object, it's the global cache for cc.Texture2D |
+| [cc.Timer](#cctimer) | `cc.Class` | Light weight timer used by cc.Scheduler. |
+| [cc.Touch](#cctouch) | `cc.Class` | The touch event class |
+| [cc.V2F_C4B_T2F](#ccv2f_c4b_t2f) | `—` | — |
+| [cc.V2F_C4B_T2F_Triangle](#ccv2f_c4b_t2f_triangle) | `—` | — |
+| [cc.V3F_C4B_T2F](#ccv3f_c4b_t2f) | `—` | — |
+| [cc.V3F_C4B_T2F_Quad](#ccv3f_c4b_t2f_quad) | `—` | — |
+| [cc.Vertex2F](#ccvertex2f) | `—` | — |
+| [cc.Vertex3F](#ccvertex3f) | `—` | — |
 | [cc.visibleRect](#ccvisiblerect) | `—` | cc.visibleRect is a singleton object which defines the actual visible rect of the current view, |
+
+## `cc._Dictionary`
+
+> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/platform/CCTypes.js`
+
+**构造函数**：new cc._Dictionary()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| allKeys() → `any` | — |
+| count() → `any` | — |
+| ctor() → `any` | — |
+| objectForKey(key: `any`) → `any` | — |
+| removeAllObjects() → `any` | — |
+| removeObjectForKey(key: `any`) → `any` | — |
+| removeObjectsForKeys(keys: `any`) → `any` | — |
+| setObject(value: `any`, key: `any`) → `any` | — |
+| valueForKey(key: `any`) → `any` | — |
+
+## `cc._EventListenerAcceleration`
+
+> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventExtension.js`
+
+**构造函数**：new cc._EventListenerAcceleration()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| checkAvailable() → `any` | — |
+| clone() → `any` | — |
+| ctor(callback?: `any`) → `any` | — |
+
+## `cc._EventListenerCustom`
+
+> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+
+**构造函数**：new cc._EventListenerCustom()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| checkAvailable() → `any` | — |
+| clone() → `any` | — |
+| ctor(listenerId?: `any`, callback?: `any`, target?: `any`) → `any` | — |
+
+## `cc._EventListenerFocus`
+
+> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+
+**构造函数**：new cc._EventListenerFocus()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| checkAvailable() → `any` | — |
+| clone() → `any` | — |
+| ctor() → `any` | — |
+
+## `cc._EventListenerKeyboard`
+
+> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventExtension.js`
+
+**构造函数**：new cc._EventListenerKeyboard()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| checkAvailable() → `any` | — |
+| clone() → `any` | — |
+| ctor() → `any` | — |
+
+## `cc._EventListenerMouse`
+
+> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+
+**构造函数**：new cc._EventListenerMouse()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| checkAvailable() → `any` | — |
+| clone() → `any` | — |
+| ctor() → `any` | — |
+
+## `cc._EventListenerTouchAllAtOnce`
+
+> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+
+**构造函数**：new cc._EventListenerTouchAllAtOnce()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| checkAvailable() → `any` | — |
+| clone() → `any` | — |
+| ctor() → `any` | — |
+
+## `cc._EventListenerTouchOneByOne`
+
+> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
+
+**构造函数**：new cc._EventListenerTouchOneByOne()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| checkAvailable() → `any` | — |
+| clone() → `any` | — |
+| ctor() → `any` | — |
+| isSwallowTouches() → `any` | — |
+| setSwallowTouches(needSwallow: `any`) → `any` | — |
+
+## `cc._EventListenerVector`
+
+> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/event-manager/CCEventManager.js`
+
+**构造函数**：new cc._EventListenerVector()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| clear() → `any` | — |
+| clearFixedListeners() → `any` | — |
+| clearSceneGraphListeners() → `any` | — |
+| ctor() → `any` | — |
+| empty() → `any` | — |
+| getFixedPriorityListeners() → `any` | — |
+| getSceneGraphPriorityListeners() → `any` | — |
+| push(listener: `any`) → `any` | — |
+| size() → `any` | — |
 
 ## `cc.$`
 
 > 定义于 `src/cocos2d/core/platform/miniFramework.js`
-
 
 **属性**
 
@@ -200,6 +339,19 @@ cc.AffineTransform class represent an affine transform matrix. It's composed bas
 | setLoops(value: `number`) → `any` | Sets how many times the animation is going to loop. 0 means animation is not animated. 1, animation is executed one time, ... |
 | setRestoreOriginalFrame(restOrigFrame: `boolean`) → `any` | Sets whether or not it shall restore the original frame when the animation finishes |
 
+## `cc.animationCache`
+
+> 定义于 `src/cocos2d/core/sprites/CCAnimationCache.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| addAnimation(animation: `cc.Animation`, name: `string`) → `any` | Adds a cc.Animation with a name. |
+| addAnimations(plist: `string`) → `any` | — |
+| getAnimation(name: `string`) → `cc.Animation` | — |
+| removeAnimation(name: `string`) → `any` | Deletes a cc.Animation from the cache. |
+
 ## `cc.AnimationFrame`
 
 > 继承自 `cc.Class` · 定义于 `src/cocos2d/core/sprites/CCAnimation.js`
@@ -309,6 +461,34 @@ Color class, please use cc.color() to construct a color
 > 定义于 `src/cocos2d/core/platform/CCTypes.js`
 
 **构造函数**：new cc.Color(r: `number`, g: `number`, b: `number`, a: `number`)
+
+## `cc.configuration`
+
+cc.configuration is a singleton object which contains some openGL variables
+
+> 定义于 `src/cocos2d/core/CCConfiguration.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| checkForGLExtension(searchName: `string`) → `any` | returns whether or not an OpenGL is supported |
+| dumpInfo() → `any` | Dumps the current configuration on the console |
+| gatherGPUInfo() → `any` | gathers OpenGL / GPU information |
+| getMaxModelviewStackDepth() → `number` | OpenGL Max Modelview Stack Depth. |
+| getMaxTextureSize() → `number` | OpenGL Max texture size. |
+| getMaxTextureUnits() → `number` | returns the maximum texture units |
+| getValue(key: `string`, default_value?: `string \| Bool \| number \| any`) → `string \| Bool \| number \| any` | Returns the value of a given key. If the key is not found, it will return the default value |
+| loadConfigFile(url: `string`) → `any` | Loads a config file. If the keys are already present, then they are going to be replaced. Otherwise the new keys are added. |
+| setValue(key: `string`, value: `string \| Bool \| number \| any`) → `any` | Sets a new key/value pair in the configuration dictionary |
+| supportsATITC() → `boolean` | Whether or not ATITC Texture Compressed is supported |
+| supportsBGRA8888() → `boolean` | Whether or not BGRA8888 textures are supported. |
+| supportsDiscardFramebuffer() → `boolean` | Whether or not glDiscardFramebufferEXT is supported |
+| supportsETC() → `boolean` | Whether or not ETC Texture Compressed is supported |
+| supportsNPOT() → `boolean` | Whether or not the GPU supports NPOT (Non Power Of Two) textures. |
+| supportsPVRTC() → `boolean` | Whether or not PVR Texture Compressed is supported |
+| supportsS3TC() → `boolean` | Whether or not S3TC Texture Compressed is supported |
+| supportsShareableVAO() → `boolean` | Whether or not shareable VAOs are supported. |
 
 ## `cc.ContainerStrategy`
 
@@ -424,6 +604,8 @@ OpenGL projection protocol
 | updateProjection() → `any` | Called by CCDirector when the projection is updated, and "custom" projection is used |
 
 ## `cc.DisplayLinkDirector`
+
+\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
 
 > 定义于 `src/cocos2d/core/CCDirector.js`
 
@@ -653,6 +835,29 @@ The keyboard event
 | isEnabled() → `boolean` | Checks whether the listener is enabled |
 | setEnabled(enabled: `boolean`) → `any` | Enables or disables the listener |
 
+## `cc.eventManager`
+
+> 定义于 `src/cocos2d/core/event-manager/CCEventManager.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| addCustomListener(eventName: `string`, callback: `function`, target: `any`) → `cc.EventListener` | Adds a Custom event listener. It will use a fixed priority of 1. |
+| addListener(listener: `cc.EventListener \| any`, nodeOrPriority: `cc.Node \| number`) → `cc.EventListener` | — |
+| dispatchCustomEvent(eventName: `string`, optionalUserData: `*`) → `any` | Dispatches a Custom Event with a event name an optional user data |
+| dispatchEvent(event: `cc.Event`) → `any` | Dispatches the event, also removes all EventListeners marked for deletion from the event dispatcher list. |
+| frameUpdateListeners() → `any` | — |
+| isEnabled() → `boolean` | Checks whether dispatching events is enabled |
+| pauseTarget(node: `cc.Node`, recursive?: `boolean`) → `any` | Pauses all listeners which are associated the specified target. |
+| removeAllListeners() → `any` | Removes all listeners |
+| removeCustomListeners(customEventName: `string`) → `any` | Removes all custom listeners with the same event name |
+| removeListener(listener: `cc.EventListener`) → `any` | Remove a listener |
+| removeListeners(listenerType: `number \| cc.Node`, recursive?: `boolean`) → `any` | Removes all listeners with the same event listener type or removes all listeners of a node |
+| resumeTarget(node: `cc.Node`, recursive?: `boolean`) → `any` | Resumes all listeners which are associated the specified target. |
+| setEnabled(enabled: `boolean`) → `any` | Whether to enable dispatching events |
+| setPriority(listener: `cc.EventListener`, fixedPriority: `number`) → `any` | Sets listener's priority with fixed value. |
+
 ## `cc.EventMouse`
 
 The mouse event
@@ -715,6 +920,29 @@ Common usage:
 | 签名 | 说明 |
 | --- | --- |
 | ctor() → `any` | Constructor of cc.HashElement. |
+
+## `cc.inputManager`
+
+> 定义于 `src/cocos2d/core/platform/CCInputManager.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| getHTMLElementPosition(element: `HTMLElement`) → `any` | — |
+| getMouseEvent(location: `cc.Point`, pos: `cc.Point`, eventType: `number`) → `cc.EventMouse` | — |
+| getPointByEvent(event: `Touch`, pos: `cc.Point`) → `cc.Point` | — |
+| getPreTouch(touch: `cc.Touch`) → `cc.Touch` | — |
+| getSetOfTouchesEndOrCancel(touches: `any[]`) → `any[]` | — |
+| getTouchByXY(tx: `number`, ty: `number`, pos: `cc.Point`) → `cc.Touch` | — |
+| getTouchesByEvent(event: `Touch`, pos: `cc.Point`) → `any[]` | — |
+| handleTouchesBegin(touches: `any[]`) → `any` | — |
+| handleTouchesCancel(touches: `any[]`) → `any` | — |
+| handleTouchesEnd(touches: `any[]`) → `any` | — |
+| handleTouchesMove(touches: `any[]`) → `any` | — |
+| registerSystemEvent(element: `HTMLElement`) → `any` | — |
+| setPreTouch(touch: `cc.Touch`) → `any` | — |
+| update(dt: `number`) → `any` | — |
 
 ## `cc.LabelTTF`
 
@@ -965,10 +1193,10 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | cleanup() → `any` | Stops all running actions and schedulers |
 | convertToNodeSpace(worldPoint: `cc.Point`) → `cc.Point` | Converts a Point to node (local) space coordinates. The result is in Points. |
 | convertToNodeSpaceAR(worldPoint: `cc.Point`) → `cc.Point` | Converts a Point to node (local) space coordinates. The result is in Points. |
-| convertToWorldSpace(nodePoint: `cc.Point`) → `cc.Point` | Converts a Point to world space coordinates. The result is in Points. |
-| convertToWorldSpaceAR(nodePoint: `cc.Point`) → `cc.Point` | Converts a local Point to world space coordinates.The result is in Points. |
 | convertTouchToNodeSpace(touch: `cc.Touch`) → `cc.Point` | convenience methods which take a cc.Touch instead of cc.Point |
 | convertTouchToNodeSpaceAR(touch: `cc.Touch`) → `cc.Point` | converts a cc.Touch (world coordinates) into a local coordinate. This method is AR (Anchor Relative). |
+| convertToWorldSpace(nodePoint: `cc.Point`) → `cc.Point` | Converts a Point to world space coordinates. The result is in Points. |
+| convertToWorldSpaceAR(nodePoint: `cc.Point`) → `cc.Point` | Converts a local Point to world space coordinates.The result is in Points. |
 | ctor() → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
 | doEnumerate(name: `any`, callback: `any`) → `any` | — |
 | doEnumerateRecursive(node: `any`, name: `any`, callback: `any`) → `any` | — |
@@ -990,9 +1218,9 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | getContentSize() → `cc.Size` | Returns a copy the untransformed size of the node. |
 | getDisplayedColor() → `cc.Color` | Returns the displayed color of Node, |
 | getDisplayedOpacity() → `number` | Returns the displayed opacity of Node, |
+| getGlobalZOrder() → `number` | Return the Node's Global Z Order. |
 | getGLProgramState() → `any` | — |
 | getGLServerState() → `number` | Returns the state of OpenGL server side. **已弃用**：since v3.0, no need anymore |
-| getGlobalZOrder() → `number` | Return the Node's Global Z Order. |
 | getGrid() → `cc.GridBase` | Returns a grid object that is used when applying effects. **已弃用**：since v3.0, no alternative function |
 | getLocalZOrder() → `number` | Returns the local Z order of this node. |
 | getName() → `string` | Returns a string that is used to identify the node. |
@@ -1064,9 +1292,9 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | setCascadeOpacityEnabled(cascadeOpacityEnabled: `boolean`) → `any` | Enable or disable cascade opacity, if cascade enabled, child nodes' opacity will be the multiplication of parent opacity and its own opacity. |
 | setColor(color: `cc.Color`) → `any` | Sets the color of Node. |
 | setContentSize(size: `cc.Size \| number`, height?: `number`) → `any` | — |
+| setGlobalZOrder(globalZOrder: `number`) → `any` | Defines the oder in which the nodes are renderer. |
 | setGLProgramState(glProgramState: `any`) → `any` | — |
 | setGLServerState(state: `number`) → `any` | Sets the state of OpenGL server side. **已弃用**：since v3.0, no need anymore |
-| setGlobalZOrder(globalZOrder: `number`) → `any` | Defines the oder in which the nodes are renderer. |
 | setGrid(grid: `cc.GridBase`) → `any` | Changes a grid object that is used when applying effects **已弃用**：since v3.0, no alternative function |
 | setLocalZOrder(localZOrder: `number`) → `any` | LocalZOrder is the 'key' used to sort the node relative to its siblings. |
 | setName(name: `string`) → `any` | Changes the name that is used to identify the node easily. |
@@ -1110,6 +1338,16 @@ cc.Node is the root class of all node. Anything that gets drawn or contains thin
 | updateTransform() → `any` | — |
 | visit(parent: `cc.Node`) → `any` | Recursive method that visit its children and draw them |
 | worldToNodeTransform() → `any` | **已弃用**：since v3.0, please use getWorldToNodeTransform instead |
+
+## `cc.plistParser`
+
+> 定义于 `src/cocos2d/core/platform/CCSAXParser.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| parse(xmlTxt: `string`) → `*` | parse a xml string as plist object. |
 
 ## `cc.PlistParser`
 
@@ -1199,6 +1437,19 @@ cc.ResolutionPolicy class is the root strategy class of scale strategy,
 | setContainerStrategy(containerStg: `cc.ContainerStrategy`) → `any` | Setup the container's scale strategy |
 | setContentStrategy(contentStg: `cc.ContentStrategy`) → `any` | Setup the content's scale strategy |
 
+## `cc.saxParser`
+
+> 定义于 `src/cocos2d/core/platform/CCSAXParser.js`
+
+**构造函数**：new cc.saxParser()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| ctor() → `any` | Constructor of cc.SAXParser |
+| parse(xmlTxt: `string`) → `Document` | — |
+
 ## `cc.SAXParser`
 
 A SAX Parser
@@ -1263,6 +1514,22 @@ cc.Scene is a subclass of cc.Node that is used only as an abstract concept.
 | unscheduleUpdate(target: `any`) → `any` | — |
 | unscheduleUpdateForTarget(target: `cc.Class`) → `any` | Unschedules the update callback function for a given target **已弃用**：since v3.4 please use .unschedule |
 | update(dt: `number`) → `any` | 'update' the scheduler. (You should NEVER call this method, unless you know what you are doing.) |
+
+## `cc.screen`
+
+The fullscreen API provides an easy way for web content to be presented using the user's entire screen.
+
+> 定义于 `src/cocos2d/core/platform/CCScreen.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| autoFullScreen(element: `Element`, onFullScreenChange: `Function`) → `any` | Automatically request full screen with a touch/click event |
+| exitFullScreen() → `boolean` | exit the full mode. |
+| fullScreen() → `boolean` | return true if it's full now. |
+| init() → `any` | initialize |
+| requestFullScreen(element: `Element`, onFullScreenChange: `Function`) → `any` | change the screen to full mode. |
 
 ## `cc.Size`
 
@@ -1431,6 +1698,22 @@ cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics
 | setTexture(texture: `cc.Texture2D`) → `any` | Sets the texture of the frame, the texture is retained automatically |
 | textureLoaded() → `boolean` | Returns whether the texture have been loaded |
 
+## `cc.spriteFrameCache`
+
+> 定义于 `src/cocos2d/core/sprites/CCSpriteFrameCache.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| addSpriteFrame(frame: `cc.SpriteFrame`, frameName: `string`) → `any` | — |
+| addSpriteFrames(url: `string`, texture?: `HTMLImageElement \| cc.Texture2D \| string`) → `any` | — |
+| getSpriteFrame(name: `string`) → `cc.SpriteFrame` | — |
+| removeSpriteFrameByName(name: `string`) → `any` | Deletes an sprite frame from the sprite frame cache. |
+| removeSpriteFrames() → `any` | — |
+| removeSpriteFramesFromFile(url: `string`) → `any` | — |
+| removeSpriteFramesFromTexture(texture: `HTMLImageElement \| HTMLCanvasElement \| cc.Texture2D`) → `any` | — |
+
 ## `cc.Tex2F`
 
 > 定义于 `src/cocos2d/core/platform/CCTypes.js`
@@ -1482,8 +1765,8 @@ cc.Sprite is a 2d image ( http://en.wikipedia.org/wiki/Sprite_(computer_graphics
 | hasMipmaps() → `boolean` | whether or not use mipmap |
 | hasPremultipliedAlpha() → `boolean` | whether or not the texture has their Alpha premultiplied |
 | initWithData(data: `any[]`, pixelFormat: `number`, pixelsWide: `number`, pixelsHigh: `number`, contentSize: `cc.Size`) → `boolean` | Intializes with a texture2d with data |
-| initWithETCFile(file: `string`) → `boolean` | Initializes a texture from a ETC file (note: initWithETCFile does not support on HTML5) |
 | initWithElement(element: `HTMLImageElement \| HTMLCanvasElement`) → `any` | init with HTML element |
+| initWithETCFile(file: `string`) → `boolean` | Initializes a texture from a ETC file (note: initWithETCFile does not support on HTML5) |
 | initWithImage(uiImage: `any`) → `boolean` | Initializes a texture from a UIImage object |
 | initWithPVRFile(file: `string`) → `boolean` | Initializes a texture from a PVR file |
 | initWithPVRTCData(data: `any[]`, level: `number`, bpp: `number`, hasAlpha: `boolean`, length: `number`, pixelFormat: `number`) → `boolean` | Initializes a texture from a PVRTC buffer |
@@ -1567,6 +1850,31 @@ A class that implements a Texture Atlas.
 | setTexture(texture: `Image`) → `any` | — |
 | updateQuad(quad: `cc.V3F_C4B_T2F_Quad`, index: `number`) → `any` | Updates a Quad (texture, vertex and color) at a certain index |
 
+## `cc.textureCache`
+
+cc.textureCache is a singleton object, it's the global cache for cc.Texture2D
+
+> 定义于 `src/cocos2d/core/textures/CCTextureCache.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| addETCImage(filename: `string`) → `cc.Texture2D` | — |
+| addPVRImage(path: `string`) → `cc.Texture2D` | Returns a Texture2D object given an PVR filename |
+| addPVRTCImage(filename: `string`) → `cc.Texture2D` | — |
+| addUIImage(image: `HTMLImageElement \| HTMLCanvasElement`, key: `string`) → `cc.Texture2D` | Returns a Texture2D object given an UIImage image |
+| cacheImage(path: `string`, texture: `Image \| HTMLImageElement \| HTMLCanvasElement`) → `any` | Cache the image data |
+| description() → `string` | Description |
+| dumpCachedTextureInfo() → `any` | Output to cc.log the current contents of this TextureCache |
+| getKeyByTexture(texture: `Image`) → `string \| Null` | — |
+| getTextureColors(texture: `Image`) → `any[]` | — |
+| getTextureForKey(textureKeyName: `string`) → `cc.Texture2D \| Null` | Returns an already created texture. Returns null if the texture doesn't exist. |
+| removeAllTextures() → `any` | Purges the dictionary of loaded textures. |
+| removeTexture(texture: `Image`) → `any` | Deletes a texture from the cache given a texture |
+| removeTextureForKey(textureKeyName: `string`) → `any` | Deletes a texture from the cache given a its key name |
+| textureForKey(textureKeyName: `string`) → `cc.Texture2D \| Null` | Returns an already created texture. Returns null if the texture doesn't exist. |
+
 ## `cc.Timer`
 
 Light weight timer used by cc.Scheduler.
@@ -1603,8 +1911,8 @@ The touch event class
 | --- | --- |
 | ctor(x: `any`, y: `any`, id: `any`) → `any` | — |
 | getDelta() → `cc.Point` | Returns the delta distance from the previous touche to the current one in screen coordinates |
-| getID() → `number` | Returns the id of cc.Touch |
 | getId() → `number` | Returns the id of cc.Touch **已弃用**：since v3.0, please use getID() instead |
+| getID() → `number` | Returns the id of cc.Touch |
 | getLocation() → `cc.Point` | Returns the current touch location in OpenGL coordinates |
 | getLocationInView() → `cc.Point` | Returns the current touch location in screen coordinates |
 | getLocationX() → `number` | Returns X axis location value |
@@ -1651,327 +1959,11 @@ The touch event class
 
 **构造函数**：new cc.Vertex3F(x: `number`, y: `number`, z: `number`, arrayBuffer: `any[]`, offset: `number`)
 
-## `cc._Dictionary`
-
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/platform/CCTypes.js`
-
-**构造函数**：new cc._Dictionary()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| allKeys() → `any` | — |
-| count() → `any` | — |
-| ctor() → `any` | — |
-| objectForKey(key: `any`) → `any` | — |
-| removeAllObjects() → `any` | — |
-| removeObjectForKey(key: `any`) → `any` | — |
-| removeObjectsForKeys(keys: `any`) → `any` | — |
-| setObject(value: `any`, key: `any`) → `any` | — |
-| valueForKey(key: `any`) → `any` | — |
-
-## `cc._EventListenerAcceleration`
-
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventExtension.js`
-
-**构造函数**：new cc._EventListenerAcceleration()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| checkAvailable() → `any` | — |
-| clone() → `any` | — |
-| ctor(callback?: `any`) → `any` | — |
-
-## `cc._EventListenerCustom`
-
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
-
-**构造函数**：new cc._EventListenerCustom()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| checkAvailable() → `any` | — |
-| clone() → `any` | — |
-| ctor(listenerId?: `any`, callback?: `any`, target?: `any`) → `any` | — |
-
-## `cc._EventListenerFocus`
-
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
-
-**构造函数**：new cc._EventListenerFocus()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| checkAvailable() → `any` | — |
-| clone() → `any` | — |
-| ctor() → `any` | — |
-
-## `cc._EventListenerKeyboard`
-
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventExtension.js`
-
-**构造函数**：new cc._EventListenerKeyboard()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| checkAvailable() → `any` | — |
-| clone() → `any` | — |
-| ctor() → `any` | — |
-
-## `cc._EventListenerMouse`
-
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
-
-**构造函数**：new cc._EventListenerMouse()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| checkAvailable() → `any` | — |
-| clone() → `any` | — |
-| ctor() → `any` | — |
-
-## `cc._EventListenerTouchAllAtOnce`
-
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
-
-**构造函数**：new cc._EventListenerTouchAllAtOnce()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| checkAvailable() → `any` | — |
-| clone() → `any` | — |
-| ctor() → `any` | — |
-
-## `cc._EventListenerTouchOneByOne`
-
-> 继承自 `cc.EventListener` · 定义于 `src/cocos2d/core/event-manager/CCEventListener.js`
-
-**构造函数**：new cc._EventListenerTouchOneByOne()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| checkAvailable() → `any` | — |
-| clone() → `any` | — |
-| ctor() → `any` | — |
-| isSwallowTouches() → `any` | — |
-| setSwallowTouches(needSwallow: `any`) → `any` | — |
-
-## `cc._EventListenerVector`
-
-> 继承自 `cc.Class` · 定义于 `src/cocos2d/core/event-manager/CCEventManager.js`
-
-**构造函数**：new cc._EventListenerVector()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| clear() → `any` | — |
-| clearFixedListeners() → `any` | — |
-| clearSceneGraphListeners() → `any` | — |
-| ctor() → `any` | — |
-| empty() → `any` | — |
-| getFixedPriorityListeners() → `any` | — |
-| getSceneGraphPriorityListeners() → `any` | — |
-| push(listener: `any`) → `any` | — |
-| size() → `any` | — |
-
-## `cc.animationCache`
-
-> 定义于 `src/cocos2d/core/sprites/CCAnimationCache.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| addAnimation(animation: `cc.Animation`, name: `string`) → `any` | Adds a cc.Animation with a name. |
-| addAnimations(plist: `string`) → `any` | — |
-| getAnimation(name: `string`) → `cc.Animation` | — |
-| removeAnimation(name: `string`) → `any` | Deletes a cc.Animation from the cache. |
-
-## `cc.configuration`
-
-cc.configuration is a singleton object which contains some openGL variables
-
-> 定义于 `src/cocos2d/core/CCConfiguration.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| checkForGLExtension(searchName: `string`) → `any` | returns whether or not an OpenGL is supported |
-| dumpInfo() → `any` | Dumps the current configuration on the console |
-| gatherGPUInfo() → `any` | gathers OpenGL / GPU information |
-| getMaxModelviewStackDepth() → `number` | OpenGL Max Modelview Stack Depth. |
-| getMaxTextureSize() → `number` | OpenGL Max texture size. |
-| getMaxTextureUnits() → `number` | returns the maximum texture units |
-| getValue(key: `string`, default_value?: `string \| Bool \| number \| any`) → `string \| Bool \| number \| any` | Returns the value of a given key. If the key is not found, it will return the default value |
-| loadConfigFile(url: `string`) → `any` | Loads a config file. If the keys are already present, then they are going to be replaced. Otherwise the new keys are added. |
-| setValue(key: `string`, value: `string \| Bool \| number \| any`) → `any` | Sets a new key/value pair in the configuration dictionary |
-| supportsATITC() → `boolean` | Whether or not ATITC Texture Compressed is supported |
-| supportsBGRA8888() → `boolean` | Whether or not BGRA8888 textures are supported. |
-| supportsDiscardFramebuffer() → `boolean` | Whether or not glDiscardFramebufferEXT is supported |
-| supportsETC() → `boolean` | Whether or not ETC Texture Compressed is supported |
-| supportsNPOT() → `boolean` | Whether or not the GPU supports NPOT (Non Power Of Two) textures. |
-| supportsPVRTC() → `boolean` | Whether or not PVR Texture Compressed is supported |
-| supportsS3TC() → `boolean` | Whether or not S3TC Texture Compressed is supported |
-| supportsShareableVAO() → `boolean` | Whether or not shareable VAOs are supported. |
-
-## `cc.eventManager`
-
-> 定义于 `src/cocos2d/core/event-manager/CCEventManager.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| addCustomListener(eventName: `string`, callback: `function`, target: `any`) → `cc.EventListener` | Adds a Custom event listener. It will use a fixed priority of 1. |
-| addListener(listener: `cc.EventListener \| any`, nodeOrPriority: `cc.Node \| number`) → `cc.EventListener` | — |
-| dispatchCustomEvent(eventName: `string`, optionalUserData: `*`) → `any` | Dispatches a Custom Event with a event name an optional user data |
-| dispatchEvent(event: `cc.Event`) → `any` | Dispatches the event, also removes all EventListeners marked for deletion from the event dispatcher list. |
-| frameUpdateListeners() → `any` | — |
-| isEnabled() → `boolean` | Checks whether dispatching events is enabled |
-| pauseTarget(node: `cc.Node`, recursive?: `boolean`) → `any` | Pauses all listeners which are associated the specified target. |
-| removeAllListeners() → `any` | Removes all listeners |
-| removeCustomListeners(customEventName: `string`) → `any` | Removes all custom listeners with the same event name |
-| removeListener(listener: `cc.EventListener`) → `any` | Remove a listener |
-| removeListeners(listenerType: `number \| cc.Node`, recursive?: `boolean`) → `any` | Removes all listeners with the same event listener type or removes all listeners of a node |
-| resumeTarget(node: `cc.Node`, recursive?: `boolean`) → `any` | Resumes all listeners which are associated the specified target. |
-| setEnabled(enabled: `boolean`) → `any` | Whether to enable dispatching events |
-| setPriority(listener: `cc.EventListener`, fixedPriority: `number`) → `any` | Sets listener's priority with fixed value. |
-
-## `cc.inputManager`
-
-> 定义于 `src/cocos2d/core/platform/CCInputManager.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| getHTMLElementPosition(element: `HTMLElement`) → `any` | — |
-| getMouseEvent(location: `cc.Point`, pos: `cc.Point`, eventType: `number`) → `cc.EventMouse` | — |
-| getPointByEvent(event: `Touch`, pos: `cc.Point`) → `cc.Point` | — |
-| getPreTouch(touch: `cc.Touch`) → `cc.Touch` | — |
-| getSetOfTouchesEndOrCancel(touches: `any[]`) → `any[]` | — |
-| getTouchByXY(tx: `number`, ty: `number`, pos: `cc.Point`) → `cc.Touch` | — |
-| getTouchesByEvent(event: `Touch`, pos: `cc.Point`) → `any[]` | — |
-| handleTouchesBegin(touches: `any[]`) → `any` | — |
-| handleTouchesCancel(touches: `any[]`) → `any` | — |
-| handleTouchesEnd(touches: `any[]`) → `any` | — |
-| handleTouchesMove(touches: `any[]`) → `any` | — |
-| registerSystemEvent(element: `HTMLElement`) → `any` | — |
-| setPreTouch(touch: `cc.Touch`) → `any` | — |
-| update(dt: `number`) → `any` | — |
-
-## `cc.plistParser`
-
-> 定义于 `src/cocos2d/core/platform/CCSAXParser.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| parse(xmlTxt: `string`) → `*` | parse a xml string as plist object. |
-
-## `cc.saxParser`
-
-> 定义于 `src/cocos2d/core/platform/CCSAXParser.js`
-
-**构造函数**：new cc.saxParser()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| ctor() → `any` | Constructor of cc.SAXParser |
-| parse(xmlTxt: `string`) → `Document` | — |
-
-## `cc.screen`
-
-The fullscreen API provides an easy way for web content to be presented using the user's entire screen.
-
-> 定义于 `src/cocos2d/core/platform/CCScreen.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| autoFullScreen(element: `Element`, onFullScreenChange: `Function`) → `any` | Automatically request full screen with a touch/click event |
-| exitFullScreen() → `boolean` | exit the full mode. |
-| fullScreen() → `boolean` | return true if it's full now. |
-| init() → `any` | initialize |
-| requestFullScreen(element: `Element`, onFullScreenChange: `Function`) → `any` | change the screen to full mode. |
-
-## `cc.spriteFrameCache`
-
-> 定义于 `src/cocos2d/core/sprites/CCSpriteFrameCache.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| addSpriteFrame(frame: `cc.SpriteFrame`, frameName: `string`) → `any` | — |
-| addSpriteFrames(url: `string`, texture?: `HTMLImageElement \| cc.Texture2D \| string`) → `any` | — |
-| getSpriteFrame(name: `string`) → `cc.SpriteFrame` | — |
-| removeSpriteFrameByName(name: `string`) → `any` | Deletes an sprite frame from the sprite frame cache. |
-| removeSpriteFrames() → `any` | — |
-| removeSpriteFramesFromFile(url: `string`) → `any` | — |
-| removeSpriteFramesFromTexture(texture: `HTMLImageElement \| HTMLCanvasElement \| cc.Texture2D`) → `any` | — |
-
-## `cc.textureCache`
-
-cc.textureCache is a singleton object, it's the global cache for cc.Texture2D
-
-> 定义于 `src/cocos2d/core/textures/CCTextureCache.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| addETCImage(filename: `string`) → `cc.Texture2D` | — |
-| addPVRImage(path: `string`) → `cc.Texture2D` | Returns a Texture2D object given an PVR filename |
-| addPVRTCImage(filename: `string`) → `cc.Texture2D` | — |
-| addUIImage(image: `HTMLImageElement \| HTMLCanvasElement`, key: `string`) → `cc.Texture2D` | Returns a Texture2D object given an UIImage image |
-| cacheImage(path: `string`, texture: `Image \| HTMLImageElement \| HTMLCanvasElement`) → `any` | Cache the image data |
-| description() → `string` | Description |
-| dumpCachedTextureInfo() → `any` | Output to cc.log the current contents of this TextureCache |
-| getKeyByTexture(texture: `Image`) → `string \| Null` | — |
-| getTextureColors(texture: `Image`) → `any[]` | — |
-| getTextureForKey(textureKeyName: `string`) → `cc.Texture2D \| Null` | Returns an already created texture. Returns null if the texture doesn't exist. |
-| removeAllTextures() → `any` | Purges the dictionary of loaded textures. |
-| removeTexture(texture: `Image`) → `any` | Deletes a texture from the cache given a texture |
-| removeTextureForKey(textureKeyName: `string`) → `any` | Deletes a texture from the cache given a its key name |
-| textureForKey(textureKeyName: `string`) → `cc.Texture2D \| Null` | Returns an already created texture. Returns null if the texture doesn't exist. |
-
 ## `cc.visibleRect`
 
 cc.visibleRect is a singleton object which defines the actual visible rect of the current view,
 
 > 定义于 `src/cocos2d/core/platform/CCVisibleRect.js`
-
 
 **属性**
 
@@ -1993,213 +1985,229 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.$(x: `HTMLElement \| string`) → `cc.$`` | the dollar sign, classic like jquery, this selector add extra methods to HTMLElement without touching its prototype |
-| `cc.$.findpos() → `any`` | — |
-| `cc.$.scale() → `any`` | — |
-| `cc.$.skew() → `any`` | — |
-| `cc.$new(x: `string`) → `cc.$`` | Creates a new element, and adds cc.$ methods |
-| `cc.Animation.create(frames: `any[]`, delay: `number`, loops?: `number`) → `cc.Animation`` | Creates an animation. **已弃用**：since v3.0, please use new construction instead |
-| `cc.AnimationFrame.create(spriteFrame: `cc.SpriteFrame`, delayUnits: `number`, userInfo: `object`) → `any`` | Creates an animation frame. **已弃用**：since v3.0, please use the new construction instead |
-| `cc.AtlasNode.CanvasRenderCmd() → `any`` | — |
-| `cc.AtlasNode.WebGLRenderCmd() → `any`` | — |
-| `cc.AtlasNode.create(tile: `string`, tileWidth: `number`, tileHeight: `number`, itemsToRender: `number`) → `cc.AtlasNode`` | Creates a cc.AtlasNode with an Atlas file the width and height of each item and the quantity of items to render **已弃用**：since v3.0, please use new construction instead |
-| `cc.BlendFunc._additive() → `any`` | — |
-| `cc.BlendFunc._alphaNonPremultiplied() → `any`` | — |
-| `cc.BlendFunc._alphaPremultiplied() → `any`` | — |
-| `cc.BlendFunc._disable() → `any`` | — |
-| `cc.CGAffineToGL(trans: `cc.AffineTransform`, mat: `cc.kmMat4`) → `any`` | convert an affine transform object to a kmMat4 object |
-| `cc.CanvasContextWrapper() → `any`` | — |
-| `cc.Class.extend(props: `object`) → `function`` | Create a new Class that inherits from this Class |
-| `cc.CustomRenderCmd() → `any`` | — |
-| `cc.Director._getInstance() → `any`` | — |
-| `cc.EGLView._getInstance() → `any`` | — |
-| `cc.EventHelper() → `any`` | — |
-| `cc.EventListener.create(argObj: `object`) → `cc.EventListener`` | Create a EventListener object by json object |
-| `cc.GLToCGAffine(mat: `cc.kmMat4`, trans: `cc.AffineTransform`) → `any`` | Convert a kmMat4 object to an affine transform object |
-| `cc.LabelTTF.CacheCanvasRenderCmd() → `any`` | — |
-| `cc.LabelTTF.CacheRenderCmd() → `any`` | — |
-| `cc.LabelTTF.CanvasRenderCmd() → `any`` | — |
-| `cc.LabelTTF.RenderCmd() → `any`` | — |
-| `cc.LabelTTF.WebGLRenderCmd() → `any`` | — |
-| `cc.LabelTTF.__getFontHeightByDiv() → `any`` | — |
-| `cc.LabelTTF.create(text: `string`, fontName?: `string \| cc.FontDefinition`, fontSize?: `number`, dimensions?: `cc.Size`, hAlignment?: `number`, vAlignment?: `number`) → `cc.LabelTTF \| Null`` | creates a cc.LabelTTF from a font name, alignment, dimension and font size **已弃用**：since v3.0, please use the new construction instead |
-| `cc.LabelTTF.createWithFontDefinition() → `any`` | **已弃用**：since v3.0, please use the new construction instead |
-| `cc.Layer.CanvasRenderCmd() → `any`` | — |
-| `cc.Layer.WebGLRenderCmd() → `any`` | — |
-| `cc.Layer.create() → `cc.Layer \| Null`` | Creates a layer **已弃用**：since v3.0, please use the new construction instead |
-| `cc.LayerColor.CanvasRenderCmd() → `any`` | — |
-| `cc.LayerColor.WebGLRenderCmd() → `any`` | — |
-| `cc.LayerColor.create(color: `cc.Color`, width?: `number \| Null`, height?: `number \| Null`) → `cc.LayerColor`` | Creates a cc.Layer with color, width and height in Points **已弃用**：since v3.0 please use the new construction instead |
-| `cc.LayerGradient.CanvasRenderCmd() → `any`` | — |
-| `cc.LayerGradient.WebGLRenderCmd() → `any`` | — |
-| `cc.LayerGradient.create(start: `cc.Color`, end: `cc.Color`, v: `cc.Point \| Null`, stops: `any[] \| NULL`) → `cc.LayerGradient`` | Creates a gradient layer **已弃用**：since v3.0, please use the new construction instead |
-| `cc.LayerMultiplex.create() → `cc.LayerMultiplex \| Null`` | Creates a cc.LayerMultiplex with one or more layers using a variable argument list. **已弃用**：since v3.0, please use new construction instead |
-| `cc.LoaderScene.preload() → `cc.LoaderScene \| *`` | cc.LoaderScene.preload can present a loaderScene with download progress. |
-| `cc.Node.CanvasRenderCmd() → `any`` | — |
-| `cc.Node.CanvasRenderCmd._getCompositeOperationByBlendFunc() → `any`` | — |
-| `cc.Node.RenderCmd() → `any`` | — |
-| `cc.Node.WebGLRenderCmd() → `any`` | — |
-| `cc.Node.create() → `cc.Node`` | Allocates and initializes a node. **已弃用**：since v3.0, please use new construction instead. |
-| `cc.Scene.create() → `cc.Scene`` | creates a scene **已弃用**：since v3.0,please use new cc.Scene() instead. |
-| `cc.SimplePool() → `any`` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc.Sprite.CanvasRenderCmd() → `any`` | — |
-| `cc.Sprite.CanvasRenderCmd._cutRotateImageToCanvas() → `any`` | — |
-| `cc.Sprite.WebGLRenderCmd() → `any`` | — |
-| `cc.Sprite.create(fileName: `string \| cc.SpriteFrame \| HTMLImageElement \| cc.Texture2D`, rect: `cc.Rect`, rotated?: `boolean`) → `cc.Sprite`` | Create a sprite with image path or frame name or texture or spriteFrame. **已弃用**：since v3.0, please use new construction instead |
-| `cc.Sprite.createWithSpriteFrame() → `any`` | **已弃用**：since v3.0, please use new construction instead |
-| `cc.Sprite.createWithSpriteFrameName() → `any`` | **已弃用**：since v3.0, please use new construction instead |
-| `cc.Sprite.createWithTexture() → `any`` | **已弃用**：since v3.0, please use new construction instead |
-| `cc.SpriteBatchNode.create(fileImage: `string \| cc.Texture2D`) → `cc.SpriteBatchNode`` | **已弃用**：since v3.0, please use new construction instead |
-| `cc.SpriteBatchNode.createWithTexture() → `any`` | **已弃用**：since v3.0, please use new construction instead |
-| `cc.SpriteFrame._frameWithTextureForCanvas() → `any`` | — |
-| `cc.SpriteFrame.create(filename: `string \| cc.Texture2D`, rect: `cc.Rect`, rotated: `boolean`, offset: `cc.Point`, originalSize: `cc.Size`) → `cc.SpriteFrame`` | **已弃用**：since v3.0, please use new construction instead |
-| `cc.SpriteFrame.createWithTexture() → `any`` | **已弃用**：since v3.0, please use new construction instead |
-| `cc.Texture2D._generateGrayTexture() → `any`` | — |
-| `cc.TextureAtlas.create(fileName: `string \| cc.Texture2D`, capacity: `number`) → `cc.TextureAtlas \| Null`` | Creates a TextureAtlas with an filename and with an initial capacity for Quads. **已弃用**：since v3.0, please use new cc.TextureAtlas(fileName, capacity) instead |
-| `cc.TextureAtlas.createWithTexture() → `any`` | **已弃用**：since v3.0, please use new cc.TextureAtlas(texture) instead |
-| `cc.V3F_C4B_T2F_QuadCopy(sourceQuad: `cc.V3F_C4B_T2F_Quad`) → `cc.V3F_C4B_T2F_Quad`` | — |
-| `cc.V3F_C4B_T2F_QuadZero() → `cc.V3F_C4B_T2F_Quad`` | — |
-| `cc.V3F_C4B_T2F_QuadsCopy(sourceQuads: `any[]`) → `any[]`` | — |
-| `cc._EventListenerAcceleration.create() → `any`` | — |
-| `cc._EventListenerCustom.create() → `any`` | — |
-| `cc._EventListenerKeyboard.create() → `any`` | — |
-| `cc._EventListenerMouse.create() → `any`` | — |
-| `cc._EventListenerTouchAllAtOnce.create() → `any`` | — |
-| `cc._EventListenerTouchOneByOne.create() → `any`` | — |
-| `cc._WebGLColor() → `any`` | — |
-| `cc._convertResponseBodyToText() → `any`` | — |
-| `cc._pointApplyAffineTransform() → `any`` | — |
-| `cc._pointPixelsToPointsOut() → `any`` | — |
-| `cc._rectApplyAffineTransformIn() → `any`` | — |
-| `cc._rectEqualToZero() → `any`` | — |
-| `cc._sizePixelsToPointsOut() → `any`` | — |
-| `cc._tmp.PrototypeCCNode() → `any`` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc._tmp.PrototypeLabelTTF() → `any`` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc._tmp.PrototypeSprite() → `any`` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc._tmp.PrototypeTexture2D() → `any`` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc._tmp.PrototypeTextureAtlas() → `any`` | — |
-| `cc._tmp.WebGLTexture2D() → `any`` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc._tmp.WebGLTextureAtlas() → `any`` | — |
-| `cc._tmp.WebGLTextureCache() → `any`` | — |
-| `cc.affineTransformConcat(t1: `cc.AffineTransform`, t2: `cc.AffineTransform`) → `cc.AffineTransform`` | Concatenate a transform matrix to another and return the result: |
-| `cc.affineTransformConcatIn(t1: `cc.AffineTransform`, t2: `cc.AffineTransform`) → `cc.AffineTransform`` | Concatenate a transform matrix to another |
-| `cc.affineTransformEqualToTransform(t1: `cc.AffineTransform`, t2: `cc.AffineTransform`) → `boolean`` | Return true if an affine transform equals to another, false otherwise. |
-| `cc.affineTransformIdentity() → `cc.AffineTransform`` | Create a identity transformation matrix: **已弃用**：since v3.0, please use cc.affineTransformMakeIdentity() instead |
-| `cc.affineTransformInvert(t: `cc.AffineTransform`) → `cc.AffineTransform`` | Get the invert transform of an AffineTransform object |
-| `cc.affineTransformInvertOut() → `any`` | — |
-| `cc.affineTransformMake(a: `number`, b: `number`, c: `number`, d: `number`, tx: `number`, ty: `number`) → `cc.AffineTransform`` | Create a cc.AffineTransform object with all contents in the matrix |
-| `cc.affineTransformMakeIdentity() → `cc.AffineTransform`` | Create a identity transformation matrix: |
-| `cc.affineTransformRotate(aTransform: `cc.AffineTransform`, anAngle: `number`) → `cc.AffineTransform`` | Create a new affine transformation with a base transformation matrix and a rotation based on it. |
-| `cc.affineTransformScale(t: `cc.AffineTransform`, sx: `number`, sy: `number`) → `cc.AffineTransform`` | Create a new affine transformation with a base transformation matrix and a scale based on it. |
-| `cc.affineTransformTranslate(t: `cc.AffineTransform`, tx: `number`, ty: `number`) → `cc.AffineTransform`` | Create a new affine transformation with a base transformation matrix and a translation based on it. |
-| `cc.arrayAppendObjectsToIndex(arr: `any[]`, addObjs: `any[]`, index: `number`) → `any[]`` | Inserts some objects at index |
-| `cc.arrayRemoveArray(arr: `any[]`, minusArr: `any[]`) → `any`` | Removes from arr all values in minusArr. For each Value in minusArr, the first matching instance in arr will be removed. |
-| `cc.arrayRemoveObject(arr: `any[]`, delObj: `*`) → `any`` | Searches for the first occurrence of object and removes it. If object is not found the function has no effect. |
-| `cc.arrayVerifyType(arr: `any[]`, type: `function`) → `boolean`` | Verify Array's Type |
-| `cc.blendFuncDisable() → `cc.BlendFunc`` | — |
-| `cc.checkGLErrorDebug() → `any`` | Check webgl error.Error will be shown in console if exists. |
-| `cc.clampf(value: `number`, min_inclusive: `number`, max_inclusive: `number`) → `number`` | Clamp a value between from and to. |
-| `cc.clone(obj: `object \| any[]`) → `any[] \| object`` | Create a new object and copy all properties in an exist object to the new object |
-| `cc.color(r: `number \| string \| cc.Color`, g?: `number`, b?: `number`, a?: `number`) → `cc.Color`` | Generate a color object based on multiple forms of parameters |
-| `cc.colorEqual(color1: `cc.Color`, color2: `cc.Color`) → `boolean`` | returns true if both ccColor3B are equal. Otherwise it returns false. |
-| `cc.colorToHex(color: `cc.Color`) → `string`` | convert Color to a string of color for style. |
-| `cc.contentScaleFactor() → `number`` | — |
-| `cc.copyArray(arr: `any[]`) → `any[]`` | Copy an array's item to a new array (its performance is better than Array.slice) |
-| `cc.defineGetterSetter(proto: `any`, prop: `string`, getter: `function`, setter: `function`, getterName: `string`, setterName: `string`) → `any`` | Common getter setter configuration function |
-| `cc.degreesToRadians(angle: `number`) → `number`` | converts degrees to radians |
-| `cc.disableDefaultGLStates() → `any`` | — |
-| `cc.enableDefaultGLStates() → `any`` | — |
-| `cc.getImageFormatByData(imgData: `any[]`) → `number`` | get image format by image data |
-| `cc.hexToColor(hex: `string`) → `cc.Color`` | convert a string of color for style to Color. |
-| `cc.incrementGLDraws(addNumber: `number`) → `any`` | — |
-| `cc.inject() → `any`` | — |
-| `cc.lerp(a: `number`, b: `number`, r: `number`) → `any`` | — |
-| `cc.loader._str2Uint8Array() → `any`` | — |
-| `cc.loader.loadBinary(url: `string`, cb?: `Function`) → `any`` | Load binary data by url. |
-| `cc.loader.loadBinarySync(url: `string`) → `Uint8Array`` | Load binary data by url synchronously |
-| `cc.nodeDrawSetup(node: `cc.Node`) → `any`` | Helpful macro that setups the GL server state, the correct GL program and sets the Model View Projection matrix |
-| `cc.p(x: `number \| cc.Point`, y: `number`) → `cc.Point`` | Helper function that creates a cc.Point. |
-| `cc.pAdd(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point`` | Calculates sum of two points. |
-| `cc.pAddIn(v1: `cc.Point`, v2: `cc.Point`) → `any`` | adds one point to another (inplace) |
-| `cc.pAngle(a: `cc.Point`, b: `cc.Point`) → `number`` | — |
-| `cc.pAngleSigned(a: `cc.Point`, b: `cc.Point`) → `number`` | — |
-| `cc.pClamp(p: `Point`, min_inclusive: `number`, max_inclusive: `number`) → `cc.Point`` | Clamp a point between from and to. |
-| `cc.pCompMult(a: `cc.Point`, b: `cc.Point`) → `cc.Point`` | Multiplies a nd b components, a.x\*b.x, a.y\*b.y |
-| `cc.pCompOp(p: `cc.Point`, opFunc: `Function`) → `cc.Point`` | Run a math operation function on each point component |
-| `cc.pCross(v1: `cc.Point`, v2: `cc.Point`) → `number`` | Calculates cross product of two points. |
-| `cc.pDistance(v1: `cc.Point`, v2: `cc.Point`) → `number`` | Calculates the distance between two points |
-| `cc.pDistanceSQ(point1: `cc.Point`, point2: `cc.Point`) → `number`` | Calculates the square distance between two points (not calling sqrt() ) |
-| `cc.pDot(v1: `cc.Point`, v2: `cc.Point`) → `number`` | Calculates dot product of two points. |
-| `cc.pForAngle(a: `number`) → `cc.Point`` | Converts radians to a normalized vector. |
-| `cc.pFromSize(s: `cc.Size`) → `cc.Point`` | Quickly convert cc.Size to a cc.Point |
-| `cc.pFuzzyEqual(a: `cc.Point`, b: `cc.Point`, variance: `number`) → `boolean`` | — |
-| `cc.pIn(v1: `cc.Point`, v2: `cc.Point`) → `any`` | copies the position of one point to another |
-| `cc.pIntersectPoint(A: `cc.Point`, B: `cc.Point`, C: `cc.Point`, D: `cc.Point`) → `cc.Point`` | ccpIntersectPoint return the intersection point of line A-B, C-D |
-| `cc.pLength(v: `cc.Point`) → `number`` | Calculates distance between point an origin |
-| `cc.pLengthSQ(v: `cc.Point`) → `number`` | Calculates the square length of a cc.Point (not calling sqrt() ) |
-| `cc.pLerp(a: `cc.Point`, b: `cc.Point`, alpha: `number`) → `cc.Point`` | Linear Interpolation between two points a and b |
-| `cc.pLineIntersect(A: `cc.Point`, B: `cc.Point`, C: `cc.Point`, D: `cc.Point`, retP: `cc.Point`) → `boolean`` | A general line-line intersection test |
-| `cc.pMidpoint(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point`` | Calculates midpoint between two points. |
-| `cc.pMult(point: `cc.Point`, floatVar: `number`) → `cc.Point`` | Returns point multiplied by given factor. |
-| `cc.pMultIn(point: `cc.Point`, floatVar: `number`) → `any`` | multiplies the point with the given factor (inplace) |
-| `cc.pNeg(point: `cc.Point`) → `cc.Point`` | Returns opposite of point. |
-| `cc.pNormalize(v: `cc.Point`) → `cc.Point`` | Returns point multiplied to a length of 1. |
-| `cc.pNormalizeIn(v: `cc.Point`) → `any`` | normalizes the point (inplace) |
-| `cc.pPerp(point: `cc.Point`) → `cc.Point`` | Calculates perpendicular of v, rotated 90 degrees counter-clockwise -- cross(v, perp(v)) >= 0 |
-| `cc.pProject(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point`` | Calculates the projection of v1 over v2. |
-| `cc.pRPerp(point: `cc.Point`) → `cc.Point`` | Calculates perpendicular of v, rotated 90 degrees clockwise -- cross(v, rperp(v)) <= 0 |
-| `cc.pRotate(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point`` | Rotates two points. |
-| `cc.pRotateByAngle(v: `cc.Point`, pivot: `cc.Point`, angle: `number`) → `cc.Point`` | Rotates a point counter clockwise by the angle around a pivot |
-| `cc.pSameAs(A: `cc.Point`, B: `cc.Point`) → `boolean`` | check to see if both points are equal |
-| `cc.pSegmentIntersect(A: `cc.Point`, B: `cc.Point`, C: `cc.Point`, D: `cc.Point`) → `boolean`` | ccpSegmentIntersect return YES if Segment A-B intersects with segment C-D. |
-| `cc.pSub(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point`` | Calculates difference of two points. |
-| `cc.pSubIn(v1: `cc.Point`, v2: `cc.Point`) → `any`` | subtracts one point from another (inplace) |
-| `cc.pToAngle(v: `cc.Point`) → `number`` | Converts a vector to radians. |
-| `cc.pUnrotate(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point`` | Unrotates two points. |
-| `cc.pZeroIn(v: `cc.Point`) → `any`` | sets the position of the point to 0 |
-| `cc.pointApplyAffineTransform(point: `cc.Point \| number`, transOrY: `cc.AffineTransform \| number`, t: `cc.AffineTransform`) → `cc.Point`` | Apply the affine transformation on a point. |
-| `cc.pointEqualToPoint(point1: `cc.Point`, point2: `cc.Point`) → `boolean`` | Check whether a point's value equals to another |
-| `cc.pointPixelsToPoints(pixels: `cc.Rect`) → `cc.Point`` | Converts a Point in pixels to points |
-| `cc.pointPointsToPixels(points: `cc.Point`) → `cc.Point`` | Converts a Point in points to pixels |
-| `cc.radiansToDegrees(angle: `number`) → `number`` | converts radians to degrees |
-| `cc.radiansToDegress(angle: `number`) → `number`` | converts radians to degrees |
-| `cc.rand() → `number`` | get a random number from 0 to 0xffffff |
-| `cc.random0To1() → `number`` | returns a random float between 0 and 1 |
-| `cc.randomMinus1To1() → `number`` | returns a random float between -1 and 1 |
-| `cc.rect(x: `number \| cc.Rect`, y: `number`, w: `number`, h: `number`) → `cc.Rect`` | Helper function that creates a cc.Rect. |
-| `cc.rectApplyAffineTransform(rect: `cc.Rect`, anAffineTransform: `cc.AffineTransform`) → `cc.Rect`` | Apply the affine transformation on a rect. |
-| `cc.rectContainsPoint(rect: `cc.Rect`, point: `cc.Point`) → `boolean`` | Check whether a rect contains a point |
-| `cc.rectContainsRect(rect1: `cc.Rect`, rect2: `cc.Rect`) → `boolean`` | Check whether the rect1 contains rect2 |
-| `cc.rectEqualToRect(rect1: `cc.Rect`, rect2: `cc.Rect`) → `boolean`` | Check whether a rect's value equals to another |
-| `cc.rectGetMaxX(rect: `cc.Rect`) → `number`` | Returns the rightmost x-value of a rect |
-| `cc.rectGetMaxY(rect: `cc.Rect`) → `number`` | Return the topmost y-value of a rect |
-| `cc.rectGetMidX(rect: `cc.Rect`) → `number`` | Return the midpoint x-value of a rect |
-| `cc.rectGetMidY(rect: `cc.Rect`) → `number`` | Return the midpoint y-value of `rect' |
-| `cc.rectGetMinX(rect: `cc.Rect`) → `number`` | Returns the leftmost x-value of a rect |
-| `cc.rectGetMinY(rect: `cc.Rect`) → `number`` | Return the bottommost y-value of a rect |
-| `cc.rectIntersection(rectA: `cc.Rect`, rectB: `cc.Rect`) → `cc.Rect`` | Returns the overlapping portion of 2 rectangles |
-| `cc.rectIntersectsRect(rectA: `cc.Rect`, rectB: `cc.Rect`) → `boolean`` | Check whether a rect intersect with another |
-| `cc.rectOverlapsRect(rectA: `cc.Rect`, rectB: `cc.Rect`) → `boolean`` | Check whether a rect overlaps another |
-| `cc.rectPixelsToPoints(pixel: `cc.Rect`) → `cc.Rect`` | Converts a rect in pixels to points |
-| `cc.rectPointsToPixels(point: `cc.Rect`) → `cc.Rect`` | Converts a rect in points to pixels |
-| `cc.rectUnion(rectA: `cc.Rect`, rectB: `cc.Rect`) → `cc.Rect`` | Returns the smallest rectangle that contains the two source rectangles. |
-| `cc.size(w: `number \| cc.Size`, h: `number`) → `cc.Size`` | Helper function that creates a cc.Size. |
-| `cc.sizeApplyAffineTransform(size: `cc.Size`, t: `cc.AffineTransform`) → `cc.Size`` | Apply the affine transformation on a size. |
-| `cc.sizeEqualToSize(size1: `cc.Size`, size2: `cc.Size`) → `boolean`` | Check whether a point's value equals to another |
-| `cc.sizePixelsToPoints(sizeInPixels: `cc.Size`) → `cc.Size`` | Converts a size in pixels to points |
-| `cc.sizePointsToPixels(sizeInPoints: `cc.Size`) → `cc.Size`` | Converts a Size in points to pixels |
-| `cc.swap(x: `string`, y: `string`, ref: `any`) → `any`` | **已弃用**：since v3.0 |
-| `cc.tex2(u: `number`, v: `number`) → `cc.Tex2F`` | Helper macro that creates an Tex2F type: A texcoord composed of 2 floats: u, y |
-| `cc.vertex2(x: `number`, y: `number`) → `cc.Vertex2F`` | Helper macro that creates an Vertex2F type composed of 2 floats: x, y |
-| `cc.vertex3(x: `number`, y: `number`, z: `number`) → `cc.Vertex3F`` | Helper macro that creates an Vertex3F type composed of 3 floats: x, y, z |
-| `cc.vertexLineIntersect(Ax: `number`, Ay: `number`, Bx: `number`, By: `number`, Cx: `number`, Cy: `number`, Dx: `number`, Dy: `number`) → `any`` | returns whether or not the line intersects |
-| `cc.vertexLineToPolygon(points: `Float32Array`, stroke: `number`, vertices: `Float32Array`, offset: `number`, nuPoints: `number`) → `any`` | converts a line to a polygon |
-| `cc.vertexListIsClockwise(verts: `any[]`) → `boolean`` | returns wheter or not polygon defined by vertex list is clockwise |
+| cc._convertResponseBodyToText() → `any` | — |
+| cc._EventListenerAcceleration.create() → `any` | — |
+| cc._EventListenerCustom.create() → `any` | — |
+| cc._EventListenerKeyboard.create() → `any` | — |
+| cc._EventListenerMouse.create() → `any` | — |
+| cc._EventListenerTouchAllAtOnce.create() → `any` | — |
+| cc._EventListenerTouchOneByOne.create() → `any` | — |
+| cc._pointApplyAffineTransform() → `any` | — |
+| cc._pointPixelsToPointsOut() → `any` | — |
+| cc._rectApplyAffineTransformIn() → `any` | — |
+| cc._rectEqualToZero() → `any` | — |
+| cc._sizePixelsToPointsOut() → `any` | — |
+| cc._tmp.PrototypeCCNode() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| cc._tmp.PrototypeLabelTTF() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| cc._tmp.PrototypeSprite() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| cc._tmp.PrototypeTexture2D() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| cc._tmp.PrototypeTextureAtlas() → `any` | — |
+| cc._tmp.WebGLTexture2D() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| cc._tmp.WebGLTextureAtlas() → `any` | — |
+| cc._tmp.WebGLTextureCache() → `any` | — |
+| cc._WebGLColor() → `any` | — |
+| cc.$(x: `HTMLElement \| string`) → `cc.$` | the dollar sign, classic like jquery, this selector add extra methods to HTMLElement without touching its prototype |
+| cc.$.findpos() → `any` | — |
+| cc.$.scale() → `any` | — |
+| cc.$.skew() → `any` | — |
+| cc.$new(x: `string`) → `cc.$` | Creates a new element, and adds cc.$ methods |
+| cc.affineTransformConcat(t1: `cc.AffineTransform`, t2: `cc.AffineTransform`) → `cc.AffineTransform` | Concatenate a transform matrix to another and return the result: |
+| cc.affineTransformConcatIn(t1: `cc.AffineTransform`, t2: `cc.AffineTransform`) → `cc.AffineTransform` | Concatenate a transform matrix to another |
+| cc.affineTransformEqualToTransform(t1: `cc.AffineTransform`, t2: `cc.AffineTransform`) → `boolean` | Return true if an affine transform equals to another, false otherwise. |
+| cc.affineTransformIdentity() → `cc.AffineTransform` | Create a identity transformation matrix: **已弃用**：since v3.0, please use cc.affineTransformMakeIdentity() instead |
+| cc.affineTransformInvert(t: `cc.AffineTransform`) → `cc.AffineTransform` | Get the invert transform of an AffineTransform object |
+| cc.affineTransformInvertOut() → `any` | — |
+| cc.affineTransformMake(a: `number`, b: `number`, c: `number`, d: `number`, tx: `number`, ty: `number`) → `cc.AffineTransform` | Create a cc.AffineTransform object with all contents in the matrix |
+| cc.affineTransformMakeIdentity() → `cc.AffineTransform` | Create a identity transformation matrix: |
+| cc.affineTransformRotate(aTransform: `cc.AffineTransform`, anAngle: `number`) → `cc.AffineTransform` | Create a new affine transformation with a base transformation matrix and a rotation based on it. |
+| cc.affineTransformScale(t: `cc.AffineTransform`, sx: `number`, sy: `number`) → `cc.AffineTransform` | Create a new affine transformation with a base transformation matrix and a scale based on it. |
+| cc.affineTransformTranslate(t: `cc.AffineTransform`, tx: `number`, ty: `number`) → `cc.AffineTransform` | Create a new affine transformation with a base transformation matrix and a translation based on it. |
+| cc.Animation.create(frames: `any[]`, delay: `number`, loops?: `number`) → `cc.Animation` | Creates an animation. **已弃用**：since v3.0, please use new construction instead |
+| cc.AnimationFrame.create(spriteFrame: `cc.SpriteFrame`, delayUnits: `number`, userInfo: `object`) → `any` | Creates an animation frame. **已弃用**：since v3.0, please use the new construction instead |
+| cc.arrayAppendObjectsToIndex(arr: `any[]`, addObjs: `any[]`, index: `number`) → `any[]` | Inserts some objects at index |
+| cc.arrayRemoveArray(arr: `any[]`, minusArr: `any[]`) → `any` | Removes from arr all values in minusArr. For each Value in minusArr, the first matching instance in arr will be removed. |
+| cc.arrayRemoveObject(arr: `any[]`, delObj: `*`) → `any` | Searches for the first occurrence of object and removes it. If object is not found the function has no effect. |
+| cc.arrayVerifyType(arr: `any[]`, type: `function`) → `boolean` | Verify Array's Type |
+| cc.AtlasNode.CanvasRenderCmd() → `any` | — |
+| cc.AtlasNode.create(tile: `string`, tileWidth: `number`, tileHeight: `number`, itemsToRender: `number`) → `cc.AtlasNode` | Creates a cc.AtlasNode with an Atlas file the width and height of each item and the quantity of items to render **已弃用**：since v3.0, please use new construction instead |
+| cc.AtlasNode.WebGLRenderCmd() → `any` | — |
+| cc.BlendFunc._additive() → `any` | — |
+| cc.BlendFunc._alphaNonPremultiplied() → `any` | — |
+| cc.BlendFunc._alphaPremultiplied() → `any` | — |
+| cc.BlendFunc._disable() → `any` | — |
+| cc.blendFuncDisable() → `cc.BlendFunc` | — |
+| cc.CanvasContextWrapper() → `any` | — |
+| cc.CGAffineToGL(trans: `cc.AffineTransform`, mat: `cc.kmMat4`) → `any` | convert an affine transform object to a kmMat4 object |
+| cc.checkGLErrorDebug() → `any` | Check webgl error.Error will be shown in console if exists. |
+| cc.clampf(value: `number`, min_inclusive: `number`, max_inclusive: `number`) → `number` | Clamp a value between from and to. |
+| cc.Class.extend(props: `object`) → `function` | Create a new Class that inherits from this Class |
+| cc.clone(obj: `object \| any[]`) → `any[] \| object` | Create a new object and copy all properties in an exist object to the new object |
+| cc.color(r: `number \| string \| cc.Color`, g?: `number`, b?: `number`, a?: `number`) → `cc.Color` | Generate a color object based on multiple forms of parameters |
+| cc.colorEqual(color1: `cc.Color`, color2: `cc.Color`) → `boolean` | returns true if both ccColor3B are equal. Otherwise it returns false. |
+| cc.colorToHex(color: `cc.Color`) → `string` | convert Color to a string of color for style. |
+| cc.contentScaleFactor() → `number` | — |
+| cc.copyArray(arr: `any[]`) → `any[]` | Copy an array's item to a new array (its performance is better than Array.slice) |
+| cc.CustomRenderCmd() → `any` | — |
+| cc.defineGetterSetter(proto: `any`, prop: `string`, getter: `function`, setter: `function`, getterName: `string`, setterName: `string`) → `any` | Common getter setter configuration function |
+| cc.degreesToRadians(angle: `number`) → `number` | converts degrees to radians |
+| cc.Director._getInstance() → `any` | — |
+| cc.disableDefaultGLStates() → `any` | — |
+| cc.EGLView._getInstance() → `any` | — |
+| cc.enableDefaultGLStates() → `any` | — |
+| cc.EventHelper() → `any` | — |
+| cc.EventListener.create(argObj: `object`) → `cc.EventListener` | Create a EventListener object by json object |
+| cc.getImageFormatByData(imgData: `any[]`) → `number` | get image format by image data |
+| cc.GLToCGAffine(mat: `cc.kmMat4`, trans: `cc.AffineTransform`) → `any` | Convert a kmMat4 object to an affine transform object |
+| cc.hexToColor(hex: `string`) → `cc.Color` | convert a string of color for style to Color. |
+| cc.incrementGLDraws(addNumber: `number`) → `any` | — |
+| cc.inject() → `any` | — |
+| cc.LabelTTF.__getFontHeightByDiv() → `any` | — |
+| cc.LabelTTF.CacheCanvasRenderCmd() → `any` | — |
+| cc.LabelTTF.CacheRenderCmd() → `any` | — |
+| cc.LabelTTF.CanvasRenderCmd() → `any` | — |
+| cc.LabelTTF.create(text: `string`, fontName?: `string \| cc.FontDefinition`, fontSize?: `number`, dimensions?: `cc.Size`, hAlignment?: `number`, vAlignment?: `number`) → `cc.LabelTTF \| Null` | creates a cc.LabelTTF from a font name, alignment, dimension and font size **已弃用**：since v3.0, please use the new construction instead |
+| cc.LabelTTF.createWithFontDefinition() → `any` | **已弃用**：since v3.0, please use the new construction instead |
+| cc.LabelTTF.RenderCmd() → `any` | — |
+| cc.LabelTTF.WebGLRenderCmd() → `any` | — |
+| cc.Layer.CanvasRenderCmd() → `any` | — |
+| cc.Layer.create() → `cc.Layer \| Null` | Creates a layer **已弃用**：since v3.0, please use the new construction instead |
+| cc.Layer.WebGLRenderCmd() → `any` | — |
+| cc.LayerColor.CanvasRenderCmd() → `any` | — |
+| cc.LayerColor.create(color: `cc.Color`, width?: `number \| Null`, height?: `number \| Null`) → `cc.LayerColor` | Creates a cc.Layer with color, width and height in Points **已弃用**：since v3.0 please use the new construction instead |
+| cc.LayerColor.WebGLRenderCmd() → `any` | — |
+| cc.LayerGradient.CanvasRenderCmd() → `any` | — |
+| cc.LayerGradient.create(start: `cc.Color`, end: `cc.Color`, v: `cc.Point \| Null`, stops: `any[] \| NULL`) → `cc.LayerGradient` | Creates a gradient layer **已弃用**：since v3.0, please use the new construction instead |
+| cc.LayerGradient.WebGLRenderCmd() → `any` | — |
+| cc.LayerMultiplex.create() → `cc.LayerMultiplex \| Null` | Creates a cc.LayerMultiplex with one or more layers using a variable argument list. **已弃用**：since v3.0, please use new construction instead |
+| cc.lerp(a: `number`, b: `number`, r: `number`) → `any` | — |
+| cc.loader._str2Uint8Array() → `any` | — |
+| cc.loader.loadBinary(url: `string`, cb?: `Function`) → `any` | Load binary data by url. |
+| cc.loader.loadBinarySync(url: `string`) → `Uint8Array` | Load binary data by url synchronously |
+| cc.LoaderScene.preload() → `cc.LoaderScene \| *` | cc.LoaderScene.preload can present a loaderScene with download progress. |
+| cc.Node.CanvasRenderCmd() → `any` | — |
+| cc.Node.CanvasRenderCmd._getCompositeOperationByBlendFunc() → `any` | — |
+| cc.Node.create() → `cc.Node` | Allocates and initializes a node. **已弃用**：since v3.0, please use new construction instead. |
+| cc.Node.RenderCmd() → `any` | — |
+| cc.Node.WebGLRenderCmd() → `any` | — |
+| cc.nodeDrawSetup(node: `cc.Node`) → `any` | Helpful macro that setups the GL server state, the correct GL program and sets the Model View Projection matrix |
+| cc.p(x: `number \| cc.Point`, y: `number`) → `cc.Point` | Helper function that creates a cc.Point. |
+| cc.pAdd(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point` | Calculates sum of two points. |
+| cc.pAddIn(v1: `cc.Point`, v2: `cc.Point`) → `any` | adds one point to another (inplace) |
+| cc.pAngle(a: `cc.Point`, b: `cc.Point`) → `number` | — |
+| cc.pAngleSigned(a: `cc.Point`, b: `cc.Point`) → `number` | — |
+| cc.pClamp(p: `Point`, min_inclusive: `number`, max_inclusive: `number`) → `cc.Point` | Clamp a point between from and to. |
+| cc.pCompMult(a: `cc.Point`, b: `cc.Point`) → `cc.Point` | Multiplies a nd b components, a.x\*b.x, a.y\*b.y |
+| cc.pCompOp(p: `cc.Point`, opFunc: `Function`) → `cc.Point` | Run a math operation function on each point component |
+| cc.pCross(v1: `cc.Point`, v2: `cc.Point`) → `number` | Calculates cross product of two points. |
+| cc.pDistance(v1: `cc.Point`, v2: `cc.Point`) → `number` | Calculates the distance between two points |
+| cc.pDistanceSQ(point1: `cc.Point`, point2: `cc.Point`) → `number` | Calculates the square distance between two points (not calling sqrt() ) |
+| cc.pDot(v1: `cc.Point`, v2: `cc.Point`) → `number` | Calculates dot product of two points. |
+| cc.pForAngle(a: `number`) → `cc.Point` | Converts radians to a normalized vector. |
+| cc.pFromSize(s: `cc.Size`) → `cc.Point` | Quickly convert cc.Size to a cc.Point |
+| cc.pFuzzyEqual(a: `cc.Point`, b: `cc.Point`, variance: `number`) → `boolean` | — |
+| cc.pIn(v1: `cc.Point`, v2: `cc.Point`) → `any` | copies the position of one point to another |
+| cc.pIntersectPoint(A: `cc.Point`, B: `cc.Point`, C: `cc.Point`, D: `cc.Point`) → `cc.Point` | ccpIntersectPoint return the intersection point of line A-B, C-D |
+| cc.pLength(v: `cc.Point`) → `number` | Calculates distance between point an origin |
+| cc.pLengthSQ(v: `cc.Point`) → `number` | Calculates the square length of a cc.Point (not calling sqrt() ) |
+| cc.pLerp(a: `cc.Point`, b: `cc.Point`, alpha: `number`) → `cc.Point` | Linear Interpolation between two points a and b |
+| cc.pLineIntersect(A: `cc.Point`, B: `cc.Point`, C: `cc.Point`, D: `cc.Point`, retP: `cc.Point`) → `boolean` | A general line-line intersection test |
+| cc.pMidpoint(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point` | Calculates midpoint between two points. |
+| cc.pMult(point: `cc.Point`, floatVar: `number`) → `cc.Point` | Returns point multiplied by given factor. |
+| cc.pMultIn(point: `cc.Point`, floatVar: `number`) → `any` | multiplies the point with the given factor (inplace) |
+| cc.pNeg(point: `cc.Point`) → `cc.Point` | Returns opposite of point. |
+| cc.pNormalize(v: `cc.Point`) → `cc.Point` | Returns point multiplied to a length of 1. |
+| cc.pNormalizeIn(v: `cc.Point`) → `any` | normalizes the point (inplace) |
+| cc.pointApplyAffineTransform(point: `cc.Point \| number`, transOrY: `cc.AffineTransform \| number`, t: `cc.AffineTransform`) → `cc.Point` | Apply the affine transformation on a point. |
+| cc.pointEqualToPoint(point1: `cc.Point`, point2: `cc.Point`) → `boolean` | Check whether a point's value equals to another |
+| cc.pointPixelsToPoints(pixels: `cc.Rect`) → `cc.Point` | Converts a Point in pixels to points |
+| cc.pointPointsToPixels(points: `cc.Point`) → `cc.Point` | Converts a Point in points to pixels |
+| cc.pPerp(point: `cc.Point`) → `cc.Point` | Calculates perpendicular of v, rotated 90 degrees counter-clockwise -- cross(v, perp(v)) >= 0 |
+| cc.pProject(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point` | Calculates the projection of v1 over v2. |
+| cc.pRotate(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point` | Rotates two points. |
+| cc.pRotateByAngle(v: `cc.Point`, pivot: `cc.Point`, angle: `number`) → `cc.Point` | Rotates a point counter clockwise by the angle around a pivot |
+| cc.pRPerp(point: `cc.Point`) → `cc.Point` | Calculates perpendicular of v, rotated 90 degrees clockwise -- cross(v, rperp(v)) <= 0 |
+| cc.pSameAs(A: `cc.Point`, B: `cc.Point`) → `boolean` | check to see if both points are equal |
+| cc.pSegmentIntersect(A: `cc.Point`, B: `cc.Point`, C: `cc.Point`, D: `cc.Point`) → `boolean` | ccpSegmentIntersect return YES if Segment A-B intersects with segment C-D. |
+| cc.pSub(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point` | Calculates difference of two points. |
+| cc.pSubIn(v1: `cc.Point`, v2: `cc.Point`) → `any` | subtracts one point from another (inplace) |
+| cc.pToAngle(v: `cc.Point`) → `number` | Converts a vector to radians. |
+| cc.pUnrotate(v1: `cc.Point`, v2: `cc.Point`) → `cc.Point` | Unrotates two points. |
+| cc.pZeroIn(v: `cc.Point`) → `any` | sets the position of the point to 0 |
+| cc.radiansToDegrees(angle: `number`) → `number` | converts radians to degrees |
+| cc.radiansToDegress(angle: `number`) → `number` | converts radians to degrees |
+| cc.rand() → `number` | get a random number from 0 to 0xffffff |
+| cc.random0To1() → `number` | returns a random float between 0 and 1 |
+| cc.randomMinus1To1() → `number` | returns a random float between -1 and 1 |
+| cc.rect(x: `number \| cc.Rect`, y: `number`, w: `number`, h: `number`) → `cc.Rect` | Helper function that creates a cc.Rect. |
+| cc.rectApplyAffineTransform(rect: `cc.Rect`, anAffineTransform: `cc.AffineTransform`) → `cc.Rect` | Apply the affine transformation on a rect. |
+| cc.rectContainsPoint(rect: `cc.Rect`, point: `cc.Point`) → `boolean` | Check whether a rect contains a point |
+| cc.rectContainsRect(rect1: `cc.Rect`, rect2: `cc.Rect`) → `boolean` | Check whether the rect1 contains rect2 |
+| cc.rectEqualToRect(rect1: `cc.Rect`, rect2: `cc.Rect`) → `boolean` | Check whether a rect's value equals to another |
+| cc.rectGetMaxX(rect: `cc.Rect`) → `number` | Returns the rightmost x-value of a rect |
+| cc.rectGetMaxY(rect: `cc.Rect`) → `number` | Return the topmost y-value of a rect |
+| cc.rectGetMidX(rect: `cc.Rect`) → `number` | Return the midpoint x-value of a rect |
+| cc.rectGetMidY(rect: `cc.Rect`) → `number` | Return the midpoint y-value of `rect' |
+| cc.rectGetMinX(rect: `cc.Rect`) → `number` | Returns the leftmost x-value of a rect |
+| cc.rectGetMinY(rect: `cc.Rect`) → `number` | Return the bottommost y-value of a rect |
+| cc.rectIntersection(rectA: `cc.Rect`, rectB: `cc.Rect`) → `cc.Rect` | Returns the overlapping portion of 2 rectangles |
+| cc.rectIntersectsRect(rectA: `cc.Rect`, rectB: `cc.Rect`) → `boolean` | Check whether a rect intersect with another |
+| cc.rectOverlapsRect(rectA: `cc.Rect`, rectB: `cc.Rect`) → `boolean` | Check whether a rect overlaps another |
+| cc.rectPixelsToPoints(pixel: `cc.Rect`) → `cc.Rect` | Converts a rect in pixels to points |
+| cc.rectPointsToPixels(point: `cc.Rect`) → `cc.Rect` | Converts a rect in points to pixels |
+| cc.rectUnion(rectA: `cc.Rect`, rectB: `cc.Rect`) → `cc.Rect` | Returns the smallest rectangle that contains the two source rectangles. |
+| cc.Scene.create() → `cc.Scene` | creates a scene **已弃用**：since v3.0,please use new cc.Scene() instead. |
+| cc.SimplePool() → `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| cc.size(w: `number \| cc.Size`, h: `number`) → `cc.Size` | Helper function that creates a cc.Size. |
+| cc.sizeApplyAffineTransform(size: `cc.Size`, t: `cc.AffineTransform`) → `cc.Size` | Apply the affine transformation on a size. |
+| cc.sizeEqualToSize(size1: `cc.Size`, size2: `cc.Size`) → `boolean` | Check whether a point's value equals to another |
+| cc.sizePixelsToPoints(sizeInPixels: `cc.Size`) → `cc.Size` | Converts a size in pixels to points |
+| cc.sizePointsToPixels(sizeInPoints: `cc.Size`) → `cc.Size` | Converts a Size in points to pixels |
+| cc.Sprite.CanvasRenderCmd() → `any` | — |
+| cc.Sprite.CanvasRenderCmd._cutRotateImageToCanvas() → `any` | — |
+| cc.Sprite.create(fileName: `string \| cc.SpriteFrame \| HTMLImageElement \| cc.Texture2D`, rect: `cc.Rect`, rotated?: `boolean`) → `cc.Sprite` | Create a sprite with image path or frame name or texture or spriteFrame. **已弃用**：since v3.0, please use new construction instead |
+| cc.Sprite.createWithSpriteFrame() → `any` | **已弃用**：since v3.0, please use new construction instead |
+| cc.Sprite.createWithSpriteFrameName() → `any` | **已弃用**：since v3.0, please use new construction instead |
+| cc.Sprite.createWithTexture() → `any` | **已弃用**：since v3.0, please use new construction instead |
+| cc.Sprite.WebGLRenderCmd() → `any` | — |
+| cc.SpriteBatchNode.create(fileImage: `string \| cc.Texture2D`) → `cc.SpriteBatchNode` | **已弃用**：since v3.0, please use new construction instead |
+| cc.SpriteBatchNode.createWithTexture() → `any` | **已弃用**：since v3.0, please use new construction instead |
+| cc.SpriteFrame._frameWithTextureForCanvas() → `any` | — |
+| cc.SpriteFrame.create(filename: `string \| cc.Texture2D`, rect: `cc.Rect`, rotated: `boolean`, offset: `cc.Point`, originalSize: `cc.Size`) → `cc.SpriteFrame` | **已弃用**：since v3.0, please use new construction instead |
+| cc.SpriteFrame.createWithTexture() → `any` | **已弃用**：since v3.0, please use new construction instead |
+| cc.swap(x: `string`, y: `string`, ref: `any`) → `any` | **已弃用**：since v3.0 |
+| cc.tex2(u: `number`, v: `number`) → `cc.Tex2F` | Helper macro that creates an Tex2F type: A texcoord composed of 2 floats: u, y |
+| cc.Texture2D._generateGrayTexture() → `any` | — |
+| cc.TextureAtlas.create(fileName: `string \| cc.Texture2D`, capacity: `number`) → `cc.TextureAtlas \| Null` | Creates a TextureAtlas with an filename and with an initial capacity for Quads. **已弃用**：since v3.0, please use new cc.TextureAtlas(fileName, capacity) instead |
+| cc.TextureAtlas.createWithTexture() → `any` | **已弃用**：since v3.0, please use new cc.TextureAtlas(texture) instead |
+| cc.V3F_C4B_T2F_QuadCopy(sourceQuad: `cc.V3F_C4B_T2F_Quad`) → `cc.V3F_C4B_T2F_Quad` | — |
+| cc.V3F_C4B_T2F_QuadsCopy(sourceQuads: `any[]`) → `any[]` | — |
+| cc.V3F_C4B_T2F_QuadZero() → `cc.V3F_C4B_T2F_Quad` | — |
+| cc.vertex2(x: `number`, y: `number`) → `cc.Vertex2F` | Helper macro that creates an Vertex2F type composed of 2 floats: x, y |
+| cc.vertex3(x: `number`, y: `number`, z: `number`) → `cc.Vertex3F` | Helper macro that creates an Vertex3F type composed of 3 floats: x, y, z |
+| cc.vertexLineIntersect(Ax: `number`, Ay: `number`, Bx: `number`, By: `number`, Cx: `number`, Cy: `number`, Dx: `number`, Dy: `number`) → `any` | returns whether or not the line intersects |
+| cc.vertexLineToPolygon(points: `Float32Array`, stroke: `number`, vertices: `Float32Array`, offset: `number`, nuPoints: `number`) → `any` | converts a line to a polygon |
+| cc.vertexListIsClockwise(verts: `any[]`) → `boolean` | returns wheter or not polygon defined by vertex list is clockwise |
 
 ## 常量与变量
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
+| `cc._binaryLoader` | `any` | — |
+| `cc._csbLoader` | `any` | — |
+| `cc._EventListenerAcceleration.LISTENER_ID` | `string` | — |
+| `cc._EventListenerFocus.LISTENER_ID` | `string` | — |
+| `cc._EventListenerKeyboard.LISTENER_ID` | `string` | — |
+| `cc._EventListenerMouse.LISTENER_ID` | `string` | — |
+| `cc._EventListenerTouchAllAtOnce.LISTENER_ID` | `string` | — |
+| `cc._EventListenerTouchOneByOne.LISTENER_ID` | `string` | — |
+| `cc._fontLoader` | `any` | — |
+| `cc._imgLoader` | `any` | — |
+| `cc._jsLoader` | `any` | — |
+| `cc._jsonLoader` | `any` | — |
+| `cc._plistLoader` | `any` | — |
+| `cc._serverImgLoader` | `any` | — |
+| `cc._txtLoader` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| `cc._WebGLColor.BYTES_PER_ELEMENT` | `number` | — |
 | `cc.$.hd` | `boolean` | — |
 | `cc.$.pfx` | `string` | — |
 | `cc.ALIGN_BOTTOM` | `number` | Horizontal center and vertical bottom. |
@@ -2211,18 +2219,17 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | `cc.ALIGN_TOP` | `number` | Horizontal center and vertical top. |
 | `cc.ALIGN_TOP_LEFT` | `number` | Horizontal left and vertical top. |
 | `cc.ALIGN_TOP_RIGHT` | `number` | Horizontal right and vertical top. |
+| `cc.Animation.createWithAnimationFrames` | `Function` | **已弃用**：since v3.0, please use new construction instead |
 | `cc.ATTRIBUTE_NAME_COLOR` | `string` | — |
 | `cc.ATTRIBUTE_NAME_MVMAT` | `string` | — |
 | `cc.ATTRIBUTE_NAME_POSITION` | `string` | — |
 | `cc.ATTRIBUTE_NAME_TEX_COORD` | `string` | — |
-| `cc.Animation.createWithAnimationFrames` | `Function` | **已弃用**：since v3.0, please use new construction instead |
 | `cc.BATCH_VERTEX_COUNT` | `number` | The maximum vertex count for a single batched draw call. |
 | `cc.BLEND_DST` | `number` | default gl blend dst function. Compatible with premultiplied alpha images. |
 | `cc.BLEND_SRC` | `number` | default gl blend src function. Compatible with premultiplied alpha images. |
 | `cc.CLAMP_TO_EDGE` | `number` | the constant variable equals gl.CLAMP_TO_EDGE for texture |
 | `cc.COCOSNODE_RENDER_SUBPIXEL` | `number` | — |
 | `cc.CONCURRENCY_HTTP_REQUEST_COUNT` | `number` | The limit count for concurrency http request, useful in some mobile browsers |
-| `cc.CURRENT_ITEM` | `number` | default tag for current item |
 | `cc.ContainerStrategy.EQUAL_TO_FRAME` | `EqualToFrame` | — |
 | `cc.ContainerStrategy.ORIGINAL_CONTAINER` | `OriginalContainer` | — |
 | `cc.ContainerStrategy.PROPORTION_TO_FRAME` | `ProportionalToFrame` | — |
@@ -2231,7 +2238,9 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | `cc.ContentStrategy.FIXED_WIDTH` | `FixedWidth` | — |
 | `cc.ContentStrategy.NO_BORDER` | `NoBorder` | — |
 | `cc.ContentStrategy.SHOW_ALL` | `ShowAll` | — |
+| `cc.CURRENT_ITEM` | `number` | default tag for current item |
 | `cc.DEFAULT_ENGINE` | `string` | Default engine |
+| `cc.defaultFPS` | `number` | Default fps is 60 |
 | `cc.DEG` | `number` | — |
 | `cc.DENSITYDPI_DEVICE` | `string` | — |
 | `cc.DENSITYDPI_HIGH` | `string` | — |
@@ -2239,22 +2248,22 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | `cc.DENSITYDPI_MEDIUM` | `string` | — |
 | `cc.DIRECTOR_FPS_INTERVAL` | `number` | — |
 | `cc.DIRECTOR_STATS_POSITION` | `cc.Point` | Position of the FPS (Default: 0,0 (bottom-left corner)) |
-| `cc.DISABLE_TAG` | `number` | default disabled tag |
-| `cc.DRAWNODE_TOTAL_VERTICES` | `number` | — |
-| `cc.DST_ALPHA` | `number` | — |
-| `cc.DST_COLOR` | `number` | — |
+| `cc.Director._fpsImage` | `Image` | — |
+| `cc.Director._fpsImageLoaded` | `boolean` | — |
 | `cc.Director.EVENT_AFTER_DRAW` | `string` | The event after draw of cc.Director |
 | `cc.Director.EVENT_AFTER_UPDATE` | `string` | The event after update of cc.Director |
 | `cc.Director.EVENT_AFTER_VISIT` | `string` | The event after visit of cc.Director |
 | `cc.Director.EVENT_PROJECTION_CHANGED` | `string` | The event projection changed of cc.Director |
+| `cc.Director.firstUseDirector` | `boolean` | — |
 | `cc.Director.PROJECTION_2D` | `number` | Constant for 2D projection (orthogonal projection) |
 | `cc.Director.PROJECTION_3D` | `number` | Constant for 3D projection with a fovy=60, znear=0.5f and zfar=1500. |
 | `cc.Director.PROJECTION_CUSTOM` | `number` | Constant for custom projection, if cc.Director's projection set to it, it calls "updateProjection" on the projection delegate. |
 | `cc.Director.PROJECTION_DEFAULT` | `number` | Constant for default projection of cc.Director, default projection is 2D projection |
-| `cc.Director._fpsImage` | `Image` | — |
-| `cc.Director._fpsImageLoaded` | `boolean` | — |
-| `cc.Director.firstUseDirector` | `boolean` | — |
 | `cc.Director.sharedDirector` | `cc.DisplayLinkDirector` | — |
+| `cc.DISABLE_TAG` | `number` | default disabled tag |
+| `cc.DRAWNODE_TOTAL_VERTICES` | `number` | — |
+| `cc.DST_ALPHA` | `number` | — |
+| `cc.DST_COLOR` | `number` | — |
 | `cc.ENABLE_GL_STATE_CACHE` | `number` | — |
 | `cc.ENABLE_STACKABLE_ACTIONS` | `number` | — |
 | `cc.ENGINE_VERSION` | `string` | The current version of Cocos2d-JS being used. |
@@ -2297,24 +2306,25 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | `cc.FMT_TIFF` | `number` | Image Format:TIFF |
 | `cc.FMT_UNKNOWN` | `number` | Image Format:UNKNOWN |
 | `cc.FMT_WEBP` | `number` | Image Format:WEBP |
+| `cc.g_NumberOfDraws` | `number` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | `cc.GL_ALL` | `number` | GL server side states |
 | `cc.INVALID_INDEX` | `number` | — |
 | `cc.ITEM_SIZE` | `number` | default size for font size |
 | `cc.KEY` | `any` | Key map for keyboard event |
 | `cc.LABELATLAS_DEBUG_DRAW` | `number` | — |
 | `cc.LABELBMFONT_DEBUG_DRAW` | `number` | — |
-| `cc.LINEAR` | `number` | the constant variable equals gl.LINEAR for texture |
 | `cc.LabelTTF.__fontHeightCache` | `any` | — |
 | `cc.LabelTTF._textAlign` | `any[]` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | `cc.LabelTTF._textBaseline` | `any[]` | — |
 | `cc.LabelTTF.wrapInspection` | `boolean` | — |
+| `cc.LINEAR` | `number` | the constant variable equals gl.LINEAR for texture |
 | `cc.MIRRORED_REPEAT` | `number` | the constant variable equals gl.MIRRORED_REPEAT for texture |
 | `cc.NODE_TAG_INVALID` | `number` | Default Node tag |
-| `cc.NORMAL_TAG` | `number` | default tag for normal |
-| `cc.Node.CanvasRenderCmd.RegionStatus` | `any` | — |
-| `cc.Node._performStacks` | `any[]` | — |
 | `cc.Node._performing` | `number` | — |
+| `cc.Node._performStacks` | `any[]` | — |
 | `cc.Node._stateCallbackType` | `any` | — |
+| `cc.Node.CanvasRenderCmd.RegionStatus` | `any` | — |
+| `cc.NORMAL_TAG` | `number` | default tag for normal |
 | `cc.ONE` | `number` | — |
 | `cc.ONE_MINUS_CONSTANT_ALPHA` | `number` | — |
 | `cc.ONE_MINUS_CONSTANT_COLOR` | `number` | — |
@@ -2328,49 +2338,56 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | `cc.ORIENTATION_PORTRAIT` | `number` | Device oriented vertically, home button on the bottom (UIDeviceOrientationPortrait) |
 | `cc.PI` | `number` | PI is the ratio of a circle's circumference to its diameter. |
 | `cc.PI2` | `number` | — |
+| `cc.plistParser` | `cc.PlistParser` | A Plist Parser |
 | `cc.POINT_EPSILON` | `number` | smallest such that 1.0+FLT_EPSILON != 1.0 |
 | `cc.PVRHaveAlphaPremultiplied_` | `boolean` | — |
 | `cc.Quad2.BYTES_PER_ELEMENT` | `number` | — |
 | `cc.Quad3.BYTES_PER_ELEMENT` | `number` | — |
 | `cc.RAD` | `number` | — |
+| `cc.renderer._allNeedDraw` | `boolean` | — |
+| `cc.renderer._clearFillStyle` | `string` | — |
+| `cc.renderer.assignedZ` | `number` | — |
+| `cc.rendererCanvas` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| `cc.rendererWebGL` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | `cc.REPEAT` | `number` | the constant variable equals gl.REPEAT for texture |
 | `cc.REPEAT_FOREVER` | `number` | — |
-| `cc.RETINA_DISPLAY_FILENAME_SUFFIX` | `string` | — |
 | `cc.ResolutionPolicy.EXACT_FIT` | `number` | — |
 | `cc.ResolutionPolicy.FIXED_HEIGHT` | `number` | — |
 | `cc.ResolutionPolicy.FIXED_WIDTH` | `number` | — |
 | `cc.ResolutionPolicy.NO_BORDER` | `number` | — |
 | `cc.ResolutionPolicy.SHOW_ALL` | `number` | — |
 | `cc.ResolutionPolicy.UNKNOWN` | `number` | — |
+| `cc.RETINA_DISPLAY_FILENAME_SUFFIX` | `string` | — |
+| `cc.s_globalOrderOfArrival` | `number` | XXX: Yes, nodes might have a sort problem once every 15 days if the game runs at 60 FPS and each frame sprites are reordered. |
+| `cc.Scheduler.PRIORITY_NON_SYSTEM` | `number` | Minimum priority level for user scheduling. |
+| `cc.Scheduler.PRIORITY_SYSTEM` | `number` | Priority level reserved for system services. |
 | `cc.SELECTED_TAG` | `number` | default selected tag |
 | `cc.SHADER_POSITION_COLOR` | `string` | — |
 | `cc.SHADER_POSITION_LENGTHTEXTURECOLOR` | `string` | — |
 | `cc.SHADER_POSITION_TEXTURE` | `string` | — |
+| `cc.SHADER_POSITION_TEXTURE_UCOLOR` | `string` | — |
 | `cc.SHADER_POSITION_TEXTUREA8COLOR` | `string` | — |
 | `cc.SHADER_POSITION_TEXTURECOLOR` | `string` | — |
 | `cc.SHADER_POSITION_TEXTURECOLORALPHATEST` | `string` | — |
-| `cc.SHADER_POSITION_TEXTURE_UCOLOR` | `string` | — |
 | `cc.SHADER_POSITION_UCOLOR` | `string` | — |
 | `cc.SHADER_SPRITE_POSITION_COLOR` | `string` | — |
 | `cc.SHADER_SPRITE_POSITION_TEXTURECOLOR` | `string` | — |
-| `cc.SHADER_SPRITE_POSITION_TEXTURECOLORALPHATEST` | `string` | — |
 | `cc.SHADER_SPRITE_POSITION_TEXTURECOLOR_GRAY` | `string` | — |
+| `cc.SHADER_SPRITE_POSITION_TEXTURECOLORALPHATEST` | `string` | — |
+| `cc.SPRITE_DEBUG_DRAW` | `number` | — |
+| `cc.Sprite.INDEX_NOT_INITIALIZED` | `number` | cc.Sprite invalid index on the cc.SpriteBatchNode |
 | `cc.SPRITEBATCHNODE_DEBUG_DRAW` | `number` | — |
 | `cc.SPRITEBATCHNODE_RENDER_SUBPIXEL` | `number` | — |
-| `cc.SPRITE_DEBUG_DRAW` | `number` | — |
 | `cc.SRC_ALPHA` | `number` | — |
 | `cc.SRC_ALPHA_SATURATE` | `number` | — |
 | `cc.SRC_COLOR` | `number` | — |
-| `cc.Scheduler.PRIORITY_NON_SYSTEM` | `number` | Minimum priority level for user scheduling. |
-| `cc.Scheduler.PRIORITY_SYSTEM` | `number` | Priority level reserved for system services. |
-| `cc.Sprite.INDEX_NOT_INITIALIZED` | `number` | cc.Sprite invalid index on the cc.SpriteBatchNode |
-| `cc.TEXTURE_ATLAS_USE_TRIANGLE_STRIP` | `number` | — |
-| `cc.TEXTURE_ATLAS_USE_VAO` | `number` | — |
-| `cc.TEXTURE_NPOT_SUPPORT` | `number` | **已弃用**：This value will be removed in 1.1 and NPOT textures will be loaded by default if the device supports it. |
+| `cc.Tex2F.BYTES_PER_ELEMENT` | `number` | — |
 | `cc.TEXT_ALIGNMENT_CENTER` | `number` | text alignment : center |
 | `cc.TEXT_ALIGNMENT_LEFT` | `number` | text alignment : left |
 | `cc.TEXT_ALIGNMENT_RIGHT` | `number` | text alignment : right |
-| `cc.Tex2F.BYTES_PER_ELEMENT` | `number` | — |
+| `cc.TEXTURE_ATLAS_USE_TRIANGLE_STRIP` | `number` | — |
+| `cc.TEXTURE_ATLAS_USE_VAO` | `number` | — |
+| `cc.TEXTURE_NPOT_SUPPORT` | `number` | **已弃用**：This value will be removed in 1.1 and NPOT textures will be loaded by default if the device supports it. |
 | `cc.Texture2D` | `any` | — |
 | `cc.Touches` | `any[]` | — |
 | `cc.TouchesIntergerDict` | `any` | — |
@@ -2398,49 +2415,24 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | `cc.UNIFORM_TIME` | `number` | — |
 | `cc.UNIFORM_TIME_S` | `string` | — |
 | `cc.USE_LA88_LABELS` | `number` | — |
-| `cc.V2F_C4B_T2F.BYTES_PER_ELEMENT` | `number` | — |
 | `cc.V2F_C4B_T2F_Triangle.BYTES_PER_ELEMENT` | `number` | — |
-| `cc.V3F_C4B_T2F.BYTES_PER_ELEMENT` | `number` | — |
+| `cc.V2F_C4B_T2F.BYTES_PER_ELEMENT` | `number` | — |
 | `cc.V3F_C4B_T2F_Quad.BYTES_PER_ELEMENT` | `number` | — |
+| `cc.V3F_C4B_T2F.BYTES_PER_ELEMENT` | `number` | — |
 | `cc.VERTEX_ATTRIB_COLOR` | `number` | — |
 | `cc.VERTEX_ATTRIB_FLAG_COLOR` | `number` | — |
 | `cc.VERTEX_ATTRIB_FLAG_NONE` | `number` | — |
-| `cc.VERTEX_ATTRIB_FLAG_POSITION` | `number` | — |
 | `cc.VERTEX_ATTRIB_FLAG_POS_COLOR_TEX` | `number` | — |
+| `cc.VERTEX_ATTRIB_FLAG_POSITION` | `number` | — |
 | `cc.VERTEX_ATTRIB_FLAG_TEX_COORDS` | `number` | — |
 | `cc.VERTEX_ATTRIB_MAX` | `number` | — |
 | `cc.VERTEX_ATTRIB_POSITION` | `number` | — |
 | `cc.VERTEX_ATTRIB_TEX_COORDS` | `number` | — |
+| `cc.Vertex2F.BYTES_PER_ELEMENT` | `number` | — |
+| `cc.Vertex3F.BYTES_PER_ELEMENT` | `number` | — |
 | `cc.VERTICAL_TEXT_ALIGNMENT_BOTTOM` | `number` | text alignment : bottom |
 | `cc.VERTICAL_TEXT_ALIGNMENT_CENTER` | `number` | text alignment : center |
 | `cc.VERTICAL_TEXT_ALIGNMENT_TOP` | `number` | text alignment : top |
-| `cc.Vertex2F.BYTES_PER_ELEMENT` | `number` | — |
-| `cc.Vertex3F.BYTES_PER_ELEMENT` | `number` | — |
+| `cc.view._orientationChanging` | `boolean` | — |
 | `cc.ZERO` | `number` | — |
 | `cc.ZOOM_ACTION_TAG` | `number` | default tag for zoom action tag |
-| `cc._EventListenerAcceleration.LISTENER_ID` | `string` | — |
-| `cc._EventListenerFocus.LISTENER_ID` | `string` | — |
-| `cc._EventListenerKeyboard.LISTENER_ID` | `string` | — |
-| `cc._EventListenerMouse.LISTENER_ID` | `string` | — |
-| `cc._EventListenerTouchAllAtOnce.LISTENER_ID` | `string` | — |
-| `cc._EventListenerTouchOneByOne.LISTENER_ID` | `string` | — |
-| `cc._WebGLColor.BYTES_PER_ELEMENT` | `number` | — |
-| `cc._binaryLoader` | `any` | — |
-| `cc._csbLoader` | `any` | — |
-| `cc._fontLoader` | `any` | — |
-| `cc._imgLoader` | `any` | — |
-| `cc._jsLoader` | `any` | — |
-| `cc._jsonLoader` | `any` | — |
-| `cc._plistLoader` | `any` | — |
-| `cc._serverImgLoader` | `any` | — |
-| `cc._txtLoader` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc.defaultFPS` | `number` | Default fps is 60 |
-| `cc.g_NumberOfDraws` | `number` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc.plistParser` | `cc.PlistParser` | A Plist Parser |
-| `cc.renderer._allNeedDraw` | `boolean` | — |
-| `cc.renderer._clearFillStyle` | `string` | — |
-| `cc.renderer.assignedZ` | `number` | — |
-| `cc.rendererCanvas` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc.rendererWebGL` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
-| `cc.s_globalOrderOfArrival` | `number` | XXX: Yes, nodes might have a sort problem once every 15 days if the game runs at 60 FPS and each frame sprites are reordered. |
-| `cc.view._orientationChanging` | `boolean` | — |

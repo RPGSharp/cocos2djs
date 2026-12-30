@@ -243,27 +243,27 @@ A simple container class that "toggles" it's inner items
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.Menu.create(menuItems: `...cc.MenuItem \| null`) → `cc.Menu`` | create a new menu **已弃用**：since v3.0, please use new cc.Menu(menuitem1, menuitem2, menuitem3) to create a new menu |
-| `cc.MenuItem.create(callback: `function \| string`, target: `cc.Node`) → `cc.MenuItem`` | creates an empty menu item with target and callback **已弃用**：since v3.0, please use new cc.MenuItem(callback,target) instead |
-| `cc.MenuItemAtlasFont.create(value: `string`, charMapFile: `string`, itemWidth: `number`, itemHeight: `number`, startCharMap: `string`, callback?: `function \| string \| Null`, target?: `cc.Node \| Null`) → `cc.MenuItemAtlasFont`` | create menu item from string with font **已弃用**：since v3.0 ,please use new cc.MenuItemAtlasFont() instead. |
-| `cc.MenuItemFont.create(value: `string`, callback: `string \| function \| Null`, target: `cc.Node \| Null`) → `cc.MenuItemFont`` | create a menu item from string **已弃用**：since v3.0, please use new construction instead |
-| `cc.MenuItemFont.fontName() → `string`` | a shared function to get the font name for menuitem font |
-| `cc.MenuItemFont.fontSize() → `number`` | a shared function to get the font size for menuitem font |
-| `cc.MenuItemFont.setFontName() → `any`` | a shared function to set the fontsize for menuitem font |
-| `cc.MenuItemFont.setFontSize(fontSize: `number`) → `any`` | a shared function to set the fontSize for menuitem font |
-| `cc.MenuItemImage.create(normalImage: `string`, selectedImage: `string`, three: `string \| cc.Node`, four?: `string \| function \| Null`, five?: `cc.Node \| string \| function \| Null`) → `cc.MenuItemImage`` | creates a new menu item image **已弃用**：since v3.0, please use new cc.MenuItemImage(normalImage, selectedImage, three, four, five) instead. |
-| `cc.MenuItemLabel.create(label: `cc.Node`, selector?: `function \| string \| Null`, target?: `cc.Node \| Null`) → `cc.MenuItemLabel`` | **已弃用**：since v3.0 ,please use new cc.MenuItemLabel(label,selector,target) instead |
-| `cc.MenuItemSprite.create(normalSprite: `Image`, selectedSprite: `Image \| Null`, three: `Image \| cc.Node \| Null`, four: `string \| function \| cc.Node \| Null`, five: `string \| function \| Null`) → `cc.MenuItemSprite`` | create a menu item from sprite **已弃用**：since v3.0 please use new cc.MenuItemSprite(normalSprite, selectedSprite, three, four, five) instead |
-| `cc.MenuItemToggle.create() → `cc.MenuItemToggle`` | create a simple container class that "toggles" it's inner items **已弃用**：since v3.0 please use new cc.MenuItemToggle(params) instead |
+| cc.Menu.create(menuItems: `...cc.MenuItem \| null`) → `cc.Menu` | create a new menu **已弃用**：since v3.0, please use new cc.Menu(menuitem1, menuitem2, menuitem3) to create a new menu |
+| cc.MenuItem.create(callback: `function \| string`, target: `cc.Node`) → `cc.MenuItem` | creates an empty menu item with target and callback **已弃用**：since v3.0, please use new cc.MenuItem(callback,target) instead |
+| cc.MenuItemAtlasFont.create(value: `string`, charMapFile: `string`, itemWidth: `number`, itemHeight: `number`, startCharMap: `string`, callback?: `function \| string \| Null`, target?: `cc.Node \| Null`) → `cc.MenuItemAtlasFont` | create menu item from string with font **已弃用**：since v3.0 ,please use new cc.MenuItemAtlasFont() instead. |
+| cc.MenuItemFont.create(value: `string`, callback: `string \| function \| Null`, target: `cc.Node \| Null`) → `cc.MenuItemFont` | create a menu item from string **已弃用**：since v3.0, please use new construction instead |
+| cc.MenuItemFont.fontName() → `string` | a shared function to get the font name for menuitem font |
+| cc.MenuItemFont.fontSize() → `number` | a shared function to get the font size for menuitem font |
+| cc.MenuItemFont.setFontName() → `any` | a shared function to set the fontsize for menuitem font |
+| cc.MenuItemFont.setFontSize(fontSize: `number`) → `any` | a shared function to set the fontSize for menuitem font |
+| cc.MenuItemImage.create(normalImage: `string`, selectedImage: `string`, three: `string \| cc.Node`, four?: `string \| function \| Null`, five?: `cc.Node \| string \| function \| Null`) → `cc.MenuItemImage` | creates a new menu item image **已弃用**：since v3.0, please use new cc.MenuItemImage(normalImage, selectedImage, three, four, five) instead. |
+| cc.MenuItemLabel.create(label: `cc.Node`, selector?: `function \| string \| Null`, target?: `cc.Node \| Null`) → `cc.MenuItemLabel` | **已弃用**：since v3.0 ,please use new cc.MenuItemLabel(label,selector,target) instead |
+| cc.MenuItemSprite.create(normalSprite: `Image`, selectedSprite: `Image \| Null`, three: `Image \| cc.Node \| Null`, four: `string \| function \| cc.Node \| Null`, five: `string \| function \| Null`) → `cc.MenuItemSprite` | create a menu item from sprite **已弃用**：since v3.0 please use new cc.MenuItemSprite(normalSprite, selectedSprite, three, four, five) instead |
+| cc.MenuItemToggle.create() → `cc.MenuItemToggle` | create a simple container class that "toggles" it's inner items **已弃用**：since v3.0 please use new cc.MenuItemToggle(params) instead |
 
 ## 常量与变量
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
+| `cc._globalFontName` | `string` | — |
+| `cc._globalFontNameRelease` | `boolean` | — |
+| `cc._globalFontSize` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | `cc.DEFAULT_PADDING` | `number` | — |
 | `cc.MENU_HANDLER_PRIORITY` | `number` | — |
 | `cc.MENU_STATE_TRACKING_TOUCH` | `number` | — |
 | `cc.MENU_STATE_WAITING` | `number` | — |
-| `cc._globalFontName` | `string` | — |
-| `cc._globalFontNameRelease` | `boolean` | — |
-| `cc._globalFontSize` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |

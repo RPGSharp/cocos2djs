@@ -59,7 +59,7 @@ Parallax Object.
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.ParallaxNode.CanvasRenderCmd() → `any`` | — |
-| `cc.ParallaxNode.WebGLRenderCmd() → `any`` | — |
-| `cc.ParallaxNode.create() → `cc.ParallaxNode`` | Create new parallax node. **已弃用**：since v3.0 please use new cc.ParallaxNode() instead. |
-| `cc.PointObject.create(ratio: `cc.Point`, offset: `cc.Point`) → `cc.PointObject`` | Create a object to stored parallax data. **已弃用**：since v3.0 please use new cc.PointObject() instead. |
+| cc.ParallaxNode.CanvasRenderCmd() → `any` | — |
+| cc.ParallaxNode.create() → `cc.ParallaxNode` | Create new parallax node. **已弃用**：since v3.0 please use new cc.ParallaxNode() instead. |
+| cc.ParallaxNode.WebGLRenderCmd() → `any` | — |
+| cc.PointObject.create(ratio: `cc.Point`, offset: `cc.Point`) → `cc.PointObject` | Create a object to stored parallax data. **已弃用**：since v3.0 please use new cc.PointObject() instead. |

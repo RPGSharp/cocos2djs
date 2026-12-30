@@ -7,23 +7,29 @@
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
 | [cc.ProtectedNode](#ccprotectednode) | `cc.Node` | A class inhert from cc.Node, use for saving some protected children in other list. |
+| [ccui._FocusNavigationController](#ccui_focusnavigationcontroller) | `—` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
+| [ccui._TextFieldRenderer](#ccui_textfieldrenderer) | `cc.TextFieldTTF` | — |
 | [ccui.Button](#ccuibutton) | `ccui.Widget` | The button controls of Cocos UI. |
 | [ccui.CheckBox](#ccuicheckbox) | `ccui.Widget` | The CheckBox control of Cocos UI. |
 | [ccui.HBox](#ccuihbox) | `ccui.Layout` | The horizontal box of Cocos UI. Its layout type is ccui.Layout.LINEAR_HORIZONTAL. |
+| [ccui.helper](#ccuihelper) | `—` | ccui.helper is the singleton object which is the Helper object contains some functions for seek widget |
 | [ccui.ImageView](#ccuiimageview) | `ccui.Widget` | The ImageView control of Cocos GUI |
 | [ccui.LabelBMFont](#ccuilabelbmfont) | `ccui.Widget` | The TextBMFont control of Cocos UI, it rendered by LabelBMFont. |
 | [ccui.Layout](#ccuilayout) | `ccui.Widget` | ccui.Layout is the base class of ccui.PageView and ccui.ScrollView, it does layout by layout manager |
 | [ccui.LayoutComponent](#ccuilayoutcomponent) | `cc.Component` | — |
 | [ccui.LayoutParameter](#ccuilayoutparameter) | `ccui.Class` | Layout parameter contains a margin and layout parameter type. It uses for ccui.LayoutManager. |
 | [ccui.LayoutParameter.create](#ccuilayoutparametercreate) | `—` | allocates and initializes a LayoutParameter. |
+| [ccui.linearHorizontalLayoutManager](#ccuilinearhorizontallayoutmanager) | `—` | ccui.linearHorizontalLayoutManager is a singleton object which is the linear horizontal layout manager for ccui.Layout |
 | [ccui.LinearLayoutParameter](#ccuilinearlayoutparameter) | `ccui.LayoutParameter` | The linear of Layout parameter. its parameter type is ccui.LayoutParameter.LINEAR. |
 | [ccui.LinearLayoutParameter.create](#ccuilinearlayoutparametercreate) | `—` | allocates and initializes a LayoutParameter. |
+| [ccui.linearVerticalLayoutManager](#ccuilinearverticallayoutmanager) | `—` | ccui.linearVerticalLayoutManager is a singleton object which is the linear vertical layout manager for ccui.Layout. |
 | [ccui.ListView](#ccuilistview) | `ccui.ScrollView` | The list view control of Cocos UI. |
 | [ccui.LoadingBar](#ccuiloadingbar) | `ccui.Widget` | The LoadingBar control of Cocos UI. |
 | [ccui.Margin](#ccuimargin) | `ccui.Class` | Base class for ccui.Margin |
 | [ccui.PageView](#ccuipageview) | `ccui.ListView` | The PageView control of Cocos UI. |
 | [ccui.PageViewIndicator](#ccuipageviewindicator) | `ccui.ProtectedNode` | The PageViewIndicator control of Cocos UI |
 | [ccui.RelativeBox](#ccuirelativebox) | `ccui.Layout` | The Relative box for Cocos UI layout. Its layout type is ccui.Layout.RELATIVE. |
+| [ccui.relativeLayoutManager](#ccuirelativelayoutmanager) | `—` | ccui.relativeLayoutManager is the singleton object which is the relative layout manager for ccui.Layout, it has a _doLayout function to do layout. |
 | [ccui.RelativeLayoutParameter](#ccuirelativelayoutparameter) | `ccui.LayoutParameter` | The relative of layout parameter. Its layout parameter type is ccui.LayoutParameter.RELATIVE. |
 | [ccui.RichElement](#ccuirichelement) | `ccui.Class` | ccui.RichElement is the base class of RichElementText, RichElementImage etc. It has type, tag, color and opacity attributes. |
 | [ccui.RichElementCustomNode](#ccuirichelementcustomnode) | `ccui.RichElement` | The custom node element for RichText. |
@@ -42,12 +48,6 @@
 | [ccui.VideoPlayer](#ccuivideoplayer) | `ccui.Widget` | — |
 | [ccui.WebView](#ccuiwebview) | `ccui.Widget` | — |
 | [ccui.Widget](#ccuiwidget) | `ccui.ProtectedNode` | The base class for ccui controls and layout |
-| [ccui._FocusNavigationController](#ccui_focusnavigationcontroller) | `—` | — |
-| [ccui._TextFieldRenderer](#ccui_textfieldrenderer) | `cc.TextFieldTTF` | — |
-| [ccui.helper](#ccuihelper) | `—` | ccui.helper is the singleton object which is the Helper object contains some functions for seek widget |
-| [ccui.linearHorizontalLayoutManager](#ccuilinearhorizontallayoutmanager) | `—` | ccui.linearHorizontalLayoutManager is a singleton object which is the linear horizontal layout manager for ccui.Layout |
-| [ccui.linearVerticalLayoutManager](#ccuilinearverticallayoutmanager) | `—` | ccui.linearVerticalLayoutManager is a singleton object which is the linear vertical layout manager for ccui.Layout. |
-| [ccui.relativeLayoutManager](#ccuirelativelayoutmanager) | `—` | ccui.relativeLayoutManager is the singleton object which is the relative layout manager for ccui.Layout, it has a _doLayout function to do layout. |
 
 ## `cc.ProtectedNode`
 
@@ -71,6 +71,57 @@ A class inhert from cc.Node, use for saving some protected children in other lis
 | reorderProtectedChild(child: `cc.Node`, localZOrder: `number`) → `any` | Reorders a child according to a new z value. |
 | sortAllProtectedChildren() → `any` | — |
 | visit(parent?: `any`) → `any` | — |
+
+## `ccui._FocusNavigationController`
+
+\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*
+
+> 定义于 `src/extensions/ccui/base-classes/UIWidget.js`
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| enableFocusNavigation(flag: `any`) → `any` | — |
+
+## `ccui._TextFieldRenderer`
+
+> 继承自 `cc.TextFieldTTF` · 定义于 `src/extensions/ccui/uiwidgets/UITextField.js`
+
+**构造函数**：new ccui._TextFieldRenderer()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| closeIME() → `any` | — |
+| ctor() → `any` | — |
+| deleteBackward() → `any` | — |
+| getAttachWithIME() → `any` | — |
+| getCharCount() → `any` | — |
+| getDeleteBackward() → `any` | — |
+| getDetachWithIME() → `any` | — |
+| getInsertText() → `any` | — |
+| getMaxLength() → `any` | — |
+| insertText(text?: `any`, len?: `any`) → `any` | — |
+| isMaxLengthEnabled() → `any` | — |
+| isPasswordEnabled() → `any` | — |
+| onDraw(sender: `any`) → `any` | — |
+| onEnter() → `any` | — |
+| onTextFieldAttachWithIME(sender: `any`) → `any` | — |
+| onTextFieldDeleteBackward(sender: `any`, delText: `any`, nLen: `any`) → `any` | — |
+| onTextFieldDetachWithIME(sender: `any`) → `any` | — |
+| onTextFieldInsertText(sender: `any`, text: `any`, len: `any`) → `any` | — |
+| openIME() → `any` | — |
+| setAttachWithIME(attach: `any`) → `any` | — |
+| setDeleteBackward(deleteBackward: `any`) → `any` | — |
+| setDetachWithIME(detach: `any`) → `any` | — |
+| setInsertText(insert: `any`) → `any` | — |
+| setMaxLength(length: `any`) → `any` | — |
+| setMaxLengthEnabled(enable: `any`) → `any` | — |
+| setPasswordEnabled(enable: `any`) → `any` | — |
+| setPasswordStyleText(styleText: `any`) → `any` | — |
+| setPasswordText(text: `any`) → `any` | — |
 
 ## `ccui.Button`
 
@@ -178,6 +229,12 @@ The horizontal box of Cocos UI. Its layout type is ccui.Layout.LINEAR_HORIZONTAL
 | 签名 | 说明 |
 | --- | --- |
 | ctor(size?: `any`) → `any` | The constructor of ccui.HBox |
+
+## `ccui.helper`
+
+ccui.helper is the singleton object which is the Helper object contains some functions for seek widget
+
+> 定义于 `src/extensions/ccui/system/UIHelper.js`
 
 ## `ccui.ImageView`
 
@@ -293,7 +350,6 @@ ccui.Layout is the base class of ccui.PageView and ccui.ScrollView, it does layo
 
 | 签名 | 说明 |
 | --- | --- |
-| SetActiveEnable(enable: `any`) → `any` | — |
 | ctor() → `any` | — |
 | getAnchorPosition() → `any` | — |
 | getBottomMargin() → `any` | — |
@@ -320,6 +376,7 @@ ccui.Layout is the base class of ccui.PageView and ccui.ScrollView, it does layo
 | isStretchHeightEnabled() → `any` | — |
 | isStretchWidthEnabled() → `any` | — |
 | refreshLayout() → `any` | — |
+| SetActiveEnable(enable: `any`) → `any` | — |
 | setActiveEnabled(enable: `any`) → `any` | — |
 | setAnchorPosition(point: `any`, y: `any`) → `any` | — |
 | setBottomMargin(margin: `any`) → `any` | — |
@@ -370,6 +427,11 @@ allocates and initializes a LayoutParameter.
 
 > 定义于 `src/extensions/ccui/layouts/UILayoutParameter.js`
 
+## `ccui.linearHorizontalLayoutManager`
+
+ccui.linearHorizontalLayoutManager is a singleton object which is the linear horizontal layout manager for ccui.Layout
+
+> 定义于 `src/extensions/ccui/layouts/UILayoutManager.js`
 
 ## `ccui.LinearLayoutParameter`
 
@@ -393,6 +455,11 @@ allocates and initializes a LayoutParameter.
 
 > 定义于 `src/extensions/ccui/layouts/UILayoutParameter.js`
 
+## `ccui.linearVerticalLayoutManager`
+
+ccui.linearVerticalLayoutManager is a singleton object which is the linear vertical layout manager for ccui.Layout.
+
+> 定义于 `src/extensions/ccui/layouts/UILayoutManager.js`
 
 ## `ccui.ListView`
 
@@ -617,6 +684,12 @@ The Relative box for Cocos UI layout. Its layout type is ccui.Layout.RELATIVE.
 | 签名 | 说明 |
 | --- | --- |
 | ctor(size?: `any`) → `any` | The constructor of ccui.RelativeBox |
+
+## `ccui.relativeLayoutManager`
+
+ccui.relativeLayoutManager is the singleton object which is the relative layout manager for ccui.Layout, it has a _doLayout function to do layout.
+
+> 定义于 `src/extensions/ccui/layouts/UILayoutManager.js`
 
 ## `ccui.RelativeLayoutParameter`
 
@@ -1349,8 +1422,8 @@ The base class for ccui controls and layout
 | isEnabled() → `boolean` | Determines if the widget is enabled |
 | isFlippedX() → `boolean` | — |
 | isFlippedY() → `boolean` | — |
-| isFocusEnabled() → `boolean` | returns whether the widget could accept focus. |
 | isFocused() → `boolean` | Determines if the widget is on focused |
+| isFocusEnabled() → `boolean` | returns whether the widget could accept focus. |
 | isHighlighted() → `boolean` | Determines if the widget is highlighted |
 | isIgnoreContentAdaptWithSize() → `boolean` | Gets whether ignore the content size (custom size) |
 | isLayoutComponentEnabled() → `boolean` | Returns whether enable layout component of a widget |
@@ -1381,8 +1454,8 @@ The base class for ccui controls and layout
 | setEnabled(enabled: `boolean`) → `any` | — |
 | setFlippedX(flipX: `boolean`) → `any` | Sets whether the widget should be flipped horizontally or not. |
 | setFlippedY(flipY: `boolean`) → `any` | Sets whether the widget should be flipped vertically or not. |
-| setFocusEnabled(enable: `boolean`) → `any` | sets whether the widget could accept focus. |
 | setFocused(focus: `boolean`) → `any` | Sets whether the widget is on focused |
+| setFocusEnabled(enable: `boolean`) → `any` | sets whether the widget could accept focus. |
 | setHighlighted(highlight: `highlight`) → `any` | Sets whether the widget is highlighted. The default value is false, a widget is default to not highlighted |
 | setLayoutComponentEnabled(enable: `boolean`) → `any` | Whether enable layout component of a widget |
 | setLayoutParameter(parameter: `ccui.LayoutParameter`) → `any` | Gets LayoutParameter of widget. |
@@ -1403,132 +1476,54 @@ The base class for ccui controls and layout
 | setUnifySizeEnabled(enable: `boolean`) → `any` | — |
 | updateSizeAndPosition(parentSize?: `cc.Size`) → `any` | updates its size by size type and its position by position type. |
 
-## `ccui._FocusNavigationController`
-
-> 定义于 `src/extensions/ccui/base-classes/UIWidget.js`
-
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| enableFocusNavigation(flag: `any`) → `any` | — |
-
-## `ccui._TextFieldRenderer`
-
-> 继承自 `cc.TextFieldTTF` · 定义于 `src/extensions/ccui/uiwidgets/UITextField.js`
-
-**构造函数**：new ccui._TextFieldRenderer()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| closeIME() → `any` | — |
-| ctor() → `any` | — |
-| deleteBackward() → `any` | — |
-| getAttachWithIME() → `any` | — |
-| getCharCount() → `any` | — |
-| getDeleteBackward() → `any` | — |
-| getDetachWithIME() → `any` | — |
-| getInsertText() → `any` | — |
-| getMaxLength() → `any` | — |
-| insertText(text?: `any`, len?: `any`) → `any` | — |
-| isMaxLengthEnabled() → `any` | — |
-| isPasswordEnabled() → `any` | — |
-| onDraw(sender: `any`) → `any` | — |
-| onEnter() → `any` | — |
-| onTextFieldAttachWithIME(sender: `any`) → `any` | — |
-| onTextFieldDeleteBackward(sender: `any`, delText: `any`, nLen: `any`) → `any` | — |
-| onTextFieldDetachWithIME(sender: `any`) → `any` | — |
-| onTextFieldInsertText(sender: `any`, text: `any`, len: `any`) → `any` | — |
-| openIME() → `any` | — |
-| setAttachWithIME(attach: `any`) → `any` | — |
-| setDeleteBackward(deleteBackward: `any`) → `any` | — |
-| setDetachWithIME(detach: `any`) → `any` | — |
-| setInsertText(insert: `any`) → `any` | — |
-| setMaxLength(length: `any`) → `any` | — |
-| setMaxLengthEnabled(enable: `any`) → `any` | — |
-| setPasswordEnabled(enable: `any`) → `any` | — |
-| setPasswordStyleText(styleText: `any`) → `any` | — |
-| setPasswordText(text: `any`) → `any` | — |
-
-## `ccui.helper`
-
-ccui.helper is the singleton object which is the Helper object contains some functions for seek widget
-
-> 定义于 `src/extensions/ccui/system/UIHelper.js`
-
-
-## `ccui.linearHorizontalLayoutManager`
-
-ccui.linearHorizontalLayoutManager is a singleton object which is the linear horizontal layout manager for ccui.Layout
-
-> 定义于 `src/extensions/ccui/layouts/UILayoutManager.js`
-
-
-## `ccui.linearVerticalLayoutManager`
-
-ccui.linearVerticalLayoutManager is a singleton object which is the linear vertical layout manager for ccui.Layout.
-
-> 定义于 `src/extensions/ccui/layouts/UILayoutManager.js`
-
-
-## `ccui.relativeLayoutManager`
-
-ccui.relativeLayoutManager is the singleton object which is the relative layout manager for ccui.Layout, it has a _doLayout function to do layout.
-
-> 定义于 `src/extensions/ccui/layouts/UILayoutManager.js`
-
-
 ## 全局函数
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.ProtectedNode.CanvasRenderCmd() → `any`` | — |
-| `cc.ProtectedNode.WebGLRenderCmd() → `any`` | — |
-| `cc.ProtectedNode.create() → `cc.ProtectedNode`` | create a cc.ProtectedNode object; **已弃用**：since v3.0, please use new cc.ProtectedNode() instead. |
-| `ccui.Button.create(normalImage?: `string`, selectedImage?: `string`, disableImage?: `string`, texType?: `string`) → `ccui.Button`` | allocates and initializes a UIButton. **已弃用**：since v3.0, please use new ccui.Button() instead. |
-| `ccui.CheckBox.create(backGround?: `string`, backGroundSeleted?: `string`, cross?: `string`, backGroundDisabled?: `string`, frontCrossDisabled?: `string`, texType?: `number`) → `ccui.CheckBox`` | allocates and initializes a UICheckBox. **已弃用**：since v3.0, please use new ccui.CheckBox() instead. |
-| `ccui.HBox.create(size: `cc.Size`) → `ccui.HBox`` | Creates a HBox object **已弃用**：since v3.0, please use new ccui.HBox(size) instead. |
-| `ccui.ImageView.create(imageFileName: `string`, texType: `number`) → `ccui.ImageView`` | Allocates and initializes a UIImageView. **已弃用**：since v3.0, please use new ccui.ImageView() instead. |
-| `ccui.Layout.CanvasRenderCmd() → `any`` | — |
-| `ccui.Layout.CanvasRenderCmd._getSharedCache() → `any`` | — |
-| `ccui.Layout.WebGLRenderCmd() → `any`` | — |
-| `ccui.Layout.create() → `ccui.Layout`` | allocates and initializes a UILayout. **已弃用**：since v3.0, please use new ccui.Layout() instead. |
-| `ccui.LayoutComponent.bindLayoutComponent() → `any`` | — |
-| `ccui.ListView.create() → `any`` | allocates and initializes a UIListView. **已弃用**：since v3.0, please use new ccui.ListView() instead. |
-| `ccui.LoadingBar.create(textureName: `string`, percentage: `number`) → `ccui.LoadingBar`` | Allocates and initializes a UILoadingBar. **已弃用**：since v3.0, please use new ccui.LoadingBar() instead. |
-| `ccui.MarginZero() → `ccui.Margin`` | Gets a zero margin object |
-| `ccui.PageView.create() → `ccui.PageView`` | allocates and initializes a UIPageView. **已弃用**：since v3.0, please use new ccui.PageView() instead. |
-| `ccui.RelativeBox.create(size: `cc.Size`) → `ccui.RelativeBox`` | Creates a relative box **已弃用**：since v3.0, please use new ccui.RelativeBox(size) instead. |
-| `ccui.RelativeLayoutParameter.create() → `ccui.RelativeLayoutParameter`` | Allocates and initializes a RelativeLayoutParameter. **已弃用**：since v3.0, please use new ccui.RelativeLayoutParameter() instead. |
-| `ccui.RichElementCustomNode.create(tag: `number`, color: `number`, opacity: `number`, customNode: `cc.Node`) → `ccui.RichElementCustomNode`` | Create a richElementCustomNode **已弃用**：since v3.0, please use new ccui.RichElementCustomNode() instead. |
-| `ccui.RichElementImage.create(tag: `number`, color: `cc.Color`, opacity: `number`, filePath: `string`) → `ccui.RichElementImage`` | Create a richElementImage **已弃用**：since v3.0, please use new ccui.RichElementImage() instead. |
-| `ccui.RichElementText.create(tag: `number`, color: `cc.Color`, opacity: `number`, text: `string`, fontName: `string`, fontSize: `number`) → `ccui.RichElementText`` | Create a richElementText **已弃用**：since v3.0, please use new ccui.RichElementText() instead. |
-| `ccui.RichText.create() → `RichText`` | create a rich text **已弃用**：since v3.0, please use new ccui.RichText() instead. |
-| `ccui.Scale9Sprite.CanvasRenderCmd() → `any`` | — |
-| `ccui.Scale9Sprite.WebGLRenderCmd() → `any`` | — |
-| `ccui.Scale9Sprite.create(file: `string \| cc.SpriteFrame`, rect: `cc.Rect`, capInsets: `cc.Rect`) → `ccui.Scale9Sprite`` | Creates a 9-slice sprite with a texture file, a delimitation zone and **已弃用**：since v3.0, please use new ccui.Scale9Sprite(file, rect, capInsets) instead. |
-| `ccui.Scale9Sprite.createWithSpriteFrame(spriteFrame: `cc.SpriteFrame`, capInsets: `cc.Rect`) → `ccui.Scale9Sprite`` | create a ccui.Scale9Sprite with Sprite frame. **已弃用**：since v3.0, please use "new ccui.Scale9Sprite(spriteFrame, capInsets)" instead. |
-| `ccui.Scale9Sprite.createWithSpriteFrameName(spriteFrameName: `string`, capInsets: `cc.Rect`) → `Scale9Sprite`` | create a ccui.Scale9Sprite with a Sprite frame name **已弃用**：since v3.0, please use "new ccui.Scale9Sprite(spriteFrameName, capInsets)" instead. |
-| `ccui.ScrollView.CanvasRenderCmd() → `any`` | — |
-| `ccui.ScrollView.WebGLRenderCmd() → `any`` | — |
-| `ccui.ScrollView.create() → `ccui.ScrollView`` | allocates and initializes a UIScrollView. **已弃用**：since v3.0, please use new ccui.ScrollView() instead. |
-| `ccui.Slider.create() → `ccui.Slider`` | allocates and initializes a UISlider. **已弃用**：since v3.0, please use new ccui.Slider() instead. |
-| `ccui.TextAtlas.create() → `ccui.TextAtlas`` | allocates and initializes a UILabelAtlas. **已弃用**：since v3.0, please use new ccui.TextAtlas() instead. |
-| `ccui.TextBMFont.create() → `ccui.TextBMFont`` | allocates and initializes a UILabelBMFont. **已弃用**：since v3.0, please use new ccui.TextBMFont() instead. |
-| `ccui.TextField.create(placeholder: `string`, fontName: `string`, fontSize: `number`) → `ccui.TextField`` | Creates a ccui.TextField. **已弃用**：since v3.0, please use new ccui.TextField() instead. |
-| `ccui.VBox.create(size: `cc.Size`) → `ccui.VBox`` | Creates a VBox |
-| `ccui.VideoPlayer.RenderCmd() → `any`` | — |
-| `ccui.WebView.RenderCmd() → `any`` | — |
-| `ccui.Widget.CanvasRenderCmd() → `any`` | — |
-| `ccui.Widget.WebGLRenderCmd() → `any`` | — |
-| `ccui.Widget.create() → `ccui.Widget`` | allocates and initializes a UIWidget. |
-| `ccui.Widget.enableDpadNavigation(enable: `boolean`) → `any`` | call this method with parameter true to enable the Android Dpad focus navigation feature |
-| `ccui.Widget.getCurrentFocusedWidget() → `null \| ccui.Widget`` | Gets the focused widget of current stage. |
-| `ccui._TextFieldRenderer.create() → `any`` | — |
-| `ccui.getLayoutManager(type: `number`) → `ccui.linearVerticalLayoutManager \| ccui.linearHorizontalLayoutManager \| ccui.relativeLayoutManager \| null`` | Gets the layout manager by ccui.Layout's layout type. |
+| cc.ProtectedNode.CanvasRenderCmd() → `any` | — |
+| cc.ProtectedNode.create() → `cc.ProtectedNode` | create a cc.ProtectedNode object; **已弃用**：since v3.0, please use new cc.ProtectedNode() instead. |
+| cc.ProtectedNode.WebGLRenderCmd() → `any` | — |
+| ccui._TextFieldRenderer.create() → `any` | — |
+| ccui.Button.create(normalImage?: `string`, selectedImage?: `string`, disableImage?: `string`, texType?: `string`) → `ccui.Button` | allocates and initializes a UIButton. **已弃用**：since v3.0, please use new ccui.Button() instead. |
+| ccui.CheckBox.create(backGround?: `string`, backGroundSeleted?: `string`, cross?: `string`, backGroundDisabled?: `string`, frontCrossDisabled?: `string`, texType?: `number`) → `ccui.CheckBox` | allocates and initializes a UICheckBox. **已弃用**：since v3.0, please use new ccui.CheckBox() instead. |
+| ccui.getLayoutManager(type: `number`) → `ccui.linearVerticalLayoutManager \| ccui.linearHorizontalLayoutManager \| ccui.relativeLayoutManager \| null` | Gets the layout manager by ccui.Layout's layout type. |
+| ccui.HBox.create(size: `cc.Size`) → `ccui.HBox` | Creates a HBox object **已弃用**：since v3.0, please use new ccui.HBox(size) instead. |
+| ccui.ImageView.create(imageFileName: `string`, texType: `number`) → `ccui.ImageView` | Allocates and initializes a UIImageView. **已弃用**：since v3.0, please use new ccui.ImageView() instead. |
+| ccui.Layout.CanvasRenderCmd() → `any` | — |
+| ccui.Layout.CanvasRenderCmd._getSharedCache() → `any` | — |
+| ccui.Layout.create() → `ccui.Layout` | allocates and initializes a UILayout. **已弃用**：since v3.0, please use new ccui.Layout() instead. |
+| ccui.Layout.WebGLRenderCmd() → `any` | — |
+| ccui.LayoutComponent.bindLayoutComponent() → `any` | — |
+| ccui.ListView.create() → `any` | allocates and initializes a UIListView. **已弃用**：since v3.0, please use new ccui.ListView() instead. |
+| ccui.LoadingBar.create(textureName: `string`, percentage: `number`) → `ccui.LoadingBar` | Allocates and initializes a UILoadingBar. **已弃用**：since v3.0, please use new ccui.LoadingBar() instead. |
+| ccui.MarginZero() → `ccui.Margin` | Gets a zero margin object |
+| ccui.PageView.create() → `ccui.PageView` | allocates and initializes a UIPageView. **已弃用**：since v3.0, please use new ccui.PageView() instead. |
+| ccui.RelativeBox.create(size: `cc.Size`) → `ccui.RelativeBox` | Creates a relative box **已弃用**：since v3.0, please use new ccui.RelativeBox(size) instead. |
+| ccui.RelativeLayoutParameter.create() → `ccui.RelativeLayoutParameter` | Allocates and initializes a RelativeLayoutParameter. **已弃用**：since v3.0, please use new ccui.RelativeLayoutParameter() instead. |
+| ccui.RichElementCustomNode.create(tag: `number`, color: `number`, opacity: `number`, customNode: `cc.Node`) → `ccui.RichElementCustomNode` | Create a richElementCustomNode **已弃用**：since v3.0, please use new ccui.RichElementCustomNode() instead. |
+| ccui.RichElementImage.create(tag: `number`, color: `cc.Color`, opacity: `number`, filePath: `string`) → `ccui.RichElementImage` | Create a richElementImage **已弃用**：since v3.0, please use new ccui.RichElementImage() instead. |
+| ccui.RichElementText.create(tag: `number`, color: `cc.Color`, opacity: `number`, text: `string`, fontName: `string`, fontSize: `number`) → `ccui.RichElementText` | Create a richElementText **已弃用**：since v3.0, please use new ccui.RichElementText() instead. |
+| ccui.RichText.create() → `RichText` | create a rich text **已弃用**：since v3.0, please use new ccui.RichText() instead. |
+| ccui.Scale9Sprite.CanvasRenderCmd() → `any` | — |
+| ccui.Scale9Sprite.create(file: `string \| cc.SpriteFrame`, rect: `cc.Rect`, capInsets: `cc.Rect`) → `ccui.Scale9Sprite` | Creates a 9-slice sprite with a texture file, a delimitation zone and **已弃用**：since v3.0, please use new ccui.Scale9Sprite(file, rect, capInsets) instead. |
+| ccui.Scale9Sprite.createWithSpriteFrame(spriteFrame: `cc.SpriteFrame`, capInsets: `cc.Rect`) → `ccui.Scale9Sprite` | create a ccui.Scale9Sprite with Sprite frame. **已弃用**：since v3.0, please use "new ccui.Scale9Sprite(spriteFrame, capInsets)" instead. |
+| ccui.Scale9Sprite.createWithSpriteFrameName(spriteFrameName: `string`, capInsets: `cc.Rect`) → `Scale9Sprite` | create a ccui.Scale9Sprite with a Sprite frame name **已弃用**：since v3.0, please use "new ccui.Scale9Sprite(spriteFrameName, capInsets)" instead. |
+| ccui.Scale9Sprite.WebGLRenderCmd() → `any` | — |
+| ccui.ScrollView.CanvasRenderCmd() → `any` | — |
+| ccui.ScrollView.create() → `ccui.ScrollView` | allocates and initializes a UIScrollView. **已弃用**：since v3.0, please use new ccui.ScrollView() instead. |
+| ccui.ScrollView.WebGLRenderCmd() → `any` | — |
+| ccui.Slider.create() → `ccui.Slider` | allocates and initializes a UISlider. **已弃用**：since v3.0, please use new ccui.Slider() instead. |
+| ccui.TextAtlas.create() → `ccui.TextAtlas` | allocates and initializes a UILabelAtlas. **已弃用**：since v3.0, please use new ccui.TextAtlas() instead. |
+| ccui.TextBMFont.create() → `ccui.TextBMFont` | allocates and initializes a UILabelBMFont. **已弃用**：since v3.0, please use new ccui.TextBMFont() instead. |
+| ccui.TextField.create(placeholder: `string`, fontName: `string`, fontSize: `number`) → `ccui.TextField` | Creates a ccui.TextField. **已弃用**：since v3.0, please use new ccui.TextField() instead. |
+| ccui.VBox.create(size: `cc.Size`) → `ccui.VBox` | Creates a VBox |
+| ccui.VideoPlayer.RenderCmd() → `any` | — |
+| ccui.WebView.RenderCmd() → `any` | — |
+| ccui.Widget.CanvasRenderCmd() → `any` | — |
+| ccui.Widget.create() → `ccui.Widget` | allocates and initializes a UIWidget. |
+| ccui.Widget.enableDpadNavigation(enable: `boolean`) → `any` | call this method with parameter true to enable the Android Dpad focus navigation feature |
+| ccui.Widget.getCurrentFocusedWidget() → `null \| ccui.Widget` | Gets the focused widget of current stage. |
+| ccui.Widget.WebGLRenderCmd() → `any` | — |
 
 ## 常量与变量
 
@@ -1536,6 +1531,7 @@ ccui.relativeLayoutManager is the singleton object which is the relative layout 
 | --- | --- | --- |
 | `cc.ProtectedNode.RenderCmd` | `any` | — |
 | `ccui` | `any` | The namespace of Cocos UI |
+| `ccui.__LAYOUT_COMPONENT_NAME` | `string` | — |
 | `ccui.Button.DISABLED_RENDERER_ZORDER` | `number` | The disabled renderer's zOrder value of ccui.Button. |
 | `ccui.Button.NORMAL_RENDERER_ZORDER` | `number` | The normal renderer's zOrder value of ccui.Button. |
 | `ccui.Button.PRESSED_RENDERER_ZORDER` | `number` | The pressed renderer's zOrder value ccui.Button. |
@@ -1550,14 +1546,8 @@ ccui.relativeLayoutManager is the singleton object which is the relative layout 
 | `ccui.CheckBox.EVENT_UNSELECTED` | `number` | The unselected state of ccui.CheckBox's event. |
 | `ccui.CheckBox.FRONT_CROSS_DISABLED_RENDERER_ZORDER` | `number` | The disabled front renderer's zOrder |
 | `ccui.CheckBox.FRONT_CROSS_RENDERER_ZORDER` | `number` | The normal front renderer's zOrder |
+| `ccui.cocosGUIVersion` | `string` | Cocos UI version |
 | `ccui.ImageView.RENDERER_ZORDER` | `number` | The zOrder value of ccui.ImageView's renderer. |
-| `ccui.LINEAR_GRAVITY_BOTTOM` | `number` | — |
-| `ccui.LINEAR_GRAVITY_CENTER_HORIZONTAL` | `number` | — |
-| `ccui.LINEAR_GRAVITY_CENTER_VERTICAL` | `number` | — |
-| `ccui.LINEAR_GRAVITY_LEFT` | `number` | — |
-| `ccui.LINEAR_GRAVITY_NONE` | `number` | — |
-| `ccui.LINEAR_GRAVITY_RIGHT` | `number` | — |
-| `ccui.LINEAR_GRAVITY_TOP` | `number` | — |
 | `ccui.Label` | `any` | allocates and initializes a UILabel. **已弃用**：since v3.0, please use new ccui.Text() instead. |
 | `ccui.Layout.ABSOLUTE` | `number` | The absolute of ccui.Layout's layout type. |
 | `ccui.Layout.BACKGROUND_IMAGE_ZORDER` | `number` | The zOrder value of ccui.Layout's image background. |
@@ -1572,15 +1562,22 @@ ccui.relativeLayoutManager is the singleton object which is the relative layout 
 | `ccui.Layout.RELATIVE` | `number` | The relative of ccui.Layout's layout type. |
 | `ccui.Layout.WebGLRenderCmd._layer` | `number` | — |
 | `ccui.Layout.WebGLRenderCmd._visit_once` | `boolean` | — |
-| `ccui.LayoutComponent.NAME` | `string` | — |
-| `ccui.LayoutComponent.horizontalEdge` | `any` | — |
-| `ccui.LayoutComponent.verticalEdge` | `any` | — |
 | `ccui.LayoutComponent_PositionType` | `any` | — |
 | `ccui.LayoutComponent_ReferencePoint` | `any` | \*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\*\* |
 | `ccui.LayoutComponent_SizeType` | `any` | — |
+| `ccui.LayoutComponent.horizontalEdge` | `any` | — |
+| `ccui.LayoutComponent.NAME` | `string` | — |
+| `ccui.LayoutComponent.verticalEdge` | `any` | — |
 | `ccui.LayoutParameter.LINEAR` | `number` | The linear of ccui.LayoutParameter's type. |
 | `ccui.LayoutParameter.NONE` | `number` | The none of ccui.LayoutParameter's type. |
 | `ccui.LayoutParameter.RELATIVE` | `number` | The relative of ccui.LayoutParameter's type. |
+| `ccui.LINEAR_GRAVITY_BOTTOM` | `number` | — |
+| `ccui.LINEAR_GRAVITY_CENTER_HORIZONTAL` | `number` | — |
+| `ccui.LINEAR_GRAVITY_CENTER_VERTICAL` | `number` | — |
+| `ccui.LINEAR_GRAVITY_LEFT` | `number` | — |
+| `ccui.LINEAR_GRAVITY_NONE` | `number` | — |
+| `ccui.LINEAR_GRAVITY_RIGHT` | `number` | — |
+| `ccui.LINEAR_GRAVITY_TOP` | `number` | — |
 | `ccui.LinearLayoutParameter.BOTTOM` | `number` | The bottom of ccui.LinearLayoutParameter's linear gravity. |
 | `ccui.LinearLayoutParameter.CENTER_HORIZONTAL` | `number` | The center horizontal of ccui.LinearLayoutParameter's linear gravity. |
 | `ccui.LinearLayoutParameter.CENTER_VERTICAL` | `number` | The center vertical of ccui.LinearLayoutParameter's linear gravity. |
@@ -1681,11 +1678,11 @@ ccui.relativeLayoutManager is the singleton object which is the relative layout 
 | `ccui.ScrollView.EVENT_BOUNCE_RIGHT` | `number` | The flag bounce right of ccui.ScrollView's event. |
 | `ccui.ScrollView.EVENT_BOUNCE_TOP` | `number` | The flag bounce top of ccui.ScrollView's event. |
 | `ccui.ScrollView.EVENT_CONTAINER_MOVED` | `number` | The flag container moved of ccui.ScrollView's event. |
-| `ccui.ScrollView.EVENT_SCROLLING` | `number` | The scrolling flag of ccui.ScrollView's event. |
 | `ccui.ScrollView.EVENT_SCROLL_TO_BOTTOM` | `number` | The flag scroll to bottom of ccui.ScrollView's event. |
 | `ccui.ScrollView.EVENT_SCROLL_TO_LEFT` | `number` | The flag scroll to left of ccui.ScrollView's event. |
 | `ccui.ScrollView.EVENT_SCROLL_TO_RIGHT` | `number` | The flag scroll to right of ccui.ScrollView's event. |
 | `ccui.ScrollView.EVENT_SCROLL_TO_TOP` | `number` | The flag scroll to top of ccui.ScrollView's event. |
+| `ccui.ScrollView.EVENT_SCROLLING` | `number` | The scrolling flag of ccui.ScrollView's event. |
 | `ccui.ScrollView.MOVEDIR_BOTTOM` | `number` | — |
 | `ccui.ScrollView.MOVEDIR_LEFT` | `number` | — |
 | `ccui.ScrollView.MOVEDIR_RIGHT` | `number` | — |
@@ -1710,10 +1707,11 @@ ccui.relativeLayoutManager is the singleton object which is the relative layout 
 | `ccui.TextField.EVENT_DETACH_WITH_IME` | `number` | The detach with IME event flag of ccui.TextField |
 | `ccui.TextField.EVENT_INSERT_TEXT` | `number` | The insert text event flag of ccui.TextField |
 | `ccui.TextField.RENDERER_ZORDER` | `number` | The zOrder value of ccui.TextField's renderer. |
-| `ccui.VideoPlayer.EventType` | `{PLAYING: string, PAUSED: string, STOPPED: string, COMPLETED: string}` | The VideoPlayer support list of events |
 | `ccui.VideoPlayer.elements` | `any[]` | — |
+| `ccui.VideoPlayer.EventType` | `{PLAYING: string, PAUSED: string, STOPPED: string, COMPLETED: string}` | The VideoPlayer support list of events |
 | `ccui.VideoPlayer.pauseElements` | `any[]` | — |
 | `ccui.WebView.EventType` | `{LOADING: string, LOADED: string, ERROR: string}` | The WebView support list of events |
+| `ccui.Widget._focusNavigationController` | `ccui._FocusNavigationController` | — |
 | `ccui.Widget.BRIGHT_STYLE_HIGH_LIGHT` | `number` | Light bright style of ccui.Widget. |
 | `ccui.Widget.BRIGHT_STYLE_NONE` | `number` | None bright style of ccui.Widget. |
 | `ccui.Widget.BRIGHT_STYLE_NORMAL` | `number` | Normal bright style of ccui.Widget. |
@@ -1733,6 +1731,3 @@ ccui.relativeLayoutManager is the singleton object which is the relative layout 
 | `ccui.Widget.TYPE_CONTAINER` | `number` | The type code of Container for ccui controls. |
 | `ccui.Widget.TYPE_WIDGET` | `number` | The type code of Widget for ccui controls. |
 | `ccui.Widget.UP` | `number` | The up of Focus direction for ccui.Widget |
-| `ccui.Widget._focusNavigationController` | `ccui._FocusNavigationController` | — |
-| `ccui.__LAYOUT_COMPONENT_NAME` | `string` | — |
-| `ccui.cocosGUIVersion` | `string` | Cocos UI version |

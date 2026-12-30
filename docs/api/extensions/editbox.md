@@ -29,16 +29,16 @@ cc.EditBox is a brief Class for edit box.
 | inputFlag: `number` | Input flag of edit box, one of the EditBoxInputFlag constants. e.g.cc.EDITBOX_INPUT_FLAG_PASSWORD |
 | inputMode: `number` | Input mode of the edit box. Value should be one of the EditBoxInputMode constants. |
 | maxLength: `string` | Max length of the content string |
-| placeHolder: `string` | Place holder of edit box |
-| placeHolderFont: `string` | Config font of place holder |
-| placeHolderFontColor: `cc.Color` | Config font color of place holder |
-| placeHolderFontName: `string` | Config font name of place holder |
-| placeHolderFontSize: `number` | Config font size of place holder |
 | placeholder: `string` | — |
+| placeHolder: `string` | Place holder of edit box |
 | placeholderFont: `any` | — |
+| placeHolderFont: `string` | Config font of place holder |
 | placeholderFontColor: `any` | — |
+| placeHolderFontColor: `cc.Color` | Config font color of place holder |
 | placeholderFontName: `any` | — |
+| placeHolderFontName: `string` | Config font name of place holder |
 | placeholderFontSize: `any` | — |
+| placeHolderFontSize: `number` | Config font size of place holder |
 | returnType: `number` | Return type of edit box, value should be one of the KeyboardReturnType constants. |
 | string: `string` | Content string of edit box |
 
@@ -99,9 +99,9 @@ cc.EditBox is a brief Class for edit box.
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.EditBox.CanvasRenderCmd() → `any`` | — |
-| `cc.EditBox.WebGLRenderCmd() → `any`` | — |
-| `cc.EditBox.create(size: `cc.Size`, normal9SpriteBg: `cc.Scale9Sprite`, press9SpriteBg?: `cc.Scale9Sprite`, disabled9SpriteBg?: `cc.Scale9Sprite`) → `cc.EditBox`` | create a edit box with size and background-color or **已弃用**：since v3.0, please use new cc.EditBox(size, normal9SpriteBg, press9SpriteBg, disabled9SpriteBg) instead |
+| cc.EditBox.CanvasRenderCmd() → `any` | — |
+| cc.EditBox.create(size: `cc.Size`, normal9SpriteBg: `cc.Scale9Sprite`, press9SpriteBg?: `cc.Scale9Sprite`, disabled9SpriteBg?: `cc.Scale9Sprite`) → `cc.EditBox` | create a edit box with size and background-color or **已弃用**：since v3.0, please use new cc.EditBox(size, normal9SpriteBg, press9SpriteBg, disabled9SpriteBg) instead |
+| cc.EditBox.WebGLRenderCmd() → `any` | — |
 
 ## 常量与变量
 

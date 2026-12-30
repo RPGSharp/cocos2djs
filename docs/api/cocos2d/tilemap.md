@@ -78,9 +78,9 @@ cc.TMXLayer represents the TMX layer.
 | layerWidth: `number` | Width of the layer |
 | properties: `any[]` | Properties from the layer. They can be added using tilemap editors |
 | tileHeight: `number` | Height of a tile |
-| tileWidth: `number` | Width of a tile |
 | tiles: `any[]` | Tiles for layer |
 | tileset: `cc.TMXTilesetInfo` | Tileset for layer |
+| tileWidth: `number` | Width of a tile |
 
 **方法**
 
@@ -175,10 +175,10 @@ cc.TMXMapInfo contains the information about the map like:
 | getParentGID() → `number` | parent GID |
 | getProperties() → `any[]` | Properties |
 | getStoringCharacters() → `boolean` | Is reading storing characters stream |
-| getTMXFileName() → `string` | Gets the tmxFileName |
 | getTileProperties() → `object` | Gets the tile properties. |
-| getTileSize() → `cc.Size` | Tiles width & height |
 | getTilesets() → `any[]` | tilesets |
+| getTileSize() → `cc.Size` | Tiles width & height |
+| getTMXFileName() → `string` | Gets the tmxFileName |
 | initWithTMXFile(tmxFile: `string`) → `Element` | Initializes a TMX format with a tmx file |
 | initWithXML(tmxString: `string`, resourcePath: `string`) → `boolean` | initializes a TMX format with an XML string and a TMX resource path |
 | parseXMLFile(tmxFile: `string`, isXmlString?: `boolean`) → `Element` | Initalises parsing of an XML file, either a tmx (Map) file or tsx (Tileset) file |
@@ -193,10 +193,10 @@ cc.TMXMapInfo contains the information about the map like:
 | setParentGID(value: `number`) → `any` | parent GID |
 | setProperties(value: `object`) → `any` | Properties |
 | setStoringCharacters(value: `boolean`) → `any` | Is reading storing characters stream |
-| setTMXFileName(fileName: `string`) → `any` | Set the tmxFileName |
 | setTileProperties(tileProperties: `object`) → `any` | Set the tile properties. |
-| setTileSize(value: `cc.Size`) → `any` | Tiles width & height |
 | setTilesets(value: `cc.TMXTilesetInfo`) → `any` | tilesets |
+| setTileSize(value: `cc.Size`) → `any` | Tiles width & height |
+| setTMXFileName(fileName: `string`) → `any` | Set the tmxFileName |
 
 ## `cc.TMXObjectGroup`
 
@@ -304,19 +304,19 @@ cc.TMXTilesetInfo contains the information about the tilesets like:
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.TMXLayer.CanvasRenderCmd() → `any`` | — |
-| `cc.TMXLayer.WebGLRenderCmd() → `any`` | — |
-| `cc.TMXLayer.create(tilesetInfo: `cc.TMXTilesetInfo`, layerInfo: `cc.TMXLayerInfo`, mapInfo: `cc.TMXMapInfo`) → `cc.TMXLayer \| Null`` | Creates a cc.TMXLayer with an tile set info, a layer info and a map info **已弃用**：since v3.0 please use new cc.TMXLayer(tilesetInfo, layerInfo, mapInfo) instead. |
-| `cc.TMXMapInfo.create(tmxFile: `string`, resourcePath: `string`) → `cc.TMXMapInfo`` | Creates a TMX Format with a tmx file or content string **已弃用**：since v3.0 please use new cc.TMXMapInfo(tmxFile, resourcePath) instead. |
-| `cc.TMXTiledMap.create(tmxFile: `string`, resourcePath: `string`) → `cc.TMXTiledMap \| undefined`` | Creates a TMX Tiled Map with a TMX file or content string. **已弃用**：since v3.0 please use new cc.TMXTiledMap(tmxFile,resourcePath) instead. |
-| `cc.__getSubArray() → `any`` | — |
-| `cc.__setDataToArray() → `any`` | — |
-| `cc.tgaDestroy(psInfo: `cc.ImageTGA`) → `any`` | releases the memory used for the image |
-| `cc.tgaFlipImage(psInfo: `cc.ImageTGA`) → `any`` | ImageTGA Flip |
-| `cc.tgaLoadHeader(buffer: `any[]`, bufSize: `number`, psInfo: `cc.ImageTGA`) → `boolean`` | load the image header field from stream. We only keep those that matter! |
-| `cc.tgaLoadImageData(buffer: `any[]`, bufSize: `number`, psInfo: `cc.ImageTGA`) → `boolean`` | loads the image pixels. You shouldn't call this function directly. |
-| `cc.tgaLoadRLEImageData() → `boolean`` | Load RLE image data |
-| `cc.tgaRGBtogreyscale(psInfo: `cc.ImageTGA`) → `any`` | converts RGB to grayscale |
+| cc.__getSubArray() → `any` | — |
+| cc.__setDataToArray() → `any` | — |
+| cc.tgaDestroy(psInfo: `cc.ImageTGA`) → `any` | releases the memory used for the image |
+| cc.tgaFlipImage(psInfo: `cc.ImageTGA`) → `any` | ImageTGA Flip |
+| cc.tgaLoadHeader(buffer: `any[]`, bufSize: `number`, psInfo: `cc.ImageTGA`) → `boolean` | load the image header field from stream. We only keep those that matter! |
+| cc.tgaLoadImageData(buffer: `any[]`, bufSize: `number`, psInfo: `cc.ImageTGA`) → `boolean` | loads the image pixels. You shouldn't call this function directly. |
+| cc.tgaLoadRLEImageData() → `boolean` | Load RLE image data |
+| cc.tgaRGBtogreyscale(psInfo: `cc.ImageTGA`) → `any` | converts RGB to grayscale |
+| cc.TMXLayer.CanvasRenderCmd() → `any` | — |
+| cc.TMXLayer.create(tilesetInfo: `cc.TMXTilesetInfo`, layerInfo: `cc.TMXLayerInfo`, mapInfo: `cc.TMXMapInfo`) → `cc.TMXLayer \| Null` | Creates a cc.TMXLayer with an tile set info, a layer info and a map info **已弃用**：since v3.0 please use new cc.TMXLayer(tilesetInfo, layerInfo, mapInfo) instead. |
+| cc.TMXLayer.WebGLRenderCmd() → `any` | — |
+| cc.TMXMapInfo.create(tmxFile: `string`, resourcePath: `string`) → `cc.TMXMapInfo` | Creates a TMX Format with a tmx file or content string **已弃用**：since v3.0 please use new cc.TMXMapInfo(tmxFile, resourcePath) instead. |
+| cc.TMXTiledMap.create(tmxFile: `string`, resourcePath: `string`) → `cc.TMXTiledMap \| undefined` | Creates a TMX Tiled Map with a TMX file or content string. **已弃用**：since v3.0 please use new cc.TMXTiledMap(tmxFile,resourcePath) instead. |
 
 ## 常量与变量
 
@@ -328,10 +328,6 @@ cc.TMXTilesetInfo contains the information about the tilesets like:
 | `cc.TGA_ERROR_MEMORY` | `number` | — |
 | `cc.TGA_ERROR_READING_FILE` | `number` | — |
 | `cc.TGA_OK` | `number` | — |
-| `cc.TMXLayerInfo.ATTRIB_BASE64` | `number` | — |
-| `cc.TMXLayerInfo.ATTRIB_GZIP` | `number` | — |
-| `cc.TMXLayerInfo.ATTRIB_NONE` | `number` | — |
-| `cc.TMXLayerInfo.ATTRIB_ZLIB` | `number` | — |
 | `cc.TMX_ORIENTATION_HEX` | `number` | Hexagonal orientation |
 | `cc.TMX_ORIENTATION_ISO` | `number` | Isometric orientation |
 | `cc.TMX_ORIENTATION_ORTHO` | `number` | Orthogonal orientation |
@@ -346,3 +342,7 @@ cc.TMXTilesetInfo contains the information about the tilesets like:
 | `cc.TMX_TILE_FLIPPED_MASK` | `number` | — |
 | `cc.TMX_TILE_HORIZONTAL_FLAG` | `number` | — |
 | `cc.TMX_TILE_VERTICAL_FLAG` | `number` | — |
+| `cc.TMXLayerInfo.ATTRIB_BASE64` | `number` | — |
+| `cc.TMXLayerInfo.ATTRIB_GZIP` | `number` | — |
+| `cc.TMXLayerInfo.ATTRIB_NONE` | `number` | — |
+| `cc.TMXLayerInfo.ATTRIB_ZLIB` | `number` | — |

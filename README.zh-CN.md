@@ -24,6 +24,7 @@
         external/        第三方库
     @types/              TypeScript 声明（与 src/ 1:1 对应）
     docs/                VitePress 文档（API 位于 docs/api/）
+    scripts/             构建、生成与校验脚本
     licenses/            第三方许可证
     LICENSE              本项目 MIT 协议
 
@@ -37,6 +38,15 @@
     npm run docs:dev      # 本地开发预览
     npm run docs:build    # 生成静态站点到 docs/.vitepress/dist
     npm run docs:preview  # 预览构建产物
+
+## 构建与生成脚本
+
+    npm run build         # 按模块清单打包引擎为 cocos2d.js（可指定模块：node scripts/build-cocos2d.mjs cocos2d ccui）
+    npm run check         # 校验 src/@types 1:1 对应、模块引用与 JS 语法
+    npm run types:gen     # 从 src/ JSDoc 重新生成 @types/
+    npm run docs:api      # 从源码模型重新生成 docs/api/
+
+`cocos2d.js` 与 `scripts/.model-stats.json` 为生成产物，已加入 `.gitignore`。
 
 ## 运行
 

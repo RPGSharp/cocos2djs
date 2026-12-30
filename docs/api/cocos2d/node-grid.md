@@ -38,5 +38,5 @@ NodeGrid class is a class serves as a decorator of cc.Node,
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.NodeGrid.WebGLRenderCmd() → `any`` | — |
-| `cc.NodeGrid.create() → `cc.NodeGrid`` | Creates a NodeGrid. **已弃用**：since v3.0 please new cc.NodeGrid instead. |
+| cc.NodeGrid.create() → `cc.NodeGrid` | Creates a NodeGrid. **已弃用**：since v3.0 please new cc.NodeGrid instead. |
+| cc.NodeGrid.WebGLRenderCmd() → `any` | — |

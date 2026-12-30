@@ -60,10 +60,10 @@ cc.RenderTexture is a generic rendering target. To render things into it,
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.NextPOT(x: `number`) → `number`` | — |
-| `cc.RenderTexture.CanvasRenderCmd() → `any`` | — |
-| `cc.RenderTexture.WebGLRenderCmd() → `any`` | — |
-| `cc.RenderTexture.create(width: `number`, height: `number`, format: `cc.IMAGE_FORMAT_JPEG \| cc.IMAGE_FORMAT_PNG \| cc.IMAGE_FORMAT_RAWDATA`, depthStencilFormat: `number`) → `cc.RenderTexture`` | creates a RenderTexture object with width and height in Points and a pixel format, only RGB and RGBA formats are valid **已弃用**：since v3.0 please use new cc.RenderTexture() instead. |
+| cc.NextPOT(x: `number`) → `number` | — |
+| cc.RenderTexture.CanvasRenderCmd() → `any` | — |
+| cc.RenderTexture.create(width: `number`, height: `number`, format: `cc.IMAGE_FORMAT_JPEG \| cc.IMAGE_FORMAT_PNG \| cc.IMAGE_FORMAT_RAWDATA`, depthStencilFormat: `number`) → `cc.RenderTexture` | creates a RenderTexture object with width and height in Points and a pixel format, only RGB and RGBA formats are valid **已弃用**：since v3.0 please use new cc.RenderTexture() instead. |
+| cc.RenderTexture.WebGLRenderCmd() → `any` | — |
 
 ## 常量与变量
 

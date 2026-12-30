@@ -7,11 +7,11 @@
 | 类 | 继承自 | 说明 |
 | --- | --- | --- |
 | [cc.IMEDelegate](#ccimedelegate) | `cc.Class` | Input method editor delegate. |
+| [cc.imeDispatcher](#ccimedispatcher) | `—` | — |
 | [cc.IMEDispatcher](#ccimedispatcher) | `—` | cc.imeDispatcher is a singleton object which manage input message dispatching. |
 | [cc.IMEDispatcher.Impl](#ccimedispatcherimpl) | `cc.Class` | Create the cc.IMEDispatcher.Imp Object. |
 | [cc.TextFieldDelegate](#cctextfielddelegate) | `cc.Class` | Text field delegate |
 | [cc.TextFieldTTF](#cctextfieldttf) | `cc.LabelTTF` | A simple text input field with TTF font. |
-| [cc.imeDispatcher](#ccimedispatcher) | `—` | — |
 
 ## `cc.IMEDelegate`
 
@@ -40,6 +40,31 @@ Input method editor delegate.
 | keyboardWillHide(info: `any`) → `any` | — |
 | keyboardWillShow(info: `any`) → `any` | — |
 | removeDelegate() → `any` | Remove delegate |
+
+## `cc.imeDispatcher`
+
+> 定义于 `src/cocos2d/text-input/CCIMEDispatcher.js`
+
+**构造函数**：new cc.imeDispatcher()
+
+**方法**
+
+| 签名 | 说明 |
+| --- | --- |
+| addDelegate(delegate: `cc.IMEDelegate`) → `any` | Add delegate to concern ime msg |
+| attachDelegateWithIME(delegate: `cc.IMEDelegate`) → `boolean` | Attach the pDeleate with ime. |
+| ctor() → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
+| detachDelegateWithIME(delegate: `cc.IMEDelegate`) → `boolean` | Detach the pDeleate with ime. |
+| dispatchDeleteBackward() → `any` | Dispatch the delete backward operation |
+| dispatchInsertText(text: `string`, len: `number`) → `any` | Dispatch the input text from ime |
+| dispatchKeyboardDidHide(info: `cc.IMEKeyboardNotificationInfo`) → `any` | Dispatch keyboard notification |
+| dispatchKeyboardDidShow(info: `cc.IMEKeyboardNotificationInfo`) → `any` | Dispatch keyboard notification |
+| dispatchKeyboardWillHide(info: `cc.IMEKeyboardNotificationInfo`) → `any` | Dispatch keyboard notification |
+| dispatchKeyboardWillShow(info: `cc.IMEKeyboardNotificationInfo`) → `any` | Dispatch keyboard notification |
+| getContentText() → `string` | Get the content text, which current CCIMEDelegate which attached with IME has. |
+| init() → `any` | — |
+| processKeycode(keyCode: `number`) → `any` | Process keydown's keycode |
+| removeDelegate(delegate: `cc.IMEDelegate`) → `any` | Remove the delegate from the delegates who concern ime msg |
 
 ## `cc.IMEDispatcher`
 
@@ -154,34 +179,9 @@ A simple text input field with TTF font.
 | setTextColor(textColor: `cc.Color`) → `any` | Sets the color of cc.TextFieldTTF's text. |
 | setTipMessage(tipMessage: `string`) → `any` | Sets the input tip message to show on mobile browser. (mobile Web only) |
 
-## `cc.imeDispatcher`
-
-> 定义于 `src/cocos2d/text-input/CCIMEDispatcher.js`
-
-**构造函数**：new cc.imeDispatcher()
-
-**方法**
-
-| 签名 | 说明 |
-| --- | --- |
-| addDelegate(delegate: `cc.IMEDelegate`) → `any` | Add delegate to concern ime msg |
-| attachDelegateWithIME(delegate: `cc.IMEDelegate`) → `boolean` | Attach the pDeleate with ime. |
-| ctor() → `any` | Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. |
-| detachDelegateWithIME(delegate: `cc.IMEDelegate`) → `boolean` | Detach the pDeleate with ime. |
-| dispatchDeleteBackward() → `any` | Dispatch the delete backward operation |
-| dispatchInsertText(text: `string`, len: `number`) → `any` | Dispatch the input text from ime |
-| dispatchKeyboardDidHide(info: `cc.IMEKeyboardNotificationInfo`) → `any` | Dispatch keyboard notification |
-| dispatchKeyboardDidShow(info: `cc.IMEKeyboardNotificationInfo`) → `any` | Dispatch keyboard notification |
-| dispatchKeyboardWillHide(info: `cc.IMEKeyboardNotificationInfo`) → `any` | Dispatch keyboard notification |
-| dispatchKeyboardWillShow(info: `cc.IMEKeyboardNotificationInfo`) → `any` | Dispatch keyboard notification |
-| getContentText() → `string` | Get the content text, which current CCIMEDelegate which attached with IME has. |
-| init() → `any` | — |
-| processKeycode(keyCode: `number`) → `any` | Process keydown's keycode |
-| removeDelegate(delegate: `cc.IMEDelegate`) → `any` | Remove the delegate from the delegates who concern ime msg |
-
 ## 全局函数
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.IMEKeyboardNotificationInfo(begin: `cc.Rect`, end: `cc.Rect`, duration: `number`) → `any`` | IME Keyboard Notification Info structure |
-| `cc.TextFieldTTF.create(placeholder: `string`, dimensions: `cc.Size`, alignment: `number`, fontName: `string`, fontSize: `number`) → `cc.TextFieldTTF \| Null`` | Please use new TextFieldTTF instead. **已弃用**：since v3.0 Please use new TextFieldTTF instead. |
+| cc.IMEKeyboardNotificationInfo(begin: `cc.Rect`, end: `cc.Rect`, duration: `number`) → `any` | IME Keyboard Notification Info structure |
+| cc.TextFieldTTF.create(placeholder: `string`, dimensions: `cc.Size`, alignment: `number`, fontName: `string`, fontSize: `number`) → `cc.TextFieldTTF \| Null` | Please use new TextFieldTTF instead. **已弃用**：since v3.0 Please use new TextFieldTTF instead. |

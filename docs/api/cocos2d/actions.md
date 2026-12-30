@@ -1596,137 +1596,166 @@ Toggles the visibility of a node.
 
 | 签名 | 说明 |
 | --- | --- |
-| `cc.CardinalSplineBy.create(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineBy`` | Please use cc.cardinalSplineBy instead. **已弃用**：since v3.0 please use cc.cardinalSplineBy(duration, points, tension); |
-| `cc.CardinalSplineTo.create(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineTo`` | Please use cc.cardinalSplineTo instead. **已弃用**：since v3.0 please use cc.cardinalSplineTo(duration, points, tension) instead. |
-| `cc.EaseBackIn.create(action: `cc.ActionInterval`) → `cc.EaseBackIn`` | Creates the cc.EaseBackIn. **已弃用**：since v3.0 Please use action.easing(cc.easeBackIn()) |
-| `cc.EaseBackInOut.create(action: `cc.ActionInterval`) → `cc.EaseBackInOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBackInOut()) |
-| `cc.EaseBackOut.create(action: `cc.ActionInterval`) → `cc.EaseBackOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBackOut()); |
-| `cc.EaseBezierAction.create() → `cc.EaseBezierAction`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBezierAction()) |
-| `cc.EaseBounce.create(action: `cc.ActionInterval`) → `cc.EaseBounce`` | Creates an ease bounce action. **已弃用**：since v3.0 Does not recommend the use of the base object. |
-| `cc.EaseBounceIn.create(action: `cc.ActionInterval`) → `cc.EaseBounceIn`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBounceIn()) |
-| `cc.EaseBounceInOut.create(action: `cc.ActionInterval`) → `cc.EaseBounceInOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBounceInOut()) |
-| `cc.EaseBounceOut.create(action: `cc.ActionInterval`) → `cc.EaseBounceOut`` | Creates the action. **已弃用**：since v3.0 please use action.easing(cc.easeBounceOut()) |
-| `cc.EaseCircleActionIn.create() → `cc.EaseCircleActionIn`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCircleActionIn()); |
-| `cc.EaseCircleActionInOut.create() → `cc.EaseCircleActionInOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCircleActionInOut()); |
-| `cc.EaseCircleActionOut.create() → `cc.EaseCircleActionOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCircleActionOut()); |
-| `cc.EaseCubicActionIn.create() → `cc.EaseCubicActionIn`` | Creates the action. **已弃用**：since v3.0 action.easing(cc.easeCubicActionIn()); |
-| `cc.EaseCubicActionInOut.create() → `cc.EaseCubicActionInOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCubicActionInOut()); |
-| `cc.EaseCubicActionOut.create() → `cc.EaseCubicActionOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCubicActionOut()); |
-| `cc.EaseElastic.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElastic`` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Does not recommend the use of the base object. |
-| `cc.EaseElasticIn.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticIn`` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Please use action.easing(cc.easeElasticIn(period)) |
-| `cc.EaseElasticInOut.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticInOut`` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Please use action.easing(cc.easeElasticInOut(period)) |
-| `cc.EaseElasticOut.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticOut`` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Please use action.easing(cc.easeElasticOut(period)) |
-| `cc.EaseExponentialIn.create(action: `cc.ActionInterval`) → `cc.EaseExponentialIn`` | Creates the action easing object with the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeExponentialIn()) |
-| `cc.EaseExponentialInOut.create(action: `cc.ActionInterval`) → `cc.EaseExponentialInOut`` | creates an EaseExponentialInOut action. **已弃用**：since v3.0 Please use action.easing(cc.easeExponentialInOut) |
-| `cc.EaseExponentialOut.create(action: `cc.ActionInterval`) → `any`` | Creates the action easing object with the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeExponentialOut()) |
-| `cc.EaseIn.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseIn`` | Creates the action with the inner action and the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeIn(3)) |
-| `cc.EaseInOut.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseInOut`` | Creates the action with the inner action and the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeInOut(3.0)) |
-| `cc.EaseOut.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseOut`` | Creates the action with the inner action and the rate parameter. **已弃用**：since v3.0 Please use cc.easeOut instead. |
-| `cc.EaseQuadraticActionIn.create() → `cc.EaseQuadraticActionIn`` | Creates the cc.EaseQuadRaticActionIn. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticAction()) |
-| `cc.EaseQuadraticActionInOut.create() → `cc.EaseQuadraticActionInOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticActionInOut()) |
-| `cc.EaseQuadraticActionOut.create() → `cc.EaseQuadraticActionOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticActionOut()) |
-| `cc.EaseQuarticActionIn.create() → `cc.EaseQuarticActionIn`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuarticActionIn()); |
-| `cc.EaseQuarticActionInOut.create() → `cc.EaseQuarticActionInOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuarticActionInOut()); |
-| `cc.EaseQuarticActionOut.create() → `cc.EaseQuarticActionOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.QuarticActionOut()); |
-| `cc.EaseQuinticActionIn.create() → `cc.EaseQuinticActionIn`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuinticActionIn()); |
-| `cc.EaseQuinticActionInOut.create() → `cc.EaseQuinticActionInOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuinticActionInOut()); |
-| `cc.EaseQuinticActionOut.create() → `cc.EaseQuinticActionOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticActionOut()); |
-| `cc.EaseSineIn.create(action: `cc.ActionInterval`) → `cc.EaseSineIn`` | creates an EaseSineIn action. **已弃用**：since v3.0 Please use action.easing(cc.easeSineIn()) |
-| `cc.EaseSineInOut.create(action: `cc.ActionInterval`) → `cc.EaseSineInOut`` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeSineInOut()) |
-| `cc.EaseSineOut.create(action: `cc.ActionInterval`) → `cc.EaseSineOut`` | Creates an EaseSineOut action. **已弃用**：since v3.0 Please use action.easing(cc.easeSineOut()) |
-| `cc.Sequence._actionOneTwo() → `any`` | — |
-| `cc.Spawn._actionOneTwo() → `any`` | — |
-| `cc._bounceTime() → `any`` | — |
-| `cc.action() → `cc.Action`` | Allocates and initializes the action. |
-| `cc.actionEase(action: `cc.ActionInterval`) → `cc.ActionEase`` | creates the action of ActionEase |
-| `cc.actionInterval(d: `number`) → `cc.ActionInterval`` | An interval action is an action that takes place within a certain period of time. |
-| `cc.actionTween(duration: `number`, key: `string`, from: `number`, to: `number`) → `cc.ActionTween`` | Creates an initializes the action with the property name (key), and the from and to parameters. |
-| `cc.animate(animation: `cc.Animation`) → `cc.Animate`` | create the animate with animation |
-| `cc.bezierAt(a: `number`, b: `number`, c: `number`, d: `number`, t: `number`) → `number`` | — |
-| `cc.bezierBy(t: `number`, c: `any[]`) → `cc.BezierBy`` | An action that moves the target with a cubic Bezier curve by a certain distance. |
-| `cc.bezierTo(t: `number`, c: `any[]`) → `cc.BezierTo`` | An action that moves the target with a cubic Bezier curve to a destination point. |
-| `cc.blink(duration: `number`, blinks: `blinks`) → `cc.Blink`` | Blinks a cc.Node object by modifying it's visible attribute. |
-| `cc.callFunc(selector: `function`, selectorTarget?: `object \| null`, data?: `* \| null`) → `cc.CallFunc`` | Creates the action with the callback |
-| `cc.cardinalSplineAt(p0: `cc.Point`, p1: `cc.Point`, p2: `cc.Point`, p3: `cc.Point`, tension: `number`, t: `number`, out?: `cc.Point`) → `cc.Point`` | Returns the Cardinal Spline position for a given set of control points, tension and time. |
-| `cc.cardinalSplineBy(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineBy`` | creates an action with a Cardinal Spline array of points and tension. |
-| `cc.cardinalSplineTo(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineTo`` | creates an action with a Cardinal Spline array of points and tension. |
-| `cc.catmullRomBy(dt: `number`, points: `any[]`) → `cc.CatmullRomBy`` | Creates an action with a Cardinal Spline array of points and tension |
-| `cc.catmullRomTo(dt: `number`, points: `any[]`) → `cc.CatmullRomTo`` | creates an action with a Cardinal Spline array of points and tension. |
-| `cc.cloneControlPoints() → `any[]`` | returns a new clone of the controlPoints |
-| `cc.delayTime(d: `number`) → `cc.DelayTime`` | Delays the action a certain amount of seconds |
-| `cc.easeBackIn() → `any`` | Creates the action easing object. |
-| `cc.easeBackInOut() → `any`` | Creates the action easing object. |
-| `cc.easeBackOut() → `any`` | Creates the action easing object. |
-| `cc.easeBezierAction(p0: `number`, p1: `number`, p2: `number`, p3: `number`) → `any`` | Creates the action easing object. |
-| `cc.easeBounceIn() → `any`` | Creates the action easing object. |
-| `cc.easeBounceInOut() → `any`` | Creates the action easing object. |
-| `cc.easeBounceOut() → `any`` | Creates the action easing object. |
-| `cc.easeCircleActionIn() → `any`` | Creates the action easing object. |
-| `cc.easeCircleActionInOut() → `any`` | Creates the action easing object. |
-| `cc.easeCircleActionOut() → `any`` | Creates the action easing object. |
-| `cc.easeCubicActionIn() → `any`` | Creates the action easing object. |
-| `cc.easeCubicActionInOut() → `any`` | Creates the action easing object. |
-| `cc.easeCubicActionOut() → `any`` | Creates the action easing object. |
-| `cc.easeElasticIn(period?: `number`) → `any`` | Creates the action easing obejct with the period in radians (default is 0.3). |
-| `cc.easeElasticInOut(period?: `number`) → `any`` | Creates the action easing object with the period in radians (default is 0.3). |
-| `cc.easeElasticOut(period?: `number`) → `any`` | Creates the action easing object with the period in radians (default is 0.3). |
-| `cc.easeExponentialIn() → `any`` | Creates the action easing object with the rate parameter. |
-| `cc.easeExponentialInOut() → `any`` | creates an EaseExponentialInOut action easing object. |
-| `cc.easeExponentialOut() → `any`` | creates the action easing object. |
-| `cc.easeIn(rate: `number`) → `any`` | Creates the action easing object with the rate parameter. |
-| `cc.easeInOut(rate: `number`) → `any`` | Creates the action easing object with the rate parameter. |
-| `cc.easeOut(rate: `number`) → `any`` | Creates the action easing object with the rate parameter. |
-| `cc.easeQuadraticActionIn() → `any`` | Creates the action easing object. |
-| `cc.easeQuadraticActionInOut() → `any`` | Creates the action easing object. |
-| `cc.easeQuadraticActionOut() → `any`` | Creates the action easing object. |
-| `cc.easeQuarticActionIn() → `any`` | Creates the action easing object. |
-| `cc.easeQuarticActionInOut() → `any`` | Creates the action easing object. |
-| `cc.easeQuarticActionOut() → `any`` | Creates the action easing object. |
-| `cc.easeQuinticActionIn() → `any`` | Creates the action easing object. |
-| `cc.easeQuinticActionInOut() → `any`` | Creates the action easing object. |
-| `cc.easeQuinticActionOut() → `any`` | Creates the action easing object. |
-| `cc.easeRateAction(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseRateAction`` | Creates the action with the inner action and the rate parameter. |
-| `cc.easeSineIn() → `any`` | creates an EaseSineIn action. |
-| `cc.easeSineInOut() → `any`` | creates the action easing object. |
-| `cc.easeSineOut() → `any`` | Creates an EaseSineOut action easing object. |
-| `cc.fadeIn(duration: `number`) → `cc.FadeIn`` | Fades In an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 0 to 255. |
-| `cc.fadeOut(d: `number`) → `cc.FadeOut`` | Fades Out an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 255 to 0. |
-| `cc.fadeTo(duration: `number`, opacity: `number`) → `cc.FadeTo`` | Fades an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from the current value to a custom one. |
-| `cc.flipX(flip: `boolean`) → `cc.FlipX`` | Create a FlipX action to flip or unflip the target. |
-| `cc.flipY(flip: `boolean`) → `cc.FlipY`` | Create a FlipY action to flip or unflip the target. |
-| `cc.follow(followedNode: `cc.Node`, rect: `cc.Rect`) → `cc.Follow \| Null`` | creates the action with a set boundary. |
-| `cc.getControlPointAt(controlPoints: `any[]`, pos: `number`) → `any[]`` | returns a point from the array |
-| `cc.hide() → `cc.Hide`` | Hide the node. |
-| `cc.jumpBy(duration: `number`, position: `cc.Point \| number`, y?: `number`, height: `number`, jumps: `number`) → `cc.JumpBy`` | Moves a cc.Node object simulating a parabolic jump movement by modifying it's position attribute. |
-| `cc.jumpTo(duration: `number`, position: `cc.Point \| number`, y?: `number`, height: `number`, jumps: `number`) → `cc.JumpTo`` | Moves a cc.Node object to a parabolic position simulating a jump movement by modifying it's position attribute. |
-| `cc.moveBy(duration: `number`, deltaPos: `cc.Point \| number`, deltaY: `number`) → `cc.MoveBy`` | Create the action. |
-| `cc.moveTo(duration: `number`, position: `cc.Point \| number`, y: `number`) → `cc.MoveTo`` | Create new action. |
-| `cc.place(pos: `cc.Point \| number`, y?: `number`) → `cc.Place`` | Creates a Place action with a position. |
-| `cc.removeSelf(isNeedCleanUp?: `boolean`) → `cc.RemoveSelf`` | Create a RemoveSelf object with a flag indicate whether the target should be cleaned up while removing. |
-| `cc.repeat(action: `cc.FiniteTimeAction`, times: `number`) → `cc.Repeat`` | Creates a Repeat action. Times is an unsigned integer between 1 and pow(2,30) |
-| `cc.repeatForever(action: `cc.FiniteTimeAction`) → `cc.RepeatForever`` | Create a acton which repeat forever |
-| `cc.reverseControlPoints() → `any[]`` | returns a new copy of the array reversed. |
-| `cc.reverseControlPointsInline() → `any`` | reverse the current control point array inline, without generating a new one |
-| `cc.reverseTime(action: `cc.FiniteTimeAction`) → `cc.ReverseTime`` | Executes an action in reverse order, from time=duration to time=0. |
-| `cc.rotateBy(duration: `number`, deltaAngleX: `number`, deltaAngleY?: `number`) → `cc.RotateBy`` | Rotates a cc.Node object clockwise a number of degrees by modifying it's rotation attribute. |
-| `cc.rotateTo(duration: `number`, deltaAngleX: `number`, deltaAngleY?: `number`) → `cc.RotateTo`` | Creates a RotateTo action with separate rotation angles. |
-| `cc.scaleBy(duration: `number`, sx: `number`, sy?: `number \| Null`) → `cc.ScaleBy`` | Scales a cc.Node object a zoom factor by modifying it's scale attribute. |
-| `cc.scaleTo(duration: `number`, sx: `number`, sy?: `number`) → `cc.ScaleTo`` | Scales a cc.Node object to a zoom factor by modifying it's scale attribute. |
-| `cc.sequence(tempArray: `any[] \| cc.FiniteTimeAction`) → `cc.Sequence`` | helper constructor to create an array of sequenceable actions |
-| `cc.show() → `cc.Show`` | Show the Node. |
-| `cc.skewBy(t: `number`, sx: `number`, sy: `number`) → `cc.SkewBy`` | Skews a cc.Node object by skewX and skewY degrees. |
-| `cc.skewTo(t: `number`, sx: `number`, sy: `number`) → `cc.SkewTo`` | Create new action. |
-| `cc.spawn(tempArray: `any[] \| cc.FiniteTimeAction`) → `cc.Spawn`` | Create a spawn action which runs several actions in parallel. |
-| `cc.speed(action: `cc.ActionInterval`, speed: `number`) → `cc.Speed`` | creates the speed action. |
-| `cc.targetedAction(target: `cc.Node`, action: `cc.FiniteTimeAction`) → `cc.TargetedAction`` | Create an action with the specified action and forced target |
-| `cc.tintBy(duration: `number`, deltaRed: `number`, deltaGreen: `number`, deltaBlue: `number`) → `cc.TintBy`` | Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one. |
-| `cc.tintTo(duration: `number`, red: `number`, green: `number`, blue: `number`) → `cc.TintTo`` | Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one. |
-| `cc.toggleVisibility() → `cc.ToggleVisibility`` | Toggles the visibility of a node. |
+| cc._bounceTime() → `any` | — |
+| cc.action() → `cc.Action` | Allocates and initializes the action. |
+| cc.actionEase(action: `cc.ActionInterval`) → `cc.ActionEase` | creates the action of ActionEase |
+| cc.actionInterval(d: `number`) → `cc.ActionInterval` | An interval action is an action that takes place within a certain period of time. |
+| cc.actionTween(duration: `number`, key: `string`, from: `number`, to: `number`) → `cc.ActionTween` | Creates an initializes the action with the property name (key), and the from and to parameters. |
+| cc.animate(animation: `cc.Animation`) → `cc.Animate` | create the animate with animation |
+| cc.bezierAt(a: `number`, b: `number`, c: `number`, d: `number`, t: `number`) → `number` | — |
+| cc.bezierBy(t: `number`, c: `any[]`) → `cc.BezierBy` | An action that moves the target with a cubic Bezier curve by a certain distance. |
+| cc.bezierTo(t: `number`, c: `any[]`) → `cc.BezierTo` | An action that moves the target with a cubic Bezier curve to a destination point. |
+| cc.blink(duration: `number`, blinks: `blinks`) → `cc.Blink` | Blinks a cc.Node object by modifying it's visible attribute. |
+| cc.callFunc(selector: `function`, selectorTarget?: `object \| null`, data?: `* \| null`) → `cc.CallFunc` | Creates the action with the callback |
+| cc.cardinalSplineAt(p0: `cc.Point`, p1: `cc.Point`, p2: `cc.Point`, p3: `cc.Point`, tension: `number`, t: `number`, out?: `cc.Point`) → `cc.Point` | Returns the Cardinal Spline position for a given set of control points, tension and time. |
+| cc.cardinalSplineBy(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineBy` | creates an action with a Cardinal Spline array of points and tension. |
+| cc.CardinalSplineBy.create(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineBy` | Please use cc.cardinalSplineBy instead. **已弃用**：since v3.0 please use cc.cardinalSplineBy(duration, points, tension); |
+| cc.cardinalSplineTo(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineTo` | creates an action with a Cardinal Spline array of points and tension. |
+| cc.CardinalSplineTo.create(duration: `number`, points: `any[]`, tension: `number`) → `cc.CardinalSplineTo` | Please use cc.cardinalSplineTo instead. **已弃用**：since v3.0 please use cc.cardinalSplineTo(duration, points, tension) instead. |
+| cc.catmullRomBy(dt: `number`, points: `any[]`) → `cc.CatmullRomBy` | Creates an action with a Cardinal Spline array of points and tension |
+| cc.catmullRomTo(dt: `number`, points: `any[]`) → `cc.CatmullRomTo` | creates an action with a Cardinal Spline array of points and tension. |
+| cc.cloneControlPoints() → `any[]` | returns a new clone of the controlPoints |
+| cc.delayTime(d: `number`) → `cc.DelayTime` | Delays the action a certain amount of seconds |
+| cc.easeBackIn() → `any` | Creates the action easing object. |
+| cc.EaseBackIn.create(action: `cc.ActionInterval`) → `cc.EaseBackIn` | Creates the cc.EaseBackIn. **已弃用**：since v3.0 Please use action.easing(cc.easeBackIn()) |
+| cc.easeBackInOut() → `any` | Creates the action easing object. |
+| cc.EaseBackInOut.create(action: `cc.ActionInterval`) → `cc.EaseBackInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBackInOut()) |
+| cc.easeBackOut() → `any` | Creates the action easing object. |
+| cc.EaseBackOut.create(action: `cc.ActionInterval`) → `cc.EaseBackOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBackOut()); |
+| cc.easeBezierAction(p0: `number`, p1: `number`, p2: `number`, p3: `number`) → `any` | Creates the action easing object. |
+| cc.EaseBezierAction.create() → `cc.EaseBezierAction` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBezierAction()) |
+| cc.EaseBounce.create(action: `cc.ActionInterval`) → `cc.EaseBounce` | Creates an ease bounce action. **已弃用**：since v3.0 Does not recommend the use of the base object. |
+| cc.easeBounceIn() → `any` | Creates the action easing object. |
+| cc.EaseBounceIn.create(action: `cc.ActionInterval`) → `cc.EaseBounceIn` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBounceIn()) |
+| cc.easeBounceInOut() → `any` | Creates the action easing object. |
+| cc.EaseBounceInOut.create(action: `cc.ActionInterval`) → `cc.EaseBounceInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeBounceInOut()) |
+| cc.easeBounceOut() → `any` | Creates the action easing object. |
+| cc.EaseBounceOut.create(action: `cc.ActionInterval`) → `cc.EaseBounceOut` | Creates the action. **已弃用**：since v3.0 please use action.easing(cc.easeBounceOut()) |
+| cc.easeCircleActionIn() → `any` | Creates the action easing object. |
+| cc.EaseCircleActionIn.create() → `cc.EaseCircleActionIn` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCircleActionIn()); |
+| cc.easeCircleActionInOut() → `any` | Creates the action easing object. |
+| cc.EaseCircleActionInOut.create() → `cc.EaseCircleActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCircleActionInOut()); |
+| cc.easeCircleActionOut() → `any` | Creates the action easing object. |
+| cc.EaseCircleActionOut.create() → `cc.EaseCircleActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCircleActionOut()); |
+| cc.easeCubicActionIn() → `any` | Creates the action easing object. |
+| cc.EaseCubicActionIn.create() → `cc.EaseCubicActionIn` | Creates the action. **已弃用**：since v3.0 action.easing(cc.easeCubicActionIn()); |
+| cc.easeCubicActionInOut() → `any` | Creates the action easing object. |
+| cc.EaseCubicActionInOut.create() → `cc.EaseCubicActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCubicActionInOut()); |
+| cc.easeCubicActionOut() → `any` | Creates the action easing object. |
+| cc.EaseCubicActionOut.create() → `cc.EaseCubicActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeCubicActionOut()); |
+| cc.EaseElastic.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElastic` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Does not recommend the use of the base object. |
+| cc.easeElasticIn(period?: `number`) → `any` | Creates the action easing obejct with the period in radians (default is 0.3). |
+| cc.EaseElasticIn.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticIn` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Please use action.easing(cc.easeElasticIn(period)) |
+| cc.easeElasticInOut(period?: `number`) → `any` | Creates the action easing object with the period in radians (default is 0.3). |
+| cc.EaseElasticInOut.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticInOut` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Please use action.easing(cc.easeElasticInOut(period)) |
+| cc.easeElasticOut(period?: `number`) → `any` | Creates the action easing object with the period in radians (default is 0.3). |
+| cc.EaseElasticOut.create(action: `cc.ActionInterval`, period?: `number`) → `cc.EaseElasticOut` | Creates the action with the inner action and the period in radians (default is 0.3). **已弃用**：since v3.0 Please use action.easing(cc.easeElasticOut(period)) |
+| cc.easeExponentialIn() → `any` | Creates the action easing object with the rate parameter. |
+| cc.EaseExponentialIn.create(action: `cc.ActionInterval`) → `cc.EaseExponentialIn` | Creates the action easing object with the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeExponentialIn()) |
+| cc.easeExponentialInOut() → `any` | creates an EaseExponentialInOut action easing object. |
+| cc.EaseExponentialInOut.create(action: `cc.ActionInterval`) → `cc.EaseExponentialInOut` | creates an EaseExponentialInOut action. **已弃用**：since v3.0 Please use action.easing(cc.easeExponentialInOut) |
+| cc.easeExponentialOut() → `any` | creates the action easing object. |
+| cc.EaseExponentialOut.create(action: `cc.ActionInterval`) → `any` | Creates the action easing object with the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeExponentialOut()) |
+| cc.easeIn(rate: `number`) → `any` | Creates the action easing object with the rate parameter. |
+| cc.EaseIn.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseIn` | Creates the action with the inner action and the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeIn(3)) |
+| cc.easeInOut(rate: `number`) → `any` | Creates the action easing object with the rate parameter. |
+| cc.EaseInOut.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseInOut` | Creates the action with the inner action and the rate parameter. **已弃用**：since v3.0 Please use action.easing(cc.easeInOut(3.0)) |
+| cc.easeOut(rate: `number`) → `any` | Creates the action easing object with the rate parameter. |
+| cc.EaseOut.create(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseOut` | Creates the action with the inner action and the rate parameter. **已弃用**：since v3.0 Please use cc.easeOut instead. |
+| cc.easeQuadraticActionIn() → `any` | Creates the action easing object. |
+| cc.EaseQuadraticActionIn.create() → `cc.EaseQuadraticActionIn` | Creates the cc.EaseQuadRaticActionIn. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticAction()) |
+| cc.easeQuadraticActionInOut() → `any` | Creates the action easing object. |
+| cc.EaseQuadraticActionInOut.create() → `cc.EaseQuadraticActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticActionInOut()) |
+| cc.easeQuadraticActionOut() → `any` | Creates the action easing object. |
+| cc.EaseQuadraticActionOut.create() → `cc.EaseQuadraticActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticActionOut()) |
+| cc.easeQuarticActionIn() → `any` | Creates the action easing object. |
+| cc.EaseQuarticActionIn.create() → `cc.EaseQuarticActionIn` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuarticActionIn()); |
+| cc.easeQuarticActionInOut() → `any` | Creates the action easing object. |
+| cc.EaseQuarticActionInOut.create() → `cc.EaseQuarticActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuarticActionInOut()); |
+| cc.easeQuarticActionOut() → `any` | Creates the action easing object. |
+| cc.EaseQuarticActionOut.create() → `cc.EaseQuarticActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.QuarticActionOut()); |
+| cc.easeQuinticActionIn() → `any` | Creates the action easing object. |
+| cc.EaseQuinticActionIn.create() → `cc.EaseQuinticActionIn` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuinticActionIn()); |
+| cc.easeQuinticActionInOut() → `any` | Creates the action easing object. |
+| cc.EaseQuinticActionInOut.create() → `cc.EaseQuinticActionInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuinticActionInOut()); |
+| cc.easeQuinticActionOut() → `any` | Creates the action easing object. |
+| cc.EaseQuinticActionOut.create() → `cc.EaseQuinticActionOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeQuadraticActionOut()); |
+| cc.easeRateAction(action: `cc.ActionInterval`, rate: `number`) → `cc.EaseRateAction` | Creates the action with the inner action and the rate parameter. |
+| cc.easeSineIn() → `any` | creates an EaseSineIn action. |
+| cc.EaseSineIn.create(action: `cc.ActionInterval`) → `cc.EaseSineIn` | creates an EaseSineIn action. **已弃用**：since v3.0 Please use action.easing(cc.easeSineIn()) |
+| cc.easeSineInOut() → `any` | creates the action easing object. |
+| cc.EaseSineInOut.create(action: `cc.ActionInterval`) → `cc.EaseSineInOut` | Creates the action. **已弃用**：since v3.0 Please use action.easing(cc.easeSineInOut()) |
+| cc.easeSineOut() → `any` | Creates an EaseSineOut action easing object. |
+| cc.EaseSineOut.create(action: `cc.ActionInterval`) → `cc.EaseSineOut` | Creates an EaseSineOut action. **已弃用**：since v3.0 Please use action.easing(cc.easeSineOut()) |
+| cc.fadeIn(duration: `number`) → `cc.FadeIn` | Fades In an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 0 to 255. |
+| cc.fadeOut(d: `number`) → `cc.FadeOut` | Fades Out an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from 255 to 0. |
+| cc.fadeTo(duration: `number`, opacity: `number`) → `cc.FadeTo` | Fades an object that implements the cc.RGBAProtocol protocol. It modifies the opacity from the current value to a custom one. |
+| cc.flipX(flip: `boolean`) → `cc.FlipX` | Create a FlipX action to flip or unflip the target. |
+| cc.flipY(flip: `boolean`) → `cc.FlipY` | Create a FlipY action to flip or unflip the target. |
+| cc.follow(followedNode: `cc.Node`, rect: `cc.Rect`) → `cc.Follow \| Null` | creates the action with a set boundary. |
+| cc.getControlPointAt(controlPoints: `any[]`, pos: `number`) → `any[]` | returns a point from the array |
+| cc.hide() → `cc.Hide` | Hide the node. |
+| cc.jumpBy(duration: `number`, position: `cc.Point \| number`, y?: `number`, height: `number`, jumps: `number`) → `cc.JumpBy` | Moves a cc.Node object simulating a parabolic jump movement by modifying it's position attribute. |
+| cc.jumpTo(duration: `number`, position: `cc.Point \| number`, y?: `number`, height: `number`, jumps: `number`) → `cc.JumpTo` | Moves a cc.Node object to a parabolic position simulating a jump movement by modifying it's position attribute. |
+| cc.moveBy(duration: `number`, deltaPos: `cc.Point \| number`, deltaY: `number`) → `cc.MoveBy` | Create the action. |
+| cc.moveTo(duration: `number`, position: `cc.Point \| number`, y: `number`) → `cc.MoveTo` | Create new action. |
+| cc.place(pos: `cc.Point \| number`, y?: `number`) → `cc.Place` | Creates a Place action with a position. |
+| cc.removeSelf(isNeedCleanUp?: `boolean`) → `cc.RemoveSelf` | Create a RemoveSelf object with a flag indicate whether the target should be cleaned up while removing. |
+| cc.repeat(action: `cc.FiniteTimeAction`, times: `number`) → `cc.Repeat` | Creates a Repeat action. Times is an unsigned integer between 1 and pow(2,30) |
+| cc.repeatForever(action: `cc.FiniteTimeAction`) → `cc.RepeatForever` | Create a acton which repeat forever |
+| cc.reverseControlPoints() → `any[]` | returns a new copy of the array reversed. |
+| cc.reverseControlPointsInline() → `any` | reverse the current control point array inline, without generating a new one |
+| cc.reverseTime(action: `cc.FiniteTimeAction`) → `cc.ReverseTime` | Executes an action in reverse order, from time=duration to time=0. |
+| cc.rotateBy(duration: `number`, deltaAngleX: `number`, deltaAngleY?: `number`) → `cc.RotateBy` | Rotates a cc.Node object clockwise a number of degrees by modifying it's rotation attribute. |
+| cc.rotateTo(duration: `number`, deltaAngleX: `number`, deltaAngleY?: `number`) → `cc.RotateTo` | Creates a RotateTo action with separate rotation angles. |
+| cc.scaleBy(duration: `number`, sx: `number`, sy?: `number \| Null`) → `cc.ScaleBy` | Scales a cc.Node object a zoom factor by modifying it's scale attribute. |
+| cc.scaleTo(duration: `number`, sx: `number`, sy?: `number`) → `cc.ScaleTo` | Scales a cc.Node object to a zoom factor by modifying it's scale attribute. |
+| cc.sequence(tempArray: `any[] \| cc.FiniteTimeAction`) → `cc.Sequence` | helper constructor to create an array of sequenceable actions |
+| cc.Sequence._actionOneTwo() → `any` | — |
+| cc.show() → `cc.Show` | Show the Node. |
+| cc.skewBy(t: `number`, sx: `number`, sy: `number`) → `cc.SkewBy` | Skews a cc.Node object by skewX and skewY degrees. |
+| cc.skewTo(t: `number`, sx: `number`, sy: `number`) → `cc.SkewTo` | Create new action. |
+| cc.spawn(tempArray: `any[] \| cc.FiniteTimeAction`) → `cc.Spawn` | Create a spawn action which runs several actions in parallel. |
+| cc.Spawn._actionOneTwo() → `any` | — |
+| cc.speed(action: `cc.ActionInterval`, speed: `number`) → `cc.Speed` | creates the speed action. |
+| cc.targetedAction(target: `cc.Node`, action: `cc.FiniteTimeAction`) → `cc.TargetedAction` | Create an action with the specified action and forced target |
+| cc.tintBy(duration: `number`, deltaRed: `number`, deltaGreen: `number`, deltaBlue: `number`) → `cc.TintBy` | Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one. |
+| cc.tintTo(duration: `number`, red: `number`, green: `number`, blue: `number`) → `cc.TintTo` | Tints a cc.Node that implements the cc.NodeRGB protocol from current tint to a custom one. |
+| cc.toggleVisibility() → `cc.ToggleVisibility` | Toggles the visibility of a node. |
 
 ## 常量与变量
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
+| `cc._easeBackInObj` | `any` | — |
+| `cc._easeBackInOutObj` | `any` | — |
+| `cc._easeBackOutObj` | `any` | — |
+| `cc._easeBounceInObj` | `any` | — |
+| `cc._easeBounceInOutObj` | `any` | — |
+| `cc._easeBounceOutObj` | `any` | — |
+| `cc._easeCircleActionIn` | `any` | — |
+| `cc._easeCircleActionInOut` | `any` | — |
+| `cc._easeCircleActionOut` | `any` | — |
+| `cc._easeCubicActionIn` | `any` | — |
+| `cc._easeCubicActionInOut` | `any` | — |
+| `cc._easeCubicActionOut` | `any` | — |
+| `cc._easeElasticInObj` | `any` | — |
+| `cc._easeElasticOutObj` | `any` | — |
+| `cc._easeExponentialInObj` | `any` | — |
+| `cc._easeExponentialInOutObj` | `any` | — |
+| `cc._easeExponentialOutObj` | `any` | — |
+| `cc._easeQuadraticActionIn` | `any` | — |
+| `cc._easeQuadraticActionInOut` | `any` | — |
+| `cc._easeQuadraticActionOut` | `any` | — |
+| `cc._easeQuarticActionIn` | `any` | — |
+| `cc._easeQuarticActionInOut` | `any` | — |
+| `cc._easeQuarticActionOut` | `any` | — |
+| `cc._easeQuinticActionIn` | `any` | — |
+| `cc._easeQuinticActionInOut` | `any` | — |
+| `cc._easeQuinticActionOut` | `any` | — |
+| `cc._easeSineInObj` | `any` | — |
+| `cc._easeSineInOutObj` | `any` | — |
+| `cc._easeSineOutObj` | `any` | — |
 | `cc.ACTION_TAG_INVALID` | `number` | Default Action tag |
 | `cc.Action.create` | `any` | Please use cc.action instead. **已弃用**：since v3.0 please use cc.action() instead. |
 | `cc.ActionEase.create` | `any` | Please use cc.actionEase instead **已弃用**：since v3.0 please use cc.actionEase(action) instead. |
@@ -1739,6 +1768,7 @@ Toggles the visibility of a node.
 | `cc.CallFunc.create` | `any` | Please use cc.callFunc instead. **已弃用**：since v3.0 Please use cc.callFunc instead. |
 | `cc.CatmullRomBy.create` | `any` | Please use cc.catmullRomBy instead **已弃用**：since v3.0 please cc.catmullRomBy(dt, points) instead. |
 | `cc.CatmullRomTo.create` | `any` | Please use cc.catmullRomTo instead. **已弃用**：since v3.0 please use cc.catmullRomTo(dt, points) instead. |
+| `cc.copyControlPoints` | `any` | returns a new clone of the controlPoints **已弃用**：since v3.0 please use cc.cloneControlPoints() instead. |
 | `cc.DelayTime.create` | `any` | Please use cc.delayTime instead. **已弃用**：since v3.0 please use cc.delaTime instead. |
 | `cc.EaseRateAction.create` | `any` | Please use cc.easeRateAction instead. **已弃用**：since v3.0 please use cc.easeRateAction(action, rate) |
 | `cc.FadeIn.create` | `any` | Please use cc.fadeIn instead. **已弃用**：since v3.0 please use cc.fadeIn() instead. |
@@ -1771,33 +1801,3 @@ Toggles the visibility of a node.
 | `cc.TintBy.create` | `any` | Please use cc.tintBy instead. **已弃用**：since v3.0 please use cc.tintBy instead. |
 | `cc.TintTo.create` | `any` | Please use cc.tintTo instead. **已弃用**：since v3.0 please use cc.tintTo instead. |
 | `cc.ToggleVisibility.create` | `any` | Toggles the visibility of a node. Please use cc.toggleVisibility instead. **已弃用**：since v3.0 Please use cc.toggleVisibility instead. |
-| `cc._easeBackInObj` | `any` | — |
-| `cc._easeBackInOutObj` | `any` | — |
-| `cc._easeBackOutObj` | `any` | — |
-| `cc._easeBounceInObj` | `any` | — |
-| `cc._easeBounceInOutObj` | `any` | — |
-| `cc._easeBounceOutObj` | `any` | — |
-| `cc._easeCircleActionIn` | `any` | — |
-| `cc._easeCircleActionInOut` | `any` | — |
-| `cc._easeCircleActionOut` | `any` | — |
-| `cc._easeCubicActionIn` | `any` | — |
-| `cc._easeCubicActionInOut` | `any` | — |
-| `cc._easeCubicActionOut` | `any` | — |
-| `cc._easeElasticInObj` | `any` | — |
-| `cc._easeElasticOutObj` | `any` | — |
-| `cc._easeExponentialInObj` | `any` | — |
-| `cc._easeExponentialInOutObj` | `any` | — |
-| `cc._easeExponentialOutObj` | `any` | — |
-| `cc._easeQuadraticActionIn` | `any` | — |
-| `cc._easeQuadraticActionInOut` | `any` | — |
-| `cc._easeQuadraticActionOut` | `any` | — |
-| `cc._easeQuarticActionIn` | `any` | — |
-| `cc._easeQuarticActionInOut` | `any` | — |
-| `cc._easeQuarticActionOut` | `any` | — |
-| `cc._easeQuinticActionIn` | `any` | — |
-| `cc._easeQuinticActionInOut` | `any` | — |
-| `cc._easeQuinticActionOut` | `any` | — |
-| `cc._easeSineInObj` | `any` | — |
-| `cc._easeSineInOutObj` | `any` | — |
-| `cc._easeSineOutObj` | `any` | — |
-| `cc.copyControlPoints` | `any` | returns a new clone of the controlPoints **已弃用**：since v3.0 please use cc.cloneControlPoints() instead. |
