@@ -1,4 +1,4 @@
-# Cocos2d-JS (Web)
+# Cocos2d-JS (Web) v3.14
 
 基于 Cocos2d-html5 的 Web 专用 2D 游戏引擎项目，仅面向浏览器平台，不包含 JSB / 原生平台绑定与相关兼容代码。支持 Canvas 与 WebGL 渲染。
 
@@ -20,7 +20,19 @@
         cocos2d/         引擎核心模块
         extensions/      扩展模块
         external/        第三方库
-    licenses/            许可证
+    @types/              TypeScript 声明（与 src/ 1:1 对应）
+    docs/                VitePress 文档（API 位于 docs/api/）
+    licenses/            第三方许可证
+    LICENSE              本项目 MIT 协议
+
+## 文档
+
+文档基于 VitePress 构建：
+
+    npm install
+    npm run docs:dev      # 本地开发预览
+    npm run docs:build    # 生成静态站点到 docs/.vitepress/dist
+    npm run docs:preview  # 预览构建产物
 
 ## 运行
 
@@ -32,4 +44,4 @@
 
 ## 许可证
 
-MIT，详见 `licenses/`。
+MIT，详见 `LICENSE` 与 `licenses/`。

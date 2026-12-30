@@ -1,0 +1,28 @@
+:root {
+  --vp-c-brand-1: #2b8a3e;
+  --vp-c-brand-2: #2f9e44;
+  --vp-c-brand-3: #37b24d;
+  --vp-c-brand-soft: rgba(43, 138, 62, 0.14);
+}
+
+.VPFeature .title {
+  font-size: 1.15rem;
+}
+
+.api-signature {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.88em;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--vp-c-bg-soft);
+}
+
+.api-table td:first-child {
+  font-family: var(--vp-font-family-mono);
+  white-space: nowrap;
+}
+
+.api-deprecated {
+  color: var(--vp-c-warning-1);
+  font-size: 0.85em;
+}

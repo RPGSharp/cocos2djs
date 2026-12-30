@@ -1,4 +1,4 @@
-# Cocos2d-JS (Web)
+# Cocos2d-JS (Web) v3.14
 
 A Web-only 2D game engine project based on Cocos2d-html5. It targets browsers exclusively, with JSB / native bindings and related compatibility code removed. Supports both Canvas and WebGL rendering.
 
@@ -20,7 +20,19 @@ A Web-only 2D game engine project based on Cocos2d-html5. It targets browsers ex
         cocos2d/         Engine core modules
         extensions/      Extension modules
         external/        Third-party libraries
-    licenses/            License files
+    @types/              TypeScript declarations (1:1 with src/)
+    docs/                VitePress documentation (API in docs/api/)
+    licenses/            Third-party license files
+    LICENSE              MIT license for cocos2djs
+
+## Documentation
+
+Documentation is built with VitePress:
+
+    npm install
+    npm run docs:dev      # local dev server
+    npm run docs:build    # static site in docs/.vitepress/dist
+    npm run docs:preview  # preview built site
 
 ## Running
 
@@ -32,4 +44,4 @@ Then open `http://localhost:8080/`. `index.html` loads `src/CCBoot.js`, which th
 
 ## License
 
-MIT. See `licenses/`.
+MIT. See `LICENSE` and `licenses/`.
