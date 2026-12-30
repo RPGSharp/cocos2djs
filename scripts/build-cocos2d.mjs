@@ -1,6 +1,6 @@
 #!/usr/bin/env bun
 'use strict';
-// Bundle the Web-only Cocos2d-JS engine into a single classic script (cocos2d.js)
+// Bundle the Web-only cocos2d.js engine into a single classic script (cocos2d.js)
 // using Bun's built-in transpiler/minifier. Source files rely on global namespaces
 // and strict load order, so they are concatenated in the exact order defined by
 // src/moduleConfig.json, then minified with identifiers preserved so that globals

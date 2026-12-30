@@ -1,5 +1,5 @@
 // Type declarations for src/external/gaf/Library/GAFShaderManager.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace gaf {
     function _glShaderInit(...args: any[]): any;

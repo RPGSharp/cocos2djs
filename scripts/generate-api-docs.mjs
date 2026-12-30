@@ -72,7 +72,7 @@ const LABELS = {
 const TEXT = {
     en: {
         indexTitle: 'API Reference',
-        intro: 'Cocos2d-JS **v3.14** API reference generated from engine source JSDoc and public interfaces, aligned with the V3.13 Web API. Type signatures live in `@types/`.',
+        intro: 'cocos2d.js **v3.14** API reference generated from engine source JSDoc and public interfaces, aligned with the V3.13 Web API. Type signatures live in `@types/`.',
         namespace: 'Namespaces', namespaceTable: ['Namespace', 'Description'],
         namespaces: [
             ['`cc`', 'Engine core: nodes, actions, director, rendering, events, scheduler, particles, tilemaps, etc.'],
@@ -101,7 +101,7 @@ const TEXT = {
     },
     zh: {
         indexTitle: 'API 参考',
-        intro: 'Cocos2d-JS **v3.14** API 参考由引擎源码 JSDoc 与公开接口生成，与 V3.13 Web API 对齐；类型签名参见 `@types/`。',
+        intro: 'cocos2d.js **v3.14** API 参考由引擎源码 JSDoc 与公开接口生成，与 V3.13 Web API 对齐；类型签名参见 `@types/`。',
         namespace: '命名空间', namespaceTable: ['命名空间', '说明'],
         namespaces: [
             ['`cc`', '引擎核心：节点、动作、导演、渲染、事件、调度、粒子、瓦片地图等'],

@@ -1,5 +1,5 @@
 // Type declarations for src/extensions/ccui/layouts/UILayout.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace ccui {
     /** ccui.Layout is the base class of  ccui.PageView and ccui.ScrollView, it does layout by layout manager */

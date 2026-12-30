@@ -1,5 +1,5 @@
 // Type declarations for src/cocos2d/core/platform/CCScreen.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace cc {
     /** The fullscreen API provides an easy way for web content to be presented using the user's entire screen. */

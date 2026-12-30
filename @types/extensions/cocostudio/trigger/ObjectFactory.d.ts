@@ -1,5 +1,5 @@
 // Type declarations for src/extensions/cocostudio/trigger/ObjectFactory.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace ccs {
     /** The singleton object that creating object factory, it creates object with class name, and manager the type mapping. */

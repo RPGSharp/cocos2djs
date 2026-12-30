@@ -1,6 +1,6 @@
 # v3.14 Release Notes
 
-The current version is **v3.14**: `cc.ENGINE_VERSION` is `"Cocos2d-JS v3.14"` and `package.json` declares `3.14.0`.
+The current version is **v3.14**: `cc.ENGINE_VERSION` is `"cocos2d.js v3.14"` and `package.json` declares `3.14.0`.
 
 This release completes the Web-only restructuring and aligns the public API and TypeScript declarations with the V3.13 documentation.
 

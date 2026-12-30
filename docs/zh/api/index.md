@@ -1,6 +1,6 @@
 # API 参考
 
-Cocos2d-JS **v3.14** API 参考由引擎源码 JSDoc 与公开接口生成，与 V3.13 Web API 对齐；类型签名参见 `@types/`。
+cocos2d.js **v3.14** API 参考由引擎源码 JSDoc 与公开接口生成，与 V3.13 Web API 对齐；类型签名参见 `@types/`。
 
 ::: tip
 成员说明摘自源码中的英文 JSDoc；本中文版结构以 [English](/api/) 英文文档为基准翻译。

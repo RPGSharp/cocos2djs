@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: Cocos2d-JS
+  name: cocos2d.js
   text: Web 专用 2D 游戏引擎
   tagline: v3.14 · 面向浏览器的 Cocos2d-html5 派生版本，支持 Canvas 与 WebGL
   actions:
@@ -30,7 +30,7 @@ features:
 
 ## 版本
 
-当前版本为 **v3.14**（`cc.ENGINE_VERSION = "Cocos2d-JS v3.14"`）。关于 API 对齐与移除项，参见 [v3.14 版本说明](/zh/guide/migration-v3.14)。
+当前版本为 **v3.14**（`cc.ENGINE_VERSION = "cocos2d.js v3.14"`）。关于 API 对齐与移除项，参见 [v3.14 版本说明](/zh/guide/migration-v3.14)。
 
 ## 最短路径
 

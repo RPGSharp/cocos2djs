@@ -1,5 +1,5 @@
 // Type declarations for src/cocos2d/core/labelttf/CCLabelTTF.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace cc {
     /** <p>cc.LabelTTF is a subclass of cc.TextureNode that knows how to render text labels with system font or a ttf font file<br/> */

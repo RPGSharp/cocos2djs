@@ -25,13 +25,13 @@
  ****************************************************************************/
 
 /**
- * The current version of Cocos2d-JS being used.<br/>
+ * The current version of cocos2d.js being used.<br/>
  * Please DO NOT remove this String, it is an important flag for bug tracking.<br/>
  * If you post a bug to forum, please attach this flag.
  * @type {String}
  * @name cc.ENGINE_VERSION
  */
-window["CocosEngine"] = cc.ENGINE_VERSION = "Cocos2d-JS v3.14";
+window["CocosEngine"] = cc.ENGINE_VERSION = "cocos2d.js v3.14";
 
 /**
  * <p>

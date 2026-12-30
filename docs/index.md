@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: Cocos2d-JS
+  name: cocos2d.js
   text: Web-only 2D Game Engine
   tagline: v3.14 · A Cocos2d-html5 derivative for browsers, with Canvas and WebGL rendering
   actions:
@@ -30,7 +30,7 @@ features:
 
 ## Version
 
-The current version is **v3.14** (`cc.ENGINE_VERSION = "Cocos2d-JS v3.14"`). See [v3.14 Release Notes](/guide/migration-v3.14) for API alignment and removals.
+The current version is **v3.14** (`cc.ENGINE_VERSION = "cocos2d.js v3.14"`). See [v3.14 Release Notes](/guide/migration-v3.14) for API alignment and removals.
 
 ## Quick Path
 

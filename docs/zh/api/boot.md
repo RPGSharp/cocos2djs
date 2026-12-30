@@ -236,7 +236,7 @@ An object to boot the game.
 
 | 名称 | 类型 | 说明 |
 | --- | --- | --- |
-| `cc` | `any` | The main namespace of Cocos2d-JS, all engine core classes, functions, properties and constants are defined in this namespace |
+| `cc` | `any` | The main namespace of cocos2d.js, all engine core classes, functions, properties and constants are defined in this namespace |
 | `cc._canvas` | `HTMLCanvasElement` | Main canvas of game engine |
 | `cc._drawingUtil` | `cc.DrawingPrimitive` | drawing primitive of game engine |
 | `cc._engineLoaded` | `boolean` | — |

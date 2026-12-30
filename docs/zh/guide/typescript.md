@@ -73,7 +73,7 @@ declare namespace cc {
 }
 ```
 
-由于 Cocos2d-JS 的 API 大量使用动态参数与重载，无法从 JSDoc 精确推导的类型统一回落为 `any`，方法签名末尾附加 `...args: any[]` 以兼容动态调用。
+由于 cocos2d.js 的 API 大量使用动态参数与重载，无法从 JSDoc 精确推导的类型统一回落为 `any`，方法签名末尾附加 `...args: any[]` 以兼容动态调用。
 
 ## 重新生成与校验
 

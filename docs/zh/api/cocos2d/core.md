@@ -2266,7 +2266,7 @@ cc.visibleRect is a singleton object which defines the actual visible rect of th
 | `cc.DST_COLOR` | `number` | — |
 | `cc.ENABLE_GL_STATE_CACHE` | `number` | — |
 | `cc.ENABLE_STACKABLE_ACTIONS` | `number` | — |
-| `cc.ENGINE_VERSION` | `string` | The current version of Cocos2d-JS being used. |
+| `cc.ENGINE_VERSION` | `string` | The current version of cocos2d.js being used. |
 | `cc.Event.ACCELERATION` | `number` | The type code of Acceleration event. |
 | `cc.Event.CUSTOM` | `number` | The type code of Custom event. |
 | `cc.Event.FOCUS` | `number` | The type code of UI focus event. |

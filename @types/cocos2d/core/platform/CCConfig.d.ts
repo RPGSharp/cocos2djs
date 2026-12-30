@@ -1,8 +1,8 @@
 // Type declarations for src/cocos2d/core/platform/CCConfig.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace cc {
-    /** The current version of Cocos2d-JS being used.<br/> */
+    /** The current version of cocos2d.js being used.<br/> */
     const ENGINE_VERSION: string;
     /** <p> */
     const FIX_ARTIFACTS_BY_STRECHING_TEXEL: number;

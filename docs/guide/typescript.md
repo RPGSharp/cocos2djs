@@ -73,7 +73,7 @@ declare namespace cc {
 }
 ```
 
-Because Cocos2d-JS APIs use dynamic arguments and overloads extensively, types that cannot be inferred reliably fall back to `any`, and method signatures end with `...args: any[]` to accommodate dynamic calls.
+Because cocos2d.js APIs use dynamic arguments and overloads extensively, types that cannot be inferred reliably fall back to `any`, and method signatures end with `...args: any[]` to accommodate dynamic calls.
 
 ## Regenerating and Checking
 

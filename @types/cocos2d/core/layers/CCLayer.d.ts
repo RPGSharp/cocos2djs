@@ -1,5 +1,5 @@
 // Type declarations for src/cocos2d/core/layers/CCLayer.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace cc {
     /** cc.Layer is a subclass of cc.Node that implements the TouchEventsDelegate protocol.<br/> */

@@ -24,7 +24,7 @@
  ****************************************************************************/
 
 /**
- * The main namespace of Cocos2d-JS, all engine core classes, functions, properties and constants are defined in this namespace
+ * The main namespace of cocos2d.js, all engine core classes, functions, properties and constants are defined in this namespace
  * @namespace
  * @name cc
  */

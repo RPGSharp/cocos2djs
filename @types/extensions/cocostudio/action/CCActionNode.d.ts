@@ -1,5 +1,5 @@
 // Type declarations for src/extensions/cocostudio/action/CCActionNode.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace ccs {
     /** The Cocostudio's action node, it contains action target, action frame list and current frame index.  it can be play action by calling playAciton. */

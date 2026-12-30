@@ -1,5 +1,5 @@
 // Type declarations for src/external/gaf/Library/GAFShaders.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace gaf {
     const SHADER_GAUSSIAN_BLUR_FRAG: any;

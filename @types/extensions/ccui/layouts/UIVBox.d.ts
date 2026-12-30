@@ -1,5 +1,5 @@
 // Type declarations for src/extensions/ccui/layouts/UIVBox.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace ccui {
     /** The vertical box of Cocos UI. Its layout type is ccui.Layout.LINEAR_VERTICAL. */

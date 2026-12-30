@@ -152,8 +152,8 @@ function makeThemeConfig(locale) {
 }
 
 export default defineConfig({
-  title: 'Cocos2d-JS',
-  description: `Web-only Cocos2d-JS ${VERSION} documentation and API reference`,
+  title: 'cocos2d.js',
+  description: `Web-only cocos2d.js ${VERSION} documentation and API reference`,
   lang: 'en-US',
   lastUpdated: true,
   cleanUrls: true,

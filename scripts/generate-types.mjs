@@ -881,7 +881,7 @@ for (const rel of files) {
     const map = EMITTED.get(rel) || new Map();
     const chunks = [
         `// Type declarations for src/${rel}`,
-        `// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.`,
+        `// Derived from the cocos2d.js API documentation and JSDoc in the engine source.`,
         ''
     ];
     const roots = new Set();

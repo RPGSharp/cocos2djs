@@ -2,7 +2,7 @@
   "name": "cocos2djs",
   "version": "3.14.0",
   "private": true,
-  "description": "Web-only Cocos2d-JS engine with TypeScript declarations",
+  "description": "Web-only cocos2d.js engine with TypeScript declarations",
   "types": "@types/index.d.ts",
   "packageManager": "bun@1.5.0",
   "scripts": {

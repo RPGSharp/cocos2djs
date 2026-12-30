@@ -1,6 +1,6 @@
 # 快速开始
 
-Cocos2d-JS v3.14 是面向 Web 平台的 2D 游戏引擎，直接以原生 JavaScript 脚本运行，无需编译或打包步骤。
+cocos2d.js v3.14 是面向 Web 平台的 2D 游戏引擎，直接以原生 JavaScript 脚本运行，无需编译或打包步骤。
 
 ## 运行示例
 

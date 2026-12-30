@@ -1,5 +1,5 @@
 // Type declarations for src/cocos2d/menus/CCMenuItem.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace cc {
     /** Subclass cc.MenuItem (or any subclass) to create your custom cc.MenuItem objects. */

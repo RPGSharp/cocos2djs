@@ -1,5 +1,5 @@
 // Type declarations for src/cocos2d/labels/CCLabelAtlas.js
-// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+// Derived from the cocos2d.js API documentation and JSDoc in the engine source.
 
 declare namespace cc {
     /** using image file to print text label on the screen, might be a bit slower than cc.Label, similar to cc.LabelBMFont */
