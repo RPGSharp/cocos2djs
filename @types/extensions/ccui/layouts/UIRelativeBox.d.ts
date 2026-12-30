@@ -1,0 +1,15 @@
+// Type declarations for src/extensions/ccui/layouts/UIRelativeBox.js
+// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+
+declare namespace ccui {
+    /** The Relative box for Cocos UI layout.  Its layout type is ccui.Layout.RELATIVE. */
+    class RelativeBox {
+        constructor(...args: any[]);
+    }
+    interface RelativeBox extends ccui.Layout {}
+    namespace RelativeBox {
+        /** Creates a relative box
+         * @deprecated since v3.0, please use new ccui.RelativeBox(size) instead. */
+        function create(size: cc.Size, ...args: any[]): ccui.RelativeBox;
+    }
+}

@@ -1,0 +1,24 @@
+// Type declarations for src/extensions/gui/control-extension/CCControlHuePicker.js
+// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+
+declare namespace cc {
+    /** ControlHuePicker: HUE picker ui component. */
+    class ControlHuePicker {
+        constructor(...args: any[]);
+    }
+    interface ControlHuePicker extends cc.Control {
+        /** The hue value */
+        hue: number;
+        /** The hue value in percentage */
+        huePercent: number;
+        /** <@readonly> The background sprite */
+        background: cc.Sprite;
+        /** <@readonly> The slider sprite */
+        slider: cc.Sprite;
+        /** <@readonly> The start position of the picker */
+        startPos: cc.Point;
+    }
+    namespace ControlHuePicker {
+        function create(...args: any[]): any;
+    }
+}

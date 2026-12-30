@@ -1,0 +1,14 @@
+// Type declarations for src/extensions/cocostudio/armature/display/CCBatchNode.js
+// Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
+
+declare namespace ccs {
+    /** A batchNode to Armature */
+    class BatchNode {
+        constructor(...args: any[]);
+    }
+    interface BatchNode extends cc.Node {}
+    namespace BatchNode {
+        /** @deprecated since v3.1, please use new construction instead */
+        function create(...args: any[]): ccs.BatchNode;
+    }
+}

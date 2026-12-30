@@ -1,0 +1,7 @@
+{
+  "name": "cocos2djs-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web-only Cocos2d-JS engine with TypeScript declarations",
+  "types": "@types/index.d.ts"
+}
