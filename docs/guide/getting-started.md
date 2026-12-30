@@ -1,6 +1,6 @@
 # Getting Started
 
-cocos2d.js v3.14 is a Web-only 2D game engine. It runs directly as native JavaScript in the browser; no compilation or bundling step is required.
+cocos2d.js v3.13 is a Web-only 2D game engine. It runs directly as native JavaScript in the browser; no compilation or bundling step is required.
 
 ## Running the Example
 

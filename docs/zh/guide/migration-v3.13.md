@@ -1,6 +1,6 @@
-# v3.14 版本说明
+# v3.13 版本说明
 
-当前版本为 **v3.14**，`cc.ENGINE_VERSION` 为 `"cocos2d.js v3.14"`，`package.json` 版本为 `3.14.0`。
+当前版本为 **v3.13**，`cc.ENGINE_VERSION` 为 `"cocos2d.js v3.13"`，`package.json` 版本为 `3.13.0`。
 
 本版本完成 Web-only 重构，并将公开 API 与 TypeScript 声明对齐 V3.13 文档。
 

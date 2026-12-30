@@ -1,6 +1,6 @@
 # Web 架构
 
-v3.14 仅面向浏览器，引擎中不保留 JSB / 原生平台绑定及其兼容层。
+v3.13 仅面向浏览器，引擎中不保留 JSB / 原生平台绑定及其兼容层。
 
 ## Web-only 约束
 
@@ -9,7 +9,7 @@ v3.14 仅面向浏览器，引擎中不保留 JSB / 原生平台绑定及其兼�
 - 删除 `retain` / `release` 空实现及 JSB 专用存根，包括 `cc.RenderTexture.saveToFile`、`newCCImage`、`listenToBackground`、`listenToForeground`。
 - `src/CCBoot.js` 默认 `engineDir` 为 `src`，加载流程只针对浏览器。
 
-替代方案与兼容细节见 [v3.14 版本说明](/zh/guide/migration-v3.14)。
+替代方案与兼容细节见 [v3.13 版本说明](/zh/guide/migration-v3.13)。
 
 ## 渲染
 

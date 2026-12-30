@@ -1,6 +1,6 @@
 # Web Architecture
 
-v3.14 targets browsers exclusively and retains no JSB / native platform bindings or compatibility layers.
+v3.13 targets browsers exclusively and retains no JSB / native platform bindings or compatibility layers.
 
 ## Web-only Constraints
 
@@ -9,7 +9,7 @@ v3.14 targets browsers exclusively and retains no JSB / native platform bindings
 - `retain` / `release` no-op implementations are removed, along with JSB stubs on `cc.RenderTexture` (`saveToFile`, `newCCImage`, `listenToBackground`, `listenToForeground`).
 - `src/CCBoot.js` defaults `engineDir` to `src` and only implements browser loading.
 
-See [v3.14 Release Notes](/guide/migration-v3.14) for replacements and compatibility details.
+See [v3.13 Release Notes](/guide/migration-v3.13) for replacements and compatibility details.
 
 ## Rendering
 

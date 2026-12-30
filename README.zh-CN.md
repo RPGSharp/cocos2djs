@@ -1,4 +1,4 @@
-# cocos2d.js (Web) v3.14
+# cocos2d.js (Web) v3.13
 
 [![CI](https://github.com/RPGSharp/cocos2djs/actions/workflows/ci.yml/badge.svg)](https://github.com/RPGSharp/cocos2djs/actions/workflows/ci.yml)
 

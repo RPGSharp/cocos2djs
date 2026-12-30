@@ -4,7 +4,7 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const DOCS_ROOT = fileURLToPath(new URL('..', import.meta.url))
-const VERSION = 'v3.14'
+const VERSION = 'v3.13'
 
 const CATEGORY_LABELS = {
   boot: ['Boot & Loader', '引导与加载'],
@@ -87,7 +87,7 @@ function makeThemeConfig(locale) {
     nav: [
       { text: t('Guide', '指南'), link: `${prefix}guide/getting-started` },
       { text: t('API Reference', 'API 参考'), link: `${prefix}api/` },
-      { text: VERSION, link: `${prefix}guide/migration-v3.14` }
+      { text: VERSION, link: `${prefix}guide/migration-v3.13` }
     ],
     search: {
       provider: 'local',
@@ -116,7 +116,7 @@ function makeThemeConfig(locale) {
           { text: t('Project Structure & Modules', '目录结构与模块'), link: `${prefix}guide/project-structure` },
           { text: t('Web Architecture', 'Web 架构'), link: `${prefix}guide/architecture` },
           { text: t('TypeScript Support', 'TypeScript 支持'), link: `${prefix}guide/typescript` },
-          { text: t('v3.14 Release Notes', 'v3.14 版本说明'), link: `${prefix}guide/migration-v3.14` }
+          { text: t('v3.13 Release Notes', 'v3.13 版本说明'), link: `${prefix}guide/migration-v3.13` }
         ]
       },
       {

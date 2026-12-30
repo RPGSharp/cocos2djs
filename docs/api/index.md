@@ -1,6 +1,6 @@
 # API Reference
 
-cocos2d.js **v3.14** API reference generated from engine source JSDoc and public interfaces, aligned with the V3.13 Web API. Type signatures live in `@types/`.
+cocos2d.js **v3.13** API reference generated from engine source JSDoc and public interfaces, aligned with the V3.13 Web API. Type signatures live in `@types/`.
 
 ::: tip
 Member descriptions are quoted from the English JSDoc in the engine source. The [Chinese edition](/zh/api/) mirrors this structure with translated descriptions.

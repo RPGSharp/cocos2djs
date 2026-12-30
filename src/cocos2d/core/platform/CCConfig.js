@@ -31,7 +31,7 @@
  * @type {String}
  * @name cc.ENGINE_VERSION
  */
-window["CocosEngine"] = cc.ENGINE_VERSION = "cocos2d.js v3.14";
+window["CocosEngine"] = cc.ENGINE_VERSION = "cocos2d.js v3.13";
 
 /**
  * <p>
