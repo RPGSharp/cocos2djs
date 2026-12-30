@@ -1,5 +1,7 @@
 # Cocos2d-JS (Web) v3.14
 
+[![CI](https://github.com/RPGSharp/cocos2djs/actions/workflows/ci.yml/badge.svg)](https://github.com/RPGSharp/cocos2djs/actions/workflows/ci.yml)
+
 A Web-only 2D game engine project based on Cocos2d-html5. It targets browsers exclusively, with JSB / native bindings and related compatibility code removed. Supports both Canvas and WebGL rendering.
 
 [简体中文](README.zh-CN.md)
@@ -27,7 +29,9 @@ A Web-only 2D game engine project based on Cocos2d-html5. It targets browsers ex
 
 ## Documentation
 
-Documentation is built with VitePress:
+Online documentation: <https://rpgsharp.github.io/cocos2djs/>
+
+Documentation is built with VitePress and deployed by GitHub Actions on pushes to `develop`:
 
     npm install
     npm run docs:dev      # local dev server

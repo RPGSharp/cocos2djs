@@ -1,5 +1,7 @@
 # Cocos2d-JS (Web) v3.14
 
+[![CI](https://github.com/RPGSharp/cocos2djs/actions/workflows/ci.yml/badge.svg)](https://github.com/RPGSharp/cocos2djs/actions/workflows/ci.yml)
+
 基于 Cocos2d-html5 的 Web 专用 2D 游戏引擎项目，仅面向浏览器平台，不包含 JSB / 原生平台绑定与相关兼容代码。支持 Canvas 与 WebGL 渲染。
 
 [English](README.md)
@@ -27,7 +29,9 @@
 
 ## 文档
 
-文档基于 VitePress 构建：
+在线文档：<https://rpgsharp.github.io/cocos2djs/>
+
+文档基于 VitePress 构建，由 GitHub Actions 在推送到 `develop` 时自动部署：
 
     npm install
     npm run docs:dev      # 本地开发预览

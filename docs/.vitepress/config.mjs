@@ -73,6 +73,7 @@ export default defineConfig({
   lang: 'zh-CN',
   lastUpdated: true,
   cleanUrls: true,
+  base: process.env.DOCS_BASE || '/cocos2djs/',
   themeConfig: {
     nav: [
       { text: '指南', link: '/guide/getting-started' },
