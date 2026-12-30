@@ -27,6 +27,8 @@ declare namespace ccui {
         verticalAlign: number;
         /** Indicate whether the label will scale when touching */
         touchScaleEnabled: boolean;
+        /** allocates and initializes a UILabel. */
+        ctor(...args: any[]): any;
         /** Changes the  value of ccui.Text.
          * @deprecated since v3.0, please use setString() instead. */
         setText(text: string, ...args: any[]): any;
@@ -79,6 +81,10 @@ declare namespace ccui {
         enableGlow(glowColor: any, ...args: any[]): any;
         /** Disables renderer's effect. */
         disableEffect(...args: any[]): any;
+        getAutoRenderSize(...args: any[]): any;
+        setColor(color: any, ...args: any[]): any;
+        setTextColor(color: any, ...args: any[]): any;
+        getTextColor(...args: any[]): any;
     }
     /** allocates and initializes a UILabel.
      * @deprecated since v3.0, please use new ccui.Text() instead. */

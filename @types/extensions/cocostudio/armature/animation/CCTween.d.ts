@@ -35,6 +35,7 @@ declare namespace ccs {
         getAnimation(...args: any[]): ccs.ArmatureAnimation;
         /** Sets movement bone data to ccs.Tween. */
         setMovementBoneData(data: any, ...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     namespace Tween {
         /** Allocates and initializes a ArmatureAnimation.

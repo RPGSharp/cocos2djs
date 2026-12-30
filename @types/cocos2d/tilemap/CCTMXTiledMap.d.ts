@@ -21,6 +21,8 @@ declare namespace cc {
         tileWidth: number;
         /** Height of a tile */
         tileHeight: number;
+        /** Creates a TMX Tiled Map with a TMX file  or content string. <br/> */
+        ctor(...args: any[]): any;
         /** Gets the map size. */
         getMapSize(...args: any[]): cc.Size;
         /** Set the map size. */

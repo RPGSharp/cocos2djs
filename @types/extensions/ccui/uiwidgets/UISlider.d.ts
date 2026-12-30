@@ -9,6 +9,8 @@ declare namespace ccui {
     interface Slider extends ccui.Widget {
         /** The current progress of loadingbar */
         percent: number;
+        /** allocates and initializes a UISlider. */
+        ctor(...args: any[]): any;
         /** Loads texture for slider bar. */
         loadBarTexture(fileName: string, texType?: any, ...args: any[]): any;
         /** Loads dark state texture for slider progress bar. */
@@ -56,6 +58,16 @@ declare namespace ccui {
         getVirtualRenderer(...args: any[]): any;
         /** Returns the "class name" of ccui.LoadingBar. */
         getDescription(...args: any[]): any;
+        onTouchBegan(touch?: any, event?: any, ...args: any[]): any;
+        onTouchMoved(touch?: any, event?: any, ...args: any[]): any;
+        onTouchEnded(touch: any, event?: any, ...args: any[]): any;
+        onTouchCancelled(touch?: any, event?: any, ...args: any[]): any;
+        setZoomScale(scale: any, ...args: any[]): any;
+        getZoomScale(...args: any[]): any;
+        getSlidBallNormalRenderer(...args: any[]): any;
+        getSlidBallPressedRenderer(...args: any[]): any;
+        getSlidBallDisabledRenderer(...args: any[]): any;
+        getSlidBallRenderer(...args: any[]): any;
     }
     namespace Slider {
         /** allocates and initializes a UISlider.

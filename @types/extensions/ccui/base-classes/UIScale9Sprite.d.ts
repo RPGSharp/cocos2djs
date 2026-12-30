@@ -19,6 +19,8 @@ declare namespace ccui {
         insetRight: number;
         /** The bottom inset of the 9-slice sprite */
         insetBottom: number;
+        /** Constructor function. */
+        ctor(...args: any[]): any;
         /** Initializes a 9-slice sprite with an sprite frame */
         initWithSpriteFrame(spriteFrame: any, capInsets?: any, ...args: any[]): any;
         /** Change the texture file of 9 slice sprite */
@@ -53,6 +55,42 @@ declare namespace ccui {
         setInsetBottom(insetBottom: any, ...args: any[]): any;
         /** get the bottom border of 9 slice sprite, the result is specified before trimmed. */
         getInsetBottom(...args: any[]): any;
+        /** Initializes a ccui.Scale9Sprite. */
+        init(...args: any[]): any;
+        /** Add a texture loaded event listener.
+         * @deprecated since 3.1, please use addEventListener instead */
+        addLoadedEventListener(callback: Function, target?: any, ...args: any[]): any;
+        /** Original sprite's size. */
+        getOriginalSize(...args: any[]): cc.Size;
+        /** Initializes a 9-slice sprite with a SpriteBatchNode. */
+        initWithBatchNode(batchNode: cc.SpriteBatchNode, rect?: cc.Rect, rotated?: boolean, capInsets?: cc.Rect, ...args: any[]): boolean;
+        /** Sets whether the widget should be flipped horizontally or not. */
+        setFlippedX(flippedX: boolean, ...args: any[]): any;
+        /** Returns the flag which indicates whether the widget is flipped horizontally or not. */
+        isFlippedX(...args: any[]): boolean;
+        /** Sets whether the widget should be flipped vertically or not. */
+        setFlippedY(flippedY: boolean, ...args: any[]): any;
+        /** Returns the flag which indicates whether the widget is flipped vertically or not. */
+        isFlippedY(...args: any[]): boolean;
+        /** Enables or disables 9-slice rendering. */
+        setScale9Enabled(enabled: boolean, ...args: any[]): any;
+        /** Creates and returns a new sprite object with the specified cap insets. */
+        resizableSpriteWithCapInsets(capInsets: cc.Rect, ...args: any[]): ccui.Scale9Sprite;
+        /** Updates the 9-slice sprite with an existing sprite. */
+        updateWithSprite(sprite: cc.Sprite, spriteRect?: cc.Rect, spriteFrameRotated?: boolean, offset?: cc.Point, originalSize?: cc.Size, capInsets?: cc.Rect, ...args: any[]): boolean;
+        textureLoaded(...args: any[]): any;
+        getCapInsets(...args: any[]): any;
+        setCapInsets(capInsets: any, ...args: any[]): any;
+        initWithFile(file: any, rect?: any, capInsets?: any, ...args: any[]): any;
+        updateWithBatchNode(batchNode: any, originalRect?: any, rotated?: any, capInsets?: any, ...args: any[]): any;
+        initWithSpriteFrameName(spriteFrameName: any, capInsets?: any, ...args: any[]): any;
+        loaded(...args: any[]): any;
+        setOpacityModifyRGB(value?: any, ...args: any[]): any;
+        isOpacityModifyRGB(...args: any[]): any;
+        setPreferredSize(preferredSize: any, ...args: any[]): any;
+        getPreferredSize(...args: any[]): any;
+        setContentSize(width?: any, height?: any, ...args: any[]): any;
+        getContentSize(...args: any[]): any;
     }
     namespace Scale9Sprite {
         /** Creates a 9-slice sprite with a texture file, a delimitation zone and

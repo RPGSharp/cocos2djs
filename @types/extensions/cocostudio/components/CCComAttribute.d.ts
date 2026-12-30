@@ -7,6 +7,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ComAttribute {
+        /** Construction of ccs.ComAttribute */
+        ctor(...args: any[]): any;
         /** Initializes a ccs.ComAttribute */
         init(...args: any[]): any;
         /** Sets int attribute */

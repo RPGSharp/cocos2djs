@@ -6,5 +6,14 @@ declare namespace cc {
     class PNGReader {
         constructor(...args: any[]);
     }
-    interface PNGReader {}
+    interface PNGReader {
+        ctor(...args: any[]): any;
+        read(bytes: any, ...args: any[]): any;
+        readUInt32(...args: any[]): any;
+        readUInt16(...args: any[]): any;
+        decodePixels(data: any, ...args: any[]): any;
+        copyToImageData(imageData: any, pixels?: any, ...args: any[]): any;
+        decodePalette(...args: any[]): any;
+        render(canvas: any, ...args: any[]): any;
+    }
 }

@@ -7,6 +7,8 @@ declare namespace sp {
         constructor(...args: any[]);
     }
     interface Skeleton extends cc.Node {
+        /** The constructor of sp.Skeleton. override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes a sp.Skeleton. please do not call this function by yourself, you should pass the parameters to constructor to initialize it. */
         init(...args: any[]): any;
         /** Sets whether open debug slots. */
@@ -59,6 +61,9 @@ declare namespace sp {
         setBlendFunc(src: cc.BlendFunc | number, dst?: number, ...args: any[]): any;
         /** Update will be called automatically every frame if "scheduleUpdate" is called when the node is "live". */
         update(dt: number, ...args: any[]): any;
+        onEnter(...args: any[]): any;
+        onExit(...args: any[]): any;
+        getTimeScale(...args: any[]): any;
     }
     namespace Skeleton {
         /** Creates a skeleton object.

@@ -9,6 +9,8 @@ declare namespace ccui {
     interface PageViewIndicator {
         /** Space between index nodes in PageViewIndicator */
         spaceBetweenIndexNodes: number;
+        /** Allocates and initializes a PageViewIndicator. */
+        ctor(...args: any[]): any;
         /** Sets direction of indicator */
         setDirection(direction: any, ...args: any[]): any;
         /** resets indicator with new page count. */

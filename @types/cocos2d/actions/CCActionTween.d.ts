@@ -14,6 +14,8 @@ declare namespace cc {
         constructor(duration: number, key?: string, from?: number, to?: number, ...args: any[]);
     }
     interface ActionTween extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action with the property name (key), and the from and to parameters. */
         initWithDuration(duration?: any, key?: any, from?: any, to?: any, ...args: any[]): any;
         /** Start this tween with target. */

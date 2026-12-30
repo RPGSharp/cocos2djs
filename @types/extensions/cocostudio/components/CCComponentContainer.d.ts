@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ComponentContainer extends cc.Class {
+        /** Construction of cc.ComponentContainer */
+        ctor(...args: any[]): any;
         /** Gets component by name. */
         getComponent(name: any, ...args: any[]): any;
         /** Adds a component to container */

@@ -10,6 +10,10 @@ declare namespace cc {
         class Matrix4Stack {
             constructor(top?: cc.math.Matrix4, stack?: any[], ...args: any[]);
         }
-        interface Matrix4Stack {}
+        interface Matrix4Stack {
+            top: any;
+            stack: any;
+            lastUpdated: any;
+        }
     }
 }

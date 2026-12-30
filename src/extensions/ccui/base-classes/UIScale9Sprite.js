@@ -170,6 +170,18 @@ var simpleQuadGenerator = {
             uvs[4] = l; uvs[5] = t;
             uvs[6] = r; uvs[7] = t;
         }
+
+        if (sprite._flippedX || sprite._flippedY) {
+            var u0, v0;
+            if (sprite._flippedX) {
+                u0 = uvs[0]; uvs[0] = uvs[2]; uvs[2] = u0;
+                u0 = uvs[4]; uvs[4] = uvs[6]; uvs[6] = u0;
+            }
+            if (sprite._flippedY) {
+                v0 = uvs[1]; uvs[1] = uvs[5]; uvs[5] = v0;
+                v0 = uvs[3]; uvs[3] = uvs[7]; uvs[7] = v0;
+            }
+        }
     }
 };
 
@@ -317,6 +329,21 @@ var scale9QuadGenerator = {
                     offset += 2;
                 }
             }
+        }
+
+        if (sprite._flippedX || sprite._flippedY) {
+            var flipped = new Float32Array(32);
+            for (row = 0; row < 4; row++) {
+                for (col = 0; col < 4; col++) {
+                    var src = (row * 4 + col) * 2;
+                    var dstRow = sprite._flippedY ? 3 - row : row;
+                    var dstCol = sprite._flippedX ? 3 - col : col;
+                    var dst = (dstRow * 4 + dstCol) * 2;
+                    flipped[dst] = uvs[src];
+                    flipped[dst + 1] = uvs[src + 1];
+                }
+            }
+            for (var k = 0; k < 32; k++) uvs[k] = flipped[k];
         }
     }
 };
@@ -839,6 +866,134 @@ ccui.Scale9Sprite = cc.Scale9Sprite = cc.Node.extend(/** @lends ccui.Scale9Sprit
 
         this._quadsDirty = false;
         this._uvsDirty = false;
+    },
+
+    /**
+     * Initializes a ccui.Scale9Sprite.
+     * @return {Boolean} true on success
+     */
+    init: function () {
+        return true;
+    },
+
+    /**
+     * Add a texture loaded event listener.
+     * @deprecated since 3.1, please use addEventListener instead
+     * @param {Function} callback
+     * @param {Object} [target]
+     */
+    addLoadedEventListener: function (callback, target) {
+        this.addEventListener("load", callback, target);
+    },
+
+    /**
+     * Original sprite's size.
+     * @return {cc.Size}
+     */
+    getOriginalSize: function () {
+        if (this._spriteFrame)
+            return this._spriteFrame.getOriginalSize();
+        return this.getContentSize();
+    },
+
+    /**
+     * Initializes a 9-slice sprite with a SpriteBatchNode.
+     * @param {cc.SpriteBatchNode} batchNode
+     * @param {cc.Rect} rect
+     * @param {Boolean} rotated
+     * @param {cc.Rect} [capInsets]
+     * @return {Boolean}
+     */
+    initWithBatchNode: function (batchNode, rect, rotated, capInsets) {
+        return this.updateWithBatchNode(batchNode, rect, rotated, capInsets);
+    },
+
+    /**
+     * Sets whether the widget should be flipped horizontally or not.
+     * @param {Boolean} flippedX
+     */
+    setFlippedX: function (flippedX) {
+        if (this._flippedX === flippedX) return;
+        this._flippedX = flippedX;
+        this._uvsDirty = true;
+        this._quadsDirty = true;
+        this._renderCmd.setDirtyFlag(cc.Node._dirtyFlags.contentDirty);
+    },
+
+    /**
+     * Returns the flag which indicates whether the widget is flipped horizontally or not.
+     * @return {Boolean}
+     */
+    isFlippedX: function () {
+        return this._flippedX;
+    },
+
+    /**
+     * Sets whether the widget should be flipped vertically or not.
+     * @param {Boolean} flippedY
+     */
+    setFlippedY: function (flippedY) {
+        if (this._flippedY === flippedY) return;
+        this._flippedY = flippedY;
+        this._uvsDirty = true;
+        this._quadsDirty = true;
+        this._renderCmd.setDirtyFlag(cc.Node._dirtyFlags.contentDirty);
+    },
+
+    /**
+     * Returns the flag which indicates whether the widget is flipped vertically or not.
+     * @return {Boolean}
+     */
+    isFlippedY: function () {
+        return this._flippedY;
+    },
+
+    /**
+     * Enables or disables 9-slice rendering.
+     * @param {Boolean} enabled
+     */
+    setScale9Enabled: function (enabled) {
+        this.setRenderingType(enabled ? RenderingType.SLICED : RenderingType.SIMPLE);
+    },
+
+    /**
+     * Creates and returns a new sprite object with the specified cap insets.
+     * @param {cc.Rect} capInsets
+     * @return {ccui.Scale9Sprite}
+     */
+    resizableSpriteWithCapInsets: function (capInsets) {
+        var sprite = new ccui.Scale9Sprite();
+        if (this._spriteFrame)
+            sprite.initWithSpriteFrame(this._spriteFrame, capInsets);
+        sprite.setContentSize(this.getContentSize());
+        sprite.setAnchorPoint(this.getAnchorPoint());
+        return sprite;
+    },
+
+    /**
+     * Updates the 9-slice sprite with an existing sprite.
+     * @param {cc.Sprite} sprite
+     * @param {cc.Rect} spriteRect
+     * @param {Boolean} spriteFrameRotated
+     * @param {cc.Point} offset
+     * @param {cc.Size} originalSize
+     * @param {cc.Rect} capInsets
+     * @return {Boolean}
+     */
+    updateWithSprite: function (sprite, spriteRect, spriteFrameRotated, offset, originalSize, capInsets) {
+        if (!sprite) return false;
+        var texture = sprite.texture || (sprite._spriteFrame && sprite._spriteFrame._texture);
+        if (!texture) return false;
+        var frame = sprite._spriteFrame;
+        if (spriteRect || spriteFrameRotated !== undefined || offset) {
+            var rect = spriteRect || (frame ? frame.getRect() : cc.rect(0, 0, texture.pixelsWidth, texture.pixelsHeight));
+            frame = new cc.SpriteFrame(texture, rect, !!spriteFrameRotated, offset, originalSize);
+        }
+        if (!frame) return false;
+        this.setSpriteFrame(frame);
+        this._updateCapInsets(frame.getRect(), capInsets);
+        if (originalSize) this.setContentSize(originalSize);
+        return true;
     },
 
     _createRenderCmd: function () {

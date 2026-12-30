@@ -7,6 +7,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ComController {
+        /** Construction of ccs.ComController. */
+        ctor(...args: any[]): any;
         /** The callback calls when controller component enter stage. */
         onEnter(...args: any[]): any;
         /** Returns controller component whether is enabled */

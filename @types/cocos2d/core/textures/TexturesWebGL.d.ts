@@ -3,6 +3,8 @@
 
 declare namespace cc {
     interface Texture2D {
+        /** constructor of cc.Texture2D */
+        ctor(...args: any[]): any;
         /** release texture */
         releaseTexture(...args: any[]): any;
         /** pixel format of the texture */
@@ -78,6 +80,7 @@ declare namespace cc {
         addLoadedEventListener(callback: Function, target?: cc.Node, ...args: any[]): any;
         /** remove listener from listeners by target */
         removeLoadedEventListener(target: cc.Node, ...args: any[]): any;
+        keepData(data: any, length?: any, ...args: any[]): any;
     }
     interface TextureAtlas {
         /** <p>Draws n quads from an index (offset). <br /> */

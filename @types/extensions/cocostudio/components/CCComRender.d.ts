@@ -7,6 +7,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ComRender {
+        /** Construction of ccs.ComRender */
+        ctor(...args: any[]): any;
         /** The callback calls when a render component enter stage. */
         onEnter(...args: any[]): any;
         /** The callback calls when a render component exit stage. */

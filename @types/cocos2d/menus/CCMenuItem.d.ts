@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(callback: Function | string, target?: cc.Node, ...args: any[]);
     }
     interface MenuItem extends cc.Node {
+        /** Constructor of cc.MenuItem */
+        ctor(...args: any[]): any;
         /** return whether MenuItem is selected */
         isSelected(...args: any[]): boolean;
         /** set the target/selector of the menu item
@@ -40,6 +42,8 @@ declare namespace cc {
         label: cc.Node;
         /** Color of label when it's disabled */
         disabledColor: cc.Color;
+        /** Constructor of cc.MenuItemLabel */
+        ctor(...args: any[]): any;
         /** return the disable color for this cc.MenuItemLabel */
         getDisabledColor(...args: any[]): cc.Color;
         /** set the disable color for this cc.MenuItemLabel */
@@ -68,6 +72,8 @@ declare namespace cc {
         constructor(value: string, charMapFile?: string, itemWidth?: number, itemHeight?: number, startCharMap?: string, callback?: any, target?: any, ...args: any[]);
     }
     interface MenuItemAtlasFont extends cc.MenuItemLabel {
+        /** the contructor of cc.MenuItemAtlasFont */
+        ctor(...args: any[]): any;
         /** initializes a cc.MenuItemAtlasFont with string */
         initWithString(value: string, charMapFile?: string, itemWidth?: number, itemHeight?: number, startCharMap?: string, callback?: any, target?: any, ...args: any[]): boolean;
     }
@@ -80,6 +86,8 @@ declare namespace cc {
         fontSize: number;
         /** Font name of font item */
         fontName: string;
+        /** Constructor of cc.MenuItemFont */
+        ctor(...args: any[]): any;
         /** initializes cc.MenuItemFont with  string */
         initWithString(value: string, callback?: Function | string, target?: cc.Node, ...args: any[]): boolean;
         /** set the font size for cc.MenuItemFont */
@@ -102,6 +110,8 @@ declare namespace cc {
         selectedImage: cc.Sprite;
         /** Sprite in disabled state */
         disabledImage: cc.Sprite;
+        /** Constructor of cc.MenuItemSprite */
+        ctor(...args: any[]): any;
         /** return the normal status image(cc.Sprite) */
         getNormalImage(...args: any[]): cc.Sprite;
         /** set the normal status image(cc.Sprite) */
@@ -128,6 +138,8 @@ declare namespace cc {
         constructor(normalImage: any, selectedImage?: any, disabledImage?: any, callback?: any, target?: cc.Node | null, ...args: any[]);
     }
     interface MenuItemImage extends cc.MenuItemSprite {
+        /** Constructor of cc.MenuItemImage */
+        ctor(...args: any[]): any;
         /** sets the sprite frame for the normal image */
         setNormalSpriteFrame(frame: cc.SpriteFrame, ...args: any[]): any;
         /** sets the sprite frame for the selected image */
@@ -155,6 +167,8 @@ declare namespace cc {
         normalImage: cc.Sprite;
         selectedImage: cc.Sprite;
         disabledImage: cc.Sprite;
+        /** Constructor of cc.MenuItemToggle */
+        ctor(...args: any[]): any;
         /** return the opacity of cc.MenuItemToggle */
         getOpacity(...args: any[]): any;
         /** set the opacity for cc.MenuItemToggle */

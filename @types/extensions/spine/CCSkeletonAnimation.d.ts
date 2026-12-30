@@ -37,6 +37,15 @@ declare namespace sp {
         setEndListener(listener: Function, ...args: any[]): any;
         /** Set the dispose listener */
         setDisposeListener(listener: Function, ...args: any[]): any;
+        setCompleteListener(listener: any, ...args: any[]): any;
+        setEventListener(listener: any, ...args: any[]): any;
+        setTrackStartListener(entry: any, listener?: any, ...args: any[]): any;
+        setTrackInterruptListener(entry: any, listener?: any, ...args: any[]): any;
+        setTrackEndListener(entry: any, listener?: any, ...args: any[]): any;
+        setTrackDisposeListener(entry: any, listener?: any, ...args: any[]): any;
+        setTrackCompleteListener(entry: any, listener?: any, ...args: any[]): any;
+        setTrackEventListener(entry: any, listener?: any, ...args: any[]): any;
+        getState(...args: any[]): any;
     }
     function TrackEntryListeners(...args: any[]): any;
     /** ************************************************************************* */

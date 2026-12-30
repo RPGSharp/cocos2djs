@@ -9,5 +9,8 @@ declare namespace cc {
     interface BakeSprite extends cc.Sprite {
         /** reset the cache canvas size */
         resetCanvasSize(sizeOrWidth: cc.Size | number, height?: number, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        getCacheContext(...args: any[]): any;
+        getCacheCanvas(...args: any[]): any;
     }
 }

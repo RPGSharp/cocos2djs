@@ -79,6 +79,8 @@ declare namespace cc {
         shaderProgram: cc.GLProgram;
         /** The state of OpenGL server side */
         glServerState: number;
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the instance of cc.Node */
         init(...args: any[]): any;
         /** <p>Properties configuration function </br> */
@@ -379,6 +381,13 @@ declare namespace cc {
         isOpacityModifyRGB(...args: any[]): boolean;
         /** Search the children of the receiving node to perform processing for nodes which share a name. */
         enumerateChildren(name: any, callback?: any, ...args: any[]): any;
+        setNodeDirty(...args: any[]): any;
+        transformAncestors(...args: any[]): any;
+        getNodeToParentAffineTransform(ancestor: any, ...args: any[]): any;
+        setGLProgramState(glProgramState: any, ...args: any[]): any;
+        getGLProgramState(...args: any[]): any;
+        doEnumerateRecursive(node: any, name?: any, callback?: any, ...args: any[]): any;
+        doEnumerate(name: any, callback?: any, ...args: any[]): any;
     }
     /** Default Node tag */
     const NODE_TAG_INVALID: number;

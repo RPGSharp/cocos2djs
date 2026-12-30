@@ -9,6 +9,8 @@ declare namespace cc {
     interface PageTurn3D extends cc.Grid3DAction {
         /** Update each tick                                         <br/> */
         update(time?: any, ...args: any[]): any;
+        getGrid(...args: any[]): any;
+        clone(...args: any[]): any;
     }
     /** create PageTurn3D action */
     function pageTurn3D(duration: number, gridSize?: cc.Size, ...args: any[]): cc.PageTurn3D;

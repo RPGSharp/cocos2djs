@@ -33,9 +33,20 @@ declare namespace cc {
         dispatchEvent(event: cc.Event, ...args: any[]): any;
         /** Dispatches a Custom Event with a event name an optional user data */
         dispatchCustomEvent(eventName: any, optionalUserData?: any, ...args: any[]): any;
+        frameUpdateListeners(...args: any[]): any;
     }
     class _EventListenerVector {
         constructor(...args: any[]);
     }
-    interface _EventListenerVector extends cc.Class {}
+    interface _EventListenerVector extends cc.Class {
+        ctor(...args: any[]): any;
+        size(...args: any[]): any;
+        empty(...args: any[]): any;
+        push(listener: any, ...args: any[]): any;
+        clearSceneGraphListeners(...args: any[]): any;
+        clearFixedListeners(...args: any[]): any;
+        clear(...args: any[]): any;
+        getFixedPriorityListeners(...args: any[]): any;
+        getSceneGraphPriorityListeners(...args: any[]): any;
+    }
 }

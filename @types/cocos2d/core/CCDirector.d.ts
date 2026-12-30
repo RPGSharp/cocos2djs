@@ -64,13 +64,13 @@ declare namespace cc {
         /** Sets the cc.director delegate. It shall implement the CCDirectorDelegate protocol */
         setDelegate(delegate: any, ...args: any[]): cc.DirectorDelegate;
         /** Sets the view, where everything is rendered, do not call this function.<br/> */
-        setOpenGLView(openGLView: cc.view, ...args: any[]): any;
+        setOpenGLView(openGLView: any, ...args: any[]): any;
         /** Sets an OpenGL projection.<br/> */
         setProjection(projection: number, ...args: any[]): any;
         /** Update the view port.<br/> */
         setViewport(...args: any[]): any;
         /** Get the CCEGLView, where everything is rendered.<br/> */
-        getOpenGLView(...args: any[]): cc.view;
+        getOpenGLView(...args: any[]): any;
         /** Sets an OpenGL projection.<br/> */
         getProjection(...args: any[]): number;
         /** Enables/disables OpenGL alpha blending.<br/> */
@@ -115,12 +115,19 @@ declare namespace cc {
         stopAnimation(...args: any[]): any;
         /** Sets animation interval */
         setAnimationInterval(value: number, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        init(...args: any[]): any;
     }
     /** ************************************************ */
     class DisplayLinkDirector {
         constructor(...args: any[]);
     }
-    interface DisplayLinkDirector {}
+    interface DisplayLinkDirector {
+        startAnimation(...args: any[]): any;
+        mainLoop(...args: any[]): any;
+        stopAnimation(...args: any[]): any;
+        setAnimationInterval(value: any, ...args: any[]): any;
+    }
     /** ************************************************************************* */
     const g_NumberOfDraws: any;
     /** Default fps is 60 */

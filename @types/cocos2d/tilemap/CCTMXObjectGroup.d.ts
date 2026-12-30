@@ -11,6 +11,8 @@ declare namespace cc {
         properties: any[];
         /** Name of the group */
         groupName: string;
+        /** <p>The cc.TMXObjectGroup's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** Offset position of child objects */
         getPositionOffset(...args: any[]): cc.Point;
         /** Offset position of child objects */

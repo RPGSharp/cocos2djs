@@ -33,6 +33,8 @@ declare namespace ccs {
         b: number;
         /** a of color */
         a: number;
+        /** Construction of ccs.BaseData */
+        ctor(...args: any[]): any;
         /** Copy data from node */
         copy(node: ccs.BaseData, ...args: any[]): any;
         /** Sets color to base data. */
@@ -51,6 +53,8 @@ declare namespace ccs {
         displayType: number;
         /** the display name */
         displayName: string;
+        /** Construction of ccs.DisplayData */
+        ctor(...args: any[]): any;
         /** Changes display name to texture type */
         changeDisplayToTexture(displayName: string, ...args: any[]): string;
         /** copy data */
@@ -63,6 +67,8 @@ declare namespace ccs {
     interface SpriteDisplayData extends ccs.DisplayData {
         /** the skin data */
         skinData: ccs.BaseData;
+        /** Construction of ccs.SpriteDisplayData */
+        ctor(...args: any[]): any;
         /** copy data */
         copy(displayData?: any, ...args: any[]): any;
     }
@@ -70,12 +76,18 @@ declare namespace ccs {
     class ArmatureDisplayData {
         constructor(...args: any[]);
     }
-    interface ArmatureDisplayData extends ccs.DisplayData {}
+    interface ArmatureDisplayData extends ccs.DisplayData {
+        /** Construction of ccs.ArmatureDisplayData */
+        ctor(...args: any[]): any;
+    }
     /** The particle display data class. */
     class ParticleDisplayData {
         constructor(...args: any[]);
     }
-    interface ParticleDisplayData extends ccs.DisplayData {}
+    interface ParticleDisplayData extends ccs.DisplayData {
+        /** Construction of ccs.ParticleDisplayData */
+        ctor(...args: any[]): any;
+    }
     /** <p> */
     class BoneData {
         constructor(...args: any[]);
@@ -89,6 +101,8 @@ declare namespace ccs {
         parentName: string;
         /** the bone transform data */
         boneDataTransform: cc.AffineTransform;
+        /** Construction of ccs.BoneData */
+        ctor(...args: any[]): any;
         /** Initializes a ccs.BoneData */
         init(...args: any[]): any;
         /** Adds display data to list */
@@ -107,6 +121,8 @@ declare namespace ccs {
         name: string;
         /** the data version of armature data */
         dataVersion: number;
+        /** Construction of ccs.ArmatureData */
+        ctor(...args: any[]): any;
         /** Initializes a ccs.ArmatureData */
         init(...args: any[]): any;
         /** Adds bone data to dictionary */
@@ -145,6 +161,8 @@ declare namespace ccs {
         frameID: number;
         /** the flag which frame whether is tween. */
         isTween: boolean;
+        /** Construction of ccs.FrameData. */
+        ctor(...args: any[]): any;
         /** copy data */
         copy(frameData?: any, ...args: any[]): any;
     }
@@ -163,6 +181,8 @@ declare namespace ccs {
         frameList: any[];
         /** the name of bone's movement. */
         name: string;
+        /** Construction of ccs.MovementBoneData. */
+        ctor(...args: any[]): any;
         /** Initializes a ccs.MovementBoneData. */
         init(...args: any[]): any;
         /** Adds frame data to frame list. */
@@ -174,27 +194,73 @@ declare namespace ccs {
     class MovementData {
         constructor(...args: any[]);
     }
-    interface MovementData {}
+    interface MovementData {
+        name: any;
+        duration: any;
+        scale: any;
+        /** Change to this movement will last durationTo frames. Use this effect can avoid too suddenly changing. */
+        durationTo: any;
+        /** This is different from duration, durationTween contain tween effect. */
+        durationTween: any;
+        loop: any;
+        /** Which tween easing effect the movement use */
+        tweenEasing: any;
+        movBoneDataDic: any;
+        /** add a movement bone data to dictionary */
+        addMovementBoneData(movBoneData: ccs.MovementBoneData, ...args: any[]): any;
+        /** add a movement bone data from dictionary by name */
+        getMovementBoneData(boneName: any, ...args: any[]): ccs.MovementBoneData;
+    }
     /** <p> */
     class AnimationData {
         constructor(...args: any[]);
     }
-    interface AnimationData {}
+    interface AnimationData {
+        movementDataDic: any;
+        movementNames: any;
+        name: any;
+        /** adds movement data to the movement data dictionary */
+        addMovement(moveData: ccs.MovementData, ...args: any[]): any;
+        /** gets movement data from movement data dictionary */
+        getMovement(moveName: string, ...args: any[]): ccs.MovementData;
+        /** gets the count of movement data dictionary */
+        getMovementCount(...args: any[]): number;
+    }
     /** contour vertex */
     class ContourVertex2 {
         constructor(x: number, y?: number, ...args: any[]);
     }
-    interface ContourVertex2 {}
+    interface ContourVertex2 {
+        x: any;
+        y: any;
+    }
     /** The Contour data information of Cocos Armature. */
     class ContourData {
         constructor(...args: any[]);
     }
-    interface ContourData {}
+    interface ContourData {
+        vertexList: any;
+        /** add a vertex object to vertex list */
+        addVertex(p: cc.Point, ...args: any[]): any;
+        init(...args: any[]): any;
+    }
     /** The texture data information of Cocos Armature */
     class TextureData {
         constructor(...args: any[]);
     }
-    interface TextureData {}
+    interface TextureData {
+        height: any;
+        width: any;
+        pivotX: any;
+        pivotY: any;
+        name: any;
+        contourDataList: any;
+        /** Adds a contourData to contourDataList */
+        addContourData(contourData: ccs.ContourData, ...args: any[]): any;
+        /** gets a contourData from contourDataList by index */
+        getContourData(index: number, ...args: any[]): ccs.ContourData;
+        init(...args: any[]): any;
+    }
     /** The value of the blend type of normal */
     const BLEND_TYPE_NORMAL: number;
     /** The value of the blend type of layer */

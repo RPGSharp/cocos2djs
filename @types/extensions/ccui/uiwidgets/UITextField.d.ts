@@ -22,6 +22,8 @@ declare namespace ccui {
         maxLength: number;
         /** Indicate whether the text field is for entering password */
         passwordEnabled: boolean;
+        /** allocates and initializes a UITextField. */
+        ctor(...args: any[]): any;
         /** Calls parent class' onEnter and schedules update function. */
         onEnter(...args: any[]): any;
         /** Sets touch size of ccui.TextField. */
@@ -117,11 +119,42 @@ declare namespace ccui {
         setTextHorizontalAlignment(alignment: any, ...args: any[]): any;
         /** Sets the text vertical alignment of ccui.TextField. */
         setTextVerticalAlignment(alignment: any, ...args: any[]): any;
+        update(dt: any, ...args: any[]): any;
+        getAutoRenderSize(...args: any[]): any;
     }
     class _TextFieldRenderer {
         constructor(...args: any[]);
     }
-    interface _TextFieldRenderer extends cc.TextFieldTTF {}
+    interface _TextFieldRenderer extends cc.TextFieldTTF {
+        ctor(...args: any[]): any;
+        onEnter(...args: any[]): any;
+        onTextFieldAttachWithIME(sender: any, ...args: any[]): any;
+        onTextFieldInsertText(sender: any, text?: any, len?: any, ...args: any[]): any;
+        onTextFieldDeleteBackward(sender: any, delText?: any, nLen?: any, ...args: any[]): any;
+        onTextFieldDetachWithIME(sender: any, ...args: any[]): any;
+        insertText(text?: any, len?: any, ...args: any[]): any;
+        deleteBackward(...args: any[]): any;
+        openIME(...args: any[]): any;
+        closeIME(...args: any[]): any;
+        setMaxLengthEnabled(enable: any, ...args: any[]): any;
+        isMaxLengthEnabled(...args: any[]): any;
+        setMaxLength(length: any, ...args: any[]): any;
+        getMaxLength(...args: any[]): any;
+        getCharCount(...args: any[]): any;
+        setPasswordEnabled(enable: any, ...args: any[]): any;
+        isPasswordEnabled(...args: any[]): any;
+        setPasswordStyleText(styleText: any, ...args: any[]): any;
+        setPasswordText(text: any, ...args: any[]): any;
+        setAttachWithIME(attach: any, ...args: any[]): any;
+        getAttachWithIME(...args: any[]): any;
+        setDetachWithIME(detach: any, ...args: any[]): any;
+        getDetachWithIME(...args: any[]): any;
+        setInsertText(insert: any, ...args: any[]): any;
+        getInsertText(...args: any[]): any;
+        setDeleteBackward(deleteBackward: any, ...args: any[]): any;
+        getDeleteBackward(...args: any[]): any;
+        onDraw(sender: any, ...args: any[]): any;
+    }
     namespace TextField {
         /** Creates a ccui.TextField.
          * @deprecated since v3.0, please use new ccui.TextField() instead. */

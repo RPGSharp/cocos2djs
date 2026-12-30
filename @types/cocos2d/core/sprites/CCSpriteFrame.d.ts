@@ -52,6 +52,7 @@ declare namespace cc {
         copy(...args: any[]): cc.SpriteFrame;
         /** Initializes SpriteFrame with Texture, rect, rotated, offset and originalSize in pixels.<br/> */
         initWithTexture(texture: string | cc.Texture2D, rect?: cc.Rect, rotated?: boolean, offset?: cc.Point, originalSize?: cc.Size, ...args: any[]): boolean;
+        ctor(...args: any[]): any;
     }
     namespace SpriteFrame {
         /** <p>

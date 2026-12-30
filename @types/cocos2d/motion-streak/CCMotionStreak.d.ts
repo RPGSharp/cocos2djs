@@ -13,6 +13,8 @@ declare namespace cc {
         fastMode: boolean;
         /** Indicate whether starting position initialized. */
         startingPositionInitialized: boolean;
+        /** creates and initializes a motion streak with fade in seconds, minimum segments, stroke's width, color, texture filename or texture   <br/> */
+        ctor(...args: any[]): any;
         /** Gets the texture. */
         getTexture(...args: any[]): cc.Texture2D;
         /** Set the texture. */

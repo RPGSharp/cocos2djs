@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, range?: number, shakeZ?: boolean, ...args: any[]);
     }
     interface ShakyTiles3D extends cc.TiledGrid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Initializes the action with a range, whether or not to shake Z vertices, a grid size, and duration. */
         initWithDuration(duration?: any, gridSize?: any, range?: any, shakeZ?: any, ...args: any[]): any;
         /** Called once per frame. Time is the number of seconds of a frame interval.  <br /> */
@@ -17,6 +19,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, range?: number, shatterZ?: boolean, ...args: any[]);
     }
     interface ShatteredTiles3D extends cc.TiledGrid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Initializes the action with a range, whether or not to shatter Z vertices, a grid size and duration. <br /> */
         initWithDuration(duration?: any, gridSize?: any, range?: any, shatterZ?: any, ...args: any[]): any;
         /** Called once per frame. Time is the number of seconds of a frame interval. <br /> */
@@ -26,12 +30,18 @@ declare namespace cc {
     class Tile {
         constructor(position?: cc.Point, startPosition?: cc.Point, delta?: cc.Size, ...args: any[]);
     }
-    interface Tile {}
+    interface Tile {
+        position: any;
+        startPosition: any;
+        delta: any;
+    }
     /** cc.ShuffleTiles action, Shuffle the tiles in random order. <br /> */
     class ShuffleTiles {
         constructor(duration: number, gridSize?: cc.Size, seed?: number, ...args: any[]);
     }
     interface ShuffleTiles extends cc.TiledGrid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Initializes the action with a random seed, the grid size and the duration. */
         initWithDuration(duration?: any, gridSize?: any, seed?: any, ...args: any[]): any;
         /** Shuffle */
@@ -76,6 +86,7 @@ declare namespace cc {
     interface FadeOutUpTiles extends cc.FadeOutTRTiles {
         /** Test function */
         testFunc(pos: cc.Point, time?: number, ...args: any[]): any;
+        transformTile(pos?: any, distance?: any, ...args: any[]): any;
     }
     /** cc.FadeOutDownTiles action. Fades out the tiles in downwards direction. <br /> */
     class FadeOutDownTiles {
@@ -90,6 +101,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, seed?: any, ...args: any[]);
     }
     interface TurnOffTiles extends cc.TiledGrid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Initializes the action with a random seed, the grid size and the duration. */
         initWithDuration(duration?: any, gridSize?: any, seed?: any, ...args: any[]): any;
         /** Shuffle */
@@ -108,6 +121,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, waves?: number, amplitude?: number, ...args: any[]);
     }
     interface WavesTiles3D extends cc.TiledGrid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** get amplitude of waves */
         getAmplitude(...args: any[]): number;
         /** set amplitude of waves */
@@ -126,6 +141,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, numberOfJumps?: number, amplitude?: number, ...args: any[]);
     }
     interface JumpTiles3D extends cc.TiledGrid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** get amplitude of the sin */
         getAmplitude(...args: any[]): number;
         /** set amplitude of the sin */
@@ -144,6 +161,8 @@ declare namespace cc {
         constructor(duration: number, rows?: number, ...args: any[]);
     }
     interface SplitRows extends cc.TiledGrid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action with the number of rows to split and the duration */
         initWithDuration(duration?: any, rows?: any, ...args: any[]): any;
         /** Called once per frame. Time is the number of seconds of a frame interval. */
@@ -156,6 +175,8 @@ declare namespace cc {
         constructor(duration: number, cols?: number, ...args: any[]);
     }
     interface SplitCols extends cc.TiledGrid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action with the number of columns to split and the duration */
         initWithDuration(duration?: any, cols?: any, ...args: any[]): any;
         /** Called once per frame. Time is the number of seconds of a frame interval. */

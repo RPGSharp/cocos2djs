@@ -7,12 +7,16 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface Layer extends cc.Node {
+        /** <p>Constructor of cc.Layer, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function.</p> */
+        ctor(...args: any[]): any;
         /** Sets the layer to cache all of children to a bake sprite, and draw itself by bake sprite. recommend using it in UI.<br/> */
         bake(...args: any[]): any;
         /** Cancel the layer to cache all of children to a bake sprite.<br/> */
         unbake(...args: any[]): any;
         /** Determines if the layer is baked. */
         isBaked(...args: any[]): any;
+        visit(parent?: any, ...args: any[]): any;
+        addChild(child?: any, localZOrder?: any, tag?: any, ...args: any[]): any;
     }
     /** <p> */
     class LayerColor {
@@ -30,10 +34,15 @@ declare namespace cc {
         /** change height in Points
          * @deprecated since v3.0 please use setContentSize instead */
         changeHeight(h: number, ...args: any[]): any;
+        /** Constructor of cc.LayerColor */
+        ctor(...args: any[]): any;
         /** Initialization of the layer, please do not call this function by yourself, you should pass the parameters to constructor to initialize a layer */
         init(color?: any, width?: any, height?: any, ...args: any[]): any;
         /** Sets the blend func, you can pass either a cc.BlendFunc object or source and destination value separately */
         setBlendFunc(src: number | cc.BlendFunc, dst?: number, ...args: any[]): any;
+        setOpacityModifyRGB(value?: any, ...args: any[]): any;
+        isOpacityModifyRGB(...args: any[]): any;
+        visit(parent: any, ...args: any[]): any;
     }
     /** <p> */
     class LayerGradient {
@@ -55,6 +64,8 @@ declare namespace cc {
         width: any;
         height: any;
         colorStops: any[];
+        /** Constructor of cc.LayerGradient */
+        ctor(...args: any[]): any;
         /** Initialization of the layer, please do not call this function by yourself, you should pass the parameters to constructor to initialize a layer */
         init(start?: any, end?: any, v?: any, stops?: any, ...args: any[]): any;
         /** Sets the untransformed size of the LayerGradient. */
@@ -93,6 +104,8 @@ declare namespace cc {
         constructor(layers: any[], ...args: any[]);
     }
     interface LayerMultiplex extends cc.Layer {
+        /** Constructor of cc.LayerMultiplex */
+        ctor(...args: any[]): any;
         /** Initialization of the layer multiplex, please do not call this function by yourself, you should pass the parameters to constructor to initialize a layer multiplex */
         initWithLayers(layers: any[], ...args: any[]): boolean;
         /** Switches to a certain layer indexed by n.<br/> */

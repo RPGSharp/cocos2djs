@@ -5,11 +5,28 @@ declare namespace cc {
     class LoaderLayer {
         constructor(...args: any[]);
     }
-    interface LoaderLayer extends cc.Layer {}
+    interface LoaderLayer extends cc.Layer {
+        ctor(...args: any[]): any;
+        onEnter(...args: any[]): any;
+        onExit(...args: any[]): any;
+        initView(...args: any[]): any;
+        setTipsString(str: any, ...args: any[]): any;
+        getProgressBar(...args: any[]): any;
+        getTipsLabel(...args: any[]): any;
+        getLogoSprite(...args: any[]): any;
+        getTitleSprite(...args: any[]): any;
+        updateGroup(groupname: any, callback?: any, target?: any, ...args: any[]): any;
+    }
     class Dialog {
         constructor(...args: any[]);
     }
-    interface Dialog extends cc.Layer {}
+    interface Dialog extends cc.Layer {
+        ctor(...args: any[]): any;
+        setConfig(config: any, ...args: any[]): any;
+        initView(...args: any[]): any;
+        onEnter(...args: any[]): any;
+        onExit(...args: any[]): any;
+    }
     function _NetworkErrorDialog(...args: any[]): any;
     namespace LoaderLayer {
         function preload(...args: any[]): any;

@@ -6,7 +6,10 @@ declare namespace ccui {
     class HBox {
         constructor(...args: any[]);
     }
-    interface HBox extends ccui.Layout {}
+    interface HBox extends ccui.Layout {
+        /** The constructor of ccui.HBox */
+        ctor(...args: any[]): any;
+    }
     namespace HBox {
         /** Creates a HBox object
          * @deprecated since v3.0, please use new ccui.HBox(size) instead. */

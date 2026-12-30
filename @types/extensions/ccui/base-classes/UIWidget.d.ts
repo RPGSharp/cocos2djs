@@ -6,7 +6,9 @@ declare namespace ccui {
     class _FocusNavigationController {
         constructor(...args: any[]);
     }
-    interface _FocusNavigationController {}
+    interface _FocusNavigationController {
+        enableFocusNavigation(flag: any, ...args: any[]): any;
+    }
     /** The base class for ccui controls and layout */
     class Widget {
         constructor(...args: any[]);
@@ -45,6 +47,8 @@ declare namespace ccui {
         /** use this function to manually specify the next focused widget regards to each direction */
         onNextFocusedWidget: any;
         opacity: any;
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** initializes state of widget. please do not call this function by yourself, you should pass the parameters to constructor to initialize it . */
         init(...args: any[]): any;
         /** Calls updateSizeAndPosition and its parent's onEnter */
@@ -255,6 +259,19 @@ declare namespace ccui {
         setLayoutComponentEnabled(enable: boolean, ...args: any[]): any;
         /** Returns whether enable layout component of a widget */
         isLayoutComponentEnabled(...args: any[]): boolean;
+        propagateTouchEvent(event: any, sender?: any, touch?: any, ...args: any[]): any;
+        longClickEvent(...args: any[]): any;
+        addClickEventListener(callback: any, ...args: any[]): any;
+        setPositionX(x: any, ...args: any[]): any;
+        setPositionY(y: any, ...args: any[]): any;
+        setActionTag(tag: any, ...args: any[]): any;
+        getActionTag(...args: any[]): any;
+        setScaleX(scaleX: any, ...args: any[]): any;
+        setScaleY(scaleY: any, ...args: any[]): any;
+        setScale(scaleX: any, scaleY?: any, ...args: any[]): any;
+        getScaleX(...args: any[]): any;
+        getScaleY(...args: any[]): any;
+        getScale(...args: any[]): any;
     }
     const __LAYOUT_COMPONENT_NAME: any;
     namespace Widget {

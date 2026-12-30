@@ -27,6 +27,7 @@ declare namespace cc {
         getUserInfo(...args: any[]): any;
         /** Sets the user custom information */
         setUserInfo(userInfo: any, ...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     /** <p> */
     class Animation {
@@ -69,6 +70,7 @@ declare namespace cc {
         getTotalDelayUnits(...args: any[]): number;
         /** Initializes a cc.Animation with frames and a delay between frames, do not call this method yourself, please pass parameters to constructor to initialize. */
         initWithSpriteFrames(frames: any[], delay?: number, loops?: number, ...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     namespace AnimationFrame {
         /** Creates an animation frame.

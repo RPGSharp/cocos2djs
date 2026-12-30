@@ -7,6 +7,8 @@ declare namespace ccui {
         constructor(...args: any[]);
     }
     interface VBox extends ccui.Layout {
+        /** The constructor of ccui.VBox */
+        ctor(...args: any[]): any;
         /** Initializes a VBox with size. */
         initWithSize(size: cc.Size, ...args: any[]): any;
     }

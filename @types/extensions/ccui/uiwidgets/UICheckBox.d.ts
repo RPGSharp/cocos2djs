@@ -9,6 +9,8 @@ declare namespace ccui {
     interface CheckBox extends ccui.Widget {
         /** Indicate whether the check box has been selected */
         selected: boolean;
+        /** allocates and initializes a UICheckBox. */
+        ctor(...args: any[]): any;
         /** Loads textures for checkbox. */
         loadTextures(backGround: string, backGroundSelected?: string, cross?: string, backGroundDisabled?: string, frontCrossDisabled?: string, texType?: any, ...args: any[]): any;
         /** Loads background texture for checkbox. */
@@ -40,6 +42,8 @@ declare namespace ccui {
         getVirtualRenderer(...args: any[]): any;
         /** Returns the "class name" of widget. */
         getDescription(...args: any[]): any;
+        setZoomScale(scale: any, ...args: any[]): any;
+        getZoomScale(...args: any[]): any;
     }
     namespace CheckBox {
         /** allocates and initializes a UICheckBox.

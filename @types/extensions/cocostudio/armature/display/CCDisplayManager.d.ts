@@ -39,6 +39,13 @@ declare namespace ccs {
         setVisible(visible: any, ...args: any[]): any;
         /** Determines if the display is visible */
         isVisible(...args: any[]): any;
+        ctor(...args: any[]): any;
+        getContentSize(...args: any[]): any;
+        getBoundingBox(...args: any[]): any;
+        getAnchorPoint(...args: any[]): any;
+        getAnchorPointInPoints(...args: any[]): any;
+        getForceChangeDisplay(...args: any[]): any;
+        release(...args: any[]): any;
     }
     namespace DisplayManager {
         /** Allocates and initializes a display manager with ccs.Bone.

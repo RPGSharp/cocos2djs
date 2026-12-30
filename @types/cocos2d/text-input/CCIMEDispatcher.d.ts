@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface IMEDelegate extends cc.Class {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Remove delegate */
         removeDelegate(...args: any[]): any;
         /** Remove delegate */
@@ -27,16 +29,37 @@ declare namespace cc {
         deleteBackward(...args: any[]): any;
         /** Called by CCIMEDispatcher for get text which delegate already has. */
         getContentText(...args: any[]): string;
+        keyboardWillShow(info: any, ...args: any[]): any;
+        keyboardDidShow(info: any, ...args: any[]): any;
+        keyboardWillHide(info: any, ...args: any[]): any;
+        keyboardDidHide(info: any, ...args: any[]): any;
     }
     /** cc.imeDispatcher is a singleton object which manage input message dispatching. */
     class IMEDispatcher {
         constructor(...args: any[]);
     }
-    interface IMEDispatcher {}
+    interface IMEDispatcher {
+        ctor(...args: any[]): any;
+        init(...args: any[]): any;
+        dispatchInsertText(text: any, len?: any, ...args: any[]): any;
+        dispatchDeleteBackward(...args: any[]): any;
+        getContentText(...args: any[]): any;
+        dispatchKeyboardWillShow(info: any, ...args: any[]): any;
+        dispatchKeyboardDidShow(info: any, ...args: any[]): any;
+        dispatchKeyboardWillHide(info: any, ...args: any[]): any;
+        dispatchKeyboardDidHide(info: any, ...args: any[]): any;
+        addDelegate(delegate: any, ...args: any[]): any;
+        attachDelegateWithIME(delegate: any, ...args: any[]): any;
+        detachDelegateWithIME(delegate: any, ...args: any[]): any;
+        removeDelegate(delegate: any, ...args: any[]): any;
+        processKeycode(keyCode: any, ...args: any[]): any;
+    }
     class imeDispatcher {
         constructor(...args: any[]);
     }
     interface imeDispatcher {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Dispatch the input text from ime */
         dispatchInsertText(text: string, len?: number, ...args: any[]): any;
         /** Dispatch the delete backward operation */
@@ -61,6 +84,7 @@ declare namespace cc {
         removeDelegate(delegate: cc.IMEDelegate, ...args: any[]): any;
         /** Process keydown's keycode */
         processKeycode(keyCode: number, ...args: any[]): any;
+        init(...args: any[]): any;
     }
     /** IME Keyboard Notification Info structure */
     function IMEKeyboardNotificationInfo(begin: cc.Rect, end?: cc.Rect, duration?: number, ...args: any[]): any;
@@ -70,6 +94,8 @@ declare namespace cc {
             constructor(...args: any[]);
         }
         interface Impl extends cc.Class {
+            /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+            ctor(...args: any[]): any;
             /** Find delegate */
             findDelegate(delegate: cc.IMEDelegate, ...args: any[]): any;
         }

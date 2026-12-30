@@ -166,20 +166,26 @@ HashTimerEntry.put = function (entry) {
  * @extends cc.Class
  */
 var CallbackTimer = function () {
-    this._scheduler = null;
-    this._elapsed = -1;
-    this._runForever = false;
-    this._useDelay = false;
-    this._timesExecuted = 0;
-    this._repeat = 0;
-    this._delay = 0;
-    this._interval = 0;
-
-    this._target = null;
-    this._callback = null;
-    this._key = null;
+    this.ctor();
 };
-cc.inject({
+cc.inject(/** @lends cc.Timer# */{
+    /**
+     * Constructor of cc.Timer.
+     */
+    ctor: function () {
+        this._scheduler = null;
+        this._elapsed = -1;
+        this._runForever = false;
+        this._useDelay = false;
+        this._timesExecuted = 0;
+        this._repeat = 0;
+        this._delay = 0;
+        this._interval = 0;
+
+        this._target = null;
+        this._callback = null;
+        this._key = null;
+    },
     initWithCallback: function (scheduler, callback, target, seconds, repeat, delay, key) {
         this._scheduler = scheduler;
         this._target = target;
@@ -262,6 +268,13 @@ cc.inject({
         this._scheduler.unschedule(this._callback, this._target);
     }
 }, CallbackTimer.prototype);
+
+/**
+ * Light weight timer used by cc.Scheduler.
+ * @class cc.Timer
+ * @extends cc.Class
+ */
+cc.Timer = CallbackTimer;
 
 var _timers = [];
 CallbackTimer.get = function () {

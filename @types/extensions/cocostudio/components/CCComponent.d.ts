@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface Component extends cc.Class {
+        /** Construction of cc.Component */
+        ctor(...args: any[]): any;
         /** Initializes a cc.Component. */
         init(...args: any[]): any;
         /** The callback when a component enter stage. */

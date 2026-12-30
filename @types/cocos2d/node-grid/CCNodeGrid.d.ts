@@ -19,6 +19,7 @@ declare namespace cc {
         getGridRect(...args: any[]): cc.Rect;
         /** Set the target */
         setTarget(target: cc.Node, ...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     namespace NodeGrid {
         /** Creates a NodeGrid. <br />

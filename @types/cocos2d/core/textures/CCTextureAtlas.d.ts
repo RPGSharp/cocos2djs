@@ -17,6 +17,8 @@ declare namespace cc {
         totalQuads: number;
         /** <@readonly> Quads that are going to be rendered */
         quads: any[];
+        /** <p>Creates a TextureAtlas with an filename and with an initial capacity for Quads. <br /> */
+        ctor(...args: any[]): any;
         /** Quantity of quads that are going to be drawn. */
         getTotalQuads(...args: any[]): number;
         /** Quantity of quads that can be stored with the current texture atlas size */

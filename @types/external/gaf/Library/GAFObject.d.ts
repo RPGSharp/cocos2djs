@@ -38,6 +38,13 @@ declare namespace gaf {
         hasSequences(...args: any[]): boolean;
         getFps(...args: any[]): number;
         setLocator(locator: boolean, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        setExternalTransform(affineTransform: any, ...args: any[]): any;
+        getExternalTransform(...args: any[]): any;
+        setAnimationRunning(...args: any[]): any;
+        isVisible(...args: any[]): any;
+        visit(parentCmd: any, ...args: any[]): any;
+        setAnchorPoint(point: any, y?: any, ...args: any[]): any;
     }
     function _stateHasCtx(...args: any[]): any;
     namespace Object {

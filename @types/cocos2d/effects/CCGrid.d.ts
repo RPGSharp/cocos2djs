@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface GridBase extends cc.Class {
+        /** create one cc.GridBase Object */
+        ctor(...args: any[]): any;
         /** whether or not the grid is active */
         isActive(...args: any[]): boolean;
         /** whether or not the grid is active */
@@ -32,12 +34,22 @@ declare namespace cc {
         /** set whether or not the texture is flipped */
         setTextureFlipped(flipped: boolean, ...args: any[]): any;
         initWithSize(gridSize: cc.Size, texture?: cc.Texture2D, flipped?: boolean, rect?: cc.Rect, ...args: any[]): any;
+        beforeDraw(...args: any[]): any;
+        afterDraw(target: any, ...args: any[]): any;
+        beforeBlit(...args: any[]): any;
+        afterBlit(...args: any[]): any;
+        blit(...args: any[]): any;
+        reuse(...args: any[]): any;
+        calculateVertexPoints(...args: any[]): any;
+        set2DProjection(...args: any[]): any;
     }
     /** cc.Grid3D is a 3D grid implementation. Each vertex has 3 dimensions: x,y,z */
     class Grid3D {
         constructor(...args: any[]);
     }
     interface Grid3D extends cc.GridBase {
+        /** create one Grid3D object */
+        ctor(...args: any[]): any;
         /** returns the vertex at a given position      <br/> */
         vertex(pos: cc.Point, ...args: any[]): cc.Vertex3F;
         /** returns the vertex at a given position */
@@ -48,12 +60,21 @@ declare namespace cc {
         getOriginalVertex(pos: cc.Point, ...args: any[]): cc.Vertex3F;
         /** sets a new vertex at a given position */
         setVertex(pos: cc.Point, vertex?: cc.Vertex3F, ...args: any[]): any;
+        beforeBlit(...args: any[]): any;
+        afterBlit(...args: any[]): any;
+        blit(target?: any, ...args: any[]): any;
+        reuse(...args: any[]): any;
+        calculateVertexPoints(...args: any[]): any;
+        setNeedDepthTestForBlit(needDepthTest: any, ...args: any[]): any;
+        getNeedDepthTestForBlit(...args: any[]): any;
     }
     /** cc.TiledGrid3D is a 3D grid implementation. It differs from Grid3D in that   <br/> */
     class TiledGrid3D {
         constructor(...args: any[]);
     }
     interface TiledGrid3D extends cc.GridBase {
+        /** create one TiledGrid3D object */
+        ctor(...args: any[]): any;
         /** returns the tile at the given position    <br/> */
         tile(pos: cc.Point, ...args: any[]): cc.Quad3;
         /** returns the tile at the given position */
@@ -64,6 +85,9 @@ declare namespace cc {
         originalTile(pos: cc.Point, ...args: any[]): cc.Quad3;
         /** sets a new tile */
         setTile(pos: cc.Point, coords?: cc.Quad3, ...args: any[]): any;
+        blit(target?: any, ...args: any[]): any;
+        reuse(...args: any[]): any;
+        calculateVertexPoints(...args: any[]): any;
     }
     namespace GridBase {
         /** create one cc.GridBase Object */

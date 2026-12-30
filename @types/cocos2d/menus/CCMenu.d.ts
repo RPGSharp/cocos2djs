@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(menuItems: any, ...args: any[]);
     }
     interface Menu extends cc.Layer {
+        /** Constructor of cc.Menu override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** <p> */
         onEnter(...args: any[]): any;
         /** return whether or not the menu will receive events */
@@ -35,6 +37,7 @@ declare namespace cc {
         removeChild(child?: any, cleanup?: any, ...args: any[]): any;
         /** <p> */
         onExit(...args: any[]): any;
+        updateAlign(...args: any[]): any;
     }
     const MENU_STATE_WAITING: number;
     const MENU_STATE_TRACKING_TOUCH: number;

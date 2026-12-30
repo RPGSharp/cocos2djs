@@ -39,6 +39,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ArmatureMovementDispatcher {
+        /** Constructor of ArmatureMovementDispatcher. */
+        ctor(...args: any[]): any;
         /** Calls armature movement events. */
         animationEvent(armature: ccs.Armature, movementType?: number, movementID?: string, ...args: any[]): any;
         /** Adds animation event callback to event animation list */

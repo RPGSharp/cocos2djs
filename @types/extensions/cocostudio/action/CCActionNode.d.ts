@@ -7,6 +7,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ActionNode {
+        /** Construction of ccs.ActionNode */
+        ctor(...args: any[]): any;
         /** Init properties with a json dictionary */
         initWithDictionary(dic: any, root?: any, ...args: any[]): any;
         /** Sets the time interval of frame. */

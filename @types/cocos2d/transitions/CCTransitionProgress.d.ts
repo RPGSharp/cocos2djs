@@ -7,6 +7,7 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionProgress extends cc.TransitionScene {
+        ctor(...args: any[]): any;
         /** Custom on enter. */
         onEnter(...args: any[]): any;
         /** custom on exit */
@@ -16,32 +17,46 @@ declare namespace cc {
     class TransitionProgressRadialCCW {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
-    interface TransitionProgressRadialCCW extends cc.TransitionProgress {}
+    interface TransitionProgressRadialCCW extends cc.TransitionProgress {
+        ctor(...args: any[]): any;
+    }
     /** cc.TransitionRadialCW transition.<br/> */
     class TransitionProgressRadialCW {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
-    interface TransitionProgressRadialCW extends cc.TransitionProgress {}
+    interface TransitionProgressRadialCW extends cc.TransitionProgress {
+        ctor(...args: any[]): any;
+    }
     /** cc.TransitionProgressHorizontal transition.<br/> */
     class TransitionProgressHorizontal {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
-    interface TransitionProgressHorizontal extends cc.TransitionProgress {}
+    interface TransitionProgressHorizontal extends cc.TransitionProgress {
+        ctor(...args: any[]): any;
+    }
     /** cc.TransitionProgressVertical transition. */
     class TransitionProgressVertical {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
-    interface TransitionProgressVertical extends cc.TransitionProgress {}
+    interface TransitionProgressVertical extends cc.TransitionProgress {
+        ctor(...args: any[]): any;
+    }
     /** cc.TransitionProgressInOut transition. */
     class TransitionProgressInOut {
         constructor(...args: any[]);
     }
-    interface TransitionProgressInOut extends cc.TransitionProgress {}
+    interface TransitionProgressInOut extends cc.TransitionProgress {
+        /** The constructor of cc.TransitionProgressInOut. override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
+    }
     /** cc.TransitionProgressOutIn transition. */
     class TransitionProgressOutIn {
         constructor(...args: any[]);
     }
-    interface TransitionProgressOutIn extends cc.TransitionProgress {}
+    interface TransitionProgressOutIn extends cc.TransitionProgress {
+        /** The constructor of cc.TransitionProgressOutIn. override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
+    }
     /** tag for scene redial */
     const SCENE_RADIAL: number;
     namespace TransitionProgress {

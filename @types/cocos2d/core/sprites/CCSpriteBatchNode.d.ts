@@ -74,6 +74,8 @@ declare namespace cc {
         setTexture(texture: cc.Texture2D, ...args: any[]): any;
         /** Add child to the sprite batch node (override addChild of cc.Node) */
         addChild(child?: any, zOrder?: any, tag?: any, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        setShaderProgram(newShaderProgram?: any, ...args: any[]): any;
     }
     namespace SpriteBatchNode {
         /** <p>

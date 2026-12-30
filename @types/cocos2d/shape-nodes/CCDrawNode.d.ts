@@ -19,6 +19,8 @@ declare namespace cc {
         setDrawColor(color: cc.Color, ...args: any[]): any;
         /** draw color getter */
         getDrawColor(...args: any[]): cc.Color;
+        /** <p>The cc.DrawNodeCanvas's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** draws a rectangle given the origin and destination point measured in points. */
         drawRect(origin: cc.Point, destination?: cc.Point, fillColor?: cc.Color, lineWidth?: number, lineColor?: cc.Color, ...args: any[]): any;
         /** draws a circle given the center, radius and number of segments. */
@@ -43,6 +45,7 @@ declare namespace cc {
         drawPoly(verts: any[], fillColor?: cc.Color | null, lineWidth?: number, lineColor?: cc.Color, ...args: any[]): any;
         /** Clear the geometry in the node's buffer. */
         clear(...args: any[]): any;
+        setLocalBB(rectorX: any, y?: any, width?: any, height?: any, ...args: any[]): any;
     }
     function _DrawNodeElement(...args: any[]): any;
     namespace DrawNode {

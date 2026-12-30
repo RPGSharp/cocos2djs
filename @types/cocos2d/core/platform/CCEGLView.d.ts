@@ -6,11 +6,9 @@ declare namespace cc {
     class EGLView {
         constructor(...args: any[]);
     }
-    interface EGLView extends cc.Class {}
-    class view {
-        constructor(...args: any[]);
-    }
-    interface view {
+    interface EGLView extends cc.Class {
+        /** Constructor of cc.EGLView */
+        ctor(...args: any[]): any;
         /** <p> */
         setTargetDensityDPI(densityDPI: string, ...args: any[]): any;
         /** Returns the current target-densitydpi value of cc.view. */
@@ -33,6 +31,10 @@ declare namespace cc {
         isAutoFullScreenEnabled(...args: any[]): boolean;
         /** Get whether render system is ready(no matter opengl or canvas),<br/> */
         isOpenGLReady(...args: any[]): boolean;
+        /** Empty function, kept for V3.13 API compatibility. */
+        centerWindow(...args: any[]): any;
+        /** Force destroying EGL view, subclass must implement this method. */
+        end(...args: any[]): any;
         /** Exchanges the front and back buffers, subclass must implement this method. */
         swapBuffers(...args: any[]): any;
         /** Open or close IME keyboard , subclass must implement this method. */
@@ -89,6 +91,9 @@ declare namespace cc {
         getDevicePixelRatio(...args: any[]): number;
         /** Returns the real location in view for a translation based on a related position */
         convertToLocationInView(tx: number, ty?: number, relatedPos?: any, ...args: any[]): cc.Point;
+        setDocumentPixelWidth(width: any, ...args: any[]): any;
+        initialize(...args: any[]): any;
+        setFrameZoomFactor(zoomFactor: any, ...args: any[]): any;
     }
     /** <p>cc.ContainerStrategy class is the root strategy class of container's scale strategy, */
     class ContainerStrategy {
@@ -96,11 +101,11 @@ declare namespace cc {
     }
     interface ContainerStrategy extends cc.Class {
         /** Manipulation before appling the strategy */
-        preApply(view: cc.view, ...args: any[]): any;
+        preApply(view: any, ...args: any[]): any;
         /** Function to apply this strategy */
-        apply(view: cc.view, designedResolution?: cc.Size, ...args: any[]): any;
+        apply(view: any, designedResolution?: cc.Size, ...args: any[]): any;
         /** Manipulation after applying the strategy */
-        postApply(view: cc.view, ...args: any[]): any;
+        postApply(view: any, ...args: any[]): any;
     }
     /** <p>cc.ContentStrategy class is the root strategy class of content's scale strategy, */
     class ContentStrategy {
@@ -108,23 +113,25 @@ declare namespace cc {
     }
     interface ContentStrategy extends cc.Class {
         /** Manipulation before applying the strategy */
-        preApply(view: cc.view, ...args: any[]): any;
+        preApply(view: any, ...args: any[]): any;
         /** Function to apply this strategy */
-        apply(view: cc.view, designedResolution?: cc.Size, ...args: any[]): any;
+        apply(view: any, designedResolution?: cc.Size, ...args: any[]): any;
         /** Manipulation after applying the strategy */
-        postApply(view: cc.view, ...args: any[]): any;
+        postApply(view: any, ...args: any[]): any;
     }
     /** <p>cc.ResolutionPolicy class is the root strategy class of scale strategy, */
     class ResolutionPolicy {
         constructor(containerStg: cc.ContainerStrategy, contentStg?: cc.ContentStrategy, ...args: any[]);
     }
     interface ResolutionPolicy extends cc.Class {
+        /** Constructor of cc.ResolutionPolicy */
+        ctor(...args: any[]): any;
         /** Manipulation before applying the resolution policy */
-        preApply(view: cc.view, ...args: any[]): any;
+        preApply(view: any, ...args: any[]): any;
         /** Function to apply this resolution policy */
-        apply(view: cc.view, designedResolution?: cc.Size, ...args: any[]): any;
+        apply(view: any, designedResolution?: cc.Size, ...args: any[]): any;
         /** Manipulation after appyling the strategy */
-        postApply(view: cc.view, ...args: any[]): any;
+        postApply(view: any, ...args: any[]): any;
         /** Setup the container's scale strategy */
         setContainerStrategy(containerStg: cc.ContainerStrategy, ...args: any[]): any;
         /** Setup the content's scale strategy */

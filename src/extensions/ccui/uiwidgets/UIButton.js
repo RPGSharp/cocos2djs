@@ -801,6 +801,9 @@ cc.defineGetterSetter(_p, "titleFontName", _p.getTitleFontName, _p.setTitleFontN
 /** @expose */
 _p.titleColor;
 cc.defineGetterSetter(_p, "titleColor", _p.getTitleColor, _p.setTitleColor);
+/** @expose */
+_p.titleFontColor;
+cc.defineGetterSetter(_p, "titleFontColor", _p.getTitleColor, _p.setTitleColor);
 
 _p = null;
 

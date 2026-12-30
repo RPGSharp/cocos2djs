@@ -55,6 +55,8 @@ declare namespace cc {
         placeholderFontName: any;
         placeholderFontSize: any;
         placeholderFontColor: any;
+        /** constructor of cc.EditBox */
+        ctor(...args: any[]): any;
         /** Sets the font. */
         setFont(fontName: string, fontSize?: number, ...args: any[]): any;
         /** Sets fontName */
@@ -94,6 +96,18 @@ declare namespace cc {
         /** Sets the return type that are to be applied to the edit box. */
         setReturnType(returnType: number, ...args: any[]): any;
         initWithBackgroundColor(size: cc.Size, bgColor?: any, ...args: any[]): any;
+        setTouchEnabled(enable: any, ...args: any[]): any;
+        setContentSize(width?: any, height?: any, ...args: any[]): any;
+        setVisible(visible?: any, ...args: any[]): any;
+        createDomElementIfNeeded(...args: any[]): any;
+        setTabIndex(index: any, ...args: any[]): any;
+        getTabIndex(...args: any[]): any;
+        setFocus(...args: any[]): any;
+        isFocused(...args: any[]): any;
+        stayOnTop(flag: any, ...args: any[]): any;
+        cleanup(...args: any[]): any;
+        setLineHeight(lineHeight: any, ...args: any[]): any;
+        getBackgroundSprite(...args: any[]): any;
     }
     const KEYBOARD_RETURNTYPE_DEFAULT: number;
     const KEYBOARD_RETURNTYPE_DONE: number;

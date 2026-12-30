@@ -11,6 +11,8 @@ declare namespace cc {
         texture: cc.Texture2D | HTMLImageElement | HTMLCanvasElement;
         /** The texture atlas used for drawing the quads */
         textureAtlas: cc.TextureAtlas;
+        /** initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles */
+        ctor(...args: any[]): any;
         /** initializes the particle system with cc.Texture2D, a capacity of particles */
         initWithTexture(texture: cc.Texture2D | HTMLImageElement | HTMLCanvasElement, capacity?: number, ...args: any[]): boolean;
         /** initializes the particle system with the name of a file on disk (for a list of supported formats look at the cc.Texture2D class), a capacity of particles */
@@ -40,6 +42,7 @@ declare namespace cc {
         getTextureAtlas(...args: any[]): cc.TextureAtlas;
         /** set the texture atlas used for drawing the quads */
         setTextureAtlas(textureAtlas: cc.TextureAtlas, ...args: any[]): any;
+        visit(parent?: any, ...args: any[]): any;
     }
     /** paticle default capacity */
     const PARTICLE_DEFAULT_CAPACITY: number;

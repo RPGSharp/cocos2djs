@@ -19,6 +19,9 @@ declare namespace ccui {
         titleColor: cc.Color;
         /** Indicate whether button has zoom effect when clicked */
         pressedActionEnabled: boolean;
+        titleFontColor: cc.Color;
+        /** Allocates and initializes a UIButton. */
+        ctor(...args: any[]): any;
         /** Sets if button is using scale9 renderer. */
         setScale9Enabled(able: boolean, ...args: any[]): any;
         /** Returns button is using scale9 renderer or not. */

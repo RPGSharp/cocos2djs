@@ -8,11 +8,13 @@ declare namespace cc {
     }
     interface TransitionPageTurn extends cc.TransitionScene {
         _back: boolean;
+        ctor(...args: any[]): any;
         /** Creates a base transition with duration and incoming scene.<br/> */
         initWithDuration(t?: any, scene?: any, backwards?: any, ...args: any[]): any;
         actionWithSize(vector: cc.Size, ...args: any[]): cc.ReverseTime | cc.TransitionScene;
         /** custom on enter */
         onEnter(...args: any[]): any;
+        visit(...args: any[]): any;
     }
     namespace TransitionPageTurn {
         /** Creates a base transition with duration and incoming scene.<br/>

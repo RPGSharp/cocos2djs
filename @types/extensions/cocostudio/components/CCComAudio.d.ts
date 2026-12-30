@@ -7,6 +7,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ComAudio {
+        /** Construction of ccs.ComAudio */
+        ctor(...args: any[]): any;
         /** Initializes a ccs.ComAudio. */
         init(...args: any[]): any;
         /** The callback calls when a audio component enter stage. */

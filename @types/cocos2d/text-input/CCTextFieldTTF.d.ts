@@ -29,6 +29,9 @@ declare namespace cc {
         charCount: number;
         /** Place holder for the field */
         placeHolder: string;
+        colorSpaceHolder: cc.Color;
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Gets the delegate. */
         getDelegate(...args: any[]): cc.Node;
         /** Set the delegate. */
@@ -77,6 +80,12 @@ declare namespace cc {
         insertText(text: string, len?: number, ...args: any[]): any;
         /** Gets the input text. */
         getContentText(...args: any[]): string;
+        onEnter(...args: any[]): any;
+        onExit(...args: any[]): any;
+        keyboardWillShow(info: any, ...args: any[]): any;
+        keyboardDidShow(info: any, ...args: any[]): any;
+        keyboardWillHide(info: any, ...args: any[]): any;
+        keyboardDidHide(info: any, ...args: any[]): any;
     }
     namespace TextFieldTTF {
         /** Please use new TextFieldTTF instead. <br />

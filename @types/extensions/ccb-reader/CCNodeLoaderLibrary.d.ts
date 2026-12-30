@@ -6,7 +6,14 @@ declare namespace cc {
     class NodeLoaderLibrary {
         constructor(...args: any[]);
     }
-    interface NodeLoaderLibrary {}
+    interface NodeLoaderLibrary {
+        ctor(...args: any[]): any;
+        registerDefaultCCNodeLoaders(...args: any[]): any;
+        registerCCNodeLoader(className: any, ccNodeLoader?: any, ...args: any[]): any;
+        unregisterCCNodeLoader(className: any, ...args: any[]): any;
+        getCCNodeLoader(className: any, ...args: any[]): any;
+        purge(releaseCCNodeLoaders: any, ...args: any[]): any;
+    }
     namespace NodeLoaderLibrary {
         function library(...args: any[]): any;
         function sharedCCNodeLoaderLibrary(...args: any[]): any;

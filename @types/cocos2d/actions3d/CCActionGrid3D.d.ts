@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, waves?: number, amplitude?: number, ...args: any[]);
     }
     interface Waves3D extends cc.Grid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** get Amplitude */
         getAmplitude(...args: any[]): number;
         /** set Amplitude */
@@ -25,6 +27,8 @@ declare namespace cc {
         constructor(duration: number, ...args: any[]);
     }
     interface FlipX3D extends cc.Grid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action with duration */
         initWithDuration(duration?: any, ...args: any[]): any;
         /** initializes the action with gridSize and duration */
@@ -37,6 +41,8 @@ declare namespace cc {
         constructor(duration: number, ...args: any[]);
     }
     interface FlipY3D extends cc.FlipX3D {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Called once per frame. Time is the number of seconds of a frame interval. */
         update(dt: number, ...args: any[]): any;
     }
@@ -45,6 +51,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, position?: cc.Point, radius?: number, ...args: any[]);
     }
     interface Lens3D extends cc.Grid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Get lens center position */
         getLensEffect(...args: any[]): number;
         /** Set lens center position */
@@ -65,6 +73,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, position?: cc.Point, radius?: number, waves?: number, amplitude?: number, ...args: any[]);
     }
     interface Ripple3D extends cc.Grid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** get center position */
         getPosition(...args: any[]): cc.Point;
         /** set center position */
@@ -87,6 +97,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, range?: number, shakeZ?: boolean, ...args: any[]);
     }
     interface Shaky3D extends cc.Grid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action with a range, shake Z vertices, a grid and duration */
         initWithDuration(duration?: any, gridSize?: any, range?: any, shakeZ?: any, ...args: any[]): any;
         /** Called once per frame. Time is the number of seconds of a frame interval. */
@@ -97,6 +109,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, waves?: number, amplitude?: number, ...args: any[]);
     }
     interface Liquid extends cc.Grid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** get amplitude */
         getAmplitude(...args: any[]): number;
         /** set amplitude */
@@ -115,6 +129,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, waves?: number, amplitude?: number, horizontal?: boolean, vertical?: boolean, ...args: any[]);
     }
     interface Waves extends cc.Grid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** get amplitude */
         getAmplitude(...args: any[]): number;
         /** set amplitude */
@@ -133,6 +149,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, position?: cc.Point, twirls?: number, amplitude?: number, ...args: any[]);
     }
     interface Twirl extends cc.Grid3DAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** get twirl center */
         getPosition(...args: any[]): cc.Point;
         /** set twirl center */

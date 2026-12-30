@@ -31,6 +31,13 @@
  * var element = new cc.HashElement();
  */
 cc.HashElement = function () {
+    this.ctor();
+};
+
+/**
+ * Constructor of cc.HashElement.
+ */
+cc.HashElement.prototype.ctor = function () {
     this.actions = [];
     this.target = null;
     this.actionIndex = 0;

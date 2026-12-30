@@ -13,6 +13,8 @@ declare namespace cc {
         inverted: boolean;
         /** he cc.Node to use as a stencil to do the clipping. */
         stencil: cc.Node;
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** <p> */
         onEnter(...args: any[]): any;
         /** <p> */
@@ -33,6 +35,7 @@ declare namespace cc {
         getStencil(...args: any[]): cc.Node;
         /** Set stencil. */
         setStencil(stencil: cc.Node, ...args: any[]): any;
+        visit(parent?: any, ...args: any[]): any;
     }
     /** the value of stencil bits. */
     const stencilBits: number;

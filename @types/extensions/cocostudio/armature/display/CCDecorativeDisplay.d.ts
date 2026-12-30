@@ -21,6 +21,8 @@ declare namespace ccs {
         setDisplayData(displayData: ccs.DisplayData, ...args: any[]): any;
         /** Returns display data */
         getDisplayData(...args: any[]): ccs.DisplayData;
+        ctor(...args: any[]): any;
+        release(...args: any[]): any;
     }
     namespace DecorativeDisplay {
         /** Allocates and initializes a decorative display.

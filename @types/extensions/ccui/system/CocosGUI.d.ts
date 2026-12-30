@@ -4,4 +4,10 @@
 declare namespace ccui {
     /** Cocos UI version */
     const cocosGUIVersion: string;
+    type Class = cc.Class;
+    const Class: typeof cc.Class;
+    type Node = cc.Node;
+    const Node: typeof cc.Node;
+    type ProtectedNode = cc.ProtectedNode;
+    const ProtectedNode: typeof cc.ProtectedNode;
 }

@@ -13,6 +13,8 @@ declare namespace ccui {
         autoHideEnabled: boolean;
         /** Auto hide time of the scroll view bar */
         autoHideTime: number;
+        /** Allocates and initializes a UIScrollViewBar. */
+        ctor(...args: any[]): any;
         /** Initializes a ccui.ScrollViewBar. Please do not call this function by yourself, you should pass the parameters to constructor to initialize it. */
         init(...args: any[]): any;
         /** Set the scroll bar position from the left-bottom corner (horizontal) or right-top corner (vertical). */
@@ -36,6 +38,8 @@ declare namespace ccui {
         /** This is called by parent ScrollView when a touch is ended. Don't call this directly. */
         onTouchEnded(...args: any[]): any;
         onScrolled(outOfBoundary: cc.Point, ...args: any[]): any;
+        onEnter(...args: any[]): any;
+        update(dt: any, ...args: any[]): any;
     }
     namespace ScrollViewBar {
         const DEFAULT_MARGIN: any;

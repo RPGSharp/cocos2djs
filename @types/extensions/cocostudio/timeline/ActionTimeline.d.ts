@@ -11,6 +11,7 @@ declare namespace ccs {
         setActionTag(actionTag: any, ...args: any[]): any;
         /** Gets the action tag. */
         getActionTag(...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     /** ActionTimeline */
     class ActionTimeline {
@@ -68,11 +69,23 @@ declare namespace ccs {
         addAnimationInfo(info: any, ...args: any[]): any;
         /** Remove animationInfo */
         removeAnimationInfo(name: string, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        init(...args: any[]): any;
+        isAnimationInfoExists(name: any, ...args: any[]): any;
+        getAnimationInfo(name: any, ...args: any[]): any;
+        setLastFrameCallFunc(listener: any, ...args: any[]): any;
+        clearLastFrameCallFunc(...args: any[]): any;
     }
     class ComExtensionData {
         constructor(...args: any[]);
     }
-    interface ComExtensionData {}
+    interface ComExtensionData {
+        ctor(...args: any[]): any;
+        setActionTag(actionTag: any, ...args: any[]): any;
+        getActionTag(...args: any[]): any;
+        setCustomProperty(customProperty: any, ...args: any[]): any;
+        getCustomProperty(...args: any[]): any;
+    }
     function AnimationInfo(...args: any[]): any;
     namespace ActionTimelineData {
         /** Create new ActionTimelineData.

@@ -15,6 +15,8 @@ declare namespace ccs {
         frameIndex: number;
         /** time of ccs.ActionFrame */
         time: number;
+        /** The constructor of cc.ActionFrame. */
+        ctor(...args: any[]): any;
         /** Returns the action of ActionFrame. its subClass need override it. */
         getAction(duration: any, srcFrame?: ccs.ActionFrame, ...args: any[]): null;
         /** Sets the easing parameter to action frame. */
@@ -27,6 +29,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ActionMoveFrame extends ccs.ActionFrame {
+        /** Construction of ccs.ActionMoveFrame */
+        ctor(...args: any[]): any;
         /** Changes the move action position. */
         setPosition(pos: cc.Point | number, y?: number, ...args: any[]): any;
         /** Returns the move action position. */
@@ -39,6 +43,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ActionScaleFrame extends ccs.ActionFrame {
+        /** Construction of ccs.ActionScaleFrame */
+        ctor(...args: any[]): any;
         /** Changes the scale action scaleX. */
         setScaleX(scaleX: any, ...args: any[]): any;
         /** Returns the scale action scaleX. */
@@ -55,6 +61,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ActionRotationFrame extends ccs.ActionFrame {
+        /** Construction of ccs.ActionRotationFrame */
+        ctor(...args: any[]): any;
         /** Changes rotate action rotation. */
         setRotation(rotation: any, ...args: any[]): any;
         /** Returns the rotate action rotation. */
@@ -67,6 +75,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ActionFadeFrame extends ccs.ActionFrame {
+        /** Construction of ccs.ActionFadeFrame */
+        ctor(...args: any[]): any;
         /** Changes the fade action opacity. */
         setOpacity(opacity: any, ...args: any[]): any;
         /** Returns the fade action opacity. */
@@ -79,6 +89,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ActionTintFrame extends ccs.ActionFrame {
+        /** Construction of ccs.ActionTintFrame */
+        ctor(...args: any[]): any;
         /** Changes the tint action color. */
         setColor(color: cc.Color, ...args: any[]): any;
         /** Returns the color of tint action. */

@@ -11,6 +11,8 @@ declare namespace ccui {
         direction: any;
         /** The current progress of loadingbar */
         percent: number;
+        /** allocates and initializes a UILoadingBar.                                                        <br/> */
+        ctor(...args: any[]): any;
         /** Changes the progress direction of LoadingBar.                           <br/> */
         setDirection(dir: any, ...args: any[]): any;
         /** Returns the progress direction of LoadingBar.                               <br/> */

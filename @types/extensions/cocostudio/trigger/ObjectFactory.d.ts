@@ -13,9 +13,12 @@ declare namespace ccs {
         registerType(t: ccs.TInfo, ...args: any[]): any;
         /** Creates ccui widget object. */
         createGUI(name: string, ...args: any[]): ccui.Widget | null;
+        removeAll(...args: any[]): any;
     }
     class TInfo {
         constructor(...args: any[]);
     }
-    interface TInfo {}
+    interface TInfo {
+        ctor(...args: any[]): any;
+    }
 }

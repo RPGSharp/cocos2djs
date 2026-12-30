@@ -35,7 +35,7 @@
  * @param {String} charMapFile  charMapFile or fntFile
  * @param {Number} [itemWidth=0]
  * @param {Number} [itemHeight=0]
- * @param {Number} [startCharMap=""]
+ * @param {String} [startCharMap=""]
  * @example
  * //creates the cc.LabelAtlas with a string, a char map file(the atlas), the width and height of each element and the starting char of the atlas
  * var myLabel = new cc.LabelAtlas('Text to display', 'CharMapfile.png', 12, 20, ' ')
@@ -43,7 +43,7 @@
  * //creates the cc.LabelAtlas with a string, a fnt file
  * var myLabel = new cc.LabelAtlas('Text to display', 'CharMapFile.plist‘);
  */
-cc.LabelAtlas = cc.LabelBMFont.extend(/** @lends cc.LabelBMFont# */{
+cc.LabelAtlas = cc.LabelBMFont.extend(/** @lends cc.LabelAtlas# */{
     _className: "LabelAtlas",
 
     /**
@@ -58,7 +58,7 @@ cc.LabelAtlas = cc.LabelBMFont.extend(/** @lends cc.LabelBMFont# */{
      * @param {String} charMapFile  charMapFile or fntFile
      * @param {Number} [itemWidth=0]
      * @param {Number} [itemHeight=0]
-     * @param {Number} [startCharMap=""]
+     * @param {String} [startCharMap=""]
      */
     ctor: function (strText, charMapFile, itemWidth, itemHeight, startCharMap) {
         cc.SpriteBatchNode.prototype.ctor.call(this);
@@ -116,7 +116,7 @@ cc.LabelAtlas = cc.LabelBMFont.extend(/** @lends cc.LabelBMFont# */{
      * @param {String|cc.Texture2D} charMapFile  charMapFile or fntFile or texture file
      * @param {Number} [itemWidth=0]
      * @param {Number} [itemHeight=0]
-     * @param {Number} [startCharMap=""]
+     * @param {String} [startCharMap=""]
      * @return {Boolean} returns true on success
      */
     initWithString: function (strText, charMapFile, itemWidth, itemHeight, startCharMap) {
@@ -198,8 +198,15 @@ cc.LabelAtlas = cc.LabelBMFont.extend(/** @lends cc.LabelBMFont# */{
 
     setFntFile: function () {
         cc.warn("setFntFile doesn't support with LabelAtlas.");
-    }
+    },
 
+    /**
+     * Atlas generation.
+     */
+    updateAtlasValues: function () {
+        if (this._renderCmd && this._renderCmd.updateAtlasValues)
+            this._renderCmd.updateAtlasValues();
+    }
 });
 
 /**
@@ -215,7 +222,7 @@ cc.LabelAtlas = cc.LabelBMFont.extend(/** @lends cc.LabelBMFont# */{
  * @param {String} charMapFile  charMapFile or fntFile
  * @param {Number} [itemWidth=0]
  * @param {Number} [itemHeight=0]
- * @param {Number} [startCharMap=""]
+ * @param {String} [startCharMap=""]
  * @return {cc.LabelAtlas} returns the LabelAtlas object on success
  */
 cc.LabelAtlas.create = function (strText, charMapFile, itemWidth, itemHeight, startCharMap) {

@@ -6,7 +6,10 @@ declare namespace ccui {
     class RichElement {
         constructor(...args: any[]);
     }
-    interface RichElement {}
+    interface RichElement {
+        /** Constructor of ccui.RichElement */
+        ctor(...args: any[]): any;
+    }
     /** The text element for RichText, it has text, fontName, fontSize attributes. */
     class RichElementText {
         constructor(...args: any[]);
@@ -14,22 +17,32 @@ declare namespace ccui {
     interface RichElementText extends ccui.RichElement {
         /** @type cc.FontDefinition */
         _fontDefinition: any;
+        /** Usage Example using FontDefinition: */
+        ctor(...args: any[]): any;
     }
     /** The image element for RichText, it has filePath, textureRect, textureType attributes. */
     class RichElementImage {
         constructor(...args: any[]);
     }
-    interface RichElementImage extends ccui.RichElement {}
+    interface RichElementImage extends ccui.RichElement {
+        /** Constructor of ccui.RichElementImage */
+        ctor(...args: any[]): any;
+    }
     /** The custom node element for RichText. */
     class RichElementCustomNode {
         constructor(...args: any[]);
     }
-    interface RichElementCustomNode extends ccui.RichElement {}
+    interface RichElementCustomNode extends ccui.RichElement {
+        /** Constructor of ccui.RichElementCustomNode */
+        ctor(...args: any[]): any;
+    }
     /** The rich text control of Cocos UI. It receives text, image, and custom node as its children to display. */
     class RichText {
         constructor(...args: any[]);
     }
     interface RichText extends ccui.Widget {
+        /** create a rich text */
+        ctor(...args: any[]): any;
         /** Insert a element */
         insertElement(element: ccui.RichElement, index?: number, ...args: any[]): any;
         /** Push a element */
@@ -60,6 +73,7 @@ declare namespace ccui {
         setTextHorizontalAlignment(value: number, ...args: any[]): any;
         /** Set the renderer vertical flow alignment for the Control */
         setTextVerticalAlignment(value: number, ...args: any[]): any;
+        setContentSize(contentSize?: any, height?: any, ...args: any[]): any;
     }
     namespace RichElementText {
         /** Create a richElementText

@@ -9,6 +9,8 @@ declare namespace ccui {
     interface TextAtlas extends ccui.Widget {
         /** Content string of the label */
         "string": string;
+        /** Allocates and initializes a UILabelAtlas.                  <br/> */
+        ctor(...args: any[]): any;
         /** initializes the UILabelAtlas with a string, a char map file(the atlas), the width and height of each element and the starting char of the atlas */
         setProperty(stringValue: string, charMapFile?: string, itemWidth?: any, itemHeight?: any, startCharMap?: string, ...args: any[]): any;
         /** Sets string value for ui text atlas. */

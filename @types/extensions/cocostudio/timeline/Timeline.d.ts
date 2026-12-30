@@ -29,6 +29,7 @@ declare namespace ccs {
         getActionTimeline(...args: any[]): any;
         /** to copy object with deep copy. */
         clone(...args: any[]): ccs.Timeline;
+        ctor(...args: any[]): any;
     }
     namespace Timeline {
         /** Create the Timeline

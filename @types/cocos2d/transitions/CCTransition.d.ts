@@ -6,6 +6,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionScene extends cc.Scene {
+        /** creates a base transition with duration and incoming scene */
+        ctor(...args: any[]): any;
         /** stuff gets drawn here */
         visit(...args: any[]): any;
         /** <p> */
@@ -26,6 +28,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, orientation?: any, ...args: any[]);
     }
     interface TransitionSceneOriented extends cc.TransitionScene {
+        /** Constructor of TransitionSceneOriented */
+        ctor(...args: any[]): any;
         /** initialize the transition */
         initWithDuration(t?: any, scene?: any, orientation?: any, ...args: any[]): any;
     }
@@ -34,6 +38,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionRotoZoom extends cc.TransitionScene {
+        /** Constructor of TransitionRotoZoom */
+        ctor(...args: any[]): any;
         /** Custom On Enter callback */
         onEnter(...args: any[]): any;
     }
@@ -42,6 +48,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionJumpZoom extends cc.TransitionScene {
+        /** Constructor of TransitionJumpZoom */
+        ctor(...args: any[]): any;
         /** Custom on enter */
         onEnter(...args: any[]): any;
     }
@@ -50,6 +58,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionMoveInL extends cc.TransitionScene {
+        /** Constructor of TransitionMoveInL */
+        ctor(...args: any[]): any;
         /** Custom on enter */
         onEnter(...args: any[]): any;
         /** initializes the scenes */
@@ -64,6 +74,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionMoveInR extends cc.TransitionMoveInL {
+        /** Constructor of TransitionMoveInR */
+        ctor(...args: any[]): any;
         /** Init function */
         initScenes(...args: any[]): any;
     }
@@ -72,6 +84,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionMoveInT extends cc.TransitionMoveInL {
+        /** Constructor of TransitionMoveInT */
+        ctor(...args: any[]): any;
         /** init function */
         initScenes(...args: any[]): any;
     }
@@ -80,6 +94,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionMoveInB extends cc.TransitionMoveInL {
+        /** Constructor of TransitionMoveInB */
+        ctor(...args: any[]): any;
         /** init function */
         initScenes(...args: any[]): any;
     }
@@ -88,6 +104,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionSlideInL extends cc.TransitionScene {
+        /** Constructor of TransitionSlideInL */
+        ctor(...args: any[]): any;
         /** custom on enter */
         onEnter(...args: any[]): any;
         /** initializes the scenes */
@@ -101,6 +119,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionSlideInR extends cc.TransitionSlideInL {
+        /** Constructor of TransitionSlideInR */
+        ctor(...args: any[]): any;
         /** initializes the scenes */
         initScenes(...args: any[]): any;
         /** returns the action that will be performed by the incoming and outgoing scene */
@@ -111,6 +131,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionSlideInB extends cc.TransitionSlideInL {
+        /** Constructor of TransitionSlideInB */
+        ctor(...args: any[]): any;
         /** initializes the scenes */
         initScenes(...args: any[]): any;
         /** returns the action that will be performed by the incoming and outgoing scene */
@@ -121,6 +143,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface TransitionSlideInT {
+        /** Constructor of TransitionSlideInT */
+        ctor(...args: any[]): any;
         /** initializes the scenes */
         initScenes(...args: any[]): any;
         /** returns the action that will be performed by the incoming and outgoing scene */
@@ -131,6 +155,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionShrinkGrow extends cc.TransitionScene {
+        /** Constructor of TransitionShrinkGrow */
+        ctor(...args: any[]): any;
         /** Custom on enter */
         onEnter(...args: any[]): any;
         easeActionWithAction(action: any, ...args: any[]): cc.EaseOut;
@@ -140,6 +166,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, o?: any, ...args: any[]);
     }
     interface TransitionFade extends cc.TransitionScene {
+        /** Constructor of TransitionFade */
+        ctor(...args: any[]): any;
         /** custom on enter */
         onEnter(...args: any[]): any;
         /** custom on exit */
@@ -152,6 +180,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionCrossFade extends cc.TransitionScene {
+        /** Constructor of TransitionCrossFade */
+        ctor(...args: any[]): any;
         /** custom on enter */
         onEnter(...args: any[]): any;
         /** custom on exit */
@@ -162,25 +192,34 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionTurnOffTiles extends cc.TransitionScene {
+        /** Constructor of TransitionCrossFade */
+        ctor(...args: any[]): any;
         /** custom on enter */
         onEnter(...args: any[]): any;
         easeActionWithAction(action: cc.ActionInterval, ...args: any[]): cc.ActionInterval;
+        visit(...args: any[]): any;
     }
     /** The odd columns goes upwards while the even columns goes downwards. */
     class TransitionSplitCols {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionSplitCols extends cc.TransitionScene {
+        /** Constructor of TransitionSplitCols */
+        ctor(...args: any[]): any;
         /** custom on enter */
         onEnter(...args: any[]): any;
         easeActionWithAction(action: cc.ActionInterval, ...args: any[]): cc.EaseInOut;
         action(...args: any[]): any;
+        onExit(...args: any[]): any;
+        visit(...args: any[]): any;
     }
     /** The odd rows goes to the left while the even rows goes to the right. */
     class TransitionSplitRows {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionSplitRows extends cc.TransitionSplitCols {
+        /** Constructor of TransitionSplitRows */
+        ctor(...args: any[]): any;
         action(...args: any[]): any;
     }
     /** Fade the tiles of the outgoing scene from the left-bottom corner the to top-right corner. */
@@ -188,16 +227,21 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionFadeTR extends cc.TransitionScene {
+        /** Constructor of TransitionFadeTR */
+        ctor(...args: any[]): any;
         /** Custom on enter */
         onEnter(...args: any[]): any;
         easeActionWithAction(action: cc.ActionInterval, ...args: any[]): cc.ActionInterval;
         actionWithSize(size: cc.Size, ...args: any[]): any;
+        visit(...args: any[]): any;
     }
     /** Fade the tiles of the outgoing scene from the top-right corner to the bottom-left corner. */
     class TransitionFadeBL {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionFadeBL extends cc.TransitionFadeTR {
+        /** Constructor of TransitionFadeBL */
+        ctor(...args: any[]): any;
         actionWithSize(size: cc.Size, ...args: any[]): any;
     }
     /** Fade the tiles of the outgoing scene from the top-right corner to the bottom-left corner. */
@@ -205,6 +249,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionFadeUp extends cc.TransitionFadeTR {
+        /** Constructor of TransitionFadeUp */
+        ctor(...args: any[]): any;
         actionWithSize(size?: any, ...args: any[]): any;
     }
     /** Fade the tiles of the outgoing scene from the top to the bottom. */
@@ -212,6 +258,8 @@ declare namespace cc {
         constructor(t: number, scene?: cc.Scene, ...args: any[]);
     }
     interface TransitionFadeDown extends cc.TransitionFadeTR {
+        /** Constructor of TransitionFadeDown */
+        ctor(...args: any[]): any;
         actionWithSize(size: cc.Size, ...args: any[]): any;
     }
     /** A tag constant for identifying fade scenes */

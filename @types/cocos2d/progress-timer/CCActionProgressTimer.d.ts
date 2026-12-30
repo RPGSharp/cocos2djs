@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(duration: number, percent?: number, ...args: any[]);
     }
     interface ProgressTo extends cc.ActionInterval {
+        /** Creates a ProgressTo action with a duration and a percent */
+        ctor(...args: any[]): any;
         /** Initializes with a duration and a percent */
         initWithDuration(duration?: any, percent?: any, ...args: any[]): any;
         /** return a new cc.ProgressTo, all the configuration is the same as the original */
@@ -23,6 +25,8 @@ declare namespace cc {
         constructor(duration: number, fromPercentage?: number, toPercentage?: number, ...args: any[]);
     }
     interface ProgressFromTo extends cc.ActionInterval {
+        /** Creates and initializes the action with a duration, a "from" percentage and a "to" percentage */
+        ctor(...args: any[]): any;
         /** Initializes the action with a duration, a "from" percentage and a "to" percentage */
         initWithDuration(duration?: any, fromPercentage?: any, toPercentage?: any, ...args: any[]): any;
         /** return a new cc.ProgressTo, all the configuration is the same as the original */

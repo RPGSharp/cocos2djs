@@ -6,7 +6,14 @@ declare namespace cc {
     class AffineTransform {
         constructor(a: number, b?: number, c?: number, d?: number, tx?: number, ty?: number, ...args: any[]);
     }
-    interface AffineTransform {}
+    interface AffineTransform {
+        a: any;
+        b: any;
+        c: any;
+        d: any;
+        tx: any;
+        ty: any;
+    }
     /** Create a cc.AffineTransform object with all contents in the matrix */
     function affineTransformMake(a: number, b?: number, c?: number, d?: number, tx?: number, ty?: number, ...args: any[]): cc.AffineTransform;
     /** Apply the affine transformation on a point. */

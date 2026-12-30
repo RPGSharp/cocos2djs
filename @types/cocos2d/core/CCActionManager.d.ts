@@ -5,7 +5,10 @@ declare namespace cc {
     class HashElement {
         constructor(...args: any[]);
     }
-    interface HashElement extends cc.Class {}
+    interface HashElement extends cc.Class {
+        /** Constructor of cc.HashElement. */
+        ctor(...args: any[]): any;
+    }
     /** cc.ActionManager is a class that can manage actions.<br/> */
     class ActionManager {
         constructor(...args: any[]);
@@ -36,5 +39,6 @@ declare namespace cc {
         /** purges the shared action manager. It releases the retained instance. <br/> */
         purgeSharedManager(...args: any[]): any;
         update(dt: number, ...args: any[]): any;
+        ctor(...args: any[]): any;
     }
 }

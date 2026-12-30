@@ -7,6 +7,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface BaseTriggerCondition {
+        /** Construction of ccs.BaseTriggerCondition */
+        ctor(...args: any[]): any;
         /** initializes a BaseTriggerCondition class. */
         init(...args: any[]): any;
         /** Detects trigger condition */
@@ -21,6 +23,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface BaseTriggerAction {
+        /** Construction of ccs.BaseTriggerAction */
+        ctor(...args: any[]): any;
         /** Initializes a BaseTriggerAction object. */
         init(...args: any[]): any;
         /** Sets the action to done. */
@@ -51,6 +55,7 @@ declare namespace ccs {
         setEnable(enable: boolean, ...args: any[]): any;
         /** Returns the events of ccs.TriggerObj. */
         getEvents(...args: any[]): null | any[];
+        ctor(...args: any[]): any;
     }
     namespace TriggerObj {
         function create(...args: any[]): any;

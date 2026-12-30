@@ -30,6 +30,34 @@ declare namespace cc {
         plusLabel: any;
         /** Stop the autorepeat. */
         stopAutorepeat(...args: any[]): any;
+        ctor(...args: any[]): any;
+        initWithMinusSpriteAndPlusSprite(minusSprite: any, plusSprite?: any, ...args: any[]): any;
+        setWraps(wraps: any, ...args: any[]): any;
+        getWraps(...args: any[]): any;
+        setMinimumValue(minimumValue: any, ...args: any[]): any;
+        getMinimumValue(...args: any[]): any;
+        setMaximumValue(maximumValue: any, ...args: any[]): any;
+        getMaximumValue(...args: any[]): any;
+        setValue(value: any, ...args: any[]): any;
+        getValue(...args: any[]): any;
+        setStepValue(stepValue: any, ...args: any[]): any;
+        getStepValue(...args: any[]): any;
+        isContinuous(...args: any[]): any;
+        setValueWithSendingEvent(value: any, send?: any, ...args: any[]): any;
+        startAutorepeat(...args: any[]): any;
+        update(dt?: any, ...args: any[]): any;
+        updateLayoutUsingTouchLocation(location: any, ...args: any[]): any;
+        onTouchBegan(touch: any, event?: any, ...args: any[]): any;
+        onTouchMoved(touch: any, event?: any, ...args: any[]): any;
+        onTouchEnded(touch: any, event?: any, ...args: any[]): any;
+        setMinusSprite(sprite: any, ...args: any[]): any;
+        getMinusSprite(...args: any[]): any;
+        setPlusSprite(sprite: any, ...args: any[]): any;
+        getPlusSprite(...args: any[]): any;
+        setMinusLabel(sprite: any, ...args: any[]): any;
+        getMinusLabel(...args: any[]): any;
+        setPlusLabel(sprite: any, ...args: any[]): any;
+        getPlusLabel(...args: any[]): any;
     }
     const CONTROL_STEPPER_PARTMINUS: any;
     const CONTROL_STEPPER_PARTPLUS: any;

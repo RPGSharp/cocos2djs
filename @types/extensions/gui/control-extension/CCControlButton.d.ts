@@ -57,6 +57,29 @@ declare namespace cc {
         setBackgroundSpriteForState(sprite: any, state?: number, ...args: any[]): any;
         /** Sets the background spriteFrame to use for the specified button state. */
         setBackgroundSpriteFrameForState(spriteFrame: cc.SpriteFrame, state?: number, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        init(...args: any[]): any;
+        needsLayout(...args: any[]): any;
+        initWithLabelAndBackgroundSprite(label: any, backgroundSprite?: any, ...args: any[]): any;
+        initWithTitleAndFontNameAndFontSize(title: any, fontName?: any, fontSize?: any, ...args: any[]): any;
+        initWithBackgroundSprite(sprite: any, ...args: any[]): any;
+        setAdjustBackgroundImage(adjustBackgroundImage: any, ...args: any[]): any;
+        setZoomOnTouchDown(zoomOnTouchDown: any, ...args: any[]): any;
+        setPreferredSize(size: any, ...args: any[]): any;
+        getLabelAnchorPoint(...args: any[]): any;
+        setLabelAnchorPoint(labelAnchorPoint: any, ...args: any[]): any;
+        getOpacity(...args: any[]): any;
+        setOpacity(opacity?: any, ...args: any[]): any;
+        setColor(color?: any, ...args: any[]): any;
+        getColor(...args: any[]): any;
+        setEnabled(enabled?: any, ...args: any[]): any;
+        setSelected(enabled?: any, ...args: any[]): any;
+        setHighlighted(enabled?: any, ...args: any[]): any;
+        onTouchBegan(touch: any, event?: any, ...args: any[]): any;
+        onTouchMoved(touch: any, event?: any, ...args: any[]): any;
+        onTouchEnded(touch: any, event?: any, ...args: any[]): any;
+        onTouchCancelled(touch: any, event?: any, ...args: any[]): any;
+        getTitleBMFontForState(state: any, ...args: any[]): any;
     }
     namespace ControlButton {
         function create(...args: any[]): any;

@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface Grabber extends cc.Class {
+        /** constructor of cc.Grabber */
+        ctor(...args: any[]): any;
         /** grab */
         grab(texture: cc.Texture2D, ...args: any[]): any;
         /** should be invoked before drawing */

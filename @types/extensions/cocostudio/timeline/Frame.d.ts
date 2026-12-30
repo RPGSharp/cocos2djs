@@ -29,6 +29,13 @@ declare namespace ccs {
         apply(percent: any, ...args: any[]): any;
         /** to copy object with deep copy. */
         clone(...args: any[]): ccs.Frame;
+        ctor(...args: any[]): any;
+        tweenPercent(percent: any, ...args: any[]): any;
+        setEasingParams(easingParams: any, ...args: any[]): any;
+        getEasingParams(...args: any[]): any;
+        setTweenType(tweenType: any, ...args: any[]): any;
+        getTweenType(...args: any[]): any;
+        isEnterWhenPassed(...args: any[]): any;
     }
     /** Visible frame */
     class VisibleFrame {
@@ -43,6 +50,7 @@ declare namespace ccs {
         setVisible(visible: boolean, ...args: any[]): any;
         /** Get the display state */
         isVisible(...args: any[]): boolean;
+        ctor(...args: any[]): any;
     }
     /** Texture frame */
     class TextureFrame {
@@ -59,6 +67,7 @@ declare namespace ccs {
         setTextureName(textureName: any, ...args: any[]): any;
         /** Gets the Texture name */
         getTextureName(...args: any[]): null;
+        ctor(...args: any[]): any;
     }
     /** Rotation Frame */
     class RotationFrame {
@@ -75,6 +84,7 @@ declare namespace ccs {
         setRotation(rotation: number, ...args: any[]): any;
         /** Gets the rotation */
         getRotation(...args: any[]): number;
+        ctor(...args: any[]): any;
     }
     /** Skew frame */
     class SkewFrame {
@@ -95,6 +105,7 @@ declare namespace ccs {
         setSkewY(skewy: number, ...args: any[]): any;
         /** Gets the skew y */
         getSkewY(...args: any[]): number;
+        ctor(...args: any[]): any;
     }
     /** Rotation skew frame */
     class RotationSkewFrame {
@@ -131,6 +142,7 @@ declare namespace ccs {
         setY(y: number, ...args: any[]): any;
         /** Gets the position y */
         getY(...args: any[]): number;
+        ctor(...args: any[]): any;
     }
     /** Scale frame */
     class ScaleFrame {
@@ -153,6 +165,7 @@ declare namespace ccs {
         setScaleY(scaleY: number, ...args: any[]): any;
         /** Gets the scale y */
         getScaleY(...args: any[]): number;
+        ctor(...args: any[]): any;
     }
     /** AnchorPoint frame */
     class AnchorPointFrame {
@@ -167,6 +180,7 @@ declare namespace ccs {
         setAnchorPoint(point: any, ...args: any[]): any;
         /** Gets the anchor point */
         getAnchorPoint(...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     /** Inner action frame */
     class InnerActionFrame {
@@ -185,6 +199,12 @@ declare namespace ccs {
         setStartFrameIndex(frameIndex: number, ...args: any[]): any;
         /** Get the start frame index */
         getStartFrameIndex(...args: any[]): number;
+        ctor(...args: any[]): any;
+        setAnimationName(animationName: any, ...args: any[]): any;
+        setSingleFrameIndex(frameIndex: any, ...args: any[]): any;
+        getSingleFrameIndex(...args: any[]): any;
+        setEnterWithName(isEnterWithName: any, ...args: any[]): any;
+        getEnterWithName(...args: any[]): any;
     }
     /** Color frame */
     class ColorFrame {
@@ -201,6 +221,7 @@ declare namespace ccs {
         setColor(color: any, ...args: any[]): any;
         /** Gets the color */
         getColor(...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     /** Alpha frame */
     class AlphaFrame {
@@ -211,6 +232,9 @@ declare namespace ccs {
         setAlpha(alpha: number, ...args: any[]): any;
         /** Gets the alpha */
         getAlpha(...args: any[]): number;
+        ctor(...args: any[]): any;
+        onEnter(nextFrame?: any, ...args: any[]): any;
+        clone(...args: any[]): any;
     }
     /** Event frame */
     class EventFrame {
@@ -225,6 +249,7 @@ declare namespace ccs {
         setEvent(event: any, ...args: any[]): any;
         /** Gets the event */
         getEvent(...args: any[]): null;
+        ctor(...args: any[]): any;
     }
     /** zOrder frame */
     class ZOrderFrame {
@@ -243,7 +268,13 @@ declare namespace ccs {
     class BlendFuncFrame {
         constructor(...args: any[]);
     }
-    interface BlendFuncFrame extends ccs.Frame {}
+    interface BlendFuncFrame extends ccs.Frame {
+        ctor(...args: any[]): any;
+        onEnter(nextFrame?: any, currentFrameIndex?: any, ...args: any[]): any;
+        clone(...args: any[]): any;
+        setBlendFunc(blendFunc: any, ...args: any[]): any;
+        getBlendFunc(...args: any[]): any;
+    }
     const InnerActionType: any;
     namespace VisibleFrame {
         /** Create the visible frame

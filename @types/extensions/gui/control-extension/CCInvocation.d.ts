@@ -6,5 +6,11 @@ declare namespace cc {
     class Invocation {
         constructor(...args: any[]);
     }
-    interface Invocation extends cc.Class {}
+    interface Invocation extends cc.Class {
+        ctor(...args: any[]): any;
+        getAction(...args: any[]): any;
+        getTarget(...args: any[]): any;
+        getControlEvent(...args: any[]): any;
+        invoke(sender: any, ...args: any[]): any;
+    }
 }

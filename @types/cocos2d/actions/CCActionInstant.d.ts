@@ -59,6 +59,8 @@ declare namespace cc {
         constructor(isNeedCleanUp?: boolean, ...args: any[]);
     }
     interface RemoveSelf extends cc.ActionInstant {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Called once per frame. Time is the number of seconds of a frame interval. */
         update(dt: number, ...args: any[]): any;
         /** Initialization of the node, please do not call this function by yourself, you should pass the parameters to constructor to initialize it . */
@@ -73,6 +75,8 @@ declare namespace cc {
         constructor(flip: boolean, ...args: any[]);
     }
     interface FlipX extends cc.ActionInstant {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action with a set flipX. */
         initWithFlipX(flip: boolean, ...args: any[]): boolean;
         /** Called once per frame. Time is the number of seconds of a frame interval. */
@@ -87,6 +91,8 @@ declare namespace cc {
         constructor(flip: boolean, ...args: any[]);
     }
     interface FlipY extends cc.ActionInstant {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action with a set flipY. */
         initWithFlipY(flip: boolean, ...args: any[]): boolean;
         /** Called once per frame. Time is the number of seconds of a frame interval. */
@@ -101,6 +107,8 @@ declare namespace cc {
         constructor(pos: cc.Point | number, y?: number, ...args: any[]);
     }
     interface Place extends cc.ActionInstant {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Initializes a Place action with a position */
         initWithPosition(x: any, y?: any, ...args: any[]): boolean;
         /** Called once per frame. Time is the number of seconds of a frame interval. */
@@ -113,6 +121,8 @@ declare namespace cc {
         constructor(selector: Function, selectorTarget?: any, data?: any, ...args: any[]);
     }
     interface CallFunc extends cc.ActionInstant {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Initializes the action with a function or function and its target */
         initWithFunction(selector: Function, selectorTarget?: any, data?: any, ...args: any[]): boolean;
         /** execute the function. */

@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(duration: number, gridSize?: cc.Size, ...args: any[]);
     }
     interface GridAction extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** to copy object with deep copy. */
         clone(...args: any[]): any;
         /** called before the action start. It will also set the target. */
@@ -69,6 +71,8 @@ declare namespace cc {
         constructor(times: number, ...args: any[]);
     }
     interface ReuseGrid extends cc.ActionInstant {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** initializes an action with the number of times that the current grid will be reused */
         initWithTimes(times: number, ...args: any[]): boolean;
         /** called before the action start. It will also set the target. */

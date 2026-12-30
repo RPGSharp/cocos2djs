@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface GLProgram extends cc.Class {
+        /** Create a cc.GLProgram object */
+        ctor(...args: any[]): any;
         /** destroy program */
         destroyProgram(...args: any[]): any;
         /** Initializes the cc.GLProgram with a vertex and fragment with string */
@@ -87,6 +89,9 @@ declare namespace cc {
         reset(...args: any[]): any;
         /** get WebGLProgram object */
         getProgram(...args: any[]): WebGLProgram;
+        setUniformLocationF32(...args: any[]): any;
+        setUniformForModelViewProjectionMatrixWithMat4(swapMat4: any, ...args: any[]): any;
+        setUniformForModelViewAndProjectionMatrixWithMat4(...args: any[]): any;
     }
     /** <p> */
     function setProgram(node: cc.Node, program?: cc.GLProgram, ...args: any[]): any;

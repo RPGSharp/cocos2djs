@@ -8,6 +8,10 @@ declare namespace cc {
             constructor(x?: number | cc.math.Quaternion, y?: number, z?: number, w?: number, ...args: any[]);
         }
         interface Quaternion {
+            x: any;
+            y: any;
+            z: any;
+            w: any;
             /** Sets the conjugate of quaternion to self */
             conjugate(quaternion: cc.math.Quaternion, ...args: any[]): any;
             /** Returns the dot product of the current quaternion and parameter quaternion */

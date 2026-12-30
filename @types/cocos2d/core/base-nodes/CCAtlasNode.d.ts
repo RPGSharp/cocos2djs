@@ -15,6 +15,8 @@ declare namespace cc {
         quadsToDraw: number;
         opacity: any;
         color: cc.Color;
+        /** <p>Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function.</p> */
+        ctor(...args: any[]): any;
         /** Updates the Atlas (indexed vertex array). */
         updateAtlasValues(...args: any[]): any;
         /** Get color value of the atlas node */

@@ -34,6 +34,11 @@ declare namespace ccui {
         setContentSize(w?: any, h?: any, ...args: any[]): any;
         /** remove node */
         cleanup(...args: any[]): any;
+        ctor(...args: any[]): any;
+        visit(...args: any[]): any;
+        setJavascriptInterfaceScheme(scheme: any, ...args: any[]): any;
+        loadData(data: any, MIMEType?: any, encoding?: any, baseURL?: any, ...args: any[]): any;
+        loadHTMLString(_string: any, baseURL?: any, ...args: any[]): any;
     }
     namespace WebView {
         function RenderCmd(...args: any[]): any;

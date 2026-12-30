@@ -10,7 +10,9 @@ declare namespace ccui {
         /** Indicate whether clipping is enabled */
         clippingEnabled: boolean;
         clippingType: any;
-        layoutType: null;
+        layoutType: any;
+        /** Allocates and initializes an UILayout. */
+        ctor(...args: any[]): any;
         /** Calls its parent's onEnter, and calls its clippingStencil's onEnter if clippingStencil isn't null. */
         onEnter(...args: any[]): any;
         /** Calls its parent's onExit, and calls its clippingStencil's onExit if clippingStencil isn't null. */

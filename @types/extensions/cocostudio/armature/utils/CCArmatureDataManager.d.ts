@@ -6,7 +6,12 @@ declare namespace ccs {
     class RelativeData {
         constructor(...args: any[]);
     }
-    interface RelativeData {}
+    interface RelativeData {
+        plistFiles: any;
+        armatures: any;
+        animations: any;
+        textures: any;
+    }
     /** ccs.armatureDataManager is a singleton object which format and manage armature configuration and armature animation */
     class armatureDataManager {
         constructor(...args: any[]);

@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(renderContext: CanvasRenderingContext2D, ...args: any[]);
     }
     interface DrawingPrimitiveCanvas extends cc.Class {
+        /** Constructor of cc.DrawingPrimitiveCanvas */
+        ctor(...args: any[]): any;
         /** draws a point given x and y coordinate measured in points */
         drawPoint(point: cc.Point, size?: number, ...args: any[]): any;
         /** draws an array of points. */

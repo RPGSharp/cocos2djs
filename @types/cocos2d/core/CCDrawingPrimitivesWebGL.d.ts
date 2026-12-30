@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface DrawingPrimitiveWebGL extends cc.Class {
+        /** contructor of cc.DrawingPrimitiveWebGL */
+        ctor(...args: any[]): any;
         /** initlialize context */
         drawInit(...args: any[]): any;
         /** draws a point given x and y coordinate measured in points */
@@ -39,5 +41,6 @@ declare namespace cc {
         setPointSize(pointSize: number, ...args: any[]): any;
         /** set the line width. Default 1. */
         setLineWidth(width: number, ...args: any[]): any;
+        lazy_init(...args: any[]): any;
     }
 }

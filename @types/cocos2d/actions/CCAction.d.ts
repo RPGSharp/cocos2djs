@@ -13,6 +13,8 @@ declare namespace cc {
         originalTarget: cc.Node;
         /** The tag of the action, can be used to find the action. */
         tag: number;
+        /** ********variables************* */
+        ctor(...args: any[]): any;
         /** to copy object with deep copy.
          * @deprecated since v3.0 please use .clone */
         copy(...args: any[]): cc.Action;
@@ -46,6 +48,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface FiniteTimeAction extends cc.Action {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** get duration of the action. (seconds) */
         getDuration(...args: any[]): number;
         /** set duration of the action. (seconds) */
@@ -60,6 +64,8 @@ declare namespace cc {
         constructor(action: cc.ActionInterval, speed?: number, ...args: any[]);
     }
     interface Speed extends cc.Action {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Gets the current running speed. <br /> */
         getSpeed(...args: any[]): number;
         /** alter the speed of the inner function in runtime. */
@@ -96,6 +102,8 @@ declare namespace cc {
         topBoundary: number;
         /** world bottomBoundary. */
         bottomBoundary: number;
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** to copy object with deep copy. */
         clone(...args: any[]): any;
         /** Get whether camera should be limited to certain area. */

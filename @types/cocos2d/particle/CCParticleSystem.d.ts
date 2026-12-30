@@ -6,7 +6,22 @@ declare namespace cc {
     class Particle {
         constructor(pos?: cc.Point, startPos?: cc.Point, color?: cc.Color, deltaColor?: cc.Color, size?: cc.Size, deltaSize?: cc.Size, rotation?: number, deltaRotation?: number, timeToLive?: number, atlasIndex?: number, modeA?: cc.Particle.ModeA, modeB?: cc.Particle.ModeA, ...args: any[]);
     }
-    interface Particle {}
+    interface Particle {
+        pos: any;
+        startPos: any;
+        color: any;
+        deltaColor: any;
+        size: any;
+        deltaSize: any;
+        rotation: any;
+        deltaRotation: any;
+        timeToLive: any;
+        atlasIndex: any;
+        modeA: any;
+        modeB: any;
+        isChangeColor: any;
+        drawPos: any;
+    }
     /** <p> */
     class ParticleSystem {
         constructor(...args: any[]);
@@ -101,6 +116,8 @@ declare namespace cc {
         drawMode: number;
         radialAccel: number;
         radialAccelVar: number;
+        /** ********variables************* */
+        ctor(...args: any[]): any;
         /** This is a hack function for performance, it's only available on Canvas mode. <br/> */
         ignoreColor(ignore: any, ...args: any[]): any;
         /** <p> initializes the texture with a rectangle measured Points<br/> */
@@ -333,18 +350,31 @@ declare namespace cc {
         setTextureWithRect(texture: cc.Texture2D, rect?: cc.Rect, ...args: any[]): any;
         /** listen the event that coming to foreground on Android  (An empty function for native) */
         listenBackToForeground(obj: cc.Class, ...args: any[]): any;
+        setScale(scale?: any, scaleY?: any, ...args: any[]): any;
+        setRotation(newRotation?: any, ...args: any[]): any;
+        setScaleX(newScaleX?: any, ...args: any[]): any;
+        setScaleY(newScaleY?: any, ...args: any[]): any;
     }
     namespace Particle {
         /** Mode A: gravity, direction, radial accel, tangential accel */
         class ModeA {
             constructor(dir: cc.Point, radialAccel?: number, tangentialAccel?: number, ...args: any[]);
         }
-        interface ModeA {}
+        interface ModeA {
+            dir: any;
+            radialAccel: any;
+            tangentialAccel: any;
+        }
         /** Mode B: radius mode */
         class ModeB {
             constructor(angle: number, degreesPerSecond?: number, radius?: number, deltaRadius?: number, ...args: any[]);
         }
-        interface ModeB {}
+        interface ModeB {
+            angle: any;
+            degreesPerSecond: any;
+            radius: any;
+            deltaRadius: any;
+        }
         /** Array of Point instances used to optimize particle updates */
         const TemporaryPoints: any[];
     }
@@ -353,12 +383,42 @@ declare namespace cc {
         class ModeA {
             constructor(gravity?: cc.Point, speed?: number, speedVar?: number, tangentialAccel?: number, tangentialAccelVar?: number, radialAccel?: number, radialAccelVar?: number, rotationIsDir?: any, ...args: any[]);
         }
-        interface ModeA {}
+        interface ModeA {
+            /** Gravity value. Only available in 'Gravity' mode. */
+            gravity: any;
+            /** speed of each particle. Only available in 'Gravity' mode. */
+            speed: any;
+            /** speed variance of each particle. Only available in 'Gravity' mode. */
+            speedVar: any;
+            /** tangential acceleration of each particle. Only available in 'Gravity' mode. */
+            tangentialAccel: any;
+            /** tangential acceleration variance of each particle. Only available in 'Gravity' mode. */
+            tangentialAccelVar: any;
+            /** radial acceleration of each particle. Only available in 'Gravity' mode. */
+            radialAccel: any;
+            /** radial acceleration variance of each particle. Only available in 'Gravity' mode. */
+            radialAccelVar: any;
+            /** set the rotation of each particle to its direction Only available in 'Gravity' mode. */
+            rotationIsDir: any;
+        }
         /** Mode B: circular movement (gravity, radial accel and tangential accel don't are not used in this mode) */
         class ModeB {
             constructor(startRadius?: number, startRadiusVar?: number, endRadius?: number, endRadiusVar?: number, rotatePerSecond?: number, rotatePerSecondVar?: number, ...args: any[]);
         }
-        interface ModeB {}
+        interface ModeB {
+            /** The starting radius of the particles. Only available in 'Radius' mode. */
+            startRadius: any;
+            /** The starting radius variance of the particles. Only available in 'Radius' mode. */
+            startRadiusVar: any;
+            /** The ending radius of the particles. Only available in 'Radius' mode. */
+            endRadius: any;
+            /** The ending radius variance of the particles. Only available in 'Radius' mode. */
+            endRadiusVar: any;
+            /** Number of degress to rotate a particle around the source pos per second. Only available in 'Radius' mode. */
+            rotatePerSecond: any;
+            /** Variance in degrees for rotatePerSecond. Only available in 'Radius' mode. */
+            rotatePerSecondVar: any;
+        }
         /** <p> return the string found by key in dict. <br/>
          * @deprecated since v3.0 please use new cc.ParticleSysytem(plistFile) instead. */
         function create(plistFile: string | number, ...args: any[]): cc.ParticleSystem;

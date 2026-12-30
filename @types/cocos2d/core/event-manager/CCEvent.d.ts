@@ -15,6 +15,7 @@ declare namespace cc {
         isStopped(...args: any[]): any;
         /** <p> */
         getCurrentTarget(...args: any[]): cc.Node;
+        ctor(...args: any[]): any;
     }
     /** The Custom event */
     class EventCustom {
@@ -27,6 +28,7 @@ declare namespace cc {
         getUserData(...args: any[]): any;
         /** Gets event name */
         getEventName(...args: any[]): string;
+        ctor(...args: any[]): any;
     }
     /** The mouse event */
     class EventMouse {
@@ -59,6 +61,7 @@ declare namespace cc {
         getLocationX(...args: any[]): any;
         /** Returns location Y axis data */
         getLocationY(...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     /** The touch event */
     class EventTouch {
@@ -69,12 +72,16 @@ declare namespace cc {
         getEventCode(...args: any[]): any;
         /** Returns touches of event */
         getTouches(...args: any[]): any[];
+        /** Constructor function. */
+        ctor(...args: any[]): any;
     }
     /** Focus change event for UI widget */
     class EventFocus {
         constructor(...args: any[]);
     }
-    interface EventFocus extends cc.Event {}
+    interface EventFocus extends cc.Event {
+        ctor(...args: any[]): any;
+    }
     namespace Event {
         /** The type code of Touch event. */
         const TOUCH: any;

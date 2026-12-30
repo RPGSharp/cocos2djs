@@ -129,6 +129,7 @@ declare namespace ccs {
         /** Returns whether is ignore movement bone data.
          * @deprecated since v3.0, please isIgnoreMovementBoneData instead. */
         getIgnoreMovementBoneData(...args: any[]): boolean;
+        ctor(...args: any[]): any;
     }
     namespace Bone {
         /** Allocates and initializes a bone.

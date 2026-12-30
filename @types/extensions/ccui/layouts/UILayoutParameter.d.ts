@@ -15,6 +15,8 @@ declare namespace ccui {
         right: number;
         /** bottom of margin */
         bottom: number;
+        /** Constructor of ccui.Margin. */
+        ctor(...args: any[]): any;
         /** Sets boundary of margin */
         setMargin(l: number, t?: number, r?: number, b?: number, ...args: any[]): any;
         /** Checks target whether equals itself. */
@@ -25,6 +27,8 @@ declare namespace ccui {
         constructor(...args: any[]);
     }
     interface LayoutParameter {
+        /** The constructor of ccui.LayoutParameter. */
+        ctor(...args: any[]): any;
         /** Sets Margin to LayoutParameter. */
         setMargin(margin: ccui.Margin, ...args: any[]): any;
         /** Gets Margin of LayoutParameter. */
@@ -43,6 +47,8 @@ declare namespace ccui {
         constructor(...args: any[]);
     }
     interface LinearLayoutParameter extends ccui.LayoutParameter {
+        /** The constructor of ccui.LinearLayoutParameter. */
+        ctor(...args: any[]): any;
         /** Sets LinearGravity to LayoutParameter. */
         setGravity(gravity: number, ...args: any[]): any;
         /** Gets LinearGravity of LayoutParameter. */
@@ -53,6 +59,8 @@ declare namespace ccui {
         constructor(...args: any[]);
     }
     interface RelativeLayoutParameter extends ccui.LayoutParameter {
+        /** The constructor of ccui.RelativeLayoutParameter */
+        ctor(...args: any[]): any;
         /** Sets RelativeAlign parameter for LayoutParameter. */
         setAlign(align: number, ...args: any[]): any;
         /** Gets RelativeAlign parameter for LayoutParameter. */

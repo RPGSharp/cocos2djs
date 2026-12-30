@@ -9,6 +9,8 @@ declare namespace cc {
     interface PhysicsDebugNode extends cc.DrawNode {
         /** Physic world space */
         space: any;
+        /** constructor of cc.PhysicsDebugNode */
+        ctor(...args: any[]): any;
         /** get space */
         getSpace(...args: any[]): any;
         /** set space */

@@ -31,6 +31,8 @@ declare namespace ccs {
         getBone(...args: any[]): null;
         /** display name getter */
         getDisplayName(...args: any[]): string;
+        ctor(...args: any[]): any;
+        getNodeToWorldTransformAR(...args: any[]): any;
     }
     namespace Skin {
         /** allocates and initializes a skin.

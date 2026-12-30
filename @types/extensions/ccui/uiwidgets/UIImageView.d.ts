@@ -7,6 +7,8 @@ declare namespace ccui {
         constructor(...args: any[]);
     }
     interface ImageView extends ccui.Widget {
+        /** allocates and initializes a ccui.ImageView. */
+        ctor(...args: any[]): any;
         /** Loads textures for button. */
         loadTexture(fileName: string, texType?: any, ...args: any[]): any;
         /** Sets texture rect */

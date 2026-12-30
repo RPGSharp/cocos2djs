@@ -7,6 +7,8 @@ declare namespace ccui {
         constructor(...args: any[]);
     }
     interface PageView extends ccui.ListView {
+        /** Allocates and initializes a UIPageView. */
+        ctor(...args: any[]): any;
         /** Add a widget to a page of PageView.
          * @deprecated since v3.9, please use 'insertPage(Widget* page, int idx)' instead. */
         addWidgetToPage(widget: ccui.Widget, pageIdx?: any, forceCreate?: boolean, ...args: any[]): any;
@@ -87,6 +89,7 @@ declare namespace ccui {
         getIndicatorIndexNodesScale(...args: any[]): number;
         /** Sets texture of indicator index nodes */
         setIndicatorIndexNodesTexture(texName: string, texType?: any, ...args: any[]): any;
+        addEventListener(selector?: any, ...args: any[]): any;
     }
     namespace PageView {
         /** allocates and initializes a UIPageView.

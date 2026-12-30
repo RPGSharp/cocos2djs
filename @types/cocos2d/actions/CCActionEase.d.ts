@@ -8,6 +8,8 @@ declare namespace cc {
         constructor(action: cc.ActionInterval, ...args: any[]);
     }
     interface ActionEase extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action */
         initWithAction(action: cc.ActionInterval, ...args: any[]): boolean;
         /** to copy object with deep copy. */
@@ -29,6 +31,8 @@ declare namespace cc {
         constructor(action: cc.ActionInterval, rate?: number, ...args: any[]);
     }
     interface EaseRateAction extends cc.ActionEase {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** set rate value for the actions */
         setRate(rate: number, ...args: any[]): any;
         /** get rate value for the actions */
@@ -163,6 +167,8 @@ declare namespace cc {
         constructor(action: cc.ActionInterval, period?: number, ...args: any[]);
     }
     interface EaseElastic extends cc.ActionEase {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** get period of the wave in radians. default is 0.3 */
         getPeriod(...args: any[]): number;
         /** set period of the wave in radians. */
@@ -309,6 +315,8 @@ declare namespace cc {
         constructor(action: cc.Action, ...args: any[]);
     }
     interface EaseBezierAction extends cc.ActionEase {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Called once per frame. Time is the number of seconds of a frame interval. */
         update(dt: number, ...args: any[]): any;
         /** to copy object with deep copy. */

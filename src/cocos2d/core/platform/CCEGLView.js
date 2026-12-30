@@ -102,10 +102,10 @@ var _scissorRect = null;
  * the standard way to use it is by calling:<br/>
  *  - cc.view.methodName(); <br/>
  * @class
- * @name cc.view
+ * @name cc.EGLView
  * @extend cc.Class
  */
-cc.EGLView = cc.Class.extend(/** @lends cc.view# */{
+cc.EGLView = cc.Class.extend(/** @lends cc.EGLView# */{
     _delegate: null,
     // Size of parent node that contains cc.container and cc._canvas
     _frameSize: null,
@@ -510,6 +510,18 @@ cc.EGLView = cc.Class.extend(/** @lends cc.view# */{
         this._frameZoomFactor = zoomFactor;
         this.centerWindow();
         cc.director.setProjection(cc.director.getProjection());
+    },
+
+    /**
+     * Empty function, kept for V3.13 API compatibility.
+     */
+    centerWindow: function () {
+    },
+
+    /**
+     * Force destroying EGL view, subclass must implement this method.
+     */
+    end: function () {
     },
 
     /**

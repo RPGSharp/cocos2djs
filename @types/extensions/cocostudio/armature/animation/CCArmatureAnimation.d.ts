@@ -7,7 +7,12 @@ declare namespace ccs {
     class AnimationEvent {
         constructor(...args: any[]);
     }
-    interface AnimationEvent {}
+    interface AnimationEvent {
+        /** Constructor of ccs.AnimationEvent */
+        ctor(...args: any[]): any;
+        call(...args: any[]): any;
+        setArguments(args: any, ...args_: any[]): any;
+    }
     /** The movement event class for Armature. */
     class MovementEvent {
         constructor(...args: any[]);
@@ -110,6 +115,7 @@ declare namespace ccs {
         getUserObject(...args: any[]): any;
         /** Determines if the frame event is ignored */
         isIgnoreFrameEvent(...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     /** movement event type enum */
     const MovementEventType: any;

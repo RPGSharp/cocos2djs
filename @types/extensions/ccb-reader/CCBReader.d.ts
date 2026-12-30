@@ -6,7 +6,47 @@ declare namespace cc {
     class BuilderReader {
         constructor(...args: any[]);
     }
-    interface BuilderReader {}
+    interface BuilderReader {
+        ctor(...args: any[]): any;
+        getCCBRootPath(...args: any[]): any;
+        setCCBRootPath(rootPath: any, ...args: any[]): any;
+        initWithData(data: any, owner?: any, ...args: any[]): any;
+        readNodeGraphFromFile(ccbFileName: any, owner?: any, parentSize?: any, animationManager?: any, ...args: any[]): any;
+        readNodeGraphFromData(data: any, owner?: any, parentSize?: any, ...args: any[]): any;
+        createSceneWithNodeGraphFromFile(ccbFileName: any, owner?: any, parentSize?: any, animationManager?: any, ...args: any[]): any;
+        getCCBMemberVariableAssigner(...args: any[]): any;
+        getCCBSelectorResolver(...args: any[]): any;
+        getAnimationManager(...args: any[]): any;
+        setAnimationManager(animationManager: any, ...args: any[]): any;
+        getAnimatedProperties(...args: any[]): any;
+        getLoadedSpriteSheet(...args: any[]): any;
+        getOwner(...args: any[]): any;
+        readInt(signed: any, ...args: any[]): any;
+        readByte(...args: any[]): any;
+        readBool(...args: any[]): any;
+        readFloat(...args: any[]): any;
+        readCachedString(...args: any[]): any;
+        isJSControlled(...args: any[]): any;
+        getOwnerCallbackNames(...args: any[]): any;
+        getOwnerCallbackNodes(...args: any[]): any;
+        getOwnerCallbackControlEvents(...args: any[]): any;
+        getOwnerOutletNames(...args: any[]): any;
+        getOwnerOutletNodes(...args: any[]): any;
+        getNodesWithAnimationManagers(...args: any[]): any;
+        getAnimationManagersForNodes(...args: any[]): any;
+        getAnimationManagers(...args: any[]): any;
+        setAnimationManagers(animationManagers: any, ...args: any[]): any;
+        addOwnerCallbackName(name: any, ...args: any[]): any;
+        addOwnerCallbackNode(node: any, ...args: any[]): any;
+        addOwnerCallbackControlEvents(event: any, ...args: any[]): any;
+        addDocumentCallbackName(name: any, ...args: any[]): any;
+        addDocumentCallbackNode(node: any, ...args: any[]): any;
+        addDocumentCallbackControlEvents(controlEvents: any, ...args: any[]): any;
+        readFileWithCleanUp(cleanUp: any, ...args: any[]): any;
+        addOwnerOutletName(name: any, ...args: any[]): any;
+        addOwnerOutletNode(node: any, ...args: any[]): any;
+        readKeyframe(type: any, ...args: any[]): any;
+    }
     namespace BuilderReader {
         function setResolutionScale(...args: any[]): any;
         function getResolutionScale(...args: any[]): any;

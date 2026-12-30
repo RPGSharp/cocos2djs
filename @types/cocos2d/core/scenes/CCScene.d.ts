@@ -9,6 +9,7 @@ declare namespace cc {
     interface Scene extends cc.Node {
         /** Constructor of cc.Scene */
         _className: any;
+        ctor(...args: any[]): any;
     }
     namespace Scene {
         /** creates a scene

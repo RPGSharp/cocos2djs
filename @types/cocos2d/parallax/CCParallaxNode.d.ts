@@ -21,6 +21,7 @@ declare namespace cc {
         setChild(value: cc.Node, ...args: any[]): any;
         /** initializes cc.PointObject */
         initWithCCPoint(ratio: cc.Point, offset?: cc.Point, ...args: any[]): boolean;
+        ctor(...args: any[]): any;
     }
     /** <p>cc.ParallaxNode: A node that simulates a parallax scroller<br /> */
     class ParallaxNode {
@@ -33,6 +34,8 @@ declare namespace cc {
         getParallaxArray(...args: any[]): any[];
         /** Set parallax array. */
         setParallaxArray(value: any[], ...args: any[]): any;
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Adds a child to the container with a z-order, a parallax ratio and a position offset */
         addChild(child?: any, z?: any, ratio?: any, offset?: any, ...args: any[]): any;
         /** Remove Child */

@@ -6,6 +6,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface $ {
+        className: any;
+        rotation: any;
         /** move the element */
         translates(x: number, y?: number, ...args: any[]): cc.$;
         /** rotate the element */

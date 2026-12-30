@@ -32,5 +32,6 @@ declare namespace cc {
         getId(...args: any[]): number;
         /** Sets information to touch */
         setTouchInfo(id: number, x?: number, y?: number, ...args: any[]): any;
+        ctor(...args: any[]): any;
     }
 }

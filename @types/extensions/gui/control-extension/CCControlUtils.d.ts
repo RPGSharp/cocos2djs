@@ -6,7 +6,12 @@ declare namespace cc {
     class RGBA {
         constructor(r: number, g?: number, b?: number, a?: number, ...args: any[]);
     }
-    interface RGBA {}
+    interface RGBA {
+        r: any;
+        g: any;
+        b: any;
+        a: any;
+    }
     function HSV(...args: any[]): any;
     namespace ControlUtils {
         function addSpriteToTargetWithPosAndAnchor(...args: any[]): any;

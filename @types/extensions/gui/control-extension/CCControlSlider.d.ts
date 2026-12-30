@@ -27,6 +27,31 @@ declare namespace cc {
         initWithSprites(backgroundSprite: cc.Sprite, progressSprite?: cc.Sprite, thumbSprite?: cc.Sprite, ...args: any[]): any;
         /** Returns the value for the given location. */
         valueForLocation(location: any, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        getValue(...args: any[]): any;
+        setValue(value: any, ...args: any[]): any;
+        getMinimumValue(...args: any[]): any;
+        setMinimumValue(minimumValue: any, ...args: any[]): any;
+        getMaximumValue(...args: any[]): any;
+        setMaximumValue(maximumValue: any, ...args: any[]): any;
+        isTouchInside(touch?: any, ...args: any[]): any;
+        locationFromTouch(touch: any, ...args: any[]): any;
+        getMinimumAllowedValue(...args: any[]): any;
+        setMinimumAllowedValue(val: any, ...args: any[]): any;
+        getMaximumAllowedValue(...args: any[]): any;
+        setMaximumAllowedValue(val: any, ...args: any[]): any;
+        getThumbSprite(...args: any[]): any;
+        getProgressSprite(...args: any[]): any;
+        getBackgroundSprite(...args: any[]): any;
+        setEnabled(enabled?: any, ...args: any[]): any;
+        sliderBegan(location: any, ...args: any[]): any;
+        sliderMoved(location: any, ...args: any[]): any;
+        sliderEnded(location: any, ...args: any[]): any;
+        getTouchLocationInControl(touch: any, ...args: any[]): any;
+        onTouchBegan(touch: any, event?: any, ...args: any[]): any;
+        onTouchMoved(touch: any, event?: any, ...args: any[]): any;
+        onTouchEnded(touch: any, event?: any, ...args: any[]): any;
+        needsLayout(...args: any[]): any;
     }
     const SLIDER_MARGIN_H: any;
     const SLIDER_MARGIN_V: any;

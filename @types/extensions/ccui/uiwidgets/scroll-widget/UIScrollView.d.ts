@@ -19,6 +19,8 @@ declare namespace ccui {
         inertiaScrollEnabled: boolean;
         /** Touch total time threshold */
         touchTotalTimeThreshold: number;
+        /** Allocates and initializes a UIScrollView. */
+        ctor(...args: any[]): any;
         /** Calls the parent class' onEnter and schedules update function. */
         onEnter(...args: any[]): any;
         /** When a widget is in a layout, you could call this method to get the next focused widget within a specified _direction.             <br/> */
@@ -186,6 +188,9 @@ declare namespace ccui {
         /** Add node for scrollView
          * @deprecated since v3.0, please use addChild instead. */
         addNode(node: cc.Node, zOrder?: number, tag?: number, ...args: any[]): any;
+        onExit(...args: any[]): any;
+        visit(parent?: any, ...args: any[]): any;
+        updateChildren(...args: any[]): any;
     }
     namespace ScrollView {
         /** allocates and initializes a UIScrollView.

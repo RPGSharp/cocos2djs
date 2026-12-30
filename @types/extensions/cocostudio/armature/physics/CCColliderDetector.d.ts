@@ -6,7 +6,10 @@ declare namespace ccs {
     class ColliderFilter {
         constructor(...args: any[]);
     }
-    interface ColliderFilter {}
+    interface ColliderFilter {
+        ctor(...args: any[]): any;
+        updateShape(shape: any, ...args: any[]): any;
+    }
     /** Base class for ccs.ColliderBody */
     class ColliderBody {
         constructor(...args: any[]);
@@ -32,6 +35,9 @@ declare namespace ccs {
         setContourData(contourData: ccs.ContourData, ...args: any[]): any;
         /** colliderFilter getter */
         getColliderFilter(...args: any[]): ccs.ColliderFilter;
+        ctor(...args: any[]): any;
+        setB2Fixture(fixture: any, ...args: any[]): any;
+        getB2Fixture(...args: any[]): any;
     }
     /** Base class for ccs.ColliderDetector */
     class ColliderDetector {
@@ -56,6 +62,14 @@ declare namespace ccs {
         setColliderFilter(filter: ccs.ColliderFilter, ...args: any[]): any;
         /** get colliderFilter */
         getColliderFilter(...args: any[]): ccs.ColliderFilter;
+        ctor(...args: any[]): any;
+        init(bone: any, ...args: any[]): any;
+        setActive(active: any, ...args: any[]): any;
+        getActive(...args: any[]): any;
+        getColliderBodyList(...args: any[]): any;
+        updateTransform(t: any, ...args: any[]): any;
+        setBody(body: any, ...args: any[]): any;
+        getBody(...args: any[]): any;
     }
     const PT_RATIO: any;
     namespace ColliderDetector {

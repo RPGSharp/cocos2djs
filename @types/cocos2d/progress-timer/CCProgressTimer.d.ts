@@ -19,6 +19,8 @@ declare namespace cc {
         sprite: cc.Sprite;
         /** Indicate whether the direction is reversed. */
         reverseDir: boolean;
+        /** constructor of cc.cc.ProgressTimer */
+        ctor(...args: any[]): any;
         /** Midpoint is used to modify the progress start position. */
         getMidpoint(...args: any[]): any;
         /** Midpoint setter */
@@ -54,6 +56,8 @@ declare namespace cc {
         setReverseDirection(reverse: boolean, ...args: any[]): any;
         /** Initializes a progress timer with the sprite as the shape the timer goes through */
         initWithSprite(sprite: cc.Sprite, ...args: any[]): boolean;
+        onEnter(...args: any[]): any;
+        cleanup(...args: any[]): any;
     }
     namespace ProgressTimer {
         /** create a progress timer object with image file name that renders the inner sprite according to the percentage

@@ -2,6 +2,23 @@
 // Derived from the Cocos2d-JS API documentation and JSDoc in the engine source.
 
 declare namespace cc {
+    /** Light weight timer used by cc.Scheduler. */
+    class Timer {
+        constructor(...args: any[]);
+    }
+    interface Timer extends cc.Class {
+        /** Constructor of cc.Timer. */
+        ctor(...args: any[]): any;
+        getInterval(...args: any[]): number;
+        setInterval(interval: number, ...args: any[]): any;
+        /** triggers the timer */
+        update(dt: number, ...args: any[]): any;
+        initWithCallback(scheduler: any, callback?: any, target?: any, seconds?: any, repeat?: any, delay?: any, key?: any, ...args: any[]): any;
+        getCallback(...args: any[]): any;
+        getKey(...args: any[]): any;
+        trigger(...args: any[]): any;
+        cancel(...args: any[]): any;
+    }
     /** <p> */
     class Scheduler {
         constructor(...args: any[]);
@@ -46,6 +63,15 @@ declare namespace cc {
         /** <p>
          * @deprecated since v3.4 please use .unscheduleAllWithMinPriority */
         unscheduleAllCallbacksWithMinPriority(minPriority: number, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        schedule(callback: any, target?: any, interval?: any, repeat?: any, delay?: any, paused?: any, key?: any, ...args: any[]): any;
+        scheduleUpdate(target: any, priority?: any, paused?: any, ...args: any[]): any;
+        unschedule(key: any, target?: any, ...args: any[]): any;
+        unscheduleUpdate(target: any, ...args: any[]): any;
+        unscheduleAllForTarget(target: any, ...args: any[]): any;
+        unscheduleAll(...args: any[]): any;
+        unscheduleAllWithMinPriority(minPriority: any, ...args: any[]): any;
+        isScheduled(callback: any, target?: any, ...args: any[]): any;
     }
     namespace Scheduler {
         /** Priority level reserved for system services. */

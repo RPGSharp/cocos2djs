@@ -23,6 +23,8 @@ declare namespace ccs {
         body: any;
         /** <@writeonly> The collider filter of the armature */
         colliderFilter: ccs.ColliderFilter;
+        /** Create a armature node. */
+        ctor(...args: any[]): any;
         /** Initializes a CCArmature with the specified name and CCBone */
         init(name?: string, parentBone?: ccs.Bone, ...args: any[]): boolean;
         /** create a bone with name */
@@ -75,6 +77,14 @@ declare namespace ccs {
         getVersion(...args: any[]): number;
         /** version setter */
         setVersion(version: number, ...args: any[]): any;
+        visit(parent: any, ...args: any[]): any;
+        addChild(child: any, localZOrder?: any, tag?: any, ...args: any[]): any;
+        getOffsetPoints(...args: any[]): any;
+        setBody(body: any, ...args: any[]): any;
+        getShapeList(...args: any[]): any;
+        getBody(...args: any[]): any;
+        getBatchNode(...args: any[]): any;
+        setBatchNode(batchNode: any, ...args: any[]): any;
     }
     namespace Armature {
         /** Allocates an armature, and use the ArmatureData named name in ArmatureDataManager to initializes the armature.

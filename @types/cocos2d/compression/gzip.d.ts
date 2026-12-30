@@ -3,6 +3,27 @@
 
 declare namespace cc {
     namespace Codec {
+        class GZip {
+            constructor(...args: any[]);
+        }
+        interface GZip {
+            /** gunzip */
+            gunzip(...args: any[]): any[];
+            readByte(...args: any[]): any;
+            byteAlign(...args: any[]): any;
+            readBit(...args: any[]): any;
+            readBits(a: any, ...args: any[]): any;
+            flushBuffer(...args: any[]): any;
+            addBuffer(a: any, ...args: any[]): any;
+            IsPat(...args: any[]): any;
+            Rec(...args: any[]): any;
+            CreateTree(currentTree: any, numval?: any, lengths?: any, show?: any, ...args: any[]): any;
+            DecodeValue(currentTree: any, ...args: any[]): any;
+            DeflateLoop(...args: any[]): any;
+            unzipFile(name: any, ...args: any[]): any;
+            nextFile(...args: any[]): any;
+            skipdir(...args: any[]): any;
+        }
         /** See cc.Codec.GZip.gunzip. */
         function GZip(data: any[] | string, ...args: any[]): any;
         namespace GZip {

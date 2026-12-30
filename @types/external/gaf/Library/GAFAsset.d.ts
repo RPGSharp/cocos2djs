@@ -25,6 +25,10 @@ declare namespace gaf {
         setSceneHeight(height: number, ...args: any[]): any;
         setSceneColor(color4B: any, ...args: any[]): any;
         getHeader(...args: any[]): any;
+        isAssetVersionPlayable(...args: any[]): any;
+        getGAFFileName(...args: any[]): any;
+        ctor(...args: any[]): any;
+        isLoaded(...args: any[]): any;
     }
     namespace Asset {
         function create(gafFilePath: string, delegate?: Function, ...args: any[]): gaf.Asset;

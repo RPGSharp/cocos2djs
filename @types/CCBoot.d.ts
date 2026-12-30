@@ -79,6 +79,8 @@ declare namespace cc {
         release(url: any, ...args: any[]): any;
         /** Resource cache of all resources. */
         releaseAll(...args: any[]): any;
+        isLoading(url: any, ...args: any[]): any;
+        loadCsb(url: any, cb?: any, ...args: any[]): any;
     }
     class sys {
         constructor(...args: any[]);
@@ -257,6 +259,8 @@ declare namespace cc {
     const container: HTMLDivElement;
     /** Singleton instance of cc.Loader. */
     const loader: cc.Loader;
+    /** cc.view is the shared view object. */
+    const view: cc.EGLView;
     const director: cc.Director;
     /** cc.winSize is the alias object for the size of the current game window. */
     const winSize: cc.Size;

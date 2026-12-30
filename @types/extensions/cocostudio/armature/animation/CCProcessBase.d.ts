@@ -27,6 +27,8 @@ declare namespace ccs {
         processScale: number;
         /** <@readonly> Indicate whether the process is playing */
         playing: boolean;
+        /** Constructor of ccs.ProcessBase */
+        ctor(...args: any[]): any;
         /** Pauses the Process */
         pause(...args: any[]): any;
         /** Resumes the Process */

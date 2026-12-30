@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ProtectedNode extends cc.Node {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** <p> */
         addProtectedChild(child: cc.Node, localZOrder?: number, tag?: number, ...args: any[]): any;
         /** Gets a child from the container with its tag */
@@ -23,6 +25,7 @@ declare namespace cc {
         reorderProtectedChild(child: cc.Node, localZOrder?: number, ...args: any[]): any;
         /** <p> */
         sortAllProtectedChildren(...args: any[]): any;
+        visit(parent?: any, ...args: any[]): any;
     }
     namespace ProtectedNode {
         /** create a cc.ProtectedNode object;

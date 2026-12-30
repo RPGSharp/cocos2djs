@@ -25,6 +25,8 @@ declare namespace cc {
         tileWidth: number;
         /** Height of a tile */
         tileHeight: number;
+        /** Creates a cc.TMXLayer with an tile set info, a layer info and a map info   <br/> */
+        ctor(...args: any[]): any;
         /** Initializes a cc.TMXLayer with a tileset info, a layer info and a map info */
         initWithTilesetInfo(tilesetInfo: cc.TMXTilesetInfo, layerInfo?: cc.TMXLayerInfo, mapInfo?: cc.TMXMapInfo, ...args: any[]): boolean;
         /** Gets layer size. */
@@ -71,6 +73,8 @@ declare namespace cc {
         removeTileAt(pos: cc.Point | number, y?: number, ...args: any[]): any;
         /** Returns the position in pixels of a given tile coordinate */
         getPositionAt(pos: cc.Point | number, y?: number, ...args: any[]): cc.Point;
+        addChild(child: any, localZOrder?: any, tag?: any, ...args: any[]): any;
+        removeChild(child?: any, cleanup?: any, ...args: any[]): any;
     }
     namespace TMXLayer {
         /** Creates a cc.TMXLayer with an tile set info, a layer info and a map info

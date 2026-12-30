@@ -43,6 +43,16 @@ declare namespace cc {
         _removeTargetWithActionForControlEvent(target: any, action?: Function, controlEvent?: number, ...args: any[]): any;
         /** Updates the control layout using its current internal state. */
         needsLayout(...args: any[]): any;
+        isOpacityModifyRGB(...args: any[]): any;
+        setOpacityModifyRGB(opacityModifyRGB?: any, ...args: any[]): any;
+        getState(...args: any[]): any;
+        isEnabled(...args: any[]): any;
+        isSelected(...args: any[]): any;
+        isHighlighted(...args: any[]): any;
+        hasVisibleParents(...args: any[]): any;
+        ctor(...args: any[]): any;
+        init(...args: any[]): any;
+        onEnter(...args: any[]): any;
     }
     /** Number of kinds of control event. */
     const CONTROL_EVENT_TOTAL_NUMBER: any;

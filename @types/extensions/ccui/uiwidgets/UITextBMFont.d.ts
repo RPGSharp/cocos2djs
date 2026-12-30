@@ -15,6 +15,8 @@ declare namespace ccui {
     }
     interface TextBMFont {
         "string": string;
+        /** Allocates and initializes a TextBMFont.                <br/> */
+        ctor(...args: any[]): any;
         /** Initializes a bitmap font atlas with an initial string and the FNT file */
         setFntFile(fileName: string, ...args: any[]): any;
         /** Sets string value for TextBMFont

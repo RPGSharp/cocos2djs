@@ -27,6 +27,7 @@ declare namespace cc {
             constructor(mat4?: cc.math.Matrix4, ...args: any[]);
         }
         interface Matrix4 {
+            mat: any;
             /** Fills a cc.math.Matrix4 structure with the values from a 16 element array of floats */
             fill(scalarArr: any[], ...args: any[]): any;
             /** Sets matrix to identity value. */

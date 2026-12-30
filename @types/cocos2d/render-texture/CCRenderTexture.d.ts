@@ -19,6 +19,8 @@ declare namespace cc {
         clearStencilVal: number;
         /** Clear color value, valid only when "autoDraw" is true. */
         clearColorVal: cc.Color;
+        /** creates a RenderTexture object with width and height in Points and a pixel format, only RGB and RGBA formats are valid */
+        ctor(...args: any[]): any;
         /** Clear RenderTexture. */
         cleanup(...args: any[]): any;
         /** Gets the sprite */
@@ -63,6 +65,7 @@ declare namespace cc {
         isAutoDraw(...args: any[]): boolean;
         /** When enabled, it will render its children into the texture automatically. Disabled by default for compatibility reasons. <br/> */
         setAutoDraw(autoDraw: any, ...args: any[]): boolean;
+        visit(parent?: any, ...args: any[]): any;
     }
     function NextPOT(x: number, ...args: any[]): number;
     /** enum for jpg */

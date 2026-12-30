@@ -59,6 +59,9 @@ declare namespace ccs {
         addDataFromXML(xml: any, dataInfo?: any, ...args: any[]): any;
         /** Adds json armature data to armature data manager. */
         addDataFromJson(filePath: string, dataInfo?: any, ...args: any[]): any;
+        setPositionReadScale(scale: any, ...args: any[]): any;
+        getPositionReadScale(...args: any[]): any;
+        clear(...args: any[]): any;
     }
     function DataInfo(...args: any[]): any;
     const CONST_VERSION: any;

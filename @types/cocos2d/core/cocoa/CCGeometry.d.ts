@@ -14,12 +14,20 @@ declare namespace cc {
     class Size {
         constructor(width: number, height?: number, ...args: any[]);
     }
-    interface Size {}
+    interface Size {
+        width: number;
+        height: number;
+    }
     /** cc.Rect is the class for rect object, please do not use its constructor to create rects, use cc.rect() alias function instead. */
     class Rect {
         constructor(x: number, y?: number, width?: number, height?: number, ...args: any[]);
     }
-    interface Rect {}
+    interface Rect {
+        x: number;
+        y: number;
+        width: number;
+        height: number;
+    }
     /** Helper function that creates a cc.Point. */
     function p(x: number | cc.Point, y?: number, ...args: any[]): cc.Point;
     /** Check whether a point's value equals to another */

@@ -5,7 +5,14 @@ declare namespace cc {
     class BuilderValue {
         constructor(...args: any[]);
     }
-    interface BuilderValue extends cc.Class {}
+    interface BuilderValue extends cc.Class {
+        getIntValue(...args: any[]): any;
+        getFloatValue(...args: any[]): any;
+        getBoolValue(...args: any[]): any;
+        getByteValue(...args: any[]): any;
+        getPointer(...args: any[]): any;
+        getValue(...args: any[]): any;
+    }
     /** ************************************************************************* */
     const INT_VALUE: any;
     const FLOAT_VALUE: any;

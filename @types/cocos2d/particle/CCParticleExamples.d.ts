@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleFire extends cc.ParticleSystem {
+        /** <p>The cc.ParticleFire's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a fire particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -15,6 +17,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleFireworks extends cc.ParticleSystem {
+        /** <p>The cc.ParticleFireworks's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a fireworks particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -23,6 +27,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleSun extends cc.ParticleSystem {
+        /** <p>The cc.ParticleSun's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a sun particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -31,6 +37,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleGalaxy extends cc.ParticleSystem {
+        /** <p>The cc.ParticleGalaxy's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a galaxy particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -39,6 +47,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleFlower extends cc.ParticleSystem {
+        /** <p>The cc.ParticleFlower's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a flower particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -47,6 +57,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleMeteor extends cc.ParticleSystem {
+        /** <p>The cc.ParticleMeteor's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a meteor particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -55,6 +67,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleSpiral extends cc.ParticleSystem {
+        /** <p>The cc.ParticleSpiral's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a spiral particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -63,6 +77,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleExplosion extends cc.ParticleSystem {
+        /** <p>The cc.ParticleExplosion's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize an explosion particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -71,6 +87,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleSmoke extends cc.ParticleSystem {
+        /** <p>The cc.ParticleSmoke's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a smoke particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -79,6 +97,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleSnow extends cc.ParticleSystem {
+        /** <p>The cc.ParticleSnow's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a snow particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }
@@ -87,6 +107,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface ParticleRain extends cc.ParticleSystem {
+        /** <p>The cc.ParticleRain's constructor. <br/> */
+        ctor(...args: any[]): any;
         /** initialize a rain particle system with number Of Particles */
         initWithTotalParticles(numberOfParticles: number, ...args: any[]): boolean;
     }

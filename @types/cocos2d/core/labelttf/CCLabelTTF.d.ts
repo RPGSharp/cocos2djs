@@ -95,6 +95,12 @@ declare namespace cc {
         getContentSize(...args: any[]): cc.Size;
         /** set Target to draw on */
         setDrawMode(onCacheMode: any, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        init(...args: any[]): any;
+        description(...args: any[]): any;
+        getLineHeight(...args: any[]): any;
+        setLineHeight(lineHeight: any, ...args: any[]): any;
+        setTextureRect(rect?: any, rotated?: any, untrimmedSize?: any, ...args: any[]): any;
     }
     namespace LabelTTF {
         /** creates a cc.LabelTTF from a font name, alignment, dimension and font size

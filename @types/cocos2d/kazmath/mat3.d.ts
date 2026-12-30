@@ -8,6 +8,7 @@ declare namespace cc {
             constructor(mat3?: cc.math.Matrix3, ...args: any[]);
         }
         interface Matrix3 {
+            mat: any;
             /** Copy matrix. */
             fill(mat3: cc.math.Matrix3, ...args: any[]): cc.math.Matrix3;
             /** Sets pOut to an identity matrix returns pOut */

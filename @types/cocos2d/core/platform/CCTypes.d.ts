@@ -11,7 +11,12 @@ declare namespace cc {
     class Acceleration {
         constructor(x: number, y?: number, z?: number, timestamp?: number, ...args: any[]);
     }
-    interface Acceleration {}
+    interface Acceleration {
+        x: any;
+        y: any;
+        z: any;
+        timestamp: any;
+    }
     class Vertex2F {
         constructor(x: number, y?: number, arrayBuffer?: any[], offset?: number, ...args: any[]);
     }
@@ -32,7 +37,12 @@ declare namespace cc {
     class Quad3 {
         constructor(bl: cc.Vertex3F, br?: cc.Vertex3F, tl?: cc.Vertex3F, tr?: cc.Vertex3F, ...args: any[]);
     }
-    interface Quad3 {}
+    interface Quad3 {
+        bl: any;
+        br: any;
+        tl: any;
+        tr: any;
+    }
     class V3F_C4B_T2F {
         constructor(vertices: cc.Vertex3F, colors?: cc.Color, texCoords?: cc.Tex2F, arrayBuffer?: any[], offset?: number, ...args: any[]);
     }
@@ -53,16 +63,32 @@ declare namespace cc {
     class BlendFunc {
         constructor(src1: number, dst1?: number, ...args: any[]);
     }
-    interface BlendFunc {}
+    interface BlendFunc {
+        src: any;
+        dst: any;
+    }
     /** Common usage: */
     class FontDefinition {
         constructor(properties: any, ...args: any[]);
     }
-    interface FontDefinition {}
+    interface FontDefinition {
+        /** Web ONLY */
+        _getCanvasFontStr(...args: any[]): any;
+    }
     class _Dictionary {
         constructor(...args: any[]);
     }
-    interface _Dictionary extends cc.Class {}
+    interface _Dictionary extends cc.Class {
+        ctor(...args: any[]): any;
+        setObject(value: any, key?: any, ...args: any[]): any;
+        objectForKey(key: any, ...args: any[]): any;
+        valueForKey(key: any, ...args: any[]): any;
+        removeObjectForKey(key: any, ...args: any[]): any;
+        removeObjectsForKeys(keys: any, ...args: any[]): any;
+        allKeys(...args: any[]): any;
+        removeAllObjects(...args: any[]): any;
+        count(...args: any[]): any;
+    }
     /** Generate a color object based on multiple forms of parameters */
     function color(r: number | string | cc.Color, g?: number, b?: number, a?: number, ...args: any[]): cc.Color;
     /** returns true if both ccColor3B are equal. Otherwise it returns false. */

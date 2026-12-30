@@ -6,7 +6,19 @@ declare namespace cc {
     class Audio {
         constructor(...args: any[]);
     }
-    interface Audio {}
+    interface Audio {
+        ctor(...args: any[]): any;
+        setBuffer(buffer: any, ...args: any[]): any;
+        setElement(element: any, ...args: any[]): any;
+        play(offset: any, loop?: any, ...args: any[]): any;
+        getPlaying(...args: any[]): any;
+        stop(...args: any[]): any;
+        pause(...args: any[]): any;
+        resume(...args: any[]): any;
+        setVolume(volume: any, ...args: any[]): any;
+        getVolume(...args: any[]): any;
+        cloneNode(...args: any[]): any;
+    }
     const audioEngine: any;
     namespace Audio {
         function touchStart(...args: any[]): any;

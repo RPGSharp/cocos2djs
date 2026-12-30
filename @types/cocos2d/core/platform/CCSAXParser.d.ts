@@ -6,18 +6,25 @@ declare namespace cc {
     class SAXParser {
         constructor(...args: any[]);
     }
-    interface SAXParser extends cc.Class {}
+    interface SAXParser extends cc.Class {
+        ctor(...args: any[]): any;
+        parse(xmlTxt: any, ...args: any[]): any;
+    }
     class saxParser {
         constructor(...args: any[]);
     }
     interface saxParser {
+        /** Constructor of cc.SAXParser */
+        ctor(...args: any[]): any;
         parse(xmlTxt: string, ...args: any[]): Document;
     }
     /** cc.plistParser is a singleton object for parsing plist files */
     class PlistParser {
         constructor(...args: any[]);
     }
-    interface PlistParser extends cc.SAXParser {}
+    interface PlistParser extends cc.SAXParser {
+        parse(xmlTxt: any, ...args: any[]): any;
+    }
     class plistParser {
         constructor(...args: any[]);
     }

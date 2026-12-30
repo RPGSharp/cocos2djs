@@ -23,6 +23,7 @@ declare namespace cc {
         delegate: cc.ScrollViewDelegate;
         /** Indicate whether the scroll view clips its children */
         clippingToBounds: boolean;
+        ctor(...args: any[]): any;
         /** initialized whether success or fail */
         initWithViewSize(size: cc.Size, container?: cc.Node, ...args: any[]): boolean;
         /** Sets a new content offset. It ignores max/min offset. It just sets what's given. (just like UIKit's UIScrollView) */
@@ -61,11 +62,39 @@ declare namespace cc {
         _stoppedAnimatedScroll(node: any, ...args: any[]): any;
         /** Zoom handling */
         _handleZoom(...args: any[]): any;
+        init(...args: any[]): any;
+        visit(parent: any, ...args: any[]): any;
+        getContentOffset(...args: any[]): any;
+        getZoomScale(...args: any[]): any;
+        isDragging(...args: any[]): any;
+        isTouchMoved(...args: any[]): any;
+        isBounceable(...args: any[]): any;
+        setBounceable(bounceable: any, ...args: any[]): any;
+        setViewSize(size: any, ...args: any[]): any;
+        getContainer(...args: any[]): any;
+        setContainer(container: any, ...args: any[]): any;
+        setDirection(direction: any, ...args: any[]): any;
+        getDelegate(...args: any[]): any;
+        setDelegate(delegate: any, ...args: any[]): any;
+        onTouchBegan(touch: any, event?: any, ...args: any[]): any;
+        onTouchMoved(touch: any, event?: any, ...args: any[]): any;
+        onTouchEnded(touch: any, event?: any, ...args: any[]): any;
+        onTouchCancelled(touch: any, event?: any, ...args: any[]): any;
+        setContentSize(size?: any, height?: any, ...args: any[]): any;
+        getContentSize(...args: any[]): any;
+        updateInset(...args: any[]): any;
+        setClippingToBounds(clippingToBounds: any, ...args: any[]): any;
+        addChild(child: any, zOrder?: any, tag?: any, ...args: any[]): any;
+        isTouchEnabled(...args: any[]): any;
+        setTouchEnabled(e: any, ...args: any[]): any;
     }
     class ScrollViewDelegate {
         constructor(...args: any[]);
     }
-    interface ScrollViewDelegate extends cc.Class {}
+    interface ScrollViewDelegate extends cc.Class {
+        scrollViewDidScroll(view: any, ...args: any[]): any;
+        scrollViewDidZoom(view: any, ...args: any[]): any;
+    }
     function convertDistanceFromPointToInch(...args: any[]): any;
     const SCROLLVIEW_DIRECTION_NONE: any;
     const SCROLLVIEW_DIRECTION_HORIZONTAL: any;

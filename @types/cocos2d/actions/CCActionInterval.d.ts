@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(d: number, ...args: any[]);
     }
     interface ActionInterval extends cc.FiniteTimeAction {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** How many seconds had elapsed since the actions started to run. */
         getElapsed(...args: any[]): number;
         /** Initializes the action. */
@@ -43,6 +45,8 @@ declare namespace cc {
         constructor(tempArray: any[] | cc.FiniteTimeAction, ...args: any[]);
     }
     interface Sequence extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Initializes the action <br/> */
         initWithTwoActions(actionOne: cc.FiniteTimeAction, actionTwo?: cc.FiniteTimeAction, ...args: any[]): boolean;
         /** returns a new clone of the action */
@@ -61,6 +65,8 @@ declare namespace cc {
         constructor(action: cc.FiniteTimeAction, times?: number, ...args: any[]);
     }
     interface Repeat extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         initWithAction(action: cc.FiniteTimeAction, times?: number, ...args: any[]): boolean;
         /** returns a new clone of the action */
         clone(...args: any[]): any;
@@ -84,6 +90,8 @@ declare namespace cc {
         constructor(action: cc.FiniteTimeAction, ...args: any[]);
     }
     interface RepeatForever extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         initWithAction(action: cc.ActionInterval, ...args: any[]): boolean;
         /** returns a new clone of the action */
         clone(...args: any[]): any;
@@ -105,6 +113,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface Spawn extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** initializes the Spawn action with the 2 actions to spawn */
         initWithTwoActions(action1: cc.FiniteTimeAction, action2?: cc.FiniteTimeAction, ...args: any[]): boolean;
         /** returns a new clone of the action */
@@ -123,6 +133,8 @@ declare namespace cc {
         constructor(duration: number, deltaAngleX?: number, deltaAngleY?: number, ...args: any[]);
     }
     interface RotateTo extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, deltaAngleX?: any, deltaAngleY?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -139,6 +151,8 @@ declare namespace cc {
         constructor(duration: number, deltaAngleX?: number, deltaAngleY?: number, ...args: any[]);
     }
     interface RotateBy extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, deltaAngleX?: any, deltaAngleY?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -155,6 +169,8 @@ declare namespace cc {
         constructor(duration: number, deltaPos?: cc.Point | number, deltaY?: number, ...args: any[]);
     }
     interface MoveBy extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, position?: any, y?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -171,6 +187,8 @@ declare namespace cc {
         constructor(duration: number, position?: cc.Point | number, y?: number, ...args: any[]);
     }
     interface MoveTo extends cc.MoveBy {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, position?: any, y?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -183,6 +201,8 @@ declare namespace cc {
         constructor(t: number, sx?: number, sy?: number, ...args: any[]);
     }
     interface SkewTo extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(t?: any, sx?: any, sy?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -197,6 +217,8 @@ declare namespace cc {
         constructor(t: number, sx?: number, sy?: number, ...args: any[]);
     }
     interface SkewBy extends cc.SkewTo {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(t?: any, deltaSkewX?: any, deltaSkewY?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -211,6 +233,8 @@ declare namespace cc {
         constructor(duration: number, position?: cc.Point | number, y?: number, height?: number, jumps?: number, ...args: any[]);
     }
     interface JumpBy extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, position?: any, y?: any, height?: any, jumps?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -227,6 +251,8 @@ declare namespace cc {
         constructor(duration: number, position?: cc.Point | number, y?: number, height?: number, jumps?: number, ...args: any[]);
     }
     interface JumpTo extends cc.JumpBy {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, position?: any, y?: any, height?: any, jumps?: any, ...args: any[]): any;
         /** Start the action with target. */
@@ -239,6 +265,8 @@ declare namespace cc {
         constructor(t: number, c?: any[], ...args: any[]);
     }
     interface BezierBy extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(t?: any, c?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -255,6 +283,8 @@ declare namespace cc {
         constructor(t: number, c?: any[], ...args: any[]);
     }
     interface BezierTo extends cc.BezierBy {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(t?: any, c?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -267,6 +297,8 @@ declare namespace cc {
         constructor(duration: number, sx?: number, sy?: number, ...args: any[]);
     }
     interface ScaleTo extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, sx?: any, sy?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -293,6 +325,8 @@ declare namespace cc {
         constructor(duration: number, blinks?: number, ...args: any[]);
     }
     interface Blink extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, blinks?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -311,6 +345,8 @@ declare namespace cc {
         constructor(duration: number, opacity?: number, ...args: any[]);
     }
     interface FadeTo extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, opacity?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -325,6 +361,8 @@ declare namespace cc {
         constructor(duration: number, ...args: any[]);
     }
     interface FadeIn extends cc.FadeTo {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Returns a reversed action. */
         reverse(...args: any[]): any;
         /** returns a new clone of the action */
@@ -337,6 +375,8 @@ declare namespace cc {
         constructor(duration: number, ...args: any[]);
     }
     interface FadeOut extends cc.FadeTo {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Returns a reversed action. */
         reverse(...args: any[]): any;
         /** returns a new clone of the action */
@@ -347,6 +387,8 @@ declare namespace cc {
         constructor(duration: number, red?: number, green?: number, blue?: number, ...args: any[]);
     }
     interface TintTo extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, red?: any, green?: any, blue?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -361,6 +403,8 @@ declare namespace cc {
         constructor(duration: number, deltaRed?: number, deltaGreen?: number, deltaBlue?: number, ...args: any[]);
     }
     interface TintBy extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         /** Initializes the action. */
         initWithDuration(duration?: any, deltaRed?: any, deltaGreen?: any, deltaBlue?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -389,6 +433,8 @@ declare namespace cc {
         constructor(action: cc.FiniteTimeAction, ...args: any[]);
     }
     interface ReverseTime extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. */
+        ctor(...args: any[]): any;
         initWithAction(action: cc.FiniteTimeAction, ...args: any[]): boolean;
         /** returns a new clone of the action */
         clone(...args: any[]): any;
@@ -406,6 +452,8 @@ declare namespace cc {
         constructor(animation: cc.Animation, ...args: any[]);
     }
     interface Animate extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         getAnimation(...args: any[]): cc.Animation;
         setAnimation(animation: cc.Animation, ...args: any[]): any;
         /** Gets the index of sprite frame currently displayed. */
@@ -427,6 +475,8 @@ declare namespace cc {
         constructor(target: cc.Node, action?: cc.FiniteTimeAction, ...args: any[]);
     }
     interface TargetedAction extends cc.ActionInterval {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Init an action with the specified action and forced target */
         initWithTarget(target: cc.Node, action?: cc.FiniteTimeAction, ...args: any[]): boolean;
         /** returns a new clone of the action */

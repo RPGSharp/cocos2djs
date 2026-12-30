@@ -36,6 +36,13 @@ declare namespace ccui {
         removeEventListener(event: any, ...args: any[]): any;
         /** Trigger playing events */
         onPlayEvent(...args: any[]): any;
+        ctor(...args: any[]): any;
+        visit(...args: any[]): any;
+        isKeepAspectRatioEnabled(...args: any[]): any;
+        setContentSize(w?: any, h?: any, ...args: any[]): any;
+        cleanup(...args: any[]): any;
+        onEnter(...args: any[]): any;
+        onExit(...args: any[]): any;
     }
     namespace VideoPlayer {
         function RenderCmd(...args: any[]): any;

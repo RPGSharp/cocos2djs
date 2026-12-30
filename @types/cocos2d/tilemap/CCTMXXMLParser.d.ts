@@ -13,6 +13,7 @@ declare namespace cc {
         getProperties(...args: any[]): any[];
         /** Set the Properties. */
         setProperties(value: any, ...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     /** <p>cc.TMXTilesetInfo contains the information about the tilesets like: <br /> */
     class TMXTilesetInfo {
@@ -33,6 +34,7 @@ declare namespace cc {
         imageSize: cc.Size | null;
         /** Return rect */
         rectForGID(gid: number, result?: any, ...args: any[]): cc.Rect;
+        ctor(...args: any[]): any;
     }
     /** <p>cc.TMXMapInfo contains the information about the map like: <br/> */
     class TMXMapInfo {
@@ -63,6 +65,8 @@ declare namespace cc {
         tileWidth: number;
         /** Height of a tile */
         tileHeight: number;
+        /** Creates a TMX Format with a tmx file or content string                           <br/> */
+        ctor(...args: any[]): any;
         /** Gets Map orientation. */
         getOrientation(...args: any[]): number;
         /** Set the Map orientation. */

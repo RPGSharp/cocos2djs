@@ -7,6 +7,8 @@ declare namespace ccs {
         constructor(...args: any[]);
     }
     interface ActionObject {
+        /** Construction of ccs.ActionObject. */
+        ctor(...args: any[]): any;
         /** Sets name to ccs.ActionObject */
         setName(name: any, ...args: any[]): any;
         /** Returns name fo ccs.ActionObject */

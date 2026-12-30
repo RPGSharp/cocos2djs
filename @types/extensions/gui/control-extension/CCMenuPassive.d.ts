@@ -30,6 +30,11 @@ declare namespace cc {
         alignItemsInColumns(columns: any, ...args: any[]): any;
         /** align items in columns of rows */
         alignItemsInRows(rows: any, ...args: any[]): any;
+        ctor(...args: any[]): any;
+        setColor(color?: any, ...args: any[]): any;
+        setOpacity(opacity?: any, ...args: any[]): any;
+        setOpacityModifyRGB(bValue?: any, ...args: any[]): any;
+        isOpacityModifyRGB(...args: any[]): any;
     }
     namespace MenuPassive {
         /** creates an empty CCMenu */

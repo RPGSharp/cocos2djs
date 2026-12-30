@@ -7,6 +7,8 @@ declare namespace ccui {
         constructor(...args: any[]);
     }
     interface ListView extends ccui.ScrollView {
+        /** allocates and initializes a UIListView. */
+        ctor(...args: any[]): any;
         /** Sets a item model for ListView. A model will be cloned for adding default item. */
         setItemModel(model: ccui.Widget, ...args: any[]): any;
         /** Push back a default item(create by a cloned model) into ListView. */
@@ -90,6 +92,18 @@ declare namespace ccui {
         getCurSelectedIndex(...args: any[]): any;
         /** Returns the "class name" of ccui.ListView. */
         getDescription(...args: any[]): any;
+        jumpToBottom(...args: any[]): any;
+        jumpToTop(...args: any[]): any;
+        jumpToLeft(...args: any[]): any;
+        jumpToRight(...args: any[]): any;
+        jumpToTopLeft(...args: any[]): any;
+        jumpToTopRight(...args: any[]): any;
+        jumpToBottomLeft(...args: any[]): any;
+        jumpToBottomRight(...args: any[]): any;
+        jumpToPercentVertical(percent?: any, ...args: any[]): any;
+        jumpToPercentHorizontal(percent?: any, ...args: any[]): any;
+        jumpToPercentBothDirection(percent?: any, ...args: any[]): any;
+        requestDoLayout(...args: any[]): any;
     }
     namespace ListView {
         /** allocates and initializes a UIListView.

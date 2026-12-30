@@ -109,6 +109,7 @@ declare namespace cc {
         setBatchNode(spriteBatchNode: cc.SpriteBatchNode | null, ...args: any[]): any;
         /** Sets the texture of sprite */
         setTexture(texture: cc.Texture2D | string, ...args: any[]): any;
+        ctor(...args: any[]): any;
     }
     namespace Sprite {
         /** Create a sprite with image path or frame name or texture or spriteFrame.

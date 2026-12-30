@@ -7,6 +7,8 @@ declare namespace cc {
         constructor(...args: any[]);
     }
     interface EventListener extends cc.Class {
+        /** Initializes event with type and callback function */
+        ctor(...args: any[]): any;
         /** Checks whether the listener is available. */
         checkAvailable(...args: any[]): any;
         /** Clones the listener, its subclasses have to override this method. */
@@ -19,23 +21,45 @@ declare namespace cc {
     class _EventListenerCustom {
         constructor(...args: any[]);
     }
-    interface _EventListenerCustom extends cc.EventListener {}
+    interface _EventListenerCustom extends cc.EventListener {
+        ctor(...args: any[]): any;
+        checkAvailable(...args: any[]): any;
+        clone(...args: any[]): any;
+    }
     class _EventListenerMouse {
         constructor(...args: any[]);
     }
-    interface _EventListenerMouse extends cc.EventListener {}
+    interface _EventListenerMouse extends cc.EventListener {
+        ctor(...args: any[]): any;
+        clone(...args: any[]): any;
+        checkAvailable(...args: any[]): any;
+    }
     class _EventListenerTouchOneByOne {
         constructor(...args: any[]);
     }
-    interface _EventListenerTouchOneByOne extends cc.EventListener {}
+    interface _EventListenerTouchOneByOne extends cc.EventListener {
+        ctor(...args: any[]): any;
+        setSwallowTouches(needSwallow: any, ...args: any[]): any;
+        isSwallowTouches(...args: any[]): any;
+        clone(...args: any[]): any;
+        checkAvailable(...args: any[]): any;
+    }
     class _EventListenerTouchAllAtOnce {
         constructor(...args: any[]);
     }
-    interface _EventListenerTouchAllAtOnce extends cc.EventListener {}
+    interface _EventListenerTouchAllAtOnce extends cc.EventListener {
+        ctor(...args: any[]): any;
+        clone(...args: any[]): any;
+        checkAvailable(...args: any[]): any;
+    }
     class _EventListenerFocus {
         constructor(...args: any[]);
     }
-    interface _EventListenerFocus extends cc.EventListener {}
+    interface _EventListenerFocus extends cc.EventListener {
+        clone(...args: any[]): any;
+        checkAvailable(...args: any[]): any;
+        ctor(...args: any[]): any;
+    }
     namespace EventListener {
         /** Create a EventListener object by json object */
         function create(argObj: any, ...args: any[]): cc.EventListener;

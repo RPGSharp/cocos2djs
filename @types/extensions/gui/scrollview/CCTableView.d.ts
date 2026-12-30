@@ -13,6 +13,9 @@ declare namespace cc {
         getIdx(...args: any[]): any;
         /** Cleans up any resources linked to this cell and resets <code>idx</code> property. */
         reset(...args: any[]): any;
+        setIdx(idx: any, ...args: any[]): any;
+        setObjectID(idx: any, ...args: any[]): any;
+        getObjectID(...args: any[]): any;
     }
     /** Sole purpose of this delegate is to single touch event in this version. */
     class TableViewDelegate {
@@ -54,6 +57,8 @@ declare namespace cc {
         /** The index to determine how cell is ordered and filled in the view */
         verticalFillOrder: number;
         objectId: any;
+        /** The */
+        ctor(...args: any[]): any;
         /** data source */
         getDataSource(...args: any[]): any;
         /** delegate */
@@ -72,6 +77,16 @@ declare namespace cc {
         dequeueCell(...args: any[]): cc.TableViewCell;
         /** Returns an existing cell at a given index. Returns nil if a cell is nonexistent at the moment of query. */
         cellAtIndex(idx: any, ...args: any[]): cc.TableViewCell;
+        setDataSource(source: any, ...args: any[]): any;
+        setDelegate(delegate: any, ...args: any[]): any;
+        getVerticalFillOrder(...args: any[]): any;
+        initWithViewSize(size?: any, container?: any, ...args: any[]): any;
+        scrollViewDidScroll(view: any, ...args: any[]): any;
+        scrollViewDidZoom(view: any, ...args: any[]): any;
+        onTouchEnded(touch: any, event?: any, ...args: any[]): any;
+        onTouchBegan(touch: any, event?: any, ...args: any[]): any;
+        onTouchMoved(touch: any, event?: any, ...args: any[]): any;
+        onTouchCancelled(touch: any, event?: any, ...args: any[]): any;
     }
     /** The constant value of the fill style from top to bottom for cc.TableView */
     const TABLEVIEW_FILL_TOPDOWN: any;

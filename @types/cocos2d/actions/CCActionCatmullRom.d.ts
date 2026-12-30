@@ -9,6 +9,8 @@ declare namespace cc {
     interface CardinalSplineTo extends cc.ActionInterval {
         /** Array of control points */
         _points: any;
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action with a duration and an array of points */
         initWithDuration(duration?: any, points?: any, tension?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -31,6 +33,8 @@ declare namespace cc {
         constructor(duration: number, points?: any[], tension?: number, ...args: any[]);
     }
     interface CardinalSplineBy extends cc.CardinalSplineTo {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** called before the action start. It will also set the target. */
         startWithTarget(target: cc.Node, ...args: any[]): any;
         /** reverse a new cc.CardinalSplineBy */
@@ -45,6 +49,8 @@ declare namespace cc {
         constructor(dt: number, points?: any[], ...args: any[]);
     }
     interface CatmullRomTo extends cc.CardinalSplineTo {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** Initializes the action with a duration and an array of points */
         initWithDuration(dt?: any, points?: any, ...args: any[]): any;
         /** returns a new clone of the action */
@@ -55,6 +61,8 @@ declare namespace cc {
         constructor(dt: number, points?: any[], ...args: any[]);
     }
     interface CatmullRomBy extends cc.CardinalSplineBy {
+        /** Constructor function, override it to extend the construction behavior, remember to call "this._super()" in the extended "ctor" function. <br /> */
+        ctor(...args: any[]): any;
         /** initializes the action with a duration and an array of points */
         initWithDuration(dt?: any, points?: any, ...args: any[]): any;
         /** returns a new clone of the action */

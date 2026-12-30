@@ -6,5 +6,12 @@ declare namespace ccs {
     class SkeletonNode {
         constructor(...args: any[]);
     }
-    interface SkeletonNode {}
+    interface SkeletonNode {
+        ctor(...args: any[]): any;
+        getBoneNode(boneName: any, ...args: any[]): any;
+        getAllSubBonesMap(...args: any[]): any;
+        changeSkins(boneSkinNameMap: any, ...args: any[]): any;
+        addSkinGroup(groupName: any, boneSkinNameMap?: any, ...args: any[]): any;
+        getBoundingBox(...args: any[]): any;
+    }
 }

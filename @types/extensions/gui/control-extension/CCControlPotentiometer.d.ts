@@ -30,6 +30,27 @@ declare namespace cc {
         distanceBetweenPointAndPoint(point1: cc.Point, point2?: cc.Point, ...args: any[]): number;
         /** the angle in degree between line1 and line2. */
         angleInDegreesBetweenLineFromPoint_toPoint_toLineFromPoint_toPoint(beginLineA: cc.Point, endLineA?: cc.Point, beginLineB?: cc.Point, endLineB?: cc.Point, ...args: any[]): number;
+        ctor(...args: any[]): any;
+        setEnabled(enabled?: any, ...args: any[]): any;
+        setValue(value: any, ...args: any[]): any;
+        getValue(...args: any[]): any;
+        setMinimumValue(minimumValue: any, ...args: any[]): any;
+        getMinimumValue(...args: any[]): any;
+        setMaximumValue(maximumValue: any, ...args: any[]): any;
+        getMaximumValue(...args: any[]): any;
+        isTouchInside(touch?: any, ...args: any[]): any;
+        onTouchBegan(touch: any, event?: any, ...args: any[]): any;
+        onTouchMoved(touch: any, event?: any, ...args: any[]): any;
+        onTouchEnded(touch: any, event?: any, ...args: any[]): any;
+        potentiometerBegan(location: any, ...args: any[]): any;
+        potentiometerMoved(location: any, ...args: any[]): any;
+        potentiometerEnded(location: any, ...args: any[]): any;
+        setThumbSprite(sprite: any, ...args: any[]): any;
+        getThumbSprite(...args: any[]): any;
+        setProgressTimer(sprite: any, ...args: any[]): any;
+        getProgressTimer(...args: any[]): any;
+        setPreviousLocation(point: any, ...args: any[]): any;
+        getPreviousLocation(...args: any[]): any;
     }
     namespace ControlPotentiometer {
         function create(...args: any[]): any;

@@ -6,7 +6,10 @@ declare namespace ccui {
     class RelativeBox {
         constructor(...args: any[]);
     }
-    interface RelativeBox extends ccui.Layout {}
+    interface RelativeBox extends ccui.Layout {
+        /** The constructor of ccui.RelativeBox */
+        ctor(...args: any[]): any;
+    }
     namespace RelativeBox {
         /** Creates a relative box
          * @deprecated since v3.0, please use new ccui.RelativeBox(size) instead. */
